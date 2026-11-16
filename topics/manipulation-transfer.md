@@ -2,7 +2,105 @@
 
 [English](manipulation-transfer.md) | [简体中文](manipulation-transfer.zh-CN.md) | [All topics](README.md)
 
-533 unique papers. These are navigation summaries; consult the daily entries for full metrics, caveats, and code status.
+546 unique papers. These are navigation summaries; consult the daily entries for full metrics, caveats, and code status.
+
+## Training Reasoning Models in Simulation to Natively Use Real Robots
+
+- [arXiv 2611.18562](https://arxiv.org/abs/2611.18562) · v1 · [Latest entry](../daily/2026-11-16.md#arxiv-2611.18562)
+- Coverage history: [2026-11-16 (v1, new)](../daily/2026-11-16.md#arxiv-2611.18562)
+
+PEAR is a training engine that uses simulated robot interaction to train Qwen3.8-27B-PEAR to issue native robot actions without demonstration data.
+
+## When Will You Hand It Over? A Hidden Start Delay Makes Self-Play Handover Robust to Unfamiliar Partners
+
+- [arXiv 2611.18491](https://arxiv.org/abs/2611.18491) · v1 · [Latest entry](../daily/2026-11-16.md#arxiv-2611.18491)
+- Coverage history: [2026-11-16 (v1, new)](../daily/2026-11-16.md#arxiv-2611.18491)
+
+Random hidden start delays during self-play make handover policies less dependent on synchronized partners.
+
+## Heavy Metal Acrobatics: Learning Dynamic Control for Skid-Steer Loaders
+
+- [arXiv 2611.18365](https://arxiv.org/abs/2611.18365) · v1 · [Latest entry](../daily/2026-11-16.md#arxiv-2611.18365)
+- Coverage history: [2026-11-16 (v1, new)](../daily/2026-11-16.md#arxiv-2611.18365)
+
+Transfers simulation-trained reinforcement learning to dynamic control of a five-tonne hydraulic skid-steer loader.
+
+## PROOF: Perceptive Robustness via Out-of-Distribution Fallback for Legged Locomotion
+
+- [arXiv 2611.18305](https://arxiv.org/abs/2611.18305) · v1 · [Latest entry](../daily/2026-11-16.md#arxiv-2611.18305)
+- Coverage history: [2026-11-16 (v1, new)](../daily/2026-11-16.md#arxiv-2611.18305)
+
+PROOF learns to suppress unreliable exteroception and fall back to proprioception for legged locomotion.
+
+## Objectives as Policies: Vision-Language Model Cost Programs for Contact-Rich Manipulation
+
+- [arXiv 2611.18298](https://arxiv.org/abs/2611.18298) · v1 · [Latest entry](../daily/2026-11-16.md#arxiv-2611.18298)
+- Coverage history: [2026-11-16 (v1, new)](../daily/2026-11-16.md#arxiv-2611.18298)
+
+Objectives as Policies converts VLM-generated staged cost programs into contact-rich control through shared physics MPC.
+
+## Reusing Locomotion Training Recipes Across Humanoids via Body-Aligned Virtual Joints
+
+- [arXiv 2611.18003](https://arxiv.org/abs/2611.18003) · v1 · [Latest entry](../daily/2026-11-16.md#arxiv-2611.18003)
+- Coverage history: [2026-11-16 (v1, new)](../daily/2026-11-16.md#arxiv-2611.18003)
+
+Uses body-aligned virtual joints as a shared interface for reusing locomotion training recipes across humanoids.
+
+## When Does Cross-View Consistency Matter in Multi-View Appearance Augmentation? A Controlled Study for Visuomotor Policies
+
+- [arXiv 2611.17751](https://arxiv.org/abs/2611.17751) · v1 · [Latest entry](../daily/2026-11-16.md#arxiv-2611.17751)
+- Coverage history: [2026-11-16 (v1, new)](../daily/2026-11-16.md#arxiv-2611.17751)
+
+Controls augmentation marginals to isolate whether cross-view consistency itself improves visuomotor learning.
+
+## Imitation Policies Learn a Proprioceptive Anchor: A Predictive Law for Perception Noise and Its Closed Loop Cost
+
+- [arXiv 2611.17658](https://arxiv.org/abs/2611.17658) · v1 · [Latest entry](../daily/2026-11-16.md#arxiv-2611.17658)
+- Coverage history: [2026-11-16 (v1, new)](../daily/2026-11-16.md#arxiv-2611.17658)
+
+Models how noisy visual inputs make imitation policies anchor on proprioception, then examines closed-loop cost.
+
+## On the Utility of Pre-Trained Visual Representations for Policy Learning of Contact-Rich Insertion Tasks
+
+- [arXiv 2611.17631](https://arxiv.org/abs/2611.17631) · v1 · [Latest entry](../daily/2026-11-16.md#arxiv-2611.17631)
+- Coverage history: [2026-11-16 (v1, new)](../daily/2026-11-16.md#arxiv-2611.17631)
+
+Compares pretrained visual and contact-centric representations for contact-rich insertion policy learning.
+
+## Joint World Action Models through Differentiable Trajectory Optimization
+
+- [arXiv 2611.17626](https://arxiv.org/abs/2611.17626) · v1 · [Latest entry](../daily/2026-11-16.md#arxiv-2611.17626)
+- Coverage history: [2026-11-16 (v1, new)](../daily/2026-11-16.md#arxiv-2611.17626)
+
+WATO trains a joint world-action generator by differentiating task loss through dynamics-constrained trajectory optimization of both generated actions and future states. Deployment generates candidates and ranks them with a world model, without iterative trajectory optimization.
+
+## TouchTwin: Scaling Human Touch Data via Real-to-Sim-to-Real
+
+- [arXiv 2611.17619](https://arxiv.org/abs/2611.17619) · v1 · [Latest entry](../daily/2026-11-16.md#arxiv-2611.17619)
+- Coverage history: [2026-11-16 (v1, new)](../daily/2026-11-16.md#arxiv-2611.17619)
+
+TouchTwin translates dense human tactile recordings into simulation and augmented touch trajectories.
+
+## Self-Building Labs
+
+- [arXiv 2610.23826](https://arxiv.org/abs/2610.23826) · v3 · [Latest entry](../daily/2026-11-16.md#arxiv-2610.23826)
+- Coverage history: [2026-11-02 (v2, revised)](../daily/2026-11-02.md#arxiv-2610.23826) · [2026-11-16 (v3, revised)](../daily/2026-11-16.md#arxiv-2610.23826)
+
+Self-Building Labs combines agent-generated digital twins, instrument interfaces and manipulation workflows for automated laboratories.
+
+## The Missing Touch: Sensing and Displaying Localized Contact Geometry Brings Teleoperation Closer to Human Dexterity
+
+- [arXiv 2608.19372](https://arxiv.org/abs/2608.19372) · v2 · [Latest entry](../daily/2026-11-16.md#arxiv-2608.19372)
+- Coverage history: [2026-11-16 (v2, revised)](../daily/2026-11-16.md#arxiv-2608.19372)
+
+Studies spatially distributed fingertip feedback for teleoperated demonstrations and its effects on learned policies.
+
+## Robots that Collaborate: Sequential Asymmetric Imitation for Learning Coupled Robot Policies
+
+- [arXiv 2606.16490](https://arxiv.org/abs/2606.16490) · v3 · [Latest entry](../daily/2026-11-16.md#arxiv-2606.16490)
+- Coverage history: [2026-11-16 (v3, revised)](../daily/2026-11-16.md#arxiv-2606.16490)
+
+SAI uses staged asymmetric imitation learning for physically coupled two-robot collaboration.
 
 ## HEIR: Harness Egocentric Intent for Human-Robot Interactions
 
@@ -2271,13 +2369,6 @@ Post-trains a 4B code-as-policy agent via synthetic SFT and multi-turn RL with a
 - Coverage history: [2026-11-02 (v3, revised)](../daily/2026-11-02.md#arxiv-2610.25736)
 
 v 3 corrects the fleet data path: complete operator-labeled episodes are accumulated locally and transferred once, replacing v 2’s description of streaming trajectory fields and reusing inference observations in the cloud.
-
-## Self-Building Labs
-
-- [arXiv 2610.23826](https://arxiv.org/abs/2610.23826) · v2 · [Latest entry](../daily/2026-11-02.md#arxiv-2610.23826)
-- Coverage history: [2026-11-02 (v2, revised)](../daily/2026-11-02.md#arxiv-2610.23826)
-
-v 2 expands the self-building-lab case study from the original quantum-dot workflow with HPLC plate loading and an expert-supervised RoboChem-Flex flow-photochemistry deployment, including held-out transport prediction.
 
 ## HOPE: Hand-Object Pressure Estimation from Monocular Videos
 

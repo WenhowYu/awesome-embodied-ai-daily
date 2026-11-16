@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "latest_covered_announcement": "2026-11-13",
+  "latest_covered_announcement": "2026-11-16",
   "results_note": "All numerical results are author-reported; summaries are not independent reproductions.",
   "editions": {
     "2026-10-19": {
@@ -91,6 +91,11 @@
     "2026-11-13": {
       "new": 57,
       "revised": 15,
+      "supplemental": 0
+    },
+    "2026-11-16": {
+      "new": 21,
+      "revised": 8,
       "supplemental": 0
     }
   },
@@ -9217,21 +9222,28 @@
       "id": "2610.23826",
       "title": "Self-Building Labs",
       "topics": [
-        "manipulation-transfer",
         "memory-skills",
+        "manipulation-transfer",
         "world-models"
       ],
-      "summary_en": "v 2 expands the self-building-lab case study from the original quantum-dot workflow with HPLC plate loading and an expert-supervised RoboChem-Flex flow-photochemistry deployment, including held-out transport prediction.",
-      "summary_zh": "v2在原有量子点流程基础上新增HPLC样品板装载及专家监督下的RoboChem-Flex流动光化学部署，并提供留出条件下的输运预测验证。",
+      "summary_en": "Self-Building Labs combines agent-generated digital twins, instrument interfaces and manipulation workflows for automated laboratories.",
+      "summary_zh": "Self-Building Labs结合代理生成数字孪生、设备接口和操作流程构建自动实验室。",
       "history": [
         {
           "date": "2026-11-02",
           "version": "v2",
           "status": "revised",
           "announcement_date": "2026-11-02"
+        },
+        {
+          "date": "2026-11-16",
+          "version": "v3",
+          "status": "revised",
+          "announcement_date": "2026-11-16",
+          "previous_version": "v2"
         }
       ],
-      "latest_covered": "2026-11-02"
+      "latest_covered": "2026-11-16"
     },
     {
       "id": "2610.25736",
@@ -20549,6 +20561,554 @@
         }
       ],
       "latest_covered": "2026-11-13"
+    },
+    {
+      "id": "2611.17394",
+      "title": "Agentic-Teacher: An Agentic Data Engine for Failure-Driven VLA Post-Training",
+      "topics": [
+        "vla",
+        "rl-adaptation"
+      ],
+      "summary_en": "Agentic-Teacher turns failed VLA rollouts into executable-code teacher demonstrations for post-training.",
+      "summary_zh": "Agentic-Teacher将VLA失败轨迹转为可执行代码教师示范，用于策略后训练。",
+      "history": [
+        {
+          "date": "2026-11-16",
+          "version": "v1",
+          "status": "new",
+          "announcement_date": "2026-11-16"
+        }
+      ],
+      "latest_covered": "2026-11-16"
+    },
+    {
+      "id": "2611.17529",
+      "title": "Learning Latent Goal Costs for Visual World-Model Planning with an Expanding Curriculum",
+      "topics": [
+        "world-models",
+        "rl-adaptation"
+      ],
+      "summary_en": "Improves goal costs for frozen visual world-model planning by adapting I-JEPA embeddings with trajectory order and a growing curriculum.",
+      "summary_zh": "通过轨迹顺序与逐步扩展的课程适配I-JEPA表示，改善冻结视觉世界模型规划的目标代价。",
+      "history": [
+        {
+          "date": "2026-11-16",
+          "version": "v1",
+          "status": "new",
+          "announcement_date": "2026-11-16"
+        }
+      ],
+      "latest_covered": "2026-11-16"
+    },
+    {
+      "id": "2611.17549",
+      "title": "Talk to Act: A Synthetic Multi-Turn Dialogue Benchmark for Human Intent Extraction and Action Planning in Robotics",
+      "topics": [
+        "memory-skills",
+        "evaluation"
+      ],
+      "summary_en": "Provides a synthetic multi-turn dialogue benchmark for extracting human intent and producing robotic action plans.",
+      "summary_zh": "构建合成多轮对话基准，评估人类意图提取与机器人动作规划。",
+      "history": [
+        {
+          "date": "2026-11-16",
+          "version": "v1",
+          "status": "new",
+          "announcement_date": "2026-11-16"
+        }
+      ],
+      "latest_covered": "2026-11-16"
+    },
+    {
+      "id": "2611.17566",
+      "title": "Grounding Object-to-Object Hazard Reasoning into 3D Risk Fields for Task-Conditioned Safety",
+      "topics": [
+        "vla",
+        "evaluation"
+      ],
+      "summary_en": "Grounds VLM object-pair hazard judgments into task-conditioned 3D risk fields that modify nominal robot motion.",
+      "summary_zh": "将VLM对物体间危险关系的判断落地为任务条件化三维风险场，用于调整名义机器人运动。",
+      "history": [
+        {
+          "date": "2026-11-16",
+          "version": "v1",
+          "status": "new",
+          "announcement_date": "2026-11-16"
+        }
+      ],
+      "latest_covered": "2026-11-16"
+    },
+    {
+      "id": "2611.17619",
+      "title": "TouchTwin: Scaling Human Touch Data via Real-to-Sim-to-Real",
+      "topics": [
+        "manipulation-transfer",
+        "world-models"
+      ],
+      "summary_en": "TouchTwin translates dense human tactile recordings into simulation and augmented touch trajectories.",
+      "summary_zh": "TouchTwin将密集人类触觉记录映射到仿真，并生成增强触觉轨迹。",
+      "history": [
+        {
+          "date": "2026-11-16",
+          "version": "v1",
+          "status": "new",
+          "announcement_date": "2026-11-16"
+        }
+      ],
+      "latest_covered": "2026-11-16"
+    },
+    {
+      "id": "2611.17631",
+      "title": "On the Utility of Pre-Trained Visual Representations for Policy Learning of Contact-Rich Insertion Tasks",
+      "topics": [
+        "manipulation-transfer",
+        "evaluation"
+      ],
+      "summary_en": "Compares pretrained visual and contact-centric representations for contact-rich insertion policy learning.",
+      "summary_zh": "比较预训练视觉表示与接触中心表示在接触丰富插入策略学习中的作用。",
+      "history": [
+        {
+          "date": "2026-11-16",
+          "version": "v1",
+          "status": "new",
+          "announcement_date": "2026-11-16"
+        }
+      ],
+      "latest_covered": "2026-11-16"
+    },
+    {
+      "id": "2611.17658",
+      "title": "Imitation Policies Learn a Proprioceptive Anchor: A Predictive Law for Perception Noise and Its Closed Loop Cost",
+      "topics": [
+        "evaluation",
+        "manipulation-transfer"
+      ],
+      "summary_en": "Models how noisy visual inputs make imitation policies anchor on proprioception, then examines closed-loop cost.",
+      "summary_zh": "建模视觉噪声如何使模仿策略依赖本体感知，并分析闭环代价。",
+      "history": [
+        {
+          "date": "2026-11-16",
+          "version": "v1",
+          "status": "new",
+          "announcement_date": "2026-11-16"
+        }
+      ],
+      "latest_covered": "2026-11-16"
+    },
+    {
+      "id": "2611.17751",
+      "title": "When Does Cross-View Consistency Matter in Multi-View Appearance Augmentation? A Controlled Study for Visuomotor Policies",
+      "topics": [
+        "evaluation",
+        "manipulation-transfer"
+      ],
+      "summary_en": "Controls augmentation marginals to isolate whether cross-view consistency itself improves visuomotor learning.",
+      "summary_zh": "固定增强边缘分布，单独检验跨视角一致性本身是否改善视觉运动学习。",
+      "history": [
+        {
+          "date": "2026-11-16",
+          "version": "v1",
+          "status": "new",
+          "announcement_date": "2026-11-16"
+        }
+      ],
+      "latest_covered": "2026-11-16"
+    },
+    {
+      "id": "2611.17775",
+      "title": "Beyond Prediction Gain: LASR as a Metric for Action-Grounded Latents in World Models",
+      "topics": [
+        "world-models",
+        "evaluation"
+      ],
+      "summary_en": "LASR probes whether world-model latents preserve action-related distinctions beyond state and non-action shortcuts.",
+      "summary_zh": "LASR检验世界模型潜表示能否在状态与非动作捷径之外保留动作相关差异。",
+      "history": [
+        {
+          "date": "2026-11-16",
+          "version": "v1",
+          "status": "new",
+          "announcement_date": "2026-11-16"
+        }
+      ],
+      "latest_covered": "2026-11-16"
+    },
+    {
+      "id": "2611.18003",
+      "title": "Reusing Locomotion Training Recipes Across Humanoids via Body-Aligned Virtual Joints",
+      "topics": [
+        "manipulation-transfer",
+        "rl-adaptation"
+      ],
+      "summary_en": "Uses body-aligned virtual joints as a shared interface for reusing locomotion training recipes across humanoids.",
+      "summary_zh": "以身体对齐虚拟关节作为共享接口，跨人形机器人复用运动训练配方。",
+      "history": [
+        {
+          "date": "2026-11-16",
+          "version": "v1",
+          "status": "new",
+          "announcement_date": "2026-11-16"
+        }
+      ],
+      "latest_covered": "2026-11-16"
+    },
+    {
+      "id": "2611.18026",
+      "title": "A Generalizable Approach to Safety-Aware Robotic Behavior Planning with an Explicit Constraint Space",
+      "topics": [
+        "vla",
+        "memory-skills",
+        "rl-adaptation"
+      ],
+      "summary_en": "Makes robotic safety constraints explicit in a textual library, with applicability prediction and corrective feedback.",
+      "summary_zh": "将机器人安全约束显式存入文本库，通过适用性预测与纠正反馈改善行为规划。",
+      "history": [
+        {
+          "date": "2026-11-16",
+          "version": "v1",
+          "status": "new",
+          "announcement_date": "2026-11-16"
+        }
+      ],
+      "latest_covered": "2026-11-16"
+    },
+    {
+      "id": "2611.18176",
+      "title": "ESI: An Embodied Self-Improvement Flywheel for LLM-VLA Agents",
+      "topics": [
+        "vla",
+        "memory-skills",
+        "rl-adaptation"
+      ],
+      "summary_en": "ESI uses an LLM-VLA teacher-student flywheel to collect successful experience and improve task execution.",
+      "summary_zh": "ESI通过LLM-VLA师生自改进循环收集成功经验，改善任务执行。",
+      "history": [
+        {
+          "date": "2026-11-16",
+          "version": "v1",
+          "status": "new",
+          "announcement_date": "2026-11-16"
+        }
+      ],
+      "latest_covered": "2026-11-16"
+    },
+    {
+      "id": "2611.18298",
+      "title": "Objectives as Policies: Vision-Language Model Cost Programs for Contact-Rich Manipulation",
+      "topics": [
+        "vla",
+        "world-models",
+        "manipulation-transfer"
+      ],
+      "summary_en": "Objectives as Policies converts VLM-generated staged cost programs into contact-rich control through shared physics MPC.",
+      "summary_zh": "Objectives as Policies将VLM生成的分阶段代价程序，经共享物理MPC转为接触丰富控制。",
+      "history": [
+        {
+          "date": "2026-11-16",
+          "version": "v1",
+          "status": "new",
+          "announcement_date": "2026-11-16"
+        }
+      ],
+      "latest_covered": "2026-11-16"
+    },
+    {
+      "id": "2611.18305",
+      "title": "PROOF: Perceptive Robustness via Out-of-Distribution Fallback for Legged Locomotion",
+      "topics": [
+        "manipulation-transfer",
+        "rl-adaptation"
+      ],
+      "summary_en": "PROOF learns to suppress unreliable exteroception and fall back to proprioception for legged locomotion.",
+      "summary_zh": "PROOF学习抑制不可靠外部感知，并在腿式运动中退回本体感知控制。",
+      "history": [
+        {
+          "date": "2026-11-16",
+          "version": "v1",
+          "status": "new",
+          "announcement_date": "2026-11-16"
+        }
+      ],
+      "latest_covered": "2026-11-16"
+    },
+    {
+      "id": "2611.18365",
+      "title": "Heavy Metal Acrobatics: Learning Dynamic Control for Skid-Steer Loaders",
+      "topics": [
+        "rl-adaptation",
+        "manipulation-transfer"
+      ],
+      "summary_en": "Transfers simulation-trained reinforcement learning to dynamic control of a five-tonne hydraulic skid-steer loader.",
+      "summary_zh": "将仿真训练的强化学习迁移至五吨液压滑移装载机动态控制。",
+      "history": [
+        {
+          "date": "2026-11-16",
+          "version": "v1",
+          "status": "new",
+          "announcement_date": "2026-11-16"
+        }
+      ],
+      "latest_covered": "2026-11-16"
+    },
+    {
+      "id": "2611.18372",
+      "title": "Vision-Language-Action Models: A Life-Cycle Survey of Design, Training and Deployment",
+      "topics": [
+        "vla",
+        "memory-skills",
+        "evaluation"
+      ],
+      "summary_en": "Surveys the VLA lifecycle from model design and data to post-training and deployment.",
+      "summary_zh": "综述VLA从模型设计、数据到后训练与部署的全生命周期。",
+      "history": [
+        {
+          "date": "2026-11-16",
+          "version": "v1",
+          "status": "new",
+          "announcement_date": "2026-11-16"
+        }
+      ],
+      "latest_covered": "2026-11-16"
+    },
+    {
+      "id": "2611.18491",
+      "title": "When Will You Hand It Over? A Hidden Start Delay Makes Self-Play Handover Robust to Unfamiliar Partners",
+      "topics": [
+        "rl-adaptation",
+        "manipulation-transfer",
+        "evaluation"
+      ],
+      "summary_en": "Random hidden start delays during self-play make handover policies less dependent on synchronized partners.",
+      "summary_zh": "自博弈中加入随机隐藏启动延迟，降低交接策略对伙伴同步行为的依赖。",
+      "history": [
+        {
+          "date": "2026-11-16",
+          "version": "v1",
+          "status": "new",
+          "announcement_date": "2026-11-16"
+        }
+      ],
+      "latest_covered": "2026-11-16"
+    },
+    {
+      "id": "2611.18562",
+      "title": "Training Reasoning Models in Simulation to Natively Use Real Robots",
+      "topics": [
+        "vla",
+        "rl-adaptation",
+        "manipulation-transfer"
+      ],
+      "summary_en": "PEAR is a training engine that uses simulated robot interaction to train Qwen3.8-27B-PEAR to issue native robot actions without demonstration data.",
+      "summary_zh": "PEAR是训练引擎，利用仿真机器人交互训练Qwen3.8-27B-PEAR，在无示范数据条件下原生输出机器人动作。",
+      "history": [
+        {
+          "date": "2026-11-16",
+          "version": "v1",
+          "status": "new",
+          "announcement_date": "2026-11-16"
+        }
+      ],
+      "latest_covered": "2026-11-16"
+    },
+    {
+      "id": "2611.17626",
+      "title": "Joint World Action Models through Differentiable Trajectory Optimization",
+      "topics": [
+        "world-models",
+        "rl-adaptation",
+        "manipulation-transfer"
+      ],
+      "summary_en": "WATO trains a joint world-action generator by differentiating task loss through dynamics-constrained trajectory optimization of both generated actions and future states. Deployment generates candidates and ranks them with a world model, without iterative trajectory optimization.",
+      "summary_zh": "WATO 对生成动作与未来状态进行动力学约束轨迹优化，并将任务损失通过优化过程反传给联合世界—动作生成器；部署时生成候选并用世界模型排序，无需迭代轨迹优化。",
+      "history": [
+        {
+          "date": "2026-11-16",
+          "version": "v1",
+          "status": "new",
+          "announcement_date": "2026-11-16"
+        }
+      ],
+      "latest_covered": "2026-11-16"
+    },
+    {
+      "id": "2611.18035",
+      "title": "RL$^{\\mathrm{RT}}$: On-Device Reinforcement Learning Runtime",
+      "topics": [
+        "rl-adaptation",
+        "evaluation"
+      ],
+      "summary_en": "RLRT co-schedules an actor, learner and policy refreshes on a shared embedded GPU using a refresh bound, GPU permit and slack-aware admission. It targets the real-time cost of adapting policies on device.",
+      "summary_zh": "RLRT 以刷新上限、GPU 执行许可和余量感知准入，在共享嵌入式 GPU 上协调 actor、learner 与策略刷新，研究设备端策略适配的实时成本。",
+      "history": [
+        {
+          "date": "2026-11-16",
+          "version": "v1",
+          "status": "new",
+          "announcement_date": "2026-11-16"
+        }
+      ],
+      "latest_covered": "2026-11-16"
+    },
+    {
+      "id": "2611.18078",
+      "title": "TelePhysica: Agentic Reconstruction of Physically Interactive Scenes",
+      "topics": [
+        "world-models",
+        "evaluation"
+      ],
+      "summary_en": "TelePhysica uses a vision-language coding agent to reconstruct separable meshes and physical models from one photograph. Visual critique and gravity-equilibrium checks iteratively repair the scene before simulation supplies trajectories to video diffusion.",
+      "summary_zh": "TelePhysica 用视觉语言编码代理从单张照片重建可分离网格与物理模型，通过视觉审查和重力平衡检查迭代修复场景，再用仿真轨迹约束视频扩散。",
+      "history": [
+        {
+          "date": "2026-11-16",
+          "version": "v1",
+          "status": "new",
+          "announcement_date": "2026-11-16"
+        }
+      ],
+      "latest_covered": "2026-11-16"
+    },
+    {
+      "id": "2511.21542",
+      "title": "E0: Expressive Fine-Grained Discrete Action Prediction for Vision-Language-Action Models via Tweedie Discrete Diffusion",
+      "topics": [
+        "vla",
+        "evaluation"
+      ],
+      "summary_en": "E0 uses Tweedie discrete diffusion over quantized action tokens for fine-grained action generation.",
+      "summary_zh": "E0以量化动作token上的Tweedie离散扩散进行细粒度动作生成。",
+      "history": [
+        {
+          "date": "2026-11-16",
+          "version": "v3",
+          "status": "revised",
+          "announcement_date": "2026-11-16",
+          "previous_version": "v2"
+        }
+      ],
+      "latest_covered": "2026-11-16"
+    },
+    {
+      "id": "2606.16490",
+      "title": "Robots that Collaborate: Sequential Asymmetric Imitation for Learning Coupled Robot Policies",
+      "topics": [
+        "manipulation-transfer",
+        "rl-adaptation",
+        "evaluation"
+      ],
+      "summary_en": "SAI uses staged asymmetric imitation learning for physically coupled two-robot collaboration.",
+      "summary_zh": "SAI通过分阶段非对称模仿学习训练物理耦合双机器人协作。",
+      "history": [
+        {
+          "date": "2026-11-16",
+          "version": "v3",
+          "status": "revised",
+          "announcement_date": "2026-11-16",
+          "previous_version": "v2"
+        }
+      ],
+      "latest_covered": "2026-11-16"
+    },
+    {
+      "id": "2608.19372",
+      "title": "The Missing Touch: Sensing and Displaying Localized Contact Geometry Brings Teleoperation Closer to Human Dexterity",
+      "topics": [
+        "manipulation-transfer",
+        "vla",
+        "evaluation"
+      ],
+      "summary_en": "Studies spatially distributed fingertip feedback for teleoperated demonstrations and its effects on learned policies.",
+      "summary_zh": "空间分布指尖触觉反馈改善遥操作示教，并研究其对学习策略的影响。",
+      "history": [
+        {
+          "date": "2026-11-16",
+          "version": "v2",
+          "status": "revised",
+          "announcement_date": "2026-11-16",
+          "previous_version": "v1"
+        }
+      ],
+      "latest_covered": "2026-11-16"
+    },
+    {
+      "id": "2605.13276",
+      "title": "D-VLA: A High-Concurrency Distributed Asynchronous Reinforcement Learning Framework for Vision-Language-Action Models",
+      "topics": [
+        "vla",
+        "rl-adaptation",
+        "evaluation"
+      ],
+      "summary_en": "D-VLA decouples trajectory communication, weight synchronization and asynchronous training pipelines to improve VLA RL throughput.",
+      "summary_zh": "D-VLA将轨迹通信、权重同步和异步训练流水线解耦以改善VLA强化学习吞吐。",
+      "history": [
+        {
+          "date": "2026-11-16",
+          "version": "v3",
+          "status": "revised",
+          "announcement_date": "2026-11-16",
+          "previous_version": "v2"
+        }
+      ],
+      "latest_covered": "2026-11-16"
+    },
+    {
+      "id": "2610.03713",
+      "title": "What Should World Models Forget? Stratified Retention for Continual Adaptation",
+      "topics": [
+        "world-models",
+        "memory-skills",
+        "evaluation"
+      ],
+      "summary_en": "Organizes retention and revision in continual world models by how quickly environmental ground truth changes, distinguishing correct revision of stale knowledge from catastrophic forgetting.",
+      "summary_zh": "按环境真值变化的时间尺度组织持续适应世界模型的保留与更新，将正确淘汰过时知识与灾难性遗忘区分。",
+      "history": [
+        {
+          "date": "2026-11-16",
+          "version": "v2",
+          "status": "revised",
+          "announcement_date": "2026-11-16",
+          "previous_version": "v1"
+        }
+      ],
+      "latest_covered": "2026-11-16"
+    },
+    {
+      "id": "2601.01547",
+      "title": "Vision-language models lag human performance on physical dynamics and intent reasoning",
+      "topics": [
+        "evaluation"
+      ],
+      "summary_en": "EscherVerse uses real-video question answering to test joint reasoning about physical dynamics, reference frames, and observable action goals.",
+      "summary_zh": "EscherVerse以真实视频问答评估物理动态、参考系与可观察行动目标的联合推理。",
+      "history": [
+        {
+          "date": "2026-11-16",
+          "version": "v3",
+          "status": "revised",
+          "announcement_date": "2026-11-16",
+          "previous_version": "v2"
+        }
+      ],
+      "latest_covered": "2026-11-16"
+    },
+    {
+      "id": "2607.29617",
+      "title": "When Does On-Policy Interaction Help? Representational Tradeoffs in Value-Based Imitation Learning",
+      "topics": [
+        "rl-adaptation"
+      ],
+      "summary_en": "OVI studies value-based imitation with expert queries on learner trajectories, when the expert value function can be represented but the expert policy may not be.",
+      "summary_zh": "OVI用策略自身轨迹上的专家查询开展价值型模仿学习，研究专家价值函数可表示但策略不可表示的条件。",
+      "history": [
+        {
+          "date": "2026-11-16",
+          "version": "v2",
+          "status": "revised",
+          "announcement_date": "2026-11-16",
+          "previous_version": "v1"
+        }
+      ],
+      "latest_covered": "2026-11-16"
     }
   ]
 }

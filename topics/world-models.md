@@ -2,7 +2,63 @@
 
 [English](world-models.md) | [简体中文](world-models.zh-CN.md) | [All topics](README.md)
 
-286 unique papers. These are navigation summaries; consult the daily entries for full metrics, caveats, and code status.
+293 unique papers. These are navigation summaries; consult the daily entries for full metrics, caveats, and code status.
+
+## Objectives as Policies: Vision-Language Model Cost Programs for Contact-Rich Manipulation
+
+- [arXiv 2611.18298](https://arxiv.org/abs/2611.18298) · v1 · [Latest entry](../daily/2026-11-16.md#arxiv-2611.18298)
+- Coverage history: [2026-11-16 (v1, new)](../daily/2026-11-16.md#arxiv-2611.18298)
+
+Objectives as Policies converts VLM-generated staged cost programs into contact-rich control through shared physics MPC.
+
+## TelePhysica: Agentic Reconstruction of Physically Interactive Scenes
+
+- [arXiv 2611.18078](https://arxiv.org/abs/2611.18078) · v1 · [Latest entry](../daily/2026-11-16.md#arxiv-2611.18078)
+- Coverage history: [2026-11-16 (v1, new)](../daily/2026-11-16.md#arxiv-2611.18078)
+
+TelePhysica uses a vision-language coding agent to reconstruct separable meshes and physical models from one photograph. Visual critique and gravity-equilibrium checks iteratively repair the scene before simulation supplies trajectories to video diffusion.
+
+## Beyond Prediction Gain: LASR as a Metric for Action-Grounded Latents in World Models
+
+- [arXiv 2611.17775](https://arxiv.org/abs/2611.17775) · v1 · [Latest entry](../daily/2026-11-16.md#arxiv-2611.17775)
+- Coverage history: [2026-11-16 (v1, new)](../daily/2026-11-16.md#arxiv-2611.17775)
+
+LASR probes whether world-model latents preserve action-related distinctions beyond state and non-action shortcuts.
+
+## Joint World Action Models through Differentiable Trajectory Optimization
+
+- [arXiv 2611.17626](https://arxiv.org/abs/2611.17626) · v1 · [Latest entry](../daily/2026-11-16.md#arxiv-2611.17626)
+- Coverage history: [2026-11-16 (v1, new)](../daily/2026-11-16.md#arxiv-2611.17626)
+
+WATO trains a joint world-action generator by differentiating task loss through dynamics-constrained trajectory optimization of both generated actions and future states. Deployment generates candidates and ranks them with a world model, without iterative trajectory optimization.
+
+## TouchTwin: Scaling Human Touch Data via Real-to-Sim-to-Real
+
+- [arXiv 2611.17619](https://arxiv.org/abs/2611.17619) · v1 · [Latest entry](../daily/2026-11-16.md#arxiv-2611.17619)
+- Coverage history: [2026-11-16 (v1, new)](../daily/2026-11-16.md#arxiv-2611.17619)
+
+TouchTwin translates dense human tactile recordings into simulation and augmented touch trajectories.
+
+## Learning Latent Goal Costs for Visual World-Model Planning with an Expanding Curriculum
+
+- [arXiv 2611.17529](https://arxiv.org/abs/2611.17529) · v1 · [Latest entry](../daily/2026-11-16.md#arxiv-2611.17529)
+- Coverage history: [2026-11-16 (v1, new)](../daily/2026-11-16.md#arxiv-2611.17529)
+
+Improves goal costs for frozen visual world-model planning by adapting I-JEPA embeddings with trajectory order and a growing curriculum.
+
+## Self-Building Labs
+
+- [arXiv 2610.23826](https://arxiv.org/abs/2610.23826) · v3 · [Latest entry](../daily/2026-11-16.md#arxiv-2610.23826)
+- Coverage history: [2026-11-02 (v2, revised)](../daily/2026-11-02.md#arxiv-2610.23826) · [2026-11-16 (v3, revised)](../daily/2026-11-16.md#arxiv-2610.23826)
+
+Self-Building Labs combines agent-generated digital twins, instrument interfaces and manipulation workflows for automated laboratories.
+
+## What Should World Models Forget? Stratified Retention for Continual Adaptation
+
+- [arXiv 2610.03713](https://arxiv.org/abs/2610.03713) · v2 · [Latest entry](../daily/2026-11-16.md#arxiv-2610.03713)
+- Coverage history: [2026-11-16 (v2, revised)](../daily/2026-11-16.md#arxiv-2610.03713)
+
+Organizes retention and revision in continual world models by how quickly environmental ground truth changes, distinguishing correct revision of stale knowledge from catastrophic forgetting.
 
 ## EgoX: Egocentric Cross-Embodiment Manipulation with Embodiment Dreaming
 
@@ -1137,13 +1193,6 @@ SafeWebWorld separates plausible predicted futures, preservation of policy-decis
 - Coverage history: [2026-11-02 (v1, new)](../daily/2026-11-02.md#arxiv-2610.40754)
 
 A coding-agent harness decomposes 4D animation into verified static storyboards and locally authored motion, with explicit physical checks.
-
-## Self-Building Labs
-
-- [arXiv 2610.23826](https://arxiv.org/abs/2610.23826) · v2 · [Latest entry](../daily/2026-11-02.md#arxiv-2610.23826)
-- Coverage history: [2026-11-02 (v2, revised)](../daily/2026-11-02.md#arxiv-2610.23826)
-
-v 2 expands the self-building-lab case study from the original quantum-dot workflow with HPLC plate loading and an expert-supervised RoboChem-Flex flow-photochemistry deployment, including held-out transport prediction.
 
 ## world2vec: Mechanistic world models through latent dynamics learning
 

@@ -2,7 +2,77 @@
 
 [English](vla.md) | [简体中文](vla.zh-CN.md) | [所有主题](README.zh-CN.md)
 
-300 篇独立论文。以下为导航摘要；完整数值、实验限制与代码状态见每日归档。
+310 篇独立论文。以下为导航摘要；完整数值、实验限制与代码状态见每日归档。
+
+## Training Reasoning Models in Simulation to Natively Use Real Robots
+
+- [arXiv 2611.18562](https://arxiv.org/abs/2611.18562) · v1 · [最新归档](../daily/2026-11-16.zh-CN.md#arxiv-2611.18562)
+- 收录历史: [2026-11-16 (v1, new)](../daily/2026-11-16.zh-CN.md#arxiv-2611.18562)
+
+PEAR是训练引擎，利用仿真机器人交互训练Qwen3.8-27B-PEAR，在无示范数据条件下原生输出机器人动作。
+
+## Vision-Language-Action Models: A Life-Cycle Survey of Design, Training and Deployment
+
+- [arXiv 2611.18372](https://arxiv.org/abs/2611.18372) · v1 · [最新归档](../daily/2026-11-16.zh-CN.md#arxiv-2611.18372)
+- 收录历史: [2026-11-16 (v1, new)](../daily/2026-11-16.zh-CN.md#arxiv-2611.18372)
+
+综述VLA从模型设计、数据到后训练与部署的全生命周期。
+
+## Objectives as Policies: Vision-Language Model Cost Programs for Contact-Rich Manipulation
+
+- [arXiv 2611.18298](https://arxiv.org/abs/2611.18298) · v1 · [最新归档](../daily/2026-11-16.zh-CN.md#arxiv-2611.18298)
+- 收录历史: [2026-11-16 (v1, new)](../daily/2026-11-16.zh-CN.md#arxiv-2611.18298)
+
+Objectives as Policies将VLM生成的分阶段代价程序，经共享物理MPC转为接触丰富控制。
+
+## ESI: An Embodied Self-Improvement Flywheel for LLM-VLA Agents
+
+- [arXiv 2611.18176](https://arxiv.org/abs/2611.18176) · v1 · [最新归档](../daily/2026-11-16.zh-CN.md#arxiv-2611.18176)
+- 收录历史: [2026-11-16 (v1, new)](../daily/2026-11-16.zh-CN.md#arxiv-2611.18176)
+
+ESI通过LLM-VLA师生自改进循环收集成功经验，改善任务执行。
+
+## A Generalizable Approach to Safety-Aware Robotic Behavior Planning with an Explicit Constraint Space
+
+- [arXiv 2611.18026](https://arxiv.org/abs/2611.18026) · v1 · [最新归档](../daily/2026-11-16.zh-CN.md#arxiv-2611.18026)
+- 收录历史: [2026-11-16 (v1, new)](../daily/2026-11-16.zh-CN.md#arxiv-2611.18026)
+
+将机器人安全约束显式存入文本库，通过适用性预测与纠正反馈改善行为规划。
+
+## Grounding Object-to-Object Hazard Reasoning into 3D Risk Fields for Task-Conditioned Safety
+
+- [arXiv 2611.17566](https://arxiv.org/abs/2611.17566) · v1 · [最新归档](../daily/2026-11-16.zh-CN.md#arxiv-2611.17566)
+- 收录历史: [2026-11-16 (v1, new)](../daily/2026-11-16.zh-CN.md#arxiv-2611.17566)
+
+将VLM对物体间危险关系的判断落地为任务条件化三维风险场，用于调整名义机器人运动。
+
+## Agentic-Teacher: An Agentic Data Engine for Failure-Driven VLA Post-Training
+
+- [arXiv 2611.17394](https://arxiv.org/abs/2611.17394) · v1 · [最新归档](../daily/2026-11-16.zh-CN.md#arxiv-2611.17394)
+- 收录历史: [2026-11-16 (v1, new)](../daily/2026-11-16.zh-CN.md#arxiv-2611.17394)
+
+Agentic-Teacher将VLA失败轨迹转为可执行代码教师示范，用于策略后训练。
+
+## The Missing Touch: Sensing and Displaying Localized Contact Geometry Brings Teleoperation Closer to Human Dexterity
+
+- [arXiv 2608.19372](https://arxiv.org/abs/2608.19372) · v2 · [最新归档](../daily/2026-11-16.zh-CN.md#arxiv-2608.19372)
+- 收录历史: [2026-11-16 (v2, revised)](../daily/2026-11-16.zh-CN.md#arxiv-2608.19372)
+
+空间分布指尖触觉反馈改善遥操作示教，并研究其对学习策略的影响。
+
+## D-VLA: A High-Concurrency Distributed Asynchronous Reinforcement Learning Framework for Vision-Language-Action Models
+
+- [arXiv 2605.13276](https://arxiv.org/abs/2605.13276) · v3 · [最新归档](../daily/2026-11-16.zh-CN.md#arxiv-2605.13276)
+- 收录历史: [2026-11-16 (v3, revised)](../daily/2026-11-16.zh-CN.md#arxiv-2605.13276)
+
+D-VLA将轨迹通信、权重同步和异步训练流水线解耦以改善VLA强化学习吞吐。
+
+## E0: Expressive Fine-Grained Discrete Action Prediction for Vision-Language-Action Models via Tweedie Discrete Diffusion
+
+- [arXiv 2511.21542](https://arxiv.org/abs/2511.21542) · v3 · [最新归档](../daily/2026-11-16.zh-CN.md#arxiv-2511.21542)
+- 收录历史: [2026-11-16 (v3, revised)](../daily/2026-11-16.zh-CN.md#arxiv-2511.21542)
+
+E0以量化动作token上的Tweedie离散扩散进行细粒度动作生成。
 
 ## SALA: Semantically Aligned Latent Actions Enable Dual-Axis Scaling of Embodied Foundation Models
 

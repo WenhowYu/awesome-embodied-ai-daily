@@ -2,7 +2,63 @@
 
 [English](world-models.md) | [简体中文](world-models.zh-CN.md) | [所有主题](README.zh-CN.md)
 
-286 篇独立论文。以下为导航摘要；完整数值、实验限制与代码状态见每日归档。
+293 篇独立论文。以下为导航摘要；完整数值、实验限制与代码状态见每日归档。
+
+## Objectives as Policies: Vision-Language Model Cost Programs for Contact-Rich Manipulation
+
+- [arXiv 2611.18298](https://arxiv.org/abs/2611.18298) · v1 · [最新归档](../daily/2026-11-16.zh-CN.md#arxiv-2611.18298)
+- 收录历史: [2026-11-16 (v1, new)](../daily/2026-11-16.zh-CN.md#arxiv-2611.18298)
+
+Objectives as Policies将VLM生成的分阶段代价程序，经共享物理MPC转为接触丰富控制。
+
+## TelePhysica: Agentic Reconstruction of Physically Interactive Scenes
+
+- [arXiv 2611.18078](https://arxiv.org/abs/2611.18078) · v1 · [最新归档](../daily/2026-11-16.zh-CN.md#arxiv-2611.18078)
+- 收录历史: [2026-11-16 (v1, new)](../daily/2026-11-16.zh-CN.md#arxiv-2611.18078)
+
+TelePhysica 用视觉语言编码代理从单张照片重建可分离网格与物理模型，通过视觉审查和重力平衡检查迭代修复场景，再用仿真轨迹约束视频扩散。
+
+## Beyond Prediction Gain: LASR as a Metric for Action-Grounded Latents in World Models
+
+- [arXiv 2611.17775](https://arxiv.org/abs/2611.17775) · v1 · [最新归档](../daily/2026-11-16.zh-CN.md#arxiv-2611.17775)
+- 收录历史: [2026-11-16 (v1, new)](../daily/2026-11-16.zh-CN.md#arxiv-2611.17775)
+
+LASR检验世界模型潜表示能否在状态与非动作捷径之外保留动作相关差异。
+
+## Joint World Action Models through Differentiable Trajectory Optimization
+
+- [arXiv 2611.17626](https://arxiv.org/abs/2611.17626) · v1 · [最新归档](../daily/2026-11-16.zh-CN.md#arxiv-2611.17626)
+- 收录历史: [2026-11-16 (v1, new)](../daily/2026-11-16.zh-CN.md#arxiv-2611.17626)
+
+WATO 对生成动作与未来状态进行动力学约束轨迹优化，并将任务损失通过优化过程反传给联合世界—动作生成器；部署时生成候选并用世界模型排序，无需迭代轨迹优化。
+
+## TouchTwin: Scaling Human Touch Data via Real-to-Sim-to-Real
+
+- [arXiv 2611.17619](https://arxiv.org/abs/2611.17619) · v1 · [最新归档](../daily/2026-11-16.zh-CN.md#arxiv-2611.17619)
+- 收录历史: [2026-11-16 (v1, new)](../daily/2026-11-16.zh-CN.md#arxiv-2611.17619)
+
+TouchTwin将密集人类触觉记录映射到仿真，并生成增强触觉轨迹。
+
+## Learning Latent Goal Costs for Visual World-Model Planning with an Expanding Curriculum
+
+- [arXiv 2611.17529](https://arxiv.org/abs/2611.17529) · v1 · [最新归档](../daily/2026-11-16.zh-CN.md#arxiv-2611.17529)
+- 收录历史: [2026-11-16 (v1, new)](../daily/2026-11-16.zh-CN.md#arxiv-2611.17529)
+
+通过轨迹顺序与逐步扩展的课程适配I-JEPA表示，改善冻结视觉世界模型规划的目标代价。
+
+## Self-Building Labs
+
+- [arXiv 2610.23826](https://arxiv.org/abs/2610.23826) · v3 · [最新归档](../daily/2026-11-16.zh-CN.md#arxiv-2610.23826)
+- 收录历史: [2026-11-02 (v2, revised)](../daily/2026-11-02.zh-CN.md#arxiv-2610.23826) · [2026-11-16 (v3, revised)](../daily/2026-11-16.zh-CN.md#arxiv-2610.23826)
+
+Self-Building Labs结合代理生成数字孪生、设备接口和操作流程构建自动实验室。
+
+## What Should World Models Forget? Stratified Retention for Continual Adaptation
+
+- [arXiv 2610.03713](https://arxiv.org/abs/2610.03713) · v2 · [最新归档](../daily/2026-11-16.zh-CN.md#arxiv-2610.03713)
+- 收录历史: [2026-11-16 (v2, revised)](../daily/2026-11-16.zh-CN.md#arxiv-2610.03713)
+
+按环境真值变化的时间尺度组织持续适应世界模型的保留与更新，将正确淘汰过时知识与灾难性遗忘区分。
 
 ## EgoX: Egocentric Cross-Embodiment Manipulation with Embodiment Dreaming
 
@@ -1137,13 +1193,6 @@ SafeWebWorld区分预测未来的合理性、决策关键证据保留和执行/�
 - 收录历史: [2026-11-02 (v1, new)](../daily/2026-11-02.zh-CN.md#arxiv-2610.40754)
 
 代码智能体框架把4D动画拆成经过验证的静态分镜和局部运动，并加入显式物理检查。
-
-## Self-Building Labs
-
-- [arXiv 2610.23826](https://arxiv.org/abs/2610.23826) · v2 · [最新归档](../daily/2026-11-02.zh-CN.md#arxiv-2610.23826)
-- 收录历史: [2026-11-02 (v2, revised)](../daily/2026-11-02.zh-CN.md#arxiv-2610.23826)
-
-v2在原有量子点流程基础上新增HPLC样品板装载及专家监督下的RoboChem-Flex流动光化学部署，并提供留出条件下的输运预测验证。
 
 ## world2vec: Mechanistic world models through latent dynamics learning
 

@@ -2,7 +2,49 @@
 
 [English](memory-skills.md) | [简体中文](memory-skills.zh-CN.md) | [All topics](README.md)
 
-375 unique papers. These are navigation summaries; consult the daily entries for full metrics, caveats, and code status.
+380 unique papers. These are navigation summaries; consult the daily entries for full metrics, caveats, and code status.
+
+## Vision-Language-Action Models: A Life-Cycle Survey of Design, Training and Deployment
+
+- [arXiv 2611.18372](https://arxiv.org/abs/2611.18372) · v1 · [Latest entry](../daily/2026-11-16.md#arxiv-2611.18372)
+- Coverage history: [2026-11-16 (v1, new)](../daily/2026-11-16.md#arxiv-2611.18372)
+
+Surveys the VLA lifecycle from model design and data to post-training and deployment.
+
+## ESI: An Embodied Self-Improvement Flywheel for LLM-VLA Agents
+
+- [arXiv 2611.18176](https://arxiv.org/abs/2611.18176) · v1 · [Latest entry](../daily/2026-11-16.md#arxiv-2611.18176)
+- Coverage history: [2026-11-16 (v1, new)](../daily/2026-11-16.md#arxiv-2611.18176)
+
+ESI uses an LLM-VLA teacher-student flywheel to collect successful experience and improve task execution.
+
+## A Generalizable Approach to Safety-Aware Robotic Behavior Planning with an Explicit Constraint Space
+
+- [arXiv 2611.18026](https://arxiv.org/abs/2611.18026) · v1 · [Latest entry](../daily/2026-11-16.md#arxiv-2611.18026)
+- Coverage history: [2026-11-16 (v1, new)](../daily/2026-11-16.md#arxiv-2611.18026)
+
+Makes robotic safety constraints explicit in a textual library, with applicability prediction and corrective feedback.
+
+## Talk to Act: A Synthetic Multi-Turn Dialogue Benchmark for Human Intent Extraction and Action Planning in Robotics
+
+- [arXiv 2611.17549](https://arxiv.org/abs/2611.17549) · v1 · [Latest entry](../daily/2026-11-16.md#arxiv-2611.17549)
+- Coverage history: [2026-11-16 (v1, new)](../daily/2026-11-16.md#arxiv-2611.17549)
+
+Provides a synthetic multi-turn dialogue benchmark for extracting human intent and producing robotic action plans.
+
+## Self-Building Labs
+
+- [arXiv 2610.23826](https://arxiv.org/abs/2610.23826) · v3 · [Latest entry](../daily/2026-11-16.md#arxiv-2610.23826)
+- Coverage history: [2026-11-02 (v2, revised)](../daily/2026-11-02.md#arxiv-2610.23826) · [2026-11-16 (v3, revised)](../daily/2026-11-16.md#arxiv-2610.23826)
+
+Self-Building Labs combines agent-generated digital twins, instrument interfaces and manipulation workflows for automated laboratories.
+
+## What Should World Models Forget? Stratified Retention for Continual Adaptation
+
+- [arXiv 2610.03713](https://arxiv.org/abs/2610.03713) · v2 · [Latest entry](../daily/2026-11-16.md#arxiv-2610.03713)
+- Coverage history: [2026-11-16 (v2, revised)](../daily/2026-11-16.md#arxiv-2610.03713)
+
+Organizes retention and revision in continual world models by how quickly environmental ground truth changes, distinguishing correct revision of stale knowledge from catastrophic forgetting.
 
 ## HEIR: Harness Egocentric Intent for Human-Robot Interactions
 
@@ -1424,13 +1466,6 @@ Distills evolved GUI/code teacher harnesses into a 4B computer-use policy throug
 - Coverage history: [2026-11-02 (v1, new)](../daily/2026-11-02.md#arxiv-2610.40740)
 
 CABA gates candidate updates using held-out historical anchors and worst-anchor forward KL, choosing the largest tested interpolation within a declared retention budget.
-
-## Self-Building Labs
-
-- [arXiv 2610.23826](https://arxiv.org/abs/2610.23826) · v2 · [Latest entry](../daily/2026-11-02.md#arxiv-2610.23826)
-- Coverage history: [2026-11-02 (v2, revised)](../daily/2026-11-02.md#arxiv-2610.23826)
-
-v 2 expands the self-building-lab case study from the original quantum-dot workflow with HPLC plate loading and an expert-supervised RoboChem-Flex flow-photochemistry deployment, including held-out transport prediction.
 
 ## UniCross: Unified Cross-Skill Dexterous Manipulation Synthesis
 

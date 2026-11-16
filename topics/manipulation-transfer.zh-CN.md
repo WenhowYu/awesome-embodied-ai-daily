@@ -2,7 +2,105 @@
 
 [English](manipulation-transfer.md) | [简体中文](manipulation-transfer.zh-CN.md) | [所有主题](README.zh-CN.md)
 
-533 篇独立论文。以下为导航摘要；完整数值、实验限制与代码状态见每日归档。
+546 篇独立论文。以下为导航摘要；完整数值、实验限制与代码状态见每日归档。
+
+## Training Reasoning Models in Simulation to Natively Use Real Robots
+
+- [arXiv 2611.18562](https://arxiv.org/abs/2611.18562) · v1 · [最新归档](../daily/2026-11-16.zh-CN.md#arxiv-2611.18562)
+- 收录历史: [2026-11-16 (v1, new)](../daily/2026-11-16.zh-CN.md#arxiv-2611.18562)
+
+PEAR是训练引擎，利用仿真机器人交互训练Qwen3.8-27B-PEAR，在无示范数据条件下原生输出机器人动作。
+
+## When Will You Hand It Over? A Hidden Start Delay Makes Self-Play Handover Robust to Unfamiliar Partners
+
+- [arXiv 2611.18491](https://arxiv.org/abs/2611.18491) · v1 · [最新归档](../daily/2026-11-16.zh-CN.md#arxiv-2611.18491)
+- 收录历史: [2026-11-16 (v1, new)](../daily/2026-11-16.zh-CN.md#arxiv-2611.18491)
+
+自博弈中加入随机隐藏启动延迟，降低交接策略对伙伴同步行为的依赖。
+
+## Heavy Metal Acrobatics: Learning Dynamic Control for Skid-Steer Loaders
+
+- [arXiv 2611.18365](https://arxiv.org/abs/2611.18365) · v1 · [最新归档](../daily/2026-11-16.zh-CN.md#arxiv-2611.18365)
+- 收录历史: [2026-11-16 (v1, new)](../daily/2026-11-16.zh-CN.md#arxiv-2611.18365)
+
+将仿真训练的强化学习迁移至五吨液压滑移装载机动态控制。
+
+## PROOF: Perceptive Robustness via Out-of-Distribution Fallback for Legged Locomotion
+
+- [arXiv 2611.18305](https://arxiv.org/abs/2611.18305) · v1 · [最新归档](../daily/2026-11-16.zh-CN.md#arxiv-2611.18305)
+- 收录历史: [2026-11-16 (v1, new)](../daily/2026-11-16.zh-CN.md#arxiv-2611.18305)
+
+PROOF学习抑制不可靠外部感知，并在腿式运动中退回本体感知控制。
+
+## Objectives as Policies: Vision-Language Model Cost Programs for Contact-Rich Manipulation
+
+- [arXiv 2611.18298](https://arxiv.org/abs/2611.18298) · v1 · [最新归档](../daily/2026-11-16.zh-CN.md#arxiv-2611.18298)
+- 收录历史: [2026-11-16 (v1, new)](../daily/2026-11-16.zh-CN.md#arxiv-2611.18298)
+
+Objectives as Policies将VLM生成的分阶段代价程序，经共享物理MPC转为接触丰富控制。
+
+## Reusing Locomotion Training Recipes Across Humanoids via Body-Aligned Virtual Joints
+
+- [arXiv 2611.18003](https://arxiv.org/abs/2611.18003) · v1 · [最新归档](../daily/2026-11-16.zh-CN.md#arxiv-2611.18003)
+- 收录历史: [2026-11-16 (v1, new)](../daily/2026-11-16.zh-CN.md#arxiv-2611.18003)
+
+以身体对齐虚拟关节作为共享接口，跨人形机器人复用运动训练配方。
+
+## When Does Cross-View Consistency Matter in Multi-View Appearance Augmentation? A Controlled Study for Visuomotor Policies
+
+- [arXiv 2611.17751](https://arxiv.org/abs/2611.17751) · v1 · [最新归档](../daily/2026-11-16.zh-CN.md#arxiv-2611.17751)
+- 收录历史: [2026-11-16 (v1, new)](../daily/2026-11-16.zh-CN.md#arxiv-2611.17751)
+
+固定增强边缘分布，单独检验跨视角一致性本身是否改善视觉运动学习。
+
+## Imitation Policies Learn a Proprioceptive Anchor: A Predictive Law for Perception Noise and Its Closed Loop Cost
+
+- [arXiv 2611.17658](https://arxiv.org/abs/2611.17658) · v1 · [最新归档](../daily/2026-11-16.zh-CN.md#arxiv-2611.17658)
+- 收录历史: [2026-11-16 (v1, new)](../daily/2026-11-16.zh-CN.md#arxiv-2611.17658)
+
+建模视觉噪声如何使模仿策略依赖本体感知，并分析闭环代价。
+
+## On the Utility of Pre-Trained Visual Representations for Policy Learning of Contact-Rich Insertion Tasks
+
+- [arXiv 2611.17631](https://arxiv.org/abs/2611.17631) · v1 · [最新归档](../daily/2026-11-16.zh-CN.md#arxiv-2611.17631)
+- 收录历史: [2026-11-16 (v1, new)](../daily/2026-11-16.zh-CN.md#arxiv-2611.17631)
+
+比较预训练视觉表示与接触中心表示在接触丰富插入策略学习中的作用。
+
+## Joint World Action Models through Differentiable Trajectory Optimization
+
+- [arXiv 2611.17626](https://arxiv.org/abs/2611.17626) · v1 · [最新归档](../daily/2026-11-16.zh-CN.md#arxiv-2611.17626)
+- 收录历史: [2026-11-16 (v1, new)](../daily/2026-11-16.zh-CN.md#arxiv-2611.17626)
+
+WATO 对生成动作与未来状态进行动力学约束轨迹优化，并将任务损失通过优化过程反传给联合世界—动作生成器；部署时生成候选并用世界模型排序，无需迭代轨迹优化。
+
+## TouchTwin: Scaling Human Touch Data via Real-to-Sim-to-Real
+
+- [arXiv 2611.17619](https://arxiv.org/abs/2611.17619) · v1 · [最新归档](../daily/2026-11-16.zh-CN.md#arxiv-2611.17619)
+- 收录历史: [2026-11-16 (v1, new)](../daily/2026-11-16.zh-CN.md#arxiv-2611.17619)
+
+TouchTwin将密集人类触觉记录映射到仿真，并生成增强触觉轨迹。
+
+## Self-Building Labs
+
+- [arXiv 2610.23826](https://arxiv.org/abs/2610.23826) · v3 · [最新归档](../daily/2026-11-16.zh-CN.md#arxiv-2610.23826)
+- 收录历史: [2026-11-02 (v2, revised)](../daily/2026-11-02.zh-CN.md#arxiv-2610.23826) · [2026-11-16 (v3, revised)](../daily/2026-11-16.zh-CN.md#arxiv-2610.23826)
+
+Self-Building Labs结合代理生成数字孪生、设备接口和操作流程构建自动实验室。
+
+## The Missing Touch: Sensing and Displaying Localized Contact Geometry Brings Teleoperation Closer to Human Dexterity
+
+- [arXiv 2608.19372](https://arxiv.org/abs/2608.19372) · v2 · [最新归档](../daily/2026-11-16.zh-CN.md#arxiv-2608.19372)
+- 收录历史: [2026-11-16 (v2, revised)](../daily/2026-11-16.zh-CN.md#arxiv-2608.19372)
+
+空间分布指尖触觉反馈改善遥操作示教，并研究其对学习策略的影响。
+
+## Robots that Collaborate: Sequential Asymmetric Imitation for Learning Coupled Robot Policies
+
+- [arXiv 2606.16490](https://arxiv.org/abs/2606.16490) · v3 · [最新归档](../daily/2026-11-16.zh-CN.md#arxiv-2606.16490)
+- 收录历史: [2026-11-16 (v3, revised)](../daily/2026-11-16.zh-CN.md#arxiv-2606.16490)
+
+SAI通过分阶段非对称模仿学习训练物理耦合双机器人协作。
 
 ## HEIR: Harness Egocentric Intent for Human-Robot Interactions
 
@@ -2271,13 +2369,6 @@ CIMI通过匹配接触几何、指尖视角及分层接触面规划控制迁移�
 - 收录历史: [2026-11-02 (v3, revised)](../daily/2026-11-02.zh-CN.md#arxiv-2610.25736)
 
 v3修正机器人群数据通路：在本地积累完整、经操作员标注的回合，再一次性传输；不再沿用v2所述的轨迹字段流式上传与云端复用推理观测。
-
-## Self-Building Labs
-
-- [arXiv 2610.23826](https://arxiv.org/abs/2610.23826) · v2 · [最新归档](../daily/2026-11-02.zh-CN.md#arxiv-2610.23826)
-- 收录历史: [2026-11-02 (v2, revised)](../daily/2026-11-02.zh-CN.md#arxiv-2610.23826)
-
-v2在原有量子点流程基础上新增HPLC样品板装载及专家监督下的RoboChem-Flex流动光化学部署，并提供留出条件下的输运预测验证。
 
 ## HOPE: Hand-Object Pressure Estimation from Monocular Videos
 

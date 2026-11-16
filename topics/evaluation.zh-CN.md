@@ -2,7 +2,119 @@
 
 [English](evaluation.md) | [简体中文](evaluation.zh-CN.md) | [所有主题](README.zh-CN.md)
 
-542 篇独立论文。以下为导航摘要；完整数值、实验限制与代码状态见每日归档。
+558 篇独立论文。以下为导航摘要；完整数值、实验限制与代码状态见每日归档。
+
+## When Will You Hand It Over? A Hidden Start Delay Makes Self-Play Handover Robust to Unfamiliar Partners
+
+- [arXiv 2611.18491](https://arxiv.org/abs/2611.18491) · v1 · [最新归档](../daily/2026-11-16.zh-CN.md#arxiv-2611.18491)
+- 收录历史: [2026-11-16 (v1, new)](../daily/2026-11-16.zh-CN.md#arxiv-2611.18491)
+
+自博弈中加入随机隐藏启动延迟，降低交接策略对伙伴同步行为的依赖。
+
+## Vision-Language-Action Models: A Life-Cycle Survey of Design, Training and Deployment
+
+- [arXiv 2611.18372](https://arxiv.org/abs/2611.18372) · v1 · [最新归档](../daily/2026-11-16.zh-CN.md#arxiv-2611.18372)
+- 收录历史: [2026-11-16 (v1, new)](../daily/2026-11-16.zh-CN.md#arxiv-2611.18372)
+
+综述VLA从模型设计、数据到后训练与部署的全生命周期。
+
+## TelePhysica: Agentic Reconstruction of Physically Interactive Scenes
+
+- [arXiv 2611.18078](https://arxiv.org/abs/2611.18078) · v1 · [最新归档](../daily/2026-11-16.zh-CN.md#arxiv-2611.18078)
+- 收录历史: [2026-11-16 (v1, new)](../daily/2026-11-16.zh-CN.md#arxiv-2611.18078)
+
+TelePhysica 用视觉语言编码代理从单张照片重建可分离网格与物理模型，通过视觉审查和重力平衡检查迭代修复场景，再用仿真轨迹约束视频扩散。
+
+## RL$^{\mathrm{RT}}$: On-Device Reinforcement Learning Runtime
+
+- [arXiv 2611.18035](https://arxiv.org/abs/2611.18035) · v1 · [最新归档](../daily/2026-11-16.zh-CN.md#arxiv-2611.18035)
+- 收录历史: [2026-11-16 (v1, new)](../daily/2026-11-16.zh-CN.md#arxiv-2611.18035)
+
+RLRT 以刷新上限、GPU 执行许可和余量感知准入，在共享嵌入式 GPU 上协调 actor、learner 与策略刷新，研究设备端策略适配的实时成本。
+
+## Beyond Prediction Gain: LASR as a Metric for Action-Grounded Latents in World Models
+
+- [arXiv 2611.17775](https://arxiv.org/abs/2611.17775) · v1 · [最新归档](../daily/2026-11-16.zh-CN.md#arxiv-2611.17775)
+- 收录历史: [2026-11-16 (v1, new)](../daily/2026-11-16.zh-CN.md#arxiv-2611.17775)
+
+LASR检验世界模型潜表示能否在状态与非动作捷径之外保留动作相关差异。
+
+## When Does Cross-View Consistency Matter in Multi-View Appearance Augmentation? A Controlled Study for Visuomotor Policies
+
+- [arXiv 2611.17751](https://arxiv.org/abs/2611.17751) · v1 · [最新归档](../daily/2026-11-16.zh-CN.md#arxiv-2611.17751)
+- 收录历史: [2026-11-16 (v1, new)](../daily/2026-11-16.zh-CN.md#arxiv-2611.17751)
+
+固定增强边缘分布，单独检验跨视角一致性本身是否改善视觉运动学习。
+
+## Imitation Policies Learn a Proprioceptive Anchor: A Predictive Law for Perception Noise and Its Closed Loop Cost
+
+- [arXiv 2611.17658](https://arxiv.org/abs/2611.17658) · v1 · [最新归档](../daily/2026-11-16.zh-CN.md#arxiv-2611.17658)
+- 收录历史: [2026-11-16 (v1, new)](../daily/2026-11-16.zh-CN.md#arxiv-2611.17658)
+
+建模视觉噪声如何使模仿策略依赖本体感知，并分析闭环代价。
+
+## On the Utility of Pre-Trained Visual Representations for Policy Learning of Contact-Rich Insertion Tasks
+
+- [arXiv 2611.17631](https://arxiv.org/abs/2611.17631) · v1 · [最新归档](../daily/2026-11-16.zh-CN.md#arxiv-2611.17631)
+- 收录历史: [2026-11-16 (v1, new)](../daily/2026-11-16.zh-CN.md#arxiv-2611.17631)
+
+比较预训练视觉表示与接触中心表示在接触丰富插入策略学习中的作用。
+
+## Grounding Object-to-Object Hazard Reasoning into 3D Risk Fields for Task-Conditioned Safety
+
+- [arXiv 2611.17566](https://arxiv.org/abs/2611.17566) · v1 · [最新归档](../daily/2026-11-16.zh-CN.md#arxiv-2611.17566)
+- 收录历史: [2026-11-16 (v1, new)](../daily/2026-11-16.zh-CN.md#arxiv-2611.17566)
+
+将VLM对物体间危险关系的判断落地为任务条件化三维风险场，用于调整名义机器人运动。
+
+## Talk to Act: A Synthetic Multi-Turn Dialogue Benchmark for Human Intent Extraction and Action Planning in Robotics
+
+- [arXiv 2611.17549](https://arxiv.org/abs/2611.17549) · v1 · [最新归档](../daily/2026-11-16.zh-CN.md#arxiv-2611.17549)
+- 收录历史: [2026-11-16 (v1, new)](../daily/2026-11-16.zh-CN.md#arxiv-2611.17549)
+
+构建合成多轮对话基准，评估人类意图提取与机器人动作规划。
+
+## What Should World Models Forget? Stratified Retention for Continual Adaptation
+
+- [arXiv 2610.03713](https://arxiv.org/abs/2610.03713) · v2 · [最新归档](../daily/2026-11-16.zh-CN.md#arxiv-2610.03713)
+- 收录历史: [2026-11-16 (v2, revised)](../daily/2026-11-16.zh-CN.md#arxiv-2610.03713)
+
+按环境真值变化的时间尺度组织持续适应世界模型的保留与更新，将正确淘汰过时知识与灾难性遗忘区分。
+
+## The Missing Touch: Sensing and Displaying Localized Contact Geometry Brings Teleoperation Closer to Human Dexterity
+
+- [arXiv 2608.19372](https://arxiv.org/abs/2608.19372) · v2 · [最新归档](../daily/2026-11-16.zh-CN.md#arxiv-2608.19372)
+- 收录历史: [2026-11-16 (v2, revised)](../daily/2026-11-16.zh-CN.md#arxiv-2608.19372)
+
+空间分布指尖触觉反馈改善遥操作示教，并研究其对学习策略的影响。
+
+## Robots that Collaborate: Sequential Asymmetric Imitation for Learning Coupled Robot Policies
+
+- [arXiv 2606.16490](https://arxiv.org/abs/2606.16490) · v3 · [最新归档](../daily/2026-11-16.zh-CN.md#arxiv-2606.16490)
+- 收录历史: [2026-11-16 (v3, revised)](../daily/2026-11-16.zh-CN.md#arxiv-2606.16490)
+
+SAI通过分阶段非对称模仿学习训练物理耦合双机器人协作。
+
+## D-VLA: A High-Concurrency Distributed Asynchronous Reinforcement Learning Framework for Vision-Language-Action Models
+
+- [arXiv 2605.13276](https://arxiv.org/abs/2605.13276) · v3 · [最新归档](../daily/2026-11-16.zh-CN.md#arxiv-2605.13276)
+- 收录历史: [2026-11-16 (v3, revised)](../daily/2026-11-16.zh-CN.md#arxiv-2605.13276)
+
+D-VLA将轨迹通信、权重同步和异步训练流水线解耦以改善VLA强化学习吞吐。
+
+## Vision-language models lag human performance on physical dynamics and intent reasoning
+
+- [arXiv 2601.01547](https://arxiv.org/abs/2601.01547) · v3 · [最新归档](../daily/2026-11-16.zh-CN.md#arxiv-2601.01547)
+- 收录历史: [2026-11-16 (v3, revised)](../daily/2026-11-16.zh-CN.md#arxiv-2601.01547)
+
+EscherVerse以真实视频问答评估物理动态、参考系与可观察行动目标的联合推理。
+
+## E0: Expressive Fine-Grained Discrete Action Prediction for Vision-Language-Action Models via Tweedie Discrete Diffusion
+
+- [arXiv 2511.21542](https://arxiv.org/abs/2511.21542) · v3 · [最新归档](../daily/2026-11-16.zh-CN.md#arxiv-2511.21542)
+- 收录历史: [2026-11-16 (v3, revised)](../daily/2026-11-16.zh-CN.md#arxiv-2511.21542)
+
+E0以量化动作token上的Tweedie离散扩散进行细粒度动作生成。
 
 ## Ropedia Xperience 2: A Gold Standard for Scaling Physical AI Environments and Behaviors
 

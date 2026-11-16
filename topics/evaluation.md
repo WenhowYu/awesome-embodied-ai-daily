@@ -2,7 +2,119 @@
 
 [English](evaluation.md) | [简体中文](evaluation.zh-CN.md) | [All topics](README.md)
 
-542 unique papers. These are navigation summaries; consult the daily entries for full metrics, caveats, and code status.
+558 unique papers. These are navigation summaries; consult the daily entries for full metrics, caveats, and code status.
+
+## When Will You Hand It Over? A Hidden Start Delay Makes Self-Play Handover Robust to Unfamiliar Partners
+
+- [arXiv 2611.18491](https://arxiv.org/abs/2611.18491) · v1 · [Latest entry](../daily/2026-11-16.md#arxiv-2611.18491)
+- Coverage history: [2026-11-16 (v1, new)](../daily/2026-11-16.md#arxiv-2611.18491)
+
+Random hidden start delays during self-play make handover policies less dependent on synchronized partners.
+
+## Vision-Language-Action Models: A Life-Cycle Survey of Design, Training and Deployment
+
+- [arXiv 2611.18372](https://arxiv.org/abs/2611.18372) · v1 · [Latest entry](../daily/2026-11-16.md#arxiv-2611.18372)
+- Coverage history: [2026-11-16 (v1, new)](../daily/2026-11-16.md#arxiv-2611.18372)
+
+Surveys the VLA lifecycle from model design and data to post-training and deployment.
+
+## TelePhysica: Agentic Reconstruction of Physically Interactive Scenes
+
+- [arXiv 2611.18078](https://arxiv.org/abs/2611.18078) · v1 · [Latest entry](../daily/2026-11-16.md#arxiv-2611.18078)
+- Coverage history: [2026-11-16 (v1, new)](../daily/2026-11-16.md#arxiv-2611.18078)
+
+TelePhysica uses a vision-language coding agent to reconstruct separable meshes and physical models from one photograph. Visual critique and gravity-equilibrium checks iteratively repair the scene before simulation supplies trajectories to video diffusion.
+
+## RL$^{\mathrm{RT}}$: On-Device Reinforcement Learning Runtime
+
+- [arXiv 2611.18035](https://arxiv.org/abs/2611.18035) · v1 · [Latest entry](../daily/2026-11-16.md#arxiv-2611.18035)
+- Coverage history: [2026-11-16 (v1, new)](../daily/2026-11-16.md#arxiv-2611.18035)
+
+RLRT co-schedules an actor, learner and policy refreshes on a shared embedded GPU using a refresh bound, GPU permit and slack-aware admission. It targets the real-time cost of adapting policies on device.
+
+## Beyond Prediction Gain: LASR as a Metric for Action-Grounded Latents in World Models
+
+- [arXiv 2611.17775](https://arxiv.org/abs/2611.17775) · v1 · [Latest entry](../daily/2026-11-16.md#arxiv-2611.17775)
+- Coverage history: [2026-11-16 (v1, new)](../daily/2026-11-16.md#arxiv-2611.17775)
+
+LASR probes whether world-model latents preserve action-related distinctions beyond state and non-action shortcuts.
+
+## When Does Cross-View Consistency Matter in Multi-View Appearance Augmentation? A Controlled Study for Visuomotor Policies
+
+- [arXiv 2611.17751](https://arxiv.org/abs/2611.17751) · v1 · [Latest entry](../daily/2026-11-16.md#arxiv-2611.17751)
+- Coverage history: [2026-11-16 (v1, new)](../daily/2026-11-16.md#arxiv-2611.17751)
+
+Controls augmentation marginals to isolate whether cross-view consistency itself improves visuomotor learning.
+
+## Imitation Policies Learn a Proprioceptive Anchor: A Predictive Law for Perception Noise and Its Closed Loop Cost
+
+- [arXiv 2611.17658](https://arxiv.org/abs/2611.17658) · v1 · [Latest entry](../daily/2026-11-16.md#arxiv-2611.17658)
+- Coverage history: [2026-11-16 (v1, new)](../daily/2026-11-16.md#arxiv-2611.17658)
+
+Models how noisy visual inputs make imitation policies anchor on proprioception, then examines closed-loop cost.
+
+## On the Utility of Pre-Trained Visual Representations for Policy Learning of Contact-Rich Insertion Tasks
+
+- [arXiv 2611.17631](https://arxiv.org/abs/2611.17631) · v1 · [Latest entry](../daily/2026-11-16.md#arxiv-2611.17631)
+- Coverage history: [2026-11-16 (v1, new)](../daily/2026-11-16.md#arxiv-2611.17631)
+
+Compares pretrained visual and contact-centric representations for contact-rich insertion policy learning.
+
+## Grounding Object-to-Object Hazard Reasoning into 3D Risk Fields for Task-Conditioned Safety
+
+- [arXiv 2611.17566](https://arxiv.org/abs/2611.17566) · v1 · [Latest entry](../daily/2026-11-16.md#arxiv-2611.17566)
+- Coverage history: [2026-11-16 (v1, new)](../daily/2026-11-16.md#arxiv-2611.17566)
+
+Grounds VLM object-pair hazard judgments into task-conditioned 3D risk fields that modify nominal robot motion.
+
+## Talk to Act: A Synthetic Multi-Turn Dialogue Benchmark for Human Intent Extraction and Action Planning in Robotics
+
+- [arXiv 2611.17549](https://arxiv.org/abs/2611.17549) · v1 · [Latest entry](../daily/2026-11-16.md#arxiv-2611.17549)
+- Coverage history: [2026-11-16 (v1, new)](../daily/2026-11-16.md#arxiv-2611.17549)
+
+Provides a synthetic multi-turn dialogue benchmark for extracting human intent and producing robotic action plans.
+
+## What Should World Models Forget? Stratified Retention for Continual Adaptation
+
+- [arXiv 2610.03713](https://arxiv.org/abs/2610.03713) · v2 · [Latest entry](../daily/2026-11-16.md#arxiv-2610.03713)
+- Coverage history: [2026-11-16 (v2, revised)](../daily/2026-11-16.md#arxiv-2610.03713)
+
+Organizes retention and revision in continual world models by how quickly environmental ground truth changes, distinguishing correct revision of stale knowledge from catastrophic forgetting.
+
+## The Missing Touch: Sensing and Displaying Localized Contact Geometry Brings Teleoperation Closer to Human Dexterity
+
+- [arXiv 2608.19372](https://arxiv.org/abs/2608.19372) · v2 · [Latest entry](../daily/2026-11-16.md#arxiv-2608.19372)
+- Coverage history: [2026-11-16 (v2, revised)](../daily/2026-11-16.md#arxiv-2608.19372)
+
+Studies spatially distributed fingertip feedback for teleoperated demonstrations and its effects on learned policies.
+
+## Robots that Collaborate: Sequential Asymmetric Imitation for Learning Coupled Robot Policies
+
+- [arXiv 2606.16490](https://arxiv.org/abs/2606.16490) · v3 · [Latest entry](../daily/2026-11-16.md#arxiv-2606.16490)
+- Coverage history: [2026-11-16 (v3, revised)](../daily/2026-11-16.md#arxiv-2606.16490)
+
+SAI uses staged asymmetric imitation learning for physically coupled two-robot collaboration.
+
+## D-VLA: A High-Concurrency Distributed Asynchronous Reinforcement Learning Framework for Vision-Language-Action Models
+
+- [arXiv 2605.13276](https://arxiv.org/abs/2605.13276) · v3 · [Latest entry](../daily/2026-11-16.md#arxiv-2605.13276)
+- Coverage history: [2026-11-16 (v3, revised)](../daily/2026-11-16.md#arxiv-2605.13276)
+
+D-VLA decouples trajectory communication, weight synchronization and asynchronous training pipelines to improve VLA RL throughput.
+
+## Vision-language models lag human performance on physical dynamics and intent reasoning
+
+- [arXiv 2601.01547](https://arxiv.org/abs/2601.01547) · v3 · [Latest entry](../daily/2026-11-16.md#arxiv-2601.01547)
+- Coverage history: [2026-11-16 (v3, revised)](../daily/2026-11-16.md#arxiv-2601.01547)
+
+EscherVerse uses real-video question answering to test joint reasoning about physical dynamics, reference frames, and observable action goals.
+
+## E0: Expressive Fine-Grained Discrete Action Prediction for Vision-Language-Action Models via Tweedie Discrete Diffusion
+
+- [arXiv 2511.21542](https://arxiv.org/abs/2511.21542) · v3 · [Latest entry](../daily/2026-11-16.md#arxiv-2511.21542)
+- Coverage history: [2026-11-16 (v3, revised)](../daily/2026-11-16.md#arxiv-2511.21542)
+
+E0 uses Tweedie discrete diffusion over quantized action tokens for fine-grained action generation.
 
 ## Ropedia Xperience 2: A Gold Standard for Scaling Physical AI Environments and Behaviors
 

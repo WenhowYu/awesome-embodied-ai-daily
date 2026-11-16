@@ -2,7 +2,105 @@
 
 [English](rl-adaptation.md) | [简体中文](rl-adaptation.zh-CN.md) | [所有主题](README.zh-CN.md)
 
-292 篇独立论文。以下为导航摘要；完整数值、实验限制与代码状态见每日归档。
+306 篇独立论文。以下为导航摘要；完整数值、实验限制与代码状态见每日归档。
+
+## Training Reasoning Models in Simulation to Natively Use Real Robots
+
+- [arXiv 2611.18562](https://arxiv.org/abs/2611.18562) · v1 · [最新归档](../daily/2026-11-16.zh-CN.md#arxiv-2611.18562)
+- 收录历史: [2026-11-16 (v1, new)](../daily/2026-11-16.zh-CN.md#arxiv-2611.18562)
+
+PEAR是训练引擎，利用仿真机器人交互训练Qwen3.8-27B-PEAR，在无示范数据条件下原生输出机器人动作。
+
+## When Will You Hand It Over? A Hidden Start Delay Makes Self-Play Handover Robust to Unfamiliar Partners
+
+- [arXiv 2611.18491](https://arxiv.org/abs/2611.18491) · v1 · [最新归档](../daily/2026-11-16.zh-CN.md#arxiv-2611.18491)
+- 收录历史: [2026-11-16 (v1, new)](../daily/2026-11-16.zh-CN.md#arxiv-2611.18491)
+
+自博弈中加入随机隐藏启动延迟，降低交接策略对伙伴同步行为的依赖。
+
+## Heavy Metal Acrobatics: Learning Dynamic Control for Skid-Steer Loaders
+
+- [arXiv 2611.18365](https://arxiv.org/abs/2611.18365) · v1 · [最新归档](../daily/2026-11-16.zh-CN.md#arxiv-2611.18365)
+- 收录历史: [2026-11-16 (v1, new)](../daily/2026-11-16.zh-CN.md#arxiv-2611.18365)
+
+将仿真训练的强化学习迁移至五吨液压滑移装载机动态控制。
+
+## PROOF: Perceptive Robustness via Out-of-Distribution Fallback for Legged Locomotion
+
+- [arXiv 2611.18305](https://arxiv.org/abs/2611.18305) · v1 · [最新归档](../daily/2026-11-16.zh-CN.md#arxiv-2611.18305)
+- 收录历史: [2026-11-16 (v1, new)](../daily/2026-11-16.zh-CN.md#arxiv-2611.18305)
+
+PROOF学习抑制不可靠外部感知，并在腿式运动中退回本体感知控制。
+
+## ESI: An Embodied Self-Improvement Flywheel for LLM-VLA Agents
+
+- [arXiv 2611.18176](https://arxiv.org/abs/2611.18176) · v1 · [最新归档](../daily/2026-11-16.zh-CN.md#arxiv-2611.18176)
+- 收录历史: [2026-11-16 (v1, new)](../daily/2026-11-16.zh-CN.md#arxiv-2611.18176)
+
+ESI通过LLM-VLA师生自改进循环收集成功经验，改善任务执行。
+
+## RL$^{\mathrm{RT}}$: On-Device Reinforcement Learning Runtime
+
+- [arXiv 2611.18035](https://arxiv.org/abs/2611.18035) · v1 · [最新归档](../daily/2026-11-16.zh-CN.md#arxiv-2611.18035)
+- 收录历史: [2026-11-16 (v1, new)](../daily/2026-11-16.zh-CN.md#arxiv-2611.18035)
+
+RLRT 以刷新上限、GPU 执行许可和余量感知准入，在共享嵌入式 GPU 上协调 actor、learner 与策略刷新，研究设备端策略适配的实时成本。
+
+## A Generalizable Approach to Safety-Aware Robotic Behavior Planning with an Explicit Constraint Space
+
+- [arXiv 2611.18026](https://arxiv.org/abs/2611.18026) · v1 · [最新归档](../daily/2026-11-16.zh-CN.md#arxiv-2611.18026)
+- 收录历史: [2026-11-16 (v1, new)](../daily/2026-11-16.zh-CN.md#arxiv-2611.18026)
+
+将机器人安全约束显式存入文本库，通过适用性预测与纠正反馈改善行为规划。
+
+## Reusing Locomotion Training Recipes Across Humanoids via Body-Aligned Virtual Joints
+
+- [arXiv 2611.18003](https://arxiv.org/abs/2611.18003) · v1 · [最新归档](../daily/2026-11-16.zh-CN.md#arxiv-2611.18003)
+- 收录历史: [2026-11-16 (v1, new)](../daily/2026-11-16.zh-CN.md#arxiv-2611.18003)
+
+以身体对齐虚拟关节作为共享接口，跨人形机器人复用运动训练配方。
+
+## Joint World Action Models through Differentiable Trajectory Optimization
+
+- [arXiv 2611.17626](https://arxiv.org/abs/2611.17626) · v1 · [最新归档](../daily/2026-11-16.zh-CN.md#arxiv-2611.17626)
+- 收录历史: [2026-11-16 (v1, new)](../daily/2026-11-16.zh-CN.md#arxiv-2611.17626)
+
+WATO 对生成动作与未来状态进行动力学约束轨迹优化，并将任务损失通过优化过程反传给联合世界—动作生成器；部署时生成候选并用世界模型排序，无需迭代轨迹优化。
+
+## Learning Latent Goal Costs for Visual World-Model Planning with an Expanding Curriculum
+
+- [arXiv 2611.17529](https://arxiv.org/abs/2611.17529) · v1 · [最新归档](../daily/2026-11-16.zh-CN.md#arxiv-2611.17529)
+- 收录历史: [2026-11-16 (v1, new)](../daily/2026-11-16.zh-CN.md#arxiv-2611.17529)
+
+通过轨迹顺序与逐步扩展的课程适配I-JEPA表示，改善冻结视觉世界模型规划的目标代价。
+
+## Agentic-Teacher: An Agentic Data Engine for Failure-Driven VLA Post-Training
+
+- [arXiv 2611.17394](https://arxiv.org/abs/2611.17394) · v1 · [最新归档](../daily/2026-11-16.zh-CN.md#arxiv-2611.17394)
+- 收录历史: [2026-11-16 (v1, new)](../daily/2026-11-16.zh-CN.md#arxiv-2611.17394)
+
+Agentic-Teacher将VLA失败轨迹转为可执行代码教师示范，用于策略后训练。
+
+## When Does On-Policy Interaction Help? Representational Tradeoffs in Value-Based Imitation Learning
+
+- [arXiv 2607.29617](https://arxiv.org/abs/2607.29617) · v2 · [最新归档](../daily/2026-11-16.zh-CN.md#arxiv-2607.29617)
+- 收录历史: [2026-11-16 (v2, revised)](../daily/2026-11-16.zh-CN.md#arxiv-2607.29617)
+
+OVI用策略自身轨迹上的专家查询开展价值型模仿学习，研究专家价值函数可表示但策略不可表示的条件。
+
+## Robots that Collaborate: Sequential Asymmetric Imitation for Learning Coupled Robot Policies
+
+- [arXiv 2606.16490](https://arxiv.org/abs/2606.16490) · v3 · [最新归档](../daily/2026-11-16.zh-CN.md#arxiv-2606.16490)
+- 收录历史: [2026-11-16 (v3, revised)](../daily/2026-11-16.zh-CN.md#arxiv-2606.16490)
+
+SAI通过分阶段非对称模仿学习训练物理耦合双机器人协作。
+
+## D-VLA: A High-Concurrency Distributed Asynchronous Reinforcement Learning Framework for Vision-Language-Action Models
+
+- [arXiv 2605.13276](https://arxiv.org/abs/2605.13276) · v3 · [最新归档](../daily/2026-11-16.zh-CN.md#arxiv-2605.13276)
+- 收录历史: [2026-11-16 (v3, revised)](../daily/2026-11-16.zh-CN.md#arxiv-2605.13276)
+
+D-VLA将轨迹通信、权重同步和异步训练流水线解耦以改善VLA强化学习吞吐。
 
 ## Inner Product Regularization for Imitation Learning
 

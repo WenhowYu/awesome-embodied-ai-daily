@@ -2,7 +2,77 @@
 
 [English](vla.md) | [简体中文](vla.zh-CN.md) | [All topics](README.md)
 
-300 unique papers. These are navigation summaries; consult the daily entries for full metrics, caveats, and code status.
+310 unique papers. These are navigation summaries; consult the daily entries for full metrics, caveats, and code status.
+
+## Training Reasoning Models in Simulation to Natively Use Real Robots
+
+- [arXiv 2611.18562](https://arxiv.org/abs/2611.18562) · v1 · [Latest entry](../daily/2026-11-16.md#arxiv-2611.18562)
+- Coverage history: [2026-11-16 (v1, new)](../daily/2026-11-16.md#arxiv-2611.18562)
+
+PEAR is a training engine that uses simulated robot interaction to train Qwen3.8-27B-PEAR to issue native robot actions without demonstration data.
+
+## Vision-Language-Action Models: A Life-Cycle Survey of Design, Training and Deployment
+
+- [arXiv 2611.18372](https://arxiv.org/abs/2611.18372) · v1 · [Latest entry](../daily/2026-11-16.md#arxiv-2611.18372)
+- Coverage history: [2026-11-16 (v1, new)](../daily/2026-11-16.md#arxiv-2611.18372)
+
+Surveys the VLA lifecycle from model design and data to post-training and deployment.
+
+## Objectives as Policies: Vision-Language Model Cost Programs for Contact-Rich Manipulation
+
+- [arXiv 2611.18298](https://arxiv.org/abs/2611.18298) · v1 · [Latest entry](../daily/2026-11-16.md#arxiv-2611.18298)
+- Coverage history: [2026-11-16 (v1, new)](../daily/2026-11-16.md#arxiv-2611.18298)
+
+Objectives as Policies converts VLM-generated staged cost programs into contact-rich control through shared physics MPC.
+
+## ESI: An Embodied Self-Improvement Flywheel for LLM-VLA Agents
+
+- [arXiv 2611.18176](https://arxiv.org/abs/2611.18176) · v1 · [Latest entry](../daily/2026-11-16.md#arxiv-2611.18176)
+- Coverage history: [2026-11-16 (v1, new)](../daily/2026-11-16.md#arxiv-2611.18176)
+
+ESI uses an LLM-VLA teacher-student flywheel to collect successful experience and improve task execution.
+
+## A Generalizable Approach to Safety-Aware Robotic Behavior Planning with an Explicit Constraint Space
+
+- [arXiv 2611.18026](https://arxiv.org/abs/2611.18026) · v1 · [Latest entry](../daily/2026-11-16.md#arxiv-2611.18026)
+- Coverage history: [2026-11-16 (v1, new)](../daily/2026-11-16.md#arxiv-2611.18026)
+
+Makes robotic safety constraints explicit in a textual library, with applicability prediction and corrective feedback.
+
+## Grounding Object-to-Object Hazard Reasoning into 3D Risk Fields for Task-Conditioned Safety
+
+- [arXiv 2611.17566](https://arxiv.org/abs/2611.17566) · v1 · [Latest entry](../daily/2026-11-16.md#arxiv-2611.17566)
+- Coverage history: [2026-11-16 (v1, new)](../daily/2026-11-16.md#arxiv-2611.17566)
+
+Grounds VLM object-pair hazard judgments into task-conditioned 3D risk fields that modify nominal robot motion.
+
+## Agentic-Teacher: An Agentic Data Engine for Failure-Driven VLA Post-Training
+
+- [arXiv 2611.17394](https://arxiv.org/abs/2611.17394) · v1 · [Latest entry](../daily/2026-11-16.md#arxiv-2611.17394)
+- Coverage history: [2026-11-16 (v1, new)](../daily/2026-11-16.md#arxiv-2611.17394)
+
+Agentic-Teacher turns failed VLA rollouts into executable-code teacher demonstrations for post-training.
+
+## The Missing Touch: Sensing and Displaying Localized Contact Geometry Brings Teleoperation Closer to Human Dexterity
+
+- [arXiv 2608.19372](https://arxiv.org/abs/2608.19372) · v2 · [Latest entry](../daily/2026-11-16.md#arxiv-2608.19372)
+- Coverage history: [2026-11-16 (v2, revised)](../daily/2026-11-16.md#arxiv-2608.19372)
+
+Studies spatially distributed fingertip feedback for teleoperated demonstrations and its effects on learned policies.
+
+## D-VLA: A High-Concurrency Distributed Asynchronous Reinforcement Learning Framework for Vision-Language-Action Models
+
+- [arXiv 2605.13276](https://arxiv.org/abs/2605.13276) · v3 · [Latest entry](../daily/2026-11-16.md#arxiv-2605.13276)
+- Coverage history: [2026-11-16 (v3, revised)](../daily/2026-11-16.md#arxiv-2605.13276)
+
+D-VLA decouples trajectory communication, weight synchronization and asynchronous training pipelines to improve VLA RL throughput.
+
+## E0: Expressive Fine-Grained Discrete Action Prediction for Vision-Language-Action Models via Tweedie Discrete Diffusion
+
+- [arXiv 2511.21542](https://arxiv.org/abs/2511.21542) · v3 · [Latest entry](../daily/2026-11-16.md#arxiv-2511.21542)
+- Coverage history: [2026-11-16 (v3, revised)](../daily/2026-11-16.md#arxiv-2511.21542)
+
+E0 uses Tweedie discrete diffusion over quantized action tokens for fine-grained action generation.
 
 ## SALA: Semantically Aligned Latent Actions Enable Dual-Axis Scaling of Embodied Foundation Models
 

@@ -2,7 +2,49 @@
 
 [English](memory-skills.md) | [简体中文](memory-skills.zh-CN.md) | [所有主题](README.zh-CN.md)
 
-375 篇独立论文。以下为导航摘要；完整数值、实验限制与代码状态见每日归档。
+380 篇独立论文。以下为导航摘要；完整数值、实验限制与代码状态见每日归档。
+
+## Vision-Language-Action Models: A Life-Cycle Survey of Design, Training and Deployment
+
+- [arXiv 2611.18372](https://arxiv.org/abs/2611.18372) · v1 · [最新归档](../daily/2026-11-16.zh-CN.md#arxiv-2611.18372)
+- 收录历史: [2026-11-16 (v1, new)](../daily/2026-11-16.zh-CN.md#arxiv-2611.18372)
+
+综述VLA从模型设计、数据到后训练与部署的全生命周期。
+
+## ESI: An Embodied Self-Improvement Flywheel for LLM-VLA Agents
+
+- [arXiv 2611.18176](https://arxiv.org/abs/2611.18176) · v1 · [最新归档](../daily/2026-11-16.zh-CN.md#arxiv-2611.18176)
+- 收录历史: [2026-11-16 (v1, new)](../daily/2026-11-16.zh-CN.md#arxiv-2611.18176)
+
+ESI通过LLM-VLA师生自改进循环收集成功经验，改善任务执行。
+
+## A Generalizable Approach to Safety-Aware Robotic Behavior Planning with an Explicit Constraint Space
+
+- [arXiv 2611.18026](https://arxiv.org/abs/2611.18026) · v1 · [最新归档](../daily/2026-11-16.zh-CN.md#arxiv-2611.18026)
+- 收录历史: [2026-11-16 (v1, new)](../daily/2026-11-16.zh-CN.md#arxiv-2611.18026)
+
+将机器人安全约束显式存入文本库，通过适用性预测与纠正反馈改善行为规划。
+
+## Talk to Act: A Synthetic Multi-Turn Dialogue Benchmark for Human Intent Extraction and Action Planning in Robotics
+
+- [arXiv 2611.17549](https://arxiv.org/abs/2611.17549) · v1 · [最新归档](../daily/2026-11-16.zh-CN.md#arxiv-2611.17549)
+- 收录历史: [2026-11-16 (v1, new)](../daily/2026-11-16.zh-CN.md#arxiv-2611.17549)
+
+构建合成多轮对话基准，评估人类意图提取与机器人动作规划。
+
+## Self-Building Labs
+
+- [arXiv 2610.23826](https://arxiv.org/abs/2610.23826) · v3 · [最新归档](../daily/2026-11-16.zh-CN.md#arxiv-2610.23826)
+- 收录历史: [2026-11-02 (v2, revised)](../daily/2026-11-02.zh-CN.md#arxiv-2610.23826) · [2026-11-16 (v3, revised)](../daily/2026-11-16.zh-CN.md#arxiv-2610.23826)
+
+Self-Building Labs结合代理生成数字孪生、设备接口和操作流程构建自动实验室。
+
+## What Should World Models Forget? Stratified Retention for Continual Adaptation
+
+- [arXiv 2610.03713](https://arxiv.org/abs/2610.03713) · v2 · [最新归档](../daily/2026-11-16.zh-CN.md#arxiv-2610.03713)
+- 收录历史: [2026-11-16 (v2, revised)](../daily/2026-11-16.zh-CN.md#arxiv-2610.03713)
+
+按环境真值变化的时间尺度组织持续适应世界模型的保留与更新，将正确淘汰过时知识与灾难性遗忘区分。
 
 ## HEIR: Harness Egocentric Intent for Human-Robot Interactions
 
@@ -1424,13 +1466,6 @@ AutoHebb元学习固定权重，自主调节在线Hebbian可塑性，不依赖�
 - 收录历史: [2026-11-02 (v1, new)](../daily/2026-11-02.zh-CN.md#arxiv-2610.40740)
 
 CABA用保留历史锚点上的最坏前向KL筛选候选更新，选择满足行为保留预算的最大已测试插值步长。
-
-## Self-Building Labs
-
-- [arXiv 2610.23826](https://arxiv.org/abs/2610.23826) · v2 · [最新归档](../daily/2026-11-02.zh-CN.md#arxiv-2610.23826)
-- 收录历史: [2026-11-02 (v2, revised)](../daily/2026-11-02.zh-CN.md#arxiv-2610.23826)
-
-v2在原有量子点流程基础上新增HPLC样品板装载及专家监督下的RoboChem-Flex流动光化学部署，并提供留出条件下的输运预测验证。
 
 ## UniCross: Unified Cross-Skill Dexterous Manipulation Synthesis
 

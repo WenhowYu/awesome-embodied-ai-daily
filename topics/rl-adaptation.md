@@ -2,7 +2,105 @@
 
 [English](rl-adaptation.md) | [简体中文](rl-adaptation.zh-CN.md) | [All topics](README.md)
 
-292 unique papers. These are navigation summaries; consult the daily entries for full metrics, caveats, and code status.
+306 unique papers. These are navigation summaries; consult the daily entries for full metrics, caveats, and code status.
+
+## Training Reasoning Models in Simulation to Natively Use Real Robots
+
+- [arXiv 2611.18562](https://arxiv.org/abs/2611.18562) · v1 · [Latest entry](../daily/2026-11-16.md#arxiv-2611.18562)
+- Coverage history: [2026-11-16 (v1, new)](../daily/2026-11-16.md#arxiv-2611.18562)
+
+PEAR is a training engine that uses simulated robot interaction to train Qwen3.8-27B-PEAR to issue native robot actions without demonstration data.
+
+## When Will You Hand It Over? A Hidden Start Delay Makes Self-Play Handover Robust to Unfamiliar Partners
+
+- [arXiv 2611.18491](https://arxiv.org/abs/2611.18491) · v1 · [Latest entry](../daily/2026-11-16.md#arxiv-2611.18491)
+- Coverage history: [2026-11-16 (v1, new)](../daily/2026-11-16.md#arxiv-2611.18491)
+
+Random hidden start delays during self-play make handover policies less dependent on synchronized partners.
+
+## Heavy Metal Acrobatics: Learning Dynamic Control for Skid-Steer Loaders
+
+- [arXiv 2611.18365](https://arxiv.org/abs/2611.18365) · v1 · [Latest entry](../daily/2026-11-16.md#arxiv-2611.18365)
+- Coverage history: [2026-11-16 (v1, new)](../daily/2026-11-16.md#arxiv-2611.18365)
+
+Transfers simulation-trained reinforcement learning to dynamic control of a five-tonne hydraulic skid-steer loader.
+
+## PROOF: Perceptive Robustness via Out-of-Distribution Fallback for Legged Locomotion
+
+- [arXiv 2611.18305](https://arxiv.org/abs/2611.18305) · v1 · [Latest entry](../daily/2026-11-16.md#arxiv-2611.18305)
+- Coverage history: [2026-11-16 (v1, new)](../daily/2026-11-16.md#arxiv-2611.18305)
+
+PROOF learns to suppress unreliable exteroception and fall back to proprioception for legged locomotion.
+
+## ESI: An Embodied Self-Improvement Flywheel for LLM-VLA Agents
+
+- [arXiv 2611.18176](https://arxiv.org/abs/2611.18176) · v1 · [Latest entry](../daily/2026-11-16.md#arxiv-2611.18176)
+- Coverage history: [2026-11-16 (v1, new)](../daily/2026-11-16.md#arxiv-2611.18176)
+
+ESI uses an LLM-VLA teacher-student flywheel to collect successful experience and improve task execution.
+
+## RL$^{\mathrm{RT}}$: On-Device Reinforcement Learning Runtime
+
+- [arXiv 2611.18035](https://arxiv.org/abs/2611.18035) · v1 · [Latest entry](../daily/2026-11-16.md#arxiv-2611.18035)
+- Coverage history: [2026-11-16 (v1, new)](../daily/2026-11-16.md#arxiv-2611.18035)
+
+RLRT co-schedules an actor, learner and policy refreshes on a shared embedded GPU using a refresh bound, GPU permit and slack-aware admission. It targets the real-time cost of adapting policies on device.
+
+## A Generalizable Approach to Safety-Aware Robotic Behavior Planning with an Explicit Constraint Space
+
+- [arXiv 2611.18026](https://arxiv.org/abs/2611.18026) · v1 · [Latest entry](../daily/2026-11-16.md#arxiv-2611.18026)
+- Coverage history: [2026-11-16 (v1, new)](../daily/2026-11-16.md#arxiv-2611.18026)
+
+Makes robotic safety constraints explicit in a textual library, with applicability prediction and corrective feedback.
+
+## Reusing Locomotion Training Recipes Across Humanoids via Body-Aligned Virtual Joints
+
+- [arXiv 2611.18003](https://arxiv.org/abs/2611.18003) · v1 · [Latest entry](../daily/2026-11-16.md#arxiv-2611.18003)
+- Coverage history: [2026-11-16 (v1, new)](../daily/2026-11-16.md#arxiv-2611.18003)
+
+Uses body-aligned virtual joints as a shared interface for reusing locomotion training recipes across humanoids.
+
+## Joint World Action Models through Differentiable Trajectory Optimization
+
+- [arXiv 2611.17626](https://arxiv.org/abs/2611.17626) · v1 · [Latest entry](../daily/2026-11-16.md#arxiv-2611.17626)
+- Coverage history: [2026-11-16 (v1, new)](../daily/2026-11-16.md#arxiv-2611.17626)
+
+WATO trains a joint world-action generator by differentiating task loss through dynamics-constrained trajectory optimization of both generated actions and future states. Deployment generates candidates and ranks them with a world model, without iterative trajectory optimization.
+
+## Learning Latent Goal Costs for Visual World-Model Planning with an Expanding Curriculum
+
+- [arXiv 2611.17529](https://arxiv.org/abs/2611.17529) · v1 · [Latest entry](../daily/2026-11-16.md#arxiv-2611.17529)
+- Coverage history: [2026-11-16 (v1, new)](../daily/2026-11-16.md#arxiv-2611.17529)
+
+Improves goal costs for frozen visual world-model planning by adapting I-JEPA embeddings with trajectory order and a growing curriculum.
+
+## Agentic-Teacher: An Agentic Data Engine for Failure-Driven VLA Post-Training
+
+- [arXiv 2611.17394](https://arxiv.org/abs/2611.17394) · v1 · [Latest entry](../daily/2026-11-16.md#arxiv-2611.17394)
+- Coverage history: [2026-11-16 (v1, new)](../daily/2026-11-16.md#arxiv-2611.17394)
+
+Agentic-Teacher turns failed VLA rollouts into executable-code teacher demonstrations for post-training.
+
+## When Does On-Policy Interaction Help? Representational Tradeoffs in Value-Based Imitation Learning
+
+- [arXiv 2607.29617](https://arxiv.org/abs/2607.29617) · v2 · [Latest entry](../daily/2026-11-16.md#arxiv-2607.29617)
+- Coverage history: [2026-11-16 (v2, revised)](../daily/2026-11-16.md#arxiv-2607.29617)
+
+OVI studies value-based imitation with expert queries on learner trajectories, when the expert value function can be represented but the expert policy may not be.
+
+## Robots that Collaborate: Sequential Asymmetric Imitation for Learning Coupled Robot Policies
+
+- [arXiv 2606.16490](https://arxiv.org/abs/2606.16490) · v3 · [Latest entry](../daily/2026-11-16.md#arxiv-2606.16490)
+- Coverage history: [2026-11-16 (v3, revised)](../daily/2026-11-16.md#arxiv-2606.16490)
+
+SAI uses staged asymmetric imitation learning for physically coupled two-robot collaboration.
+
+## D-VLA: A High-Concurrency Distributed Asynchronous Reinforcement Learning Framework for Vision-Language-Action Models
+
+- [arXiv 2605.13276](https://arxiv.org/abs/2605.13276) · v3 · [Latest entry](../daily/2026-11-16.md#arxiv-2605.13276)
+- Coverage history: [2026-11-16 (v3, revised)](../daily/2026-11-16.md#arxiv-2605.13276)
+
+D-VLA decouples trajectory communication, weight synchronization and asynchronous training pipelines to improve VLA RL throughput.
 
 ## Inner Product Regularization for Imitation Learning
 
