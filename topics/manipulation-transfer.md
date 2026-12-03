@@ -2,7 +2,1442 @@
 
 [English](manipulation-transfer.md) | [简体中文](manipulation-transfer.zh-CN.md) | [All topics](README.md)
 
-546 unique papers. These are navigation summaries; consult the daily entries for full metrics, caveats, and code status.
+741 unique papers. These are navigation summaries; consult the daily entries for full metrics, caveats, and code status.
+
+## EgoCo: From Egocentric Perception to Object-Centric Collaborative Carrying
+
+- [arXiv 2612.04361](https://arxiv.org/abs/2612.04361) · v1 · [Latest entry](../daily/2026-12-03.md#arxiv-2612.04361)
+- Coverage history: [2026-12-03 (v1, new)](../daily/2026-12-03.md#arxiv-2612.04361)
+
+Two robots communicate object-centric motion proposals and reconcile them kinematically for cooperative carrying.
+
+## Rehearse Before You Act: Closed-Loop Scene Reconstruction for Robotic Manipulation
+
+- [arXiv 2612.04330](https://arxiv.org/abs/2612.04330) · v1 · [Latest entry](../daily/2026-12-03.md#arxiv-2612.04330)
+- Coverage history: [2026-12-03 (v1, new)](../daily/2026-12-03.md#arxiv-2612.04330)
+
+Reconstructs a task-relevant articulated scene, rehearses candidate actions and checks evidence freshness before dispatch.
+
+## SimSure: Towards Behavior Guarantees for Interactive 3D Assets
+
+- [arXiv 2612.04156](https://arxiv.org/abs/2612.04156) · v1 · [Latest entry](../daily/2026-12-03.md#arxiv-2612.04156)
+- Coverage history: [2026-12-03 (v1, new)](../daily/2026-12-03.md#arxiv-2612.04156)
+
+Checks whether simulation assets actually behave as specified, then targets faulty joints, collision shapes or masses.
+
+## WARM-T: A Whole Arm Teleoperation Framework for Dexterous Manipulation and Robot Learning
+
+- [arXiv 2612.03667](https://arxiv.org/abs/2612.03667) · v1 · [Latest entry](../daily/2026-12-03.md#arxiv-2612.03667)
+- Coverage history: [2026-12-03 (v1, new)](../daily/2026-12-03.md#arxiv-2612.03667)
+
+Uses virtual-model control for compliant whole-arm teleoperation across robot morphologies.
+
+## Rethinking Active Perception with Passive VLMs
+
+- [arXiv 2612.03306](https://arxiv.org/abs/2612.03306) · v1 · [Latest entry](../daily/2026-12-03.md#arxiv-2612.03306)
+- Coverage history: [2026-12-03 (v1, new)](../daily/2026-12-03.md#arxiv-2612.03306)
+
+Prompts a frozen VLM to name missing evidence, predict the view an action would reveal and review the result before answering.
+
+## Learning Cross-Semantic Force Residuals for Whole-Body Humanoid Manipulation
+
+- [arXiv 2612.03218](https://arxiv.org/abs/2612.03218) · v1 · [Latest entry](../daily/2026-12-03.md#arxiv-2612.03218)
+- Coverage history: [2026-12-03 (v1, new)](../daily/2026-12-03.md#arxiv-2612.03218)
+
+Trains a reusable force residual on top of frozen motion scaffolds for humanoid contact tasks.
+
+## BOLT: Behavior Mode Learning Without Retraining Controllers for Heterogeneous Robots in Highly Unstructured Environments
+
+- [arXiv 2612.03153](https://arxiv.org/abs/2612.03153) · v1 · [Latest entry](../daily/2026-12-03.md#arxiv-2612.03153)
+- Coverage history: [2026-12-03 (v1, new)](../daily/2026-12-03.md#arxiv-2612.03153)
+
+Learns a behavior distribution that selects where to use frozen navigation gaits and controllers.
+
+## EXOperation: Teaching a Dexterous Robot Hand from Within
+
+- [arXiv 2612.02910](https://arxiv.org/abs/2612.02910) · v1 · [Latest entry](../daily/2026-12-03.md#arxiv-2612.02910)
+- Coverage history: [2026-12-03 (v1, new)](../daily/2026-12-03.md#arxiv-2612.02910)
+
+An operator wears the 11-DoF execution hand and guides the gravity-compensated arm, recording deployment joint coordinates directly.
+
+## Replay and Reinforce: Reusing One Demonstration to Learn Cross-Object Contact-Rich Manipulation
+
+- [arXiv 2612.02847](https://arxiv.org/abs/2612.02847) · v1 · [Latest entry](../daily/2026-12-03.md#arxiv-2612.02847)
+- Coverage history: [2026-12-03 (v1, new)](../daily/2026-12-03.md#arxiv-2612.02847)
+
+A replay policy from one source demonstration competes with an improving RL policy through an uncertainty-aware Q gate.
+
+## Evo-DexBench: Benchmarking Generalization across Related Tasks for Dexterous Manipulation
+
+- [arXiv 2610.21180](https://arxiv.org/abs/2610.21180) · v4 · [Latest entry](../daily/2026-12-03.md#arxiv-2610.21180)
+- Coverage history: [2026-11-06 (v2, revised)](../daily/2026-11-06.md#arxiv-2610.21180) · [2026-12-03 (v4, revised)](../daily/2026-12-03.md#arxiv-2610.21180)
+
+The revision expands appendices describing demo format, training settings, layout seeds and resets for related-task transfer.
+
+## GraspFoM: Towards Reconstruction-Driven Robotic Grasping with 3D Foundation Priors
+
+- [arXiv 2606.08440](https://arxiv.org/abs/2606.08440) · v2 · [Latest entry](../daily/2026-12-03.md#arxiv-2606.08440)
+- Coverage history: [2026-12-03 (v2, revised)](../daily/2026-12-03.md#arxiv-2606.08440)
+
+The rewrite specifies limited-step grasp diffusion, reconstruction-aware scoring and residual latent updating.
+
+## A Policy That Has Never Seen Its Robot: Action Fields for Visuomotor Imitation
+
+- [arXiv 2612.01430](https://arxiv.org/abs/2612.01430) · v1 · [Latest entry](../daily/2026-12-02.md#arxiv-2612.01430)
+- Coverage history: [2026-12-02 (v1, new)](../daily/2026-12-02.md#arxiv-2612.01430)
+
+Outputs cell-conditioned action chunks on an arm-masked table height map.
+
+## Proxy2Policy: From a Single Image to Robot Policies via a Proxy Scene
+
+- [arXiv 2612.00289](https://arxiv.org/abs/2612.00289) · v1 · [Latest entry](../daily/2026-12-02.md#arxiv-2612.00289)
+- Coverage history: [2026-12-02 (v1, new)](../daily/2026-12-02.md#arxiv-2612.00289)
+
+Builds a coarse proxy scene for geometric rollout generation and enhances observations with generated video.
+
+## ARISE: Augmented-Reality Intervention with Action Preview and Spatial Editing for Robot Policy Adaptation
+
+- [arXiv 2612.00146](https://arxiv.org/abs/2612.00146) · v1 · [Latest entry](../daily/2026-12-02.md#arxiv-2612.00146)
+- Coverage history: [2026-12-02 (v1, new)](../daily/2026-12-02.md#arxiv-2612.00146)
+
+Lets a human preview and edit spatial waypoints, retaining the proposal and executed correction as paired supervision.
+
+## SwapBot In The Wild: Learning Complex Robot Manipulation with Sensorized Tool-Centric End-Effectors
+
+- [arXiv 2612.00125](https://arxiv.org/abs/2612.00125) · v1 · [Latest entry](../daily/2026-12-02.md#arxiv-2612.00125)
+- Coverage history: [2026-12-02 (v1, new)](../daily/2026-12-02.md#arxiv-2612.00125)
+
+Treats tactile trajectories as action targets and decodes them into positional commands.
+
+## Robot-to-Robot Transfer of Public VLA Checkpoints: Policy-Specific Failure Modes and Training-Free Corrections
+
+- [arXiv 2611.41730](https://arxiv.org/abs/2611.41730) · v1 · [Latest entry](../daily/2026-12-01.md#arxiv-2611.41730)
+- Coverage history: [2026-12-01 (v1, new)](../daily/2026-12-01.md#arxiv-2611.41730)
+
+Separates visual, gripper and action-frame transfer errors in public VLA checkpoints.
+
+## RAAG: Training-Free Retrieval-Augmented Action Generation Guided by Gripper--Object Geometry from Successful Experience
+
+- [arXiv 2611.41672](https://arxiv.org/abs/2611.41672) · v1 · [Latest entry](../daily/2026-12-01.md#arxiv-2611.41672)
+- Coverage history: [2026-12-01 (v1, new)](../daily/2026-12-01.md#arxiv-2611.41672)
+
+Retrieves relative gripper–object geometry instead of replaying past trajectories.
+
+## SPINDLE: Real-Time Proprioceptive Correction for Execution-Robust Action-Chunked VLAs
+
+- [arXiv 2611.41225](https://arxiv.org/abs/2611.41225) · v1 · [Latest entry](../daily/2026-12-01.md#arxiv-2611.41225)
+- Coverage history: [2026-12-01 (v1, new)](../daily/2026-12-01.md#arxiv-2611.41225)
+
+Corrects action chunks from live proprioception without continually querying the VLA.
+
+## RT$^2$C: Closing the Tactile Feedback Loop in Real-Time Chunking for Dexterous Manipulation
+
+- [arXiv 2611.38170](https://arxiv.org/abs/2611.38170) · v1 · [Latest entry](../daily/2026-12-01.md#arxiv-2611.38170)
+- Coverage history: [2026-12-01 (v1, new)](../daily/2026-12-01.md#arxiv-2611.38170)
+
+Closes the tactile loop within action chunks and replays corrections into incoming chunks.
+
+## ALOHA Lightning: Learning Fast and Precise Manipulation
+
+- [arXiv 2611.21919](https://arxiv.org/abs/2611.21919) · v2 · [Latest entry](../daily/2026-12-01.md#arxiv-2611.21919)
+- Coverage history: [2026-11-18 (v1, new)](../daily/2026-11-18.md#arxiv-2611.21919) · [2026-12-01 (v2, revised)](../daily/2026-12-01.md#arxiv-2611.21919)
+
+v2 expands high-speed replay characterization and comparator deployment protocols.
+
+## Ego2Contact: Predicting Touch from Egocentric Human Video for Contact-Rich Robot Manipulation
+
+- [arXiv 2610.22932](https://arxiv.org/abs/2610.22932) · v2 · [Latest entry](../daily/2026-12-01.md#arxiv-2610.22932)
+- Coverage history: [2026-12-01 (v2, revised)](../daily/2026-12-01.md#arxiv-2610.22932)
+
+v2 adds explicit robot transfer studies for a touch predictor learned from human video.
+
+## RoboHome: Whole-Home Simulation Scene and Data Generation for Embodied Long-Horizon Loco-Manipulation
+
+- [arXiv 2611.37700](https://arxiv.org/abs/2611.37700) · v1 · [Latest entry](../daily/2026-11-30.md#arxiv-2611.37700)
+- Coverage history: [2026-11-30 (v1, new)](../daily/2026-11-30.md#arxiv-2611.37700)
+
+Generates whole-home scenes and long-horizon demonstrations for multiple morphologies.
+
+## CoDex: Coordinated Decentralized Diffusion Policies with Semantic-Kinematic Affordances for Bimanual Manipulation
+
+- [arXiv 2611.37396](https://arxiv.org/abs/2611.37396) · v1 · [Latest entry](../daily/2026-11-30.md#arxiv-2611.37396)
+- Coverage history: [2026-11-30 (v1, new)](../daily/2026-11-30.md#arxiv-2611.37396)
+
+Coordinates per-arm diffusion policies with semantic and kinematic affordances.
+
+## RoboExpand: A Real2Sim2Real Data Engine with Agentic Reconstruction and Multi-View Video Generation
+
+- [arXiv 2611.36418](https://arxiv.org/abs/2611.36418) · v1 · [Latest entry](../daily/2026-11-30.md#arxiv-2611.36418)
+- Coverage history: [2026-11-30 (v1, new)](../daily/2026-11-30.md#arxiv-2611.36418)
+
+Combines real-scene reconstruction and multi-view generation to produce robot-policy training data.
+
+## HuScale: Scalable Task-Level Data Generation for Humanoid Loco-Manipulation with KeypointVLA
+
+- [arXiv 2611.36260](https://arxiv.org/abs/2611.36260) · v1 · [Latest entry](../daily/2026-11-30.md#arxiv-2611.36260)
+- Coverage history: [2026-11-30 (v1, new)](../daily/2026-11-30.md#arxiv-2611.36260)
+
+Generates humanoid whole-task training data using KeypointVLA and augmentation.
+
+## DiNBV-Grasp: Real-Time, Distance-Aware Two-Stage Next-Best-View Planning for Robotic Grasping
+
+- [arXiv 2611.36201](https://arxiv.org/abs/2611.36201) · v1 · [Latest entry](../daily/2026-11-30.md#arxiv-2611.36201)
+- Coverage history: [2026-11-30 (v1, new)](../daily/2026-11-30.md#arxiv-2611.36201)
+
+Selects next grasping views with distance-aware perception and a two-stage planner.
+
+## RoboField: Unstructured Scene Generation and Task-Adaptive Simulation
+
+- [arXiv 2611.36161](https://arxiv.org/abs/2611.36161) · v1 · [Latest entry](../daily/2026-11-30.md#arxiv-2611.36161)
+- Coverage history: [2026-11-30 (v1, new)](../daily/2026-11-30.md#arxiv-2611.36161)
+
+Generates unstructured scenes and crops simulation effort around the task-relevant region.
+
+## EgoMirror: Generating Multi-View Robot Demonstrations from Egocentric Data
+
+- [arXiv 2611.35934](https://arxiv.org/abs/2611.35934) · v1 · [Latest entry](../daily/2026-11-30.md#arxiv-2611.35934)
+- Coverage history: [2026-11-30 (v1, new)](../daily/2026-11-30.md#arxiv-2611.35934)
+
+Converts egocentric human demonstrations into multiple robot-view streams for imitation learning.
+
+## GeoAlign: Distilling Geometric Priors for Real-Time Robot Manipulation
+
+- [arXiv 2611.35867](https://arxiv.org/abs/2611.35867) · v1 · [Latest entry](../daily/2026-11-30.md#arxiv-2611.35867)
+- Coverage history: [2026-11-30 (v1, new)](../daily/2026-11-30.md#arxiv-2611.35867)
+
+Distills richer teacher geometry into a deployable student perception stream using cross-attention.
+
+## Color Equivariant Representations Enable Illumination Robust Diffusion Policies
+
+- [arXiv 2611.35860](https://arxiv.org/abs/2611.35860) · v1 · [Latest entry](../daily/2026-11-30.md#arxiv-2611.35860)
+- Coverage history: [2026-11-30 (v1, new)](../daily/2026-11-30.md#arxiv-2611.35860)
+
+Builds color-equivariant features for illumination-robust visuomotor diffusion policies.
+
+## SGMR: Learning Sparse Geometric Motion Representations for Robust Robotic Manipulation
+
+- [arXiv 2611.35591](https://arxiv.org/abs/2611.35591) · v1 · [Latest entry](../daily/2026-11-30.md#arxiv-2611.35591)
+- Coverage history: [2026-11-30 (v1, new)](../daily/2026-11-30.md#arxiv-2611.35591)
+
+Uses sparse geometric motion representations in manipulation policies to improve perturbation and language robustness.
+
+## SteerUMI: Robot-Free Human-in-the-Loop Post-Training on Distributed UMI Devices
+
+- [arXiv 2611.35507](https://arxiv.org/abs/2611.35507) · v1 · [Latest entry](../daily/2026-11-30.md#arxiv-2611.35507)
+- Coverage history: [2026-11-30 (v1, new)](../daily/2026-11-30.md#arxiv-2611.35507)
+
+Uses human intervention on distributed UMI devices to refine policies without a robot at each collection station.
+
+## VIRGO: A Visuomotor Generalist for Whole-Body Humanoid Interaction
+
+- [arXiv 2611.35328](https://arxiv.org/abs/2611.35328) · v1 · [Latest entry](../daily/2026-11-30.md#arxiv-2611.35328)
+- Coverage history: [2026-11-30 (v1, new)](../daily/2026-11-30.md#arxiv-2611.35328)
+
+Learns a whole-body visuomotor interaction policy from motion references.
+
+## RoboTrack: Point Tracking for Real-World Robotic Manipulation
+
+- [arXiv 2611.35306](https://arxiv.org/abs/2611.35306) · v1 · [Latest entry](../daily/2026-11-30.md#arxiv-2611.35306)
+- Coverage history: [2026-11-30 (v1, new)](../daily/2026-11-30.md#arxiv-2611.35306)
+
+Builds evaluation and training data for point tracking in real robot manipulation.
+
+## Real2Worlds2Real: Scaling Self-Improving Agentic Real2Sim2Real for Robot Manipulation
+
+- [arXiv 2611.31098](https://arxiv.org/abs/2611.31098) · v2 · [Latest entry](../daily/2026-11-30.md#arxiv-2611.31098)
+- Coverage history: [2026-11-24 (v1, new)](../daily/2026-11-24.md#arxiv-2611.31098) · [2026-11-30 (v2, revised)](../daily/2026-11-30.md#arxiv-2611.31098)
+
+Adds an appendix with an eight-task hardware gallery, two generalization studies and generator comparisons.
+
+## Force2Act: A Force-Aware Visuomotor Policy for Generalizable Compliant Robot Manipulation
+
+- [arXiv 2611.29208](https://arxiv.org/abs/2611.29208) · v2 · [Latest entry](../daily/2026-11-30.md#arxiv-2611.29208)
+- Coverage history: [2026-11-24 (v1, new)](../daily/2026-11-24.md#arxiv-2611.29208) · [2026-11-30 (v2, revised)](../daily/2026-11-30.md#arxiv-2611.29208)
+
+Adds ACP as a compliant manipulation baseline and analyzes heavier or sloped interactions.
+
+## DexLink: Synthesizing Dexterous Behaviors from Chained Hand-object Poses
+
+- [arXiv 2611.34936](https://arxiv.org/abs/2611.34936) · v1 · [Latest entry](../daily/2026-11-26.md#arxiv-2611.34936)
+- Coverage history: [2026-11-26 (v1, new)](../daily/2026-11-26.md#arxiv-2611.34936)
+
+Chains modular hand-object pose targets for dexterous behavior synthesis.
+
+## FineDex: Bridging Fine-Grained Human-Object Interaction Generation to Dexterous Humanoid Manipulation
+
+- [arXiv 2611.34884](https://arxiv.org/abs/2611.34884) · v1 · [Latest entry](../daily/2026-11-26.md#arxiv-2611.34884)
+- Coverage history: [2026-11-26 (v1, new)](../daily/2026-11-26.md#arxiv-2611.34884)
+
+Uses generated human-object interactions as priors and refines feasible dexterous contacts in a digital twin.
+
+## Real2SimLab: A Unified Platform for Real-to-Simulation Transfer
+
+- [arXiv 2611.34849](https://arxiv.org/abs/2611.34849) · v1 · [Latest entry](../daily/2026-11-26.md#arxiv-2611.34849)
+- Coverage history: [2026-11-26 (v1, new)](../daily/2026-11-26.md#arxiv-2611.34849)
+
+Provides a common real-to-sim platform with the same evaluation reward code across methods.
+
+## DemoFoundry: Toward Scalable Photorealistic Robot Data with Coding Agents and Generative Rendering
+
+- [arXiv 2611.34671](https://arxiv.org/abs/2611.34671) · v1 · [Latest entry](../daily/2026-11-26.md#arxiv-2611.34671)
+- Coverage history: [2026-11-26 (v1, new)](../daily/2026-11-26.md#arxiv-2611.34671)
+
+Uses coding agents and rendering to produce verified robot demonstrations.
+
+## Nav4Manip: From Navigation to Dexterous Mobile Manipulation through Co-Evolution
+
+- [arXiv 2611.34655](https://arxiv.org/abs/2611.34655) · v1 · [Latest entry](../daily/2026-11-26.md#arxiv-2611.34655)
+- Coverage history: [2026-11-26 (v1, new)](../daily/2026-11-26.md#arxiv-2611.34655)
+
+Co-trains navigation and manipulation using paired trajectories and affordances.
+
+## Riding the Wave: Sim-to-Real Humanoid Control on Elastic Terrain
+
+- [arXiv 2611.34569](https://arxiv.org/abs/2611.34569) · v1 · [Latest entry](../daily/2026-11-26.md#arxiv-2611.34569)
+- Coverage history: [2026-11-26 (v1, new)](../daily/2026-11-26.md#arxiv-2611.34569)
+
+Uses simulation-trained humanoid control on elastic support surfaces.
+
+## CamAct: Learning Robotic Manipulation from In-the-Wild Videos via Camera Motion
+
+- [arXiv 2611.34257](https://arxiv.org/abs/2611.34257) · v1 · [Latest entry](../daily/2026-11-26.md#arxiv-2611.34257)
+- Coverage history: [2026-11-26 (v1, new)](../daily/2026-11-26.md#arxiv-2611.34257)
+
+Adds camera motion from in-the-wild human video as action-learning supervision.
+
+## A general-purpose safe manipulator planning framework for diverse environments without retraining
+
+- [arXiv 2611.33721](https://arxiv.org/abs/2611.33721) · v1 · [Latest entry](../daily/2026-11-26.md#arxiv-2611.33721)
+- Coverage history: [2026-11-26 (v1, new)](../daily/2026-11-26.md#arxiv-2611.33721)
+
+Abstracts robot reachability and generates conservative task constraints before planning.
+
+## Lab2Sim: Agentic Generation of Interactive Laboratory Equipment from Operation Videos
+
+- [arXiv 2611.33705](https://arxiv.org/abs/2611.33705) · v1 · [Latest entry](../daily/2026-11-26.md#arxiv-2611.33705)
+- Coverage history: [2026-11-26 (v1, new)](../daily/2026-11-26.md#arxiv-2611.33705)
+
+Turns operation videos into editable, interactive laboratory simulation assets with verified articulation.
+
+## DexEngine: Scaling Human Demonstrations into Physically Executable Whole-Robot Data
+
+- [arXiv 2611.33579](https://arxiv.org/abs/2611.33579) · v1 · [Latest entry](../daily/2026-11-26.md#arxiv-2611.33579)
+- Coverage history: [2026-11-26 (v1, new)](../daily/2026-11-26.md#arxiv-2611.33579)
+
+Corrects human demonstrations for physically executable arm-hand trajectories before policy training.
+
+## RoboEdit: Turning Human Videos into Scalable Robot Training Data
+
+- [arXiv 2608.18948](https://arxiv.org/abs/2608.18948) · v5 · [Latest entry](../daily/2026-11-26.md#arxiv-2608.18948)
+- Coverage history: [2026-11-26 (v5, revised)](../daily/2026-11-26.md#arxiv-2608.18948)
+
+Expands implementation details for physically filtered human-to-robot video curation and the downstream comparison.
+
+## OmniAct: One Policy, One Million Embodiments
+
+- [arXiv 2611.33158](https://arxiv.org/abs/2611.33158) · v1 · [Latest entry](../daily/2026-11-25.md#arxiv-2611.33158)
+- Coverage history: [2026-11-25 (v1, new)](../daily/2026-11-25.md#arxiv-2611.33158)
+
+Conditions a single policy on diverse simulated embodiment structures.
+
+## VidForce: Predicting Force-Aware Articulation by Observing Humans
+
+- [arXiv 2611.32967](https://arxiv.org/abs/2611.32967) · v1 · [Latest entry](../daily/2026-11-25.md#arxiv-2611.32967)
+- Coverage history: [2026-11-25 (v1, new)](../daily/2026-11-25.md#arxiv-2611.32967)
+
+Estimates articulation motion and force profiles from human demonstrations and executes them on a robot.
+
+## Supply Geometry, Learn Execution: Screw Attention for Zero-Shot Policy Transfer in Robot Manipulation
+
+- [arXiv 2611.32797](https://arxiv.org/abs/2611.32797) · v1 · [Latest entry](../daily/2026-11-25.md#arxiv-2611.32797)
+- Coverage history: [2026-11-25 (v1, new)](../daily/2026-11-25.md#arxiv-2611.32797)
+
+Supplies explicit robot and object geometry so a learned policy can focus on execution.
+
+## Ego2Real: Learning Bimanual Dexterous Manipulation from Egocentric Visuo-Tactile Demonstrations
+
+- [arXiv 2611.32101](https://arxiv.org/abs/2611.32101) · v1 · [Latest entry](../daily/2026-11-25.md#arxiv-2611.32101)
+- Coverage history: [2026-11-25 (v1, new)](../daily/2026-11-25.md#arxiv-2611.32101)
+
+Uses touch in both reconstruction of human demonstrations and contact rewards for robot policy learning.
+
+## Targeted Modality Dropout for Real-Robot Manipulation Robust to Intermittent Vision Loss
+
+- [arXiv 2610.09566](https://arxiv.org/abs/2610.09566) · v2 · [Latest entry](../daily/2026-11-25.md#arxiv-2610.09566)
+- Coverage history: [2026-11-25 (v2, revised)](../daily/2026-11-25.md#arxiv-2610.09566)
+
+Adds more explicit dropout protocol, baselines and per-task real bimanual results.
+
+## WeaveVLA: 3D Relational Grounding for Vision-Language-Action Models
+
+- [arXiv 2611.31126](https://arxiv.org/abs/2611.31126) · v1 · [Latest entry](../daily/2026-11-24.md#arxiv-2611.31126)
+- Coverage history: [2026-11-24 (v1, new)](../daily/2026-11-24.md#arxiv-2611.31126)
+
+Maintains recurrent sparse 3D relationship edges and injects relational tokens into the action expert.
+
+## Wrist-Camera Video Diffusion as Generalizable Robot Policies
+
+- [arXiv 2611.31079](https://arxiv.org/abs/2611.31079) · v1 · [Latest entry](../daily/2026-11-24.md#arxiv-2611.31079)
+- Coverage history: [2026-11-24 (v1, new)](../daily/2026-11-24.md#arxiv-2611.31079)
+
+Predicts future wrist video latents and recovers wrist pose before applying calibrated hand-eye transformation.
+
+## RoboUniverse-10K: Toward the Scaling Era of Agentic Robotics via Real-to-Sim Environments
+
+- [arXiv 2611.31002](https://arxiv.org/abs/2611.31002) · v1 · [Latest entry](../daily/2026-11-24.md#arxiv-2611.31002)
+- Coverage history: [2026-11-24 (v1, new)](../daily/2026-11-24.md#arxiv-2611.31002)
+
+Builds executable Real2Sim environments from videos and trains robot coding agents on collected tool-use trajectories.
+
+## DexLatentWorld: 3D Cross-Embodiment Latent Action World Models for Zero-Shot Robotic Manipulation
+
+- [arXiv 2611.30907](https://arxiv.org/abs/2611.30907) · v1 · [Latest entry](../daily/2026-11-24.md#arxiv-2611.30907)
+- Coverage history: [2026-11-24 (v1, new)](../daily/2026-11-24.md#arxiv-2611.30907)
+
+Learns a shared point-cloud latent action across retargeted human motions and performs particle model-predictive control.
+
+## GlanceNav: Efficient Vision-and-Language Navigation with Streaming Memory and Counterfactual Rewind
+
+- [arXiv 2611.30900](https://arxiv.org/abs/2611.30900) · v1 · [Latest entry](../daily/2026-11-24.md#arxiv-2611.30900)
+- Coverage history: [2026-11-24 (v1, new)](../daily/2026-11-24.md#arxiv-2611.30900)
+
+Streaming recurrent state plus recent frames and keyframes enables constant-size history; expert corrections at rewound states assign progress credit.
+
+## Speak When You See It: Proactive Task Assistants Should Wait for Evidence, Not the Clock
+
+- [arXiv 2611.30895](https://arxiv.org/abs/2611.30895) · v1 · [Latest entry](../daily/2026-11-24.md#arxiv-2611.30895)
+- Coverage history: [2026-11-24 (v1, new)](../daily/2026-11-24.md#arxiv-2611.30895)
+
+Pairs opposite completion labels at the same elapsed time to disambiguate visual evidence from timing.
+
+## Tabular Foundation Models Are Surprisingly Effective In-Context Robot Learners
+
+- [arXiv 2611.30889](https://arxiv.org/abs/2611.30889) · v1 · [Latest entry](../daily/2026-11-24.md#arxiv-2611.30889)
+- Coverage history: [2026-11-24 (v1, new)](../daily/2026-11-24.md#arxiv-2611.30889)
+
+TabAct treats each demonstration timestep as a feature-to-action-chunk example for a frozen tabular foundation model.
+
+## Can Multimodal Fusion MakeSense for Embodied Vision in Degraded Sensing?
+
+- [arXiv 2611.30836](https://arxiv.org/abs/2611.30836) · v1 · [Latest entry](../daily/2026-11-24.md#arxiv-2611.30836)
+- Coverage history: [2026-11-24 (v1, new)](../daily/2026-11-24.md#arxiv-2611.30836)
+
+Preserves private sensor evidence and trains bottleneck fusion to penalize degradation when adding a sensor.
+
+## HIVE-Bench: Evaluating Patch-Level Visual Representations for Egocentric Robot Manipulation
+
+- [arXiv 2611.30813](https://arxiv.org/abs/2611.30813) · v1 · [Latest entry](../daily/2026-11-24.md#arxiv-2611.30813)
+- Coverage history: [2026-11-24 (v1, new)](../daily/2026-11-24.md#arxiv-2611.30813)
+
+Benchmarks dense patch tokens for egocentric bimanual flow policies and checks how pretraining readouts relate to control.
+
+## EgoDepth-Bench: Benchmarking Metric Depth for Egocentric Manipulation
+
+- [arXiv 2611.30734](https://arxiv.org/abs/2611.30734) · v1 · [Latest entry](../daily/2026-11-24.md#arxiv-2611.30734)
+- Coverage history: [2026-11-24 (v1, new)](../daily/2026-11-24.md#arxiv-2611.30734)
+
+Provides calibrated first-person metric depth and held-out physical scenes for manipulation perception.
+
+## LLM-Guided Compositional Continual Learning for Robot Manipulation with Gated Low-Rank Experts
+
+- [arXiv 2611.30667](https://arxiv.org/abs/2611.30667) · v1 · [Latest entry](../daily/2026-11-24.md#arxiv-2611.30667)
+- Coverage history: [2026-11-24 (v1, new)](../daily/2026-11-24.md#arxiv-2611.30667)
+
+Uses progressive gated low-rank experts plus frozen LLM routing and task-space actions for incremental skill reuse.
+
+## ActField: Learning Action Effects as Continuous-Time Latent Dynamics
+
+- [arXiv 2611.30659](https://arxiv.org/abs/2611.30659) · v1 · [Latest entry](../daily/2026-11-24.md#arxiv-2611.30659)
+- Coverage history: [2026-11-24 (v1, new)](../daily/2026-11-24.md#arxiv-2611.30659)
+
+Models latent dynamics in continuous time, separating uncontrolled and action-induced changes.
+
+## Active Observation for Robust Visual Servoing in Robotic Manipulation
+
+- [arXiv 2611.30658](https://arxiv.org/abs/2611.30658) · v1 · [Latest entry](../daily/2026-11-24.md#arxiv-2611.30658)
+- Coverage history: [2026-11-24 (v1, new)](../daily/2026-11-24.md#arxiv-2611.30658)
+
+A second arm actively maintains shared RGB-D visibility of target and gripper, pauses work and changes viewpoint when occluded.
+
+## Part-wise Certified State Estimation of Articulated Objects from Passive Stereo
+
+- [arXiv 2611.30646](https://arxiv.org/abs/2611.30646) · v1 · [Latest entry](../daily/2026-11-24.md#arxiv-2611.30646)
+- Coverage history: [2026-11-24 (v1, new)](../daily/2026-11-24.md#arxiv-2611.30646)
+
+Passive stereo detects CAD-defined corners and fits articulation geometry; per-part geometric certificates distinguish trustworthy from unsupported pose estimates.
+
+## ABI: Actor-Free Behavior-Induced Representations for Zero-Shot Test-Time Guidance
+
+- [arXiv 2611.30636](https://arxiv.org/abs/2611.30636) · v1 · [Latest entry](../daily/2026-11-24.md#arxiv-2611.30636)
+- Coverage history: [2026-11-24 (v1, new)](../daily/2026-11-24.md#arxiv-2611.30636)
+
+Learns reward-free action-chunk successor features under data behavior, then adds lightweight goal-specific readouts to guide external actors.
+
+## VeriTouch: Verified Visuo-Tactile World Models that Improve Robot Policy Learning
+
+- [arXiv 2611.30572](https://arxiv.org/abs/2611.30572) · v1 · [Latest entry](../daily/2026-11-24.md#arxiv-2611.30572)
+- Coverage history: [2026-11-24 (v1, new)](../daily/2026-11-24.md#arxiv-2611.30572)
+
+VeriGen synthesizes dual-view and tactile trajectories; VeriEval checks contact consistency, and an inverse model recovers actions.
+
+## DexDuet: Learning Contact-Preserving Bimanual Dexterity from Human Demonstrations
+
+- [arXiv 2611.30495](https://arxiv.org/abs/2611.30495) · v1 · [Latest entry](../daily/2026-11-24.md#arxiv-2611.30495)
+- Coverage history: [2026-11-24 (v1, new)](../daily/2026-11-24.md#arxiv-2611.30495)
+
+Preserves hand-object contacts through interaction rewards, weight-sharing paired policies and adaptive reference state initialization.
+
+## CHAMP: Coordinated Humanoid Loco-Manipulation with Whole-Body Motion Priors
+
+- [arXiv 2611.30449](https://arxiv.org/abs/2611.30449) · v1 · [Latest entry](../daily/2026-11-24.md#arxiv-2611.30449)
+- Coverage history: [2026-11-24 (v1, new)](../daily/2026-11-24.md#arxiv-2611.30449)
+
+Uses shared body-hand prediction pretraining and a layer-routed expert fitted to the target controller’s replay.
+
+## One Policy, Many Bodies: Cooperative Human-Object Interaction with Heterogeneous Teams
+
+- [arXiv 2611.30312](https://arxiv.org/abs/2611.30312) · v1 · [Latest entry](../daily/2026-11-24.md#arxiv-2611.30312)
+- Coverage history: [2026-11-24 (v1, new)](../daily/2026-11-24.md#arxiv-2611.30312)
+
+MorphHOI uses a common body interface and embodiment-conditioned cooperative controller, adapting to new skills through task tokens.
+
+## MoMa-NMP: Scene-Scale Neural Motion Planning for Mobile Manipulators
+
+- [arXiv 2611.29913](https://arxiv.org/abs/2611.29913) · v1 · [Latest entry](../daily/2026-11-24.md#arxiv-2611.29913)
+- Coverage history: [2026-11-24 (v1, new)](../daily/2026-11-24.md#arxiv-2611.29913)
+
+Separates global path discovery from local collision-avoidance refinement to generate whole-body motion demonstrations for a mobile manipulator. Reports 87.0% in simulation and 77.5% across 80 trials in unseen physical scenes; these are its own benchmark and deployment protocol.
+
+## UnderGrasp: Envelopment-Oriented Grasp Refinement for an Underactuated Gripper
+
+- [arXiv 2611.29907](https://arxiv.org/abs/2611.29907) · v1 · [Latest entry](../daily/2026-11-24.md#arxiv-2611.29907)
+- Coverage history: [2026-11-24 (v1, new)](../daily/2026-11-24.md#arxiv-2611.29907)
+
+Refines insertion and width for a frozen grasp generator by predicting contact and envelopment quality; trains with simulation labels only. Physical AnyGrasp success 55%→82%, envelopment among successful grasps 12%→55%; tied to the tested underactuated gripper.
+
+## Real-Time Kinodynamic Multi-Agent Motion Planning
+
+- [arXiv 2611.29548](https://arxiv.org/abs/2611.29548) · v1 · [Latest entry](../daily/2026-11-24.md#arxiv-2611.29548)
+- Coverage history: [2026-11-24 (v1, new)](../daily/2026-11-24.md#arxiv-2611.29548)
+
+Adapts multi-agent pathfinding to kinodynamic planning with lateral yielding; reports large speedups and comparable or lower path costs in the tested 2D and 3D settings.
+
+## MAWAM: Joint Imagination for Collaborative Robot Manipulation with a Multi-Agent World Action Model
+
+- [arXiv 2611.29501](https://arxiv.org/abs/2611.29501) · v1 · [Latest entry](../daily/2026-11-24.md#arxiv-2611.29501)
+- Coverage history: [2026-11-24 (v1, new)](../daily/2026-11-24.md#arxiv-2611.29501)
+
+Jointly predicts multiple robots’ futures and actions; the seven-task MA-Bench evaluates joint success and role coordination, with mean joint success of 82.7% and separate real-robot demonstrations.
+
+## Phase-Conditioned Action Contracts for Auditable Microsurgical Control
+
+- [arXiv 2611.29426](https://arxiv.org/abs/2611.29426) · v1 · [Latest entry](../daily/2026-11-24.md#arxiv-2611.29426)
+- Coverage history: [2026-11-24 (v1, new)](../daily/2026-11-24.md#arxiv-2611.29426)
+
+A phase-conditioned action contract and decoder make interventions auditable; applying them to a fixed correction network increases completion from 12.27% to 90.47% in the reported setting.
+
+## Contact Harness: Enabling VLM Agents to Perform Contact-Rich Manipulation
+
+- [arXiv 2611.29377](https://arxiv.org/abs/2611.29377) · v1 · [Latest entry](../daily/2026-11-24.md#arxiv-2611.29377)
+- Coverage history: [2026-11-24 (v1, new)](../daily/2026-11-24.md#arxiv-2611.29377)
+
+Wraps VLM agents with contact-aware execution tools; reports 96.7% mean success across six simulated tasks versus at most 68.3% for evaluated fine-tuned VLAs, and separate physical evaluations.
+
+## A2I-VLA: A Two-Stage Vision-Language-Action model with Semantic-Physical Alignment and Integration
+
+- [arXiv 2611.29279](https://arxiv.org/abs/2611.29279) · v1 · [Latest entry](../daily/2026-11-24.md#arxiv-2611.29279)
+- Coverage history: [2026-11-24 (v1, new)](../daily/2026-11-24.md#arxiv-2611.29279)
+
+Aligns physical and semantic representations, then uses gated cross-attention to inject physical features into a VLA; reported physical trial success rises from 70% to 95% across three tasks.
+
+## $ζ_0$: A Framework for World Action Models with Joint Scene and Body Foresight in Humanoid Control
+
+- [arXiv 2611.29277](https://arxiv.org/abs/2611.29277) · v1 · [Latest entry](../daily/2026-11-24.md#arxiv-2611.29277)
+- Coverage history: [2026-11-24 (v1, new)](../daily/2026-11-24.md#arxiv-2611.29277)
+
+Adds joint scene and body foresight to humanoid policies; with GR00T N1.7 reports 79.5% on seven simulated tasks and 85.0% on six real-world tasks.
+
+## Tacinf: A Unified Tactile Infrastructure for Robot Manipulation
+
+- [arXiv 2611.29240](https://arxiv.org/abs/2611.29240) · v1 · [Latest entry](../daily/2026-11-24.md#arxiv-2611.29240)
+- Coverage history: [2026-11-24 (v1, new)](../daily/2026-11-24.md#arxiv-2611.29240)
+
+Unifies tactile infrastructure for force-conditioned manipulation. Mixing teleoperation, simulation and Tacumi data lifts randomized-position-and-instance real success from 20% to 60%.
+
+## InfoField3D: Differentiable Information Field for Embodied Task-Oriented View Planning
+
+- [arXiv 2611.29230](https://arxiv.org/abs/2611.29230) · v1 · [Latest entry](../daily/2026-11-24.md#arxiv-2611.29230)
+- Coverage history: [2026-11-24 (v1, new)](../daily/2026-11-24.md#arxiv-2611.29230)
+
+Uses a differentiable 3D information field for task-conditioned viewpoint selection; tests downstream frozen VLA behavior from information-poor initial views.
+
+## FunGrasp-Zero: Field-Conditioned Graph Attention Policy for Zero-Shot Cross-Embodiment Dexterous Functional Grasping
+
+- [arXiv 2611.29195](https://arxiv.org/abs/2611.29195) · v1 · [Latest entry](../daily/2026-11-24.md#arxiv-2611.29195)
+- Coverage history: [2026-11-24 (v1, new)](../daily/2026-11-24.md#arxiv-2611.29195)
+
+Trains a cross-hand functional grasping policy on four embodiments; reports 86% mean performance on five unseen simulated hands and 80% on four unseen physical hands without tuning.
+
+## DUO Policy: Bridging Human Video Coverage and Robot Precision for Fine-Grained Manipulation
+
+- [arXiv 2611.29101](https://arxiv.org/abs/2611.29101) · v1 · [Latest entry](../daily/2026-11-24.md#arxiv-2611.29101)
+- Coverage history: [2026-11-24 (v1, new)](../daily/2026-11-24.md#arxiv-2611.29101)
+
+Switches between a human-video policy and a robot policy for precise local corrections using an intervention-trained gate; reports gains of 12.9 and 51.7 points over the strongest mean baselines over four sim and three real tasks.
+
+## ViewPACT: Multi-View Geometric Augmentation and Pose-Action Co-Training for Viewpoint-Robust Manipulation
+
+- [arXiv 2611.29068](https://arxiv.org/abs/2611.29068) · v1 · [Latest entry](../daily/2026-11-24.md#arxiv-2611.29068)
+- Coverage history: [2026-11-24 (v1, new)](../daily/2026-11-24.md#arxiv-2611.29068)
+
+Joint pose/action supervision improves novel-view simulation success from 37.4% to 78.4%; on four physical tasks it reports 68.1% versus 30.6% for the strongest evaluated alternative.
+
+## Div3DAfford: Diverse 3D affordance grounding
+
+- [arXiv 2611.28917](https://arxiv.org/abs/2611.28917) · v1 · [Latest entry](../daily/2026-11-24.md#arxiv-2611.28917)
+- Coverage history: [2026-11-24 (v1, new)](../daily/2026-11-24.md#arxiv-2611.28917)
+
+Produces multiple 3D affordance masks, training on synthesized multi-region annotations with human verification.
+
+## NAT: Scaling Causal Neural Action Tokenizers Across Embodiments
+
+- [arXiv 2611.28873](https://arxiv.org/abs/2611.28873) · v1 · [Latest entry](../daily/2026-11-24.md#arxiv-2611.28873)
+- Coverage history: [2026-11-24 (v1, new)](../daily/2026-11-24.md#arxiv-2611.28873)
+
+Causal action tokens permit execution as tokens arrive; evaluations cover unseen embodiments, latency to first action, and an alternative tokenizer trained only on human hand motion.
+
+## VTLA-RL: Learning Visuotactile Policies for Load-Adaptive Grasping
+
+- [arXiv 2611.28752](https://arxiv.org/abs/2611.28752) · v1 · [Latest entry](../daily/2026-11-24.md#arxiv-2611.28752)
+- Coverage history: [2026-11-24 (v1, new)](../daily/2026-11-24.md#arxiv-2611.28752)
+
+Initializes a visuotactile grasping policy from demonstrations, then runs two-stage, success-reward RL in simulation and evaluates hardware generalization under load and placement variation.
+
+## IRIS: Inverse Dynamics from Random Exploration with Eye-in-hand Sensing
+
+- [arXiv 2611.28707](https://arxiv.org/abs/2611.28707) · v1 · [Latest entry](../daily/2026-11-24.md#arxiv-2611.28707)
+- Coverage history: [2026-11-24 (v1, new)](../daily/2026-11-24.md#arxiv-2611.28707)
+
+Pretrains visual inverse dynamics on random task-agnostic interaction and adds wrist-view sensing for execution, without requiring wrist-view video planning; evaluated in simulation and on real robots.
+
+## Distilling Touch into Vision-Only Policies for Contact-Rich Manipulation
+
+- [arXiv 2611.28697](https://arxiv.org/abs/2611.28697) · v1 · [Latest entry](../daily/2026-11-24.md#arxiv-2611.28697)
+- Coverage history: [2026-11-24 (v1, new)](../daily/2026-11-24.md#arxiv-2611.28697)
+
+Distills a tactile teacher into a vision-only policy by matching flow and intermediate representations; mean success improves by 16.0 points in simulation and 22.5 points on hardware over vision-only control.
+
+## ViewAgent3D: A Training-Free Multi-View Pipeline for 3D Scene Understanding
+
+- [arXiv 2611.28673](https://arxiv.org/abs/2611.28673) · v1 · [Latest entry](../daily/2026-11-24.md#arxiv-2611.28673)
+- Coverage history: [2026-11-24 (v1, new)](../daily/2026-11-24.md#arxiv-2611.28673)
+
+ViewAgent3D decomposes a question into identifying concepts and retrieves, diversifies and reranks 2D views before optional localization and verification.
+
+## Lifted Multiple Shooting for Parallel-in-Time Contact-Rich Trajectory Optimization
+
+- [arXiv 2611.28512](https://arxiv.org/abs/2611.28512) · v1 · [Latest entry](../daily/2026-11-24.md#arxiv-2611.28512)
+- Coverage history: [2026-11-24 (v1, new)](../daily/2026-11-24.md#arxiv-2611.28512)
+
+Introduces a parallel-in-time lifted multiple-shooting method for contact-rich planning; evaluated on six dynamic tasks with up to 3.1× speedup versus serial methods.
+
+## RecallFlow: Episodic Memory as the Source Distribution of Generative Robot Policies
+
+- [arXiv 2611.23731](https://arxiv.org/abs/2611.23731) · v2 · [Latest entry](../daily/2026-11-24.md#arxiv-2611.23731)
+- Coverage history: [2026-11-19 (v1, new)](../daily/2026-11-19.md#arxiv-2611.23731) · [2026-11-24 (v2, revised)](../daily/2026-11-24.md#arxiv-2611.23731)
+
+v2 adds detailed supplement on memory-task construction and matched baselines, tables with counts for 24 trials per real task (96 total) already represented by Fig. 6, plus inference/solver-step reporting. Do not count the hardware trials themselves as new.
+
+## GraSLA: A Lightweight Spatial-Language-Action Model with Grasp Hypotheses as Geometric Priors
+
+- [arXiv 2611.15659](https://arxiv.org/abs/2611.15659) · v3 · [Latest entry](../daily/2026-11-24.md#arxiv-2611.15659)
+- Coverage history: [2026-11-13 (v1, new)](../daily/2026-11-13.md#arxiv-2611.15659) · [2026-11-18 (v2, revised)](../daily/2026-11-18.md#arxiv-2611.15659) · [2026-11-24 (v3, revised)](../daily/2026-11-24.md#arxiv-2611.15659)
+
+v3 expands the geometry-prior policy specification and supplement, including which components are frozen (BERT and GSNet) and detailed encoder replacement analysis. Table 9’s headline LIBERO results are not newly demonstrated.
+
+## When the Simulator Fails, Not the Policy: Auditing Contact Artifacts in Simulated Robot Benchmarks
+
+- [arXiv 2610.41857](https://arxiv.org/abs/2610.41857) · v2 · [Latest entry](../daily/2026-11-24.md#arxiv-2610.41857)
+- Coverage history: [2026-11-02 (v1, new)](../daily/2026-11-02.md#arxiv-2610.41857) · [2026-11-24 (v2, revised)](../daily/2026-11-24.md#arxiv-2610.41857)
+
+Audits simulation contact artifacts through recorded-state replay.
+
+## CHOREO: From Single Skill to Continuous Humanoid Execution
+
+- [arXiv 2609.22274](https://arxiv.org/abs/2609.22274) · v2 · [Latest entry](../daily/2026-11-24.md#arxiv-2609.22274)
+- Coverage history: [2026-11-24 (v2, revised)](../daily/2026-11-24.md#arxiv-2609.22274)
+
+CHOREO combines language planning, motion assets, tracker assignment, and state-aware skill transitions.
+
+## Learning from Failure: Robot Self-Improvement via Human Videos
+
+- [arXiv 2606.21406](https://arxiv.org/abs/2606.21406) · v2 · [Latest entry](../daily/2026-11-24.md#arxiv-2606.21406)
+- Coverage history: [2026-11-24 (v2, revised)](../daily/2026-11-24.md#arxiv-2606.21406)
+
+Learns representations from human video and constructs correction supervision from robot failures.
+
+## YUBI: Yielding Universal Bidigital Interface for Bimanual Dexterous Manipulation at Scale
+
+- [arXiv 2606.10244](https://arxiv.org/abs/2606.10244) · v2 · [Latest entry](../daily/2026-11-24.md#arxiv-2606.10244)
+- Coverage history: [2026-11-24 (v2, revised)](../daily/2026-11-24.md#arxiv-2606.10244)
+
+YUBI enables bimanual demonstration collection and deployment across embodiments.
+
+## 3DVLA: Enhancing Vision-Language-Action Models via 3D Spatial and Instance Understanding
+
+- [arXiv 2605.29416](https://arxiv.org/abs/2605.29416) · v2 · [Latest entry](../daily/2026-11-24.md#arxiv-2605.29416)
+- Coverage history: [2026-11-24 (v2, revised)](../daily/2026-11-24.md#arxiv-2605.29416)
+
+3DVLA incorporates 3D spatial and instance information into a VLA.
+
+## Task2Hand: A Contact-Grounded Skill for Parametric Dexterous-Hand Morphology Design
+
+- [arXiv 2611.27967](https://arxiv.org/abs/2611.27967) · v1 · [Latest entry](../daily/2026-11-23.md#arxiv-2611.27967)
+- Coverage history: [2026-11-23 (v1, new)](../daily/2026-11-23.md#arxiv-2611.27967)
+
+Generates hands under task constraints with staged contact, dynamics and learning gates. Matched simulated training: prism 45.6% vs LEAP 37.3%, cylinder 70.8% vs 51.6%.
+
+## Taking Apart and Putting Together: Tracking Objects Through Physical Transformations
+
+- [arXiv 2611.27398](https://arxiv.org/abs/2611.27398) · v1 · [Latest entry](../daily/2026-11-23.md#arxiv-2611.27398)
+- Coverage history: [2026-11-23 (v1, new)](../daily/2026-11-23.md#arxiv-2611.27398)
+
+TIPO tracks entities through assembly/disassembly using mask proposals and multimodal verification.
+
+## Embodied Interaction Policy: A Unified Model for Full-Duplex Human-Robot Interaction
+
+- [arXiv 2611.27327](https://arxiv.org/abs/2611.27327) · v1 · [Latest entry](../daily/2026-11-23.md#arxiv-2611.27327)
+- Coverage history: [2026-11-23 (v1, new)](../daily/2026-11-23.md#arxiv-2611.27327)
+
+Couples streaming speech and motion with joint attention and interruption awareness. Warm-start latency drops 64% against a tested cascade, with hardware/user evaluations; not manipulation skill success.
+
+## γ-Scape: An Agent-Centric World for Mobile Embodied Intelligence
+
+- [arXiv 2611.27306](https://arxiv.org/abs/2611.27306) · v1 · [Latest entry](../daily/2026-11-23.md#arxiv-2611.27306)
+- Coverage history: [2026-11-23 (v1, new)](../daily/2026-11-23.md#arxiv-2611.27306)
+
+γ-Scape is a mobile-manipulation simulation platform; BenchForge compiles goals to physical tasks with reference programs and evaluators while preserving multiple solutions.
+
+## EgoLAM: Learning Latent Actions from Hand and Head Motion
+
+- [arXiv 2611.27290](https://arxiv.org/abs/2611.27290) · v1 · [Latest entry](../daily/2026-11-23.md#arxiv-2611.27290)
+- Coverage history: [2026-11-23 (v1, new)](../daily/2026-11-23.md#arxiv-2611.27290)
+
+EgoLAM trains motion codes with measured wrist motion and separate camera-motion input; extraction requires two RGB frames.
+
+## LiDAR Signals for Robot Locomotion: Spherical Range Images Enable Robust Sim-to-Real Transfer
+
+- [arXiv 2611.27223](https://arxiv.org/abs/2611.27223) · v1 · [Latest entry](../daily/2026-11-23.md#arxiv-2611.27223)
+- Coverage history: [2026-11-23 (v1, new)](../daily/2026-11-23.md#arxiv-2611.27223)
+
+Replays measured LiDAR angular sampling in simulation and shares spherical range-image encoding with hardware.
+
+## TrajRealm: A Large-Scale Point Tracking Dataset with Diverse Dynamics
+
+- [arXiv 2611.27136](https://arxiv.org/abs/2611.27136) · v1 · [Latest entry](../daily/2026-11-23.md#arxiv-2611.27136)
+- Coverage history: [2026-11-23 (v1, new)](../daily/2026-11-23.md#arxiv-2611.27136)
+
+Constructs a synthetic point-tracking dataset at ten-million-frame scale from games and embodied simulations, exposing depth, calibration and persistent 2D/3D trajectories.
+
+## FoRe: A Force-Guided Framework for Autonomous Grasp Recovery in Vision-Language-Action Models
+
+- [arXiv 2611.27011](https://arxiv.org/abs/2611.27011) · v1 · [Latest entry](../daily/2026-11-23.md#arxiv-2611.27011)
+- Coverage history: [2026-11-23 (v1, new)](../daily/2026-11-23.md#arxiv-2611.27011)
+
+Uses force to detect failed grasps and trains an RL retry policy on post-failure states. Hardware improvements are 25.0 and 21.7 pp for VLA-Adapter and π0.5; not training-free.
+
+## RoboCap-10k: A Metrically Accurate Egocentric Dataset for Robot Learning
+
+- [arXiv 2611.26916](https://arxiv.org/abs/2611.26916) · v1 · [Latest entry](../daily/2026-11-23.md#arxiv-2611.26916)
+- Coverage history: [2026-11-23 (v1, new)](../daily/2026-11-23.md#arxiv-2611.26916)
+
+Collects 10000 hours of egocentric manipulation with one calibrated multi-camera device, metric poses, dual IMUs and language; no closed-loop training gain established in the abstract.
+
+## TouchBench: Can Vision-Language Models Feel Invisible Physical Properties?
+
+- [arXiv 2611.26883](https://arxiv.org/abs/2611.26883) · v1 · [Latest entry](../daily/2026-11-23.md#arxiv-2611.26883)
+- Coverage history: [2026-11-23 (v1, new)](../daily/2026-11-23.md#arxiv-2611.26883)
+
+Separates visually answerable human manipulation clips from comparisons requiring touch; Tactile-as-Prompt exposes statistics as text instead of learned tokens.
+
+## SonoAtlasWorld: Anatomy-Grounded Ultrasound World Models for Wide-Range Scanning
+
+- [arXiv 2611.26867](https://arxiv.org/abs/2611.26867) · v1 · [Latest entry](../daily/2026-11-23.md#arxiv-2611.26867)
+- Coverage history: [2026-11-23 (v1, new)](../daily/2026-11-23.md#arxiv-2611.26867)
+
+Uses a persistent anatomical asset and probe-action visibility conditioning to generate causally ordered ultrasound observations for simulated policy learning.
+
+## FlowScope: 3D Scene Flow Pretraining Improves Surgical Robot Policies
+
+- [arXiv 2611.26865](https://arxiv.org/abs/2611.26865) · v1 · [Latest entry](../daily/2026-11-23.md#arxiv-2611.26865)
+- Coverage history: [2026-11-23 (v1, new)](../daily/2026-11-23.md#arxiv-2611.26865)
+
+Pretrains scene flow on unlabeled clinical recordings and removes the head at deployment. Hardware needle pickup 54→90%, first handover 4→52%, full task 2→14%; 50 trials each, not patient-facing validation.
+
+## Tracktail: Multi-View 3D Point Tracking without Depth Input
+
+- [arXiv 2611.26779](https://arxiv.org/abs/2611.26779) · v1 · [Latest entry](../daily/2026-11-23.md#arxiv-2611.26779)
+- Coverage history: [2026-11-23 (v1, new)](../daily/2026-11-23.md#arxiv-2611.26779)
+
+Encodes calibrated video per camera and restricts cross-camera attention to the per-query decoder for depth-free multi-view point tracking.
+
+## TacHOI: Contact-Aware Object Reconstruction and Tracking for Egocentric Videos
+
+- [arXiv 2611.26764](https://arxiv.org/abs/2611.26764) · v1 · [Latest entry](../daily/2026-11-23.md#arxiv-2611.26764)
+- Coverage history: [2026-11-23 (v1, new)](../daily/2026-11-23.md#arxiv-2611.26764)
+
+Constrains monocular hand-object reconstruction using spatially separated touch points on a calibrated hand. ARCTIC with synthetic touch improves 15.6→3.6 cm, with separate measured-touch tests; not manipulation success.
+
+## FORTH: Grounding Tactile VLA Execution via Forward-Only Proxy-Control Pairing
+
+- [arXiv 2611.26744](https://arxiv.org/abs/2611.26744) · v1 · [Latest entry](../daily/2026-11-23.md#arxiv-2611.26744)
+- Coverage history: [2026-11-23 (v1, new)](../daily/2026-11-23.md#arxiv-2611.26744)
+
+Pairs tactile representation, zeroth-order adaptation, and slip gating with physical observables. Reported 29-fold lower peak grip force on a shell versus a monotone ramp and 97.6% across three LIBERO suites; simulation is not force-control validation.
+
+## La-JEPA: Compact Robot Policies with Latent World Modeling
+
+- [arXiv 2611.08156](https://arxiv.org/abs/2611.08156) · v2 · [Latest entry](../daily/2026-11-23.md#arxiv-2611.08156)
+- Coverage history: [2026-11-06 (v1, new)](../daily/2026-11-06.md#arxiv-2611.08156) · [2026-11-23 (v2, revised)](../daily/2026-11-23.md#arxiv-2611.08156)
+
+Trains a robot policy on frozen V-JEPA features with joint future-latent and action supervision, using only action generation at inference.
+
+## LexiconVLA: Learning Reusable Atomic Action Codebooks for Manipulation
+
+- [arXiv 2609.36774](https://arxiv.org/abs/2609.36774) · v2 · [Latest entry](../daily/2026-11-23.md#arxiv-2609.36774)
+- Coverage history: [2026-11-23 (v2, revised)](../daily/2026-11-23.md#arxiv-2609.36774)
+
+Reuses atomic action codebooks conditioned on the scene and scheduled by a planner.
+
+## 2D or 3D? Rethinking Token Pruning in 3D VLAs with Cross-Modal Correlation Awareness
+
+- [arXiv 2604.09244](https://arxiv.org/abs/2604.09244) · v3 · [Latest entry](../daily/2026-11-23.md#arxiv-2604.09244)
+- Coverage history: [2026-11-23 (v3, revised)](../daily/2026-11-23.md#arxiv-2604.09244)
+
+Recasts tri-stage modality-salience pruning as fixed-budget joint image/point-cloud token selection, using residual compensation, neighborhood-entropy search, coupled rescoring and fused GPU packing.
+
+## TacInno: Teaching Vision-Language-Action Models the Contact Dynamics Beyond Vision and Action
+
+- [arXiv 2611.26405](https://arxiv.org/abs/2611.26405) · v1 · [Latest entry](../daily/2026-11-20.md#arxiv-2611.26405)
+- Coverage history: [2026-11-20 (v1, new)](../daily/2026-11-20.md#arxiv-2611.26405)
+
+Uses tactile changes not explained by vision and executed actions as auxiliary supervision with no added prediction module at deployment. 87.5% across six simulated tasks and 70.5% across four hardware tasks, +9.0 pp on hardware over the strongest visuotactile baseline.
+
+## Close&Safe: Maximal Task Preservation for Redundant Manipulators via C-Space Boundary Detour
+
+- [arXiv 2611.26031](https://arxiv.org/abs/2611.26031) · v1 · [Latest entry](../daily/2026-11-20.md#arxiv-2611.26031)
+- Coverage history: [2026-11-20 (v1, new)](../daily/2026-11-20.md#arxiv-2611.26031)
+
+Repairs only the obstructed interval in configuration space and preserves feasible nominal trajectory segments. Tested in simulation and on Franka; does not by itself establish effectiveness under moving obstacles.
+
+## TipDex-VTLA: Learning When to Refine Actions with Touch for Dexterous Manipulation
+
+- [arXiv 2611.25683](https://arxiv.org/abs/2611.25683) · v1 · [Latest entry](../daily/2026-11-20.md#arxiv-2611.25683)
+- Coverage history: [2026-11-20 (v1, new)](../daily/2026-11-20.md#arxiv-2611.25683)
+
+Gates corrections of pending actions from visual reliability and predicted-versus-measured touch. Four hardware dexterity tasks: 87.5% in normal light and 73.8% under unseen challenging lighting; training used normal light.
+
+## PRIO: Pre-trained Representation for Interactive Objects in 4D Worlds
+
+- [arXiv 2611.25500](https://arxiv.org/abs/2611.25500) · v1 · [Latest entry](../daily/2026-11-20.md#arxiv-2611.25500)
+- Coverage history: [2026-11-20 (v1, new)](../daily/2026-11-20.md#arxiv-2611.25500)
+
+Predicts a compact configuration space and Lagrangian dynamics for meshes, points and 3D Gaussians. Shows real-to-sim and manipulation use, with no closed-loop rate in the abstract.
+
+## Learning to Move from and for Manipulation Policies: Spatializing Latent Action Representations for Goal-Pose-Free Mobile Manipulation
+
+- [arXiv 2611.25366](https://arxiv.org/abs/2611.25366) · v1 · [Latest entry](../daily/2026-11-20.md#arxiv-2611.25366)
+- Coverage history: [2026-11-20 (v1, new)](../daily/2026-11-20.md#arxiv-2611.25366)
+
+Learns manipulation feasibility at unvisited base poses from policy latents and execution labels, plus a learned navigation-to-manipulation handoff. Eight simulated RoboCasa tasks: 47.0% vs 26.5% strongest baseline.
+
+## Learning Object-Centric Spatial Reasoning for Sequential Manipulation in Cluttered Environments
+
+- [arXiv 2603.02511](https://arxiv.org/abs/2603.02511) · v2 · [Latest entry](../daily/2026-11-20.md#arxiv-2603.02511)
+- Coverage history: [2026-11-20 (v2, revised)](../daily/2026-11-20.md#arxiv-2603.02511)
+
+Reworks hardware evidence under matched layouts, segmentation and execution policy, separating target selection from strict full-episode success. An earlier independent selection probe already existed.
+
+## RoboMorpher: Scaling Robot Morphology Representations for Cross-Embodiment Action Prediction
+
+- [arXiv 2611.24816](https://arxiv.org/abs/2611.24816) · v1 · [Latest entry](../daily/2026-11-19.md#arxiv-2611.24816)
+- Coverage history: [2026-11-19 (v1, new)](../daily/2026-11-19.md#arxiv-2611.24816)
+
+Joint/link tokenizer pretraining on 40000000 morphology states improves RoboTwin/EmbodiBench by +9.73/+15.34 pp; latter uses generated URDFs.
+
+## ART: Bridging the Embodiment Gap in 3D Human-to-Robot Affordance Transfer
+
+- [arXiv 2611.24182](https://arxiv.org/abs/2611.24182) · v1 · [Latest entry](../daily/2026-11-19.md#arxiv-2611.24182)
+- Coverage history: [2026-11-19 (v1, new)](../daily/2026-11-19.md#arxiv-2611.24182)
+
+Reliability-gated human-to-robot 3D affordance transfer, 86.5% across 480 hardware trials with a parallel gripper.
+
+## On Agentic Manipulation Policies
+
+- [arXiv 2611.09892](https://arxiv.org/abs/2611.09892) · v2 · [Latest entry](../daily/2026-11-19.md#arxiv-2611.09892)
+- Coverage history: [2026-11-09 (v1, new)](../daily/2026-11-09.md#arxiv-2611.09892) · [2026-11-19 (v2, revised)](../daily/2026-11-19.md#arxiv-2611.09892)
+
+Adds discussion of Fig. 4L–N: after five practice episodes, code-only, notes-only and unrestricted reached 81.0%, 82.2%, and 84.1%; modalities may encode one another.
+
+## T-WLA: Bridging Slow Vision and Fast Touch
+
+- [arXiv 2610.28814](https://arxiv.org/abs/2610.28814) · v2 · [Latest entry](../daily/2026-11-19.md#arxiv-2610.28814)
+- Coverage history: [2026-10-22 (v1, new)](../daily/2026-10-22.md#arxiv-2610.28814) · [2026-11-19 (v2, revised)](../daily/2026-11-19.md#arxiv-2610.28814)
+
+Adds tactile/timing ablations and hardware-in-loop timing (3.31/9.94 Hz across 395 cycles), not moving-arm closed-loop performance.
+
+## Pose6DAug: Physically Plausible Multi-view Object Swapping for Robot Data Augmentation
+
+- [arXiv 2606.20118](https://arxiv.org/abs/2606.20118) · v3 · [Latest entry](../daily/2026-11-19.md#arxiv-2606.20118)
+- Coverage history: [2026-11-19 (v3, revised)](../daily/2026-11-19.md#arxiv-2606.20118)
+
+Adds multiview qualitative comparison and detailed Franka protocol, 30 trials per method in each of four categories; does not imply new quantitative results.
+
+## TCP4D: A Unified Tool-Center-Point Tracking and Generation Model for Robot Manipulation
+
+- [arXiv 2611.23143](https://arxiv.org/abs/2611.23143) · v1 · [Latest entry](../daily/2026-11-18.md#arxiv-2611.23143)
+- Coverage history: [2026-11-18 (v1, new)](../daily/2026-11-18.md#arxiv-2611.23143)
+
+Shares a 4D representation for monocular tool-center-point tracking and future command generation; retargets RGB-only videos into alternate embodiments.
+
+## Learning to Undo: Transfer Reinforcement Learning under State Space Transformations
+
+- [arXiv 2611.23081](https://arxiv.org/abs/2611.23081) · v1 · [Latest entry](../daily/2026-11-18.md#arxiv-2611.23081)
+- Coverage history: [2026-11-18 (v1, new)](../daily/2026-11-18.md#arxiv-2611.23081)
+
+The method learns an undo map from features of source and target processes and uses it to transfer the source policy.
+
+## RFW-S: Everyday Deformable Objects with Independent Simulation Verification
+
+- [arXiv 2611.23056](https://arxiv.org/abs/2611.23056) · v1 · [Latest entry](../daily/2026-11-18.md#arxiv-2611.23056)
+- Coverage history: [2026-11-18 (v1, new)](../daily/2026-11-18.md#arxiv-2611.23056)
+
+Builds simulation-ready deformable objects and verifies physical behavior with interactions held apart from calibration.
+
+## Fly as Instructed: Refining World-Action Policies for UAV Vision-Language Navigation
+
+- [arXiv 2611.22883](https://arxiv.org/abs/2611.22883) · v1 · [Latest entry](../daily/2026-11-18.md#arxiv-2611.22883)
+- Coverage history: [2026-11-18 (v1, new)](../daily/2026-11-18.md#arxiv-2611.22883)
+
+Couples language-conditioned world-action control, instruction progress/termination and geometric safety post-training for UAV navigation.
+
+## Outcome-Balanced PPO and Policy-Induced Flow Rectification for Flow-Based VLA Policies
+
+- [arXiv 2611.22878](https://arxiv.org/abs/2611.22878) · v1 · [Latest entry](../daily/2026-11-18.md#arxiv-2611.22878)
+- Coverage history: [2026-11-18 (v1, new)](../daily/2026-11-18.md#arxiv-2611.22878)
+
+The framework reweights positive advantages by estimated task difficulty, rescales advantages by sign, and periodically refits the current flow from policy-generated ODE endpoints.
+
+## Zero-Shot Compositional Generalization for Embodied Manipulation
+
+- [arXiv 2611.22797](https://arxiv.org/abs/2611.22797) · v1 · [Latest entry](../daily/2026-11-18.md#arxiv-2611.22797)
+- Coverage history: [2026-11-18 (v1, new)](../daily/2026-11-18.md#arxiv-2611.22797)
+
+Forward kinematics and reachability checks supervise tool-space targets across source and foreign robot-native action interfaces.
+
+## Body Schema Policy: Body as the Vision-Action Interface for Efficient Robot Loco-Manipulation
+
+- [arXiv 2611.22713](https://arxiv.org/abs/2611.22713) · v1 · [Latest entry](../daily/2026-11-18.md#arxiv-2611.22713)
+- Coverage history: [2026-11-18 (v1, new)](../daily/2026-11-18.md#arxiv-2611.22713)
+
+Uses robot-tree joint and link tokens to query vision locally for whole-body action denoising.
+
+## Learning Accurate End-Effector Trajectory Tracking with Inertial Feedback for a Quadruped Manipulator
+
+- [arXiv 2611.22695](https://arxiv.org/abs/2611.22695) · v1 · [Latest entry](../daily/2026-11-18.md#arxiv-2611.22695)
+- Coverage history: [2026-11-18 (v1, new)](../daily/2026-11-18.md#arxiv-2611.22695)
+
+Adds end-effector inertial feedback to RL tracking for a quadruped manipulator with fixed support configuration.
+
+## Task Convergent Flow Matching for Generative Robotics
+
+- [arXiv 2611.22609](https://arxiv.org/abs/2611.22609) · v1 · [Latest entry](../daily/2026-11-18.md#arxiv-2611.22609)
+- Coverage history: [2026-11-18 (v1, new)](../daily/2026-11-18.md#arxiv-2611.22609)
+
+Uses parallel physics rollouts and bounded task-progress funnels to search for safer action chunks at inference.
+
+## MillBill: A Machining Agent with Geometric Feedback
+
+- [arXiv 2611.22565](https://arxiv.org/abs/2611.22565) · v1 · [Latest entry](../daily/2026-11-18.md#arxiv-2611.22565)
+- Coverage history: [2026-11-18 (v1, new)](../daily/2026-11-18.md#arxiv-2611.22565)
+
+MillBill separates language-model machining choices from geometry-based toolpath generation, material-removal simulation and feedback.
+
+## Plausible Videos Can Lead to Poor Decisions: Diagnosing and CURE-ing World Models for Planning
+
+- [arXiv 2611.22561](https://arxiv.org/abs/2611.22561) · v1 · [Latest entry](../daily/2026-11-18.md#arxiv-2611.22561)
+- Coverage history: [2026-11-18 (v1, new)](../daily/2026-11-18.md#arxiv-2611.22561)
+
+CURE checks whether a learned model supports a proposed decision and chooses among data reweighting, extra rollout samples and targeted data collection.
+
+## Progress Predicts Policy
+
+- [arXiv 2611.22491](https://arxiv.org/abs/2611.22491) · v1 · [Latest entry](../daily/2026-11-18.md#arxiv-2611.22491)
+- Coverage history: [2026-11-18 (v1, new)](../daily/2026-11-18.md#arxiv-2611.22491)
+
+Composes a learned progress scalar and world model; continuous action follows its local gradient and discrete action uses finite differences.
+
+## Hidden Variables Behind Real-Robot Data Quality: Lessons from Hundreds of Thousands of Hours
+
+- [arXiv 2611.22388](https://arxiv.org/abs/2611.22388) · v1 · [Latest entry](../daily/2026-11-18.md#arxiv-2611.22388)
+- Coverage history: [2026-11-18 (v1, new)](../daily/2026-11-18.md#arxiv-2611.22388)
+
+Tests real robot data quality across orientation-aware workspace, teleoperation, observability, calibration and motion inefficiency.
+
+## Inertial Video World Models
+
+- [arXiv 2611.22314](https://arxiv.org/abs/2611.22314) · v1 · [Latest entry](../daily/2026-11-18.md#arxiv-2611.22314)
+- Coverage history: [2026-11-18 (v1, new)](../daily/2026-11-18.md#arxiv-2611.22314)
+
+InertialWorld transports action-conditioned persistent carriers while preserving a dense scene-aligned grid; a learned gate merges them into the next video state.
+
+## Where Do Human-to-Robot Transfer Gains Come From?
+
+- [arXiv 2611.22302](https://arxiv.org/abs/2611.22302) · v1 · [Latest entry](../daily/2026-11-18.md#arxiv-2611.22302)
+- Coverage history: [2026-11-18 (v1, new)](../daily/2026-11-18.md#arxiv-2611.22302)
+
+Disentangles subset size, selection and adaptation when estimating human-to-robot pretraining transfer.
+
+## Heave-Ho: Decentralized Long-Horizon Multi-Humanoid Collaboration
+
+- [arXiv 2611.22275](https://arxiv.org/abs/2611.22275) · v1 · [Latest entry](../daily/2026-11-18.md#arxiv-2611.22275)
+- Coverage history: [2026-11-18 (v1, new)](../daily/2026-11-18.md#arxiv-2611.22275)
+
+Combines locally observed whole-body control with speech-based leader–follower synchronization for cooperative humanoids.
+
+## PhyVGGT: Feed-Forward Articulated Object Reconstruction from Monocular Videos
+
+- [arXiv 2611.22244](https://arxiv.org/abs/2611.22244) · v1 · [Latest entry](../daily/2026-11-18.md#arxiv-2611.22244)
+- Coverage history: [2026-11-18 (v1, new)](../daily/2026-11-18.md#arxiv-2611.22244)
+
+PhyVGGT reconstructs moving parts and joints from monocular video using a frozen 3D backbone and static-base geometry.
+
+## Reconfiguring Procedural Knowledge for Compositional Robot Skill Adaptation
+
+- [arXiv 2611.22174](https://arxiv.org/abs/2611.22174) · v1 · [Latest entry](../daily/2026-11-18.md#arxiv-2611.22174)
+- Coverage history: [2026-11-18 (v1, new)](../daily/2026-11-18.md#arxiv-2611.22174)
+
+RecPo represents procedural knowledge as skill-induced transitions in multiple views, then binds and composes stored relations to execute an underspecified task.
+
+## EgoHandWAM: Probing the Role of Hand Motion in Egocentric World Action Modeling
+
+- [arXiv 2611.22151](https://arxiv.org/abs/2611.22151) · v1 · [Latest entry](../daily/2026-11-18.md#arxiv-2611.22151)
+- Coverage history: [2026-11-18 (v1, new)](../daily/2026-11-18.md#arxiv-2611.22151)
+
+EgoHandWAM predicts 3D wrist and fingertips plus a future DINOv2 feature from a current image and recent hand states.
+
+## HandUMI: A Modular Hand-Worn Parallel-Jaw Interface for Robot-Free Bimanual Data Capture
+
+- [arXiv 2611.22146](https://arxiv.org/abs/2611.22146) · v1 · [Latest entry](../daily/2026-11-18.md#arxiv-2611.22146)
+- Coverage history: [2026-11-18 (v1, new)](../daily/2026-11-18.md#arxiv-2611.22146)
+
+A wearable gripper-matched interface captures retargetable bimanual demonstrations without operating a robot.
+
+## DreamFAR: Real-Time and Long-Horizon Interaction with Diverse Objects
+
+- [arXiv 2611.22001](https://arxiv.org/abs/2611.22001) · v1 · [Latest entry](../daily/2026-11-18.md#arxiv-2611.22001)
+- Coverage history: [2026-11-18 (v1, new)](../daily/2026-11-18.md#arxiv-2611.22001)
+
+Trains an action-conditioned manipulation simulator from robot-native teleoperation data without internet-video pretraining.
+
+## HubEgo-100K: In-the-Wild Egocentric Video of Skilled Work for Robot Learning
+
+- [arXiv 2611.21938](https://arxiv.org/abs/2611.21938) · v1 · [Latest entry](../daily/2026-11-18.md#arxiv-2611.21938)
+- Coverage history: [2026-11-18 (v1, new)](../daily/2026-11-18.md#arxiv-2611.21938)
+
+Releases workplace egocentric 1080p video and synchronized 100 Hz inertial data for robot-learning studies.
+
+## From Human Videos to Bimanual Dexterous Manipulation Data: Confidence-Guided RL Refinement of Video Priors
+
+- [arXiv 2611.21908](https://arxiv.org/abs/2611.21908) · v1 · [Latest entry](../daily/2026-11-18.md#arxiv-2611.21908)
+- Coverage history: [2026-11-18 (v1, new)](../daily/2026-11-18.md#arxiv-2611.21908)
+
+Confidence-weighted object and wrist priors guide RL retargeting to generate bimanual dexterous robot demonstrations.
+
+## AdaRSI: On-Demand Recursive Self-Improvement for Embodied Agents
+
+- [arXiv 2610.20474](https://arxiv.org/abs/2610.20474) · v2 · [Latest entry](../daily/2026-11-18.md#arxiv-2610.20474)
+- Coverage history: [2026-11-18 (v2, revised)](../daily/2026-11-18.md#arxiv-2610.20474)
+
+AdaRSI uses failures to select affected manipulation steps, revise the harness, and collect targeted data to train specialist VLAs as needed.
+
+## Let the Mind Conceive, Let the Hand Achieve: Coupling Grounded Action and Progress Evaluation for Long-Horizon Manipulation
+
+- [arXiv 2610.18352](https://arxiv.org/abs/2610.18352) · v2 · [Latest entry](../daily/2026-11-18.md#arxiv-2610.18352)
+- Coverage history: [2026-11-18 (v2, revised)](../daily/2026-11-18.md#arxiv-2610.18352)
+
+Orchestra preserves completed-task records while resetting local history and re-grounding references at subtask handoff.
+
+## Stereo-Planner: Learning Stereo-to-Trajectory Planning for Zero-Shot Sim-to-Real Quadrotor Navigation
+
+- [arXiv 2610.15560](https://arxiv.org/abs/2610.15560) · v2 · [Latest entry](../daily/2026-11-18.md#arxiv-2610.15560)
+- Coverage history: [2026-11-18 (v2, revised)](../daily/2026-11-18.md#arxiv-2610.15560)
+
+Stereo-Planner generates trajectories from stereo observations and transfers from simulated training to physical quadrotors.
+
+## Agent-Centric Observation Adaptation for Robust Visual Control under Dynamic Perturbations
+
+- [arXiv 2604.24661](https://arxiv.org/abs/2604.24661) · v4 · [Latest entry](../daily/2026-11-18.md#arxiv-2604.24661)
+- Coverage history: [2026-11-18 (v4, revised)](../daily/2026-11-18.md#arxiv-2604.24661)
+
+ACO-MoE restores agent- and task-relevant image content before feeding a frozen controller.
+
+## Learning Generalizable Hand-Object Tracking from Synthetic Demonstrations
+
+- [arXiv 2512.19583](https://arxiv.org/abs/2512.19583) · v2 · [Latest entry](../daily/2026-11-18.md#arxiv-2512.19583)
+- Coverage history: [2026-11-18 (v2, revised)](../daily/2026-11-18.md#arxiv-2512.19583)
+
+HOT trains specialist tracking teachers on hand-object trajectories and distills them into multi-skill tracking policies.
+
+## ScaleVLA: Scaling Vision-Language-Action Models to 552 Billion Parameters
+
+- [arXiv 2611.21607](https://arxiv.org/abs/2611.21607) · v1 · [Latest entry](../daily/2026-11-17.md#arxiv-2611.21607)
+- Coverage history: [2026-11-17 (v1, new)](../daily/2026-11-17.md#arxiv-2611.21607)
+
+Pairs a 552B DeepSeek frontier VLM backbone with a trainable diffusion-transformer action head.
+
+## Lazy-MOSAIC: Accelerating Skill-Centric Manipulation Planning with Learned Skill-Effect World Models
+
+- [arXiv 2611.21517](https://arxiv.org/abs/2611.21517) · v1 · [Latest entry](../daily/2026-11-17.md#arxiv-2611.21517)
+- Coverage history: [2026-11-17 (v1, new)](../daily/2026-11-17.md#arxiv-2611.21517)
+
+Uses a cheap skill-effect world model to propose plans and reserves expensive physics checks for promising candidates.
+
+## BoBDeLaN: Bounded-Bandwidth Context Adaptation for Deep Lagrangian Robot Control
+
+- [arXiv 2611.21209](https://arxiv.org/abs/2611.21209) · v1 · [Latest entry](../daily/2026-11-17.md#arxiv-2611.21209)
+- Coverage history: [2026-11-17 (v1, new)](../daily/2026-11-17.md#arxiv-2611.21209)
+
+Bounds the sensitivity of a dynamics context encoder used by control under changed payloads and noise.
+
+## Cooperative Mobile Manipulation using Learned Dynamical Systems
+
+- [arXiv 2611.21198](https://arxiv.org/abs/2611.21198) · v1 · [Latest entry](../daily/2026-11-17.md#arxiv-2611.21198)
+- Coverage history: [2026-11-17 (v1, new)](../daily/2026-11-17.md#arxiv-2611.21198)
+
+Selects compatible learned single-agent dynamical systems and adjusts their timing for cooperative execution.
+
+## WinDEX: Metric 3D Hand Motion Reconstruction in the Wild for Dexterous Teleoperation and Policy Learning
+
+- [arXiv 2611.21143](https://arxiv.org/abs/2611.21143) · v1 · [Latest entry](../daily/2026-11-17.md#arxiv-2611.21143)
+- Coverage history: [2026-11-17 (v1, new)](../daily/2026-11-17.md#arxiv-2611.21143)
+
+Builds metric egocentric stereo hand reconstruction and a large annotated corpus for retargeting and policy training.
+
+## ReuseMem: One Memory, Multiple Goals in Robot Manipulation
+
+- [arXiv 2611.21115](https://arxiv.org/abs/2611.21115) · v1 · [Latest entry](../daily/2026-11-17.md#arxiv-2611.21115)
+- Coverage history: [2026-11-17 (v1, new)](../daily/2026-11-17.md#arxiv-2611.21115)
+
+Writes visual history before goals are known, then learns goal-conditioned evidence retrieval and current-scene action fusion.
+
+## ForceHarness: Turning Force into Action and Physics for Frozen Frontier Models
+
+- [arXiv 2611.21099](https://arxiv.org/abs/2611.21099) · v1 · [Latest entry](../daily/2026-11-17.md#arxiv-2611.21099)
+- Coverage history: [2026-11-17 (v1, new)](../daily/2026-11-17.md#arxiv-2611.21099)
+
+Gives a frozen multimodal agent self-terminating contact skills with local force regulation and summarizes traces as physical quantities.
+
+## Multi-CONDOR: Learning Multistable Motion Primitives from Demonstration
+
+- [arXiv 2611.21059](https://arxiv.org/abs/2611.21059) · v1 · [Latest entry](../daily/2026-11-17.md#arxiv-2611.21059)
+- Coverage history: [2026-11-17 (v1, new)](../daily/2026-11-17.md#arxiv-2611.21059)
+
+Learns a multistable dynamical primitive that converges to alternative valid goals.
+
+## WiTac: Wrist-Informed Tactile Representations for Contact-Rich Manipulation
+
+- [arXiv 2611.21057](https://arxiv.org/abs/2611.21057) · v1 · [Latest entry](../daily/2026-11-17.md#arxiv-2611.21057)
+- Coverage history: [2026-11-17 (v1, new)](../daily/2026-11-17.md#arxiv-2611.21057)
+
+Pretrains a contact encoder that fuses touch, hand motion and wrist vision before VLA action generation.
+
+## FAVR: Flow-Aware Visual Residual Alignment for Vision-Language-Action Policies
+
+- [arXiv 2611.20971](https://arxiv.org/abs/2611.20971) · v1 · [Latest entry](../daily/2026-11-17.md#arxiv-2611.20971)
+- Coverage history: [2026-11-17 (v1, new)](../daily/2026-11-17.md#arxiv-2611.20971)
+
+FAVR conditions a frozen flow-based VLA on compact temporal video state, updating it with linear test-time training and selecting visual residuals during action generation.
+
+## TacBridge: Learning Unified Tactile Representations through Cross-Sensor Correspondence
+
+- [arXiv 2611.20939](https://arxiv.org/abs/2611.20939) · v1 · [Latest entry](../daily/2026-11-17.md#arxiv-2611.20939)
+- Coverage history: [2026-11-17 (v1, new)](../daily/2026-11-17.md#arxiv-2611.20939)
+
+Learns tactile video representations by reconstruction across sensor types using paired contacts.
+
+## Driving the Style: Velocity-Conditioned Whole-Body Control from Motion Demonstrations
+
+- [arXiv 2611.20888](https://arxiv.org/abs/2611.20888) · v1 · [Latest entry](../daily/2026-11-17.md#arxiv-2611.20888)
+- Coverage history: [2026-11-17 (v1, new)](../daily/2026-11-17.md#arxiv-2611.20888)
+
+Trains a velocity-conditioned policy to reproduce motion style without feeding the actor reference joint trajectories.
+
+## TRR: A Thermal Interaction Engine for Robot Simulation and RGBT Data Generation
+
+- [arXiv 2611.20792](https://arxiv.org/abs/2611.20792) · v1 · [Latest entry](../daily/2026-11-17.md#arxiv-2611.20792)
+- Coverage history: [2026-11-17 (v1, new)](../daily/2026-11-17.md#arxiv-2611.20792)
+
+Generates synchronized RGB–thermal datasets using a simulator with spatially retained contact heat.
+
+## QTOP: Scaling Humanoid Motion Tracking with Quantile Critics
+
+- [arXiv 2611.20791](https://arxiv.org/abs/2611.20791) · v1 · [Latest entry](../daily/2026-11-17.md#arxiv-2611.20791)
+- Coverage history: [2026-11-17 (v1, new)](../daily/2026-11-17.md#arxiv-2611.20791)
+
+Uses a reference-conditioned distributional advantage for more compute-efficient humanoid motion tracking.
+
+## ACiT: Proprioceptive-Prior Action Chunking with Inverted Transformers
+
+- [arXiv 2611.20719](https://arxiv.org/abs/2611.20719) · v1 · [Latest entry](../daily/2026-11-17.md#arxiv-2611.20719)
+- Coverage history: [2026-11-17 (v1, new)](../daily/2026-11-17.md#arxiv-2611.20719)
+
+Uses joint-token proprioceptive history as the prior and visual cross-attention as a later correction for action chunking.
+
+## TaF-Foundation: Wrench-Grounded Cross-Sensor Tactile Representations
+
+- [arXiv 2611.20718](https://arxiv.org/abs/2611.20718) · v1 · [Latest entry](../daily/2026-11-17.md#arxiv-2611.20718)
+- Coverage history: [2026-11-17 (v1, new)](../daily/2026-11-17.md#arxiv-2611.20718)
+
+Grounds a shared tactile representation in measured wrench and passes it to action-chunk policies.
+
+## ARMFUL: Learning Whole-Arm Grasp Configurations for Single-Arm Pickup of Large Objects
+
+- [arXiv 2611.20692](https://arxiv.org/abs/2611.20692) · v1 · [Latest entry](../daily/2026-11-17.md#arxiv-2611.20692)
+- Coverage history: [2026-11-17 (v1, new)](../daily/2026-11-17.md#arxiv-2611.20692)
+
+Learns whole-arm grasp configurations from simulation-validated contacts and generates grasps from point clouds.
+
+## AsymEEF: Bimanual Manipulation with Asymmetric End Effectors
+
+- [arXiv 2611.20557](https://arxiv.org/abs/2611.20557) · v1 · [Latest entry](../daily/2026-11-17.md#arxiv-2611.20557)
+- Coverage history: [2026-11-17 (v1, new)](../daily/2026-11-17.md#arxiv-2611.20557)
+
+Transfers bimanual demonstrations across two-, three-, and five-finger end-effectors using morphology-conditioned commands and sparse hardware calibration.
+
+## Lift, See, Act: Hierarchical Robot Policy Pretraining with 3D Foundation Models
+
+- [arXiv 2611.20481](https://arxiv.org/abs/2611.20481) · v1 · [Latest entry](../daily/2026-11-17.md#arxiv-2611.20481)
+- Coverage history: [2026-11-17 (v1, new)](../daily/2026-11-17.md#arxiv-2611.20481)
+
+Uses intermediate 3D foundation-model features, depth reconstruction, and hand-region guidance to pretrain robot policies from human videos.
+
+## DexFormer 2.0: Towards a Cross-Embodiment Foundation Policy for Dexterous Grasping
+
+- [arXiv 2611.20273](https://arxiv.org/abs/2611.20273) · v1 · [Latest entry](../daily/2026-11-17.md#arxiv-2611.20273)
+- Coverage history: [2026-11-17 (v1, new)](../daily/2026-11-17.md#arxiv-2611.20273)
+
+Uses a canonical masked joint interface, kinematic-tree attention and Transformer-XL history for one cross-embodiment dexterous policy.
+
+## DAPPT: Domain-Aware Policies from Procedural Trajectories for Sim-to-Real Dexterous Tool Use
+
+- [arXiv 2611.20202](https://arxiv.org/abs/2611.20202) · v1 · [Latest entry](../daily/2026-11-17.md#arxiv-2611.20202)
+- Coverage history: [2026-11-17 (v1, new)](../daily/2026-11-17.md#arxiv-2611.20202)
+
+Trains domain-conditioned tool policies to track procedural references and distills them without simulating the deformable media.
+
+## RoboKit: Accelerating Parallel Differentiable Optimization for Robot Learning
+
+- [arXiv 2611.20185](https://arxiv.org/abs/2611.20185) · v1 · [Latest entry](../daily/2026-11-17.md#arxiv-2611.20185)
+- Coverage history: [2026-11-17 (v1, new)](../daily/2026-11-17.md#arxiv-2611.20185)
+
+Integrates GPU-parallel multi-seed optimization, simulation and differentiable robot geometry with policy learning.
+
+## Cleanly-DINO: Efficiently Learning Visual Task Spaces for Robotics
+
+- [arXiv 2611.20137](https://arxiv.org/abs/2611.20137) · v1 · [Latest entry](../daily/2026-11-17.md#arxiv-2611.20137)
+- Coverage history: [2026-11-17 (v1, new)](../daily/2026-11-17.md#arxiv-2611.20137)
+
+Projects frozen ViT features in a user-specified mask into a visual progress space learned from few cleaning demonstrations.
+
+## EgoSwarm: Learning Decentralized Robot Swarm Intelligence from Human Swarm Demonstrations
+
+- [arXiv 2611.20100](https://arxiv.org/abs/2611.20100) · v1 · [Latest entry](../daily/2026-11-17.md#arxiv-2611.20100)
+- Coverage history: [2026-11-17 (v1, new)](../daily/2026-11-17.md#arxiv-2611.20100)
+
+Aligns multi-person egocentric collaboration into local supervision for decentralized SwarmVLA with limited neighbor messages.
+
+## MoViC: Real-Time Humanoid Whole-Body Control from Monocular Video Streams
+
+- [arXiv 2611.19998](https://arxiv.org/abs/2611.19998) · v1 · [Latest entry](../daily/2026-11-17.md#arxiv-2611.19998)
+- Coverage history: [2026-11-17 (v1, new)](../daily/2026-11-17.md#arxiv-2611.19998)
+
+Retargets monocular human video into a humanoid whole-body control reference with asynchronous execution.
+
+## EasyNav: A Modular Architecture for Real-Time Navigation Across Heterogeneous Robot Environments
+
+- [arXiv 2611.19894](https://arxiv.org/abs/2611.19894) · v1 · [Latest entry](../daily/2026-11-17.md#arxiv-2611.19894)
+- Coverage history: [2026-11-17 (v1, new)](../daily/2026-11-17.md#arxiv-2611.19894)
+
+Separates navigation modules through an explicit shared-state interface with compatibility and timing contracts.
+
+## Foundation Pareto Flow Policy for Multi-Objective Reinforcement Learning
+
+- [arXiv 2611.19825](https://arxiv.org/abs/2611.19825) · v1 · [Latest entry](../daily/2026-11-17.md#arxiv-2611.19825)
+- Coverage history: [2026-11-17 (v1, new)](../daily/2026-11-17.md#arxiv-2611.19825)
+
+FP2 learns conditional Pareto trade-off trajectories for offline continuous control with a flow policy and a pre/mid/post-training pipeline.
+
+## JEPA4R: Embodied JEPA World Models with 4D Point Planning
+
+- [arXiv 2611.19771](https://arxiv.org/abs/2611.19771) · v1 · [Latest entry](../daily/2026-11-17.md#arxiv-2611.19771)
+- Coverage history: [2026-11-17 (v1, new)](../daily/2026-11-17.md#arxiv-2611.19771)
+
+Predicts latent dynamics from single-depth-camera point clouds; a decoder visualizes forecasts and policy heads use frozen features.
+
+## Physics-Grounded STL Monitoring from Image Observations
+
+- [arXiv 2611.19688](https://arxiv.org/abs/2611.19688) · v1 · [Latest entry](../daily/2026-11-17.md#arxiv-2611.19688)
+- Coverage history: [2026-11-17 (v1, new)](../daily/2026-11-17.md#arxiv-2611.19688)
+
+Learns physical predicate margins from multi-view images for compositional temporal-logic monitoring.
+
+## Towards Probabilistically Safe Reinforcement Learning: Theory and Deployment on Humanoid and Aerial Robots
+
+- [arXiv 2611.19616](https://arxiv.org/abs/2611.19616) · v1 · [Latest entry](../daily/2026-11-17.md#arxiv-2611.19616)
+- Coverage history: [2026-11-17 (v1, new)](../daily/2026-11-17.md#arxiv-2611.19616)
+
+Extends safe gradient-flow RL to trajectory-level chance constraints and biased PPO-style estimators.
+
+## ResWAM: Learning What Changes, Not What Stays, for World-Action Models
+
+- [arXiv 2611.19559](https://arxiv.org/abs/2611.19559) · v1 · [Latest entry](../daily/2026-11-17.md#arxiv-2611.19559)
+- Coverage history: [2026-11-17 (v1, new)](../daily/2026-11-17.md#arxiv-2611.19559)
+
+Trains a lightweight world-action model to predict changes in frozen DINOv3 features rather than complete future features.
+
+## Test-Time Constraint-Aware Diffusion Predictive Control
+
+- [arXiv 2611.19380](https://arxiv.org/abs/2611.19380) · v1 · [Latest entry](../daily/2026-11-17.md#arxiv-2611.19380)
+- Coverage history: [2026-11-17 (v1, new)](../daily/2026-11-17.md#arxiv-2611.19380)
+
+TCA-DPC tilts a pretrained diffusion predictive controller toward satisfying newly added constraints and adjusts tilt strength using verification feedback without retraining.
+
+## NI-ACT: A Neural Intent Interface for Brain-Embodied Manipulation
+
+- [arXiv 2611.19332](https://arxiv.org/abs/2611.19332) · v1 · [Latest entry](../daily/2026-11-17.md#arxiv-2611.19332)
+- Coverage history: [2026-11-17 (v1, new)](../daily/2026-11-17.md#arxiv-2611.19332)
+
+NI-ACT conditions a visuomotor grasping policy on a persistent intent token computed once from prerecorded motor-cortical activity.
+
+## Residual Reinforcement Learning for Visual Servo Control with Zero-Shot Sim-to-Real Transfer
+
+- [arXiv 2611.19318](https://arxiv.org/abs/2611.19318) · v1 · [Latest entry](../daily/2026-11-17.md#arxiv-2611.19318)
+- Coverage history: [2026-11-17 (v1, new)](../daily/2026-11-17.md#arxiv-2611.19318)
+
+Adds a simulated SAC residual and delay-aware filtering to a model-based moving-target visual servo.
+
+## VLN-Flash: Parallel Action Decoding with Adaptive Execution for Vision-and-Language Navigation
+
+- [arXiv 2611.19287](https://arxiv.org/abs/2611.19287) · v1 · [Latest entry](../daily/2026-11-17.md#arxiv-2611.19287)
+- Coverage history: [2026-11-17 (v1, new)](../daily/2026-11-17.md#arxiv-2611.19287)
+
+Parallelizes short navigation action prefixes and adapts their execution length using the score margin.
+
+## Ego2Sim2Humanoid: Agentic Real-to-Sim for Learning Loco-Manipulation VLAs without Robot Demonstrations
+
+- [arXiv 2611.19196](https://arxiv.org/abs/2611.19196) · v1 · [Latest entry](../daily/2026-11-17.md#arxiv-2611.19196)
+- Coverage history: [2026-11-17 (v1, new)](../daily/2026-11-17.md#arxiv-2611.19196)
+
+Turns egocentric human recordings into simulation-verified robot training rollouts via reconstruction, contact planning and whole-body motion correction.
+
+## ImpedanceMimic: Learned Impedance as Action Space for Force-Accurate Motion Imitation
+
+- [arXiv 2611.19153](https://arxiv.org/abs/2611.19153) · v1 · [Latest entry](../daily/2026-11-17.md#arxiv-2611.19153)
+- Coverage history: [2026-11-17 (v1, new)](../daily/2026-11-17.md#arxiv-2611.19153)
+
+Learns variable impedance instead of fixed gains for force-aware motion imitation.
+
+## Leaning Over to Reach Far-Away Objects
+
+- [arXiv 2611.19100](https://arxiv.org/abs/2611.19100) · v1 · [Latest entry](../daily/2026-11-17.md#arxiv-2611.19100)
+- Coverage history: [2026-11-17 (v1, new)](../daily/2026-11-17.md#arxiv-2611.19100)
+
+Uses sampling-based whole-body MPC to brace a humanoid against a surface for far reaching.
+
+## TMA: Sim-to-Real Forceful Humanoid Manipulation via Tactile-Driven Motor Adaptation
+
+- [arXiv 2611.18976](https://arxiv.org/abs/2611.18976) · v1 · [Latest entry](../daily/2026-11-17.md#arxiv-2611.18976)
+- Coverage history: [2026-11-17 (v1, new)](../daily/2026-11-17.md#arxiv-2611.18976)
+
+Uses tactile history to adapt motor control for whole-body, forceful doorknob manipulation.
+
+## Correcting Persistent Failures in Point-Cloud Grasping Policies using Human Demonstrations in Virtual Reality
+
+- [arXiv 2611.18919](https://arxiv.org/abs/2611.18919) · v1 · [Latest entry](../daily/2026-11-17.md#arxiv-2611.18919)
+- Coverage history: [2026-11-17 (v1, new)](../daily/2026-11-17.md#arxiv-2611.18919)
+
+Mines persistent point-cloud grasping failures and adds human VR demonstrations as grasp points.
+
+## SALA: Semantically Aligned Latent Actions Enable Dual-Axis Scaling of Embodied Foundation Models
+
+- [arXiv 2611.17110](https://arxiv.org/abs/2611.17110) · v2 · [Latest entry](../daily/2026-11-17.md#arxiv-2611.17110)
+- Coverage history: [2026-11-13 (v1, new)](../daily/2026-11-13.md#arxiv-2611.17110) · [2026-11-17 (v2, revised)](../daily/2026-11-17.md#arxiv-2611.17110)
+
+SALA aligns latent actions between human and robot videos using language semantics.
+
+## Fast Inference-Time Policy Refinement via Action-Affine World Models
+
+- [arXiv 2611.15011](https://arxiv.org/abs/2611.15011) · v2 · [Latest entry](../daily/2026-11-17.md#arxiv-2611.15011)
+- Coverage history: [2026-11-13 (v1, new)](../daily/2026-11-13.md#arxiv-2611.15011) · [2026-11-17 (v2, revised)](../daily/2026-11-17.md#arxiv-2611.15011)
+
+A2WM turns action refinement around a frozen imitation policy into a convex quadratic program.
+
+## DeXplicit: Making Physical State Explicit in Dexterous Manipulation World Models
+
+- [arXiv 2610.30781](https://arxiv.org/abs/2610.30781) · v2 · [Latest entry](../daily/2026-11-17.md#arxiv-2610.30781)
+- Coverage history: [2026-10-23 (v1, new)](../daily/2026-10-23.md#arxiv-2610.30781) · [2026-11-17 (v2, revised)](../daily/2026-11-17.md#arxiv-2610.30781)
+
+DeXplicit conditions causal video generation on explicit 3D hand and object motion.
+
+## LEON: Operator-Structured Latent Evolution for World Modeling
+
+- [arXiv 2608.27259](https://arxiv.org/abs/2608.27259) · v2 · [Latest entry](../daily/2026-11-17.md#arxiv-2608.27259)
+- Coverage history: [2026-11-17 (v2, revised)](../daily/2026-11-17.md#arxiv-2608.27259)
+
+LEON adds structured operators to latent dynamics.
+
+## ContactGuard: Pre-Contact Execution Monitoring with Action-Conditioned Latent World Models
+
+- [arXiv 2608.13438](https://arxiv.org/abs/2608.13438) · v2 · [Latest entry](../daily/2026-11-17.md#arxiv-2608.13438)
+- Coverage history: [2026-11-17 (v2, revised)](../daily/2026-11-17.md#arxiv-2608.13438)
+
+ContactGuard uses action-conditioned latent forecasts to predict and abort failures before contact.
+
+## GRACE: Gradient-Free Robot Action Generation via Combined Diffusion-MPPI Posterior Mean Estimation
+
+- [arXiv 2607.21661](https://arxiv.org/abs/2607.21661) · v2 · [Latest entry](../daily/2026-11-17.md#arxiv-2607.21661)
+- Coverage history: [2026-11-17 (v2, revised)](../daily/2026-11-17.md#arxiv-2607.21661)
+
+GRACE adds gradient-free sampled constraint guidance to diffusion action generation.
+
+## DSSP: Diffusion State Space Policy with Full-History Encoding
+
+- [arXiv 2605.14598](https://arxiv.org/abs/2605.14598) · v3 · [Latest entry](../daily/2026-11-17.md#arxiv-2605.14598)
+- Coverage history: [2026-11-17 (v3, revised)](../daily/2026-11-17.md#arxiv-2605.14598)
+
+DSSP conditions diffusion action generation on a state-space encoding of full observation history.
+
+## OA-WAM: Object-Addressable World Action Model for Robust Robot Manipulation
+
+- [arXiv 2605.06481](https://arxiv.org/abs/2605.06481) · v2 · [Latest entry](../daily/2026-11-17.md#arxiv-2605.06481)
+- Coverage history: [2026-11-17 (v2, revised)](../daily/2026-11-17.md#arxiv-2605.06481)
+
+OA-WAM ties current object state, forecasting, and action selection together with episode-fixed object identities.
+
+## Learning Latent Volumetric Dynamics for Multimodal Goal-Conditioned Robot Manipulation of Hair
+
+- [arXiv 2510.06199](https://arxiv.org/abs/2510.06199) · v3 · [Latest entry](../daily/2026-11-17.md#arxiv-2510.06199)
+- Coverage history: [2026-11-17 (v3, revised)](../daily/2026-11-17.md#arxiv-2510.06199)
+
+DYMO-Hair models combing-induced deformation in a volumetric latent space.
+
+## TARGO and TARGO-Net: Benchmarking Target-driven Object Grasping under Occlusions
+
+- [arXiv 2407.06168](https://arxiv.org/abs/2407.06168) · v2 · [Latest entry](../daily/2026-11-17.md#arxiv-2407.06168)
+- Coverage history: [2026-11-17 (v2, revised)](../daily/2026-11-17.md#arxiv-2407.06168)
+
+TARGO benchmarks target-driven 6-DoF grasping under visual occlusion.
 
 ## Training Reasoning Models in Simulation to Natively Use Real Robots
 
@@ -45,13 +1480,6 @@ Objectives as Policies converts VLM-generated staged cost programs into contact-
 - Coverage history: [2026-11-16 (v1, new)](../daily/2026-11-16.md#arxiv-2611.18003)
 
 Uses body-aligned virtual joints as a shared interface for reusing locomotion training recipes across humanoids.
-
-## When Does Cross-View Consistency Matter in Multi-View Appearance Augmentation? A Controlled Study for Visuomotor Policies
-
-- [arXiv 2611.17751](https://arxiv.org/abs/2611.17751) · v1 · [Latest entry](../daily/2026-11-16.md#arxiv-2611.17751)
-- Coverage history: [2026-11-16 (v1, new)](../daily/2026-11-16.md#arxiv-2611.17751)
-
-Controls augmentation marginals to isolate whether cross-view consistency itself improves visuomotor learning.
 
 ## Imitation Policies Learn a Proprioceptive Anchor: A Predictive Law for Perception Noise and Its Closed Loop Cost
 
@@ -122,13 +1550,6 @@ InneR regularizes nearby policy Jacobians to share insensitive directions rather
 - Coverage history: [2026-11-13 (v1, new)](../daily/2026-11-13.md#arxiv-2611.17142)
 
 A proprioceptive force estimator with simulator-supervised correction supports compliant wrist control and residual whole-body stabilization.
-
-## SALA: Semantically Aligned Latent Actions Enable Dual-Axis Scaling of Embodied Foundation Models
-
-- [arXiv 2611.17110](https://arxiv.org/abs/2611.17110) · v1 · [Latest entry](../daily/2026-11-13.md#arxiv-2611.17110)
-- Coverage history: [2026-11-13 (v1, new)](../daily/2026-11-13.md#arxiv-2611.17110)
-
-Language-derived semantic neighborhoods align latent actions across unpaired human and robot videos, with robot action reconstruction grounding control.
 
 ## Ropedia Xperience 2: A Gold Standard for Scaling Physical AI Environments and Behaviors
 
@@ -262,13 +1683,6 @@ MOSAIC adds role-specific masks, estimated 3D geometry and obstacle attention to
 - Coverage history: [2026-11-13 (v1, new)](../daily/2026-11-13.md#arxiv-2611.15802)
 
 RUMI matches a Robotiq 2F-85 gripper, combining interchangeable sensing, AR feasibility feedback and haptic teleoperation.
-
-## GraSLA: A Lightweight Spatial-Language-Action Model with Grasp Hypotheses as Geometric Priors
-
-- [arXiv 2611.15659](https://arxiv.org/abs/2611.15659) · v1 · [Latest entry](../daily/2026-11-13.md#arxiv-2611.15659)
-- Coverage history: [2026-11-13 (v1, new)](../daily/2026-11-13.md#arxiv-2611.15659)
-
-GraSLA uses spatial/language encoders and bidirectional fusion with candidate grasps to generate continuous control.
 
 ## Embedded Sim-to-Real Visual Servoing: Learned Reaching and Force-Guided Placement
 
@@ -949,13 +2363,6 @@ Adds pose-tracking and memory/latency comparisons and clarifies obstacle-avoidan
 
 Adds an explicit simulation-to-real-tactile-data proof of concept and four-component transfer ablation.
 
-## On Agentic Manipulation Policies
-
-- [arXiv 2611.09892](https://arxiv.org/abs/2611.09892) · v1 · [Latest entry](../daily/2026-11-09.md#arxiv-2611.09892)
-- Coverage history: [2026-11-09 (v1, new)](../daily/2026-11-09.md#arxiv-2611.09892)
-
-AMP1 lets a generalist model write and execute robot-control code, with optional persistent cross-episode memory.
-
 ## Grasp-TAGS: Task-Aware Grasp Selection via Critic Distillation for Prehensile Loco-Manipulation
 
 - [arXiv 2611.09864](https://arxiv.org/abs/2611.09864) · v1 · [Latest entry](../daily/2026-11-09.md#arxiv-2611.09864)
@@ -1431,13 +2838,6 @@ Adds a real-robot-oriented post-training recipe and matched old/new checkpoint e
 - Coverage history: [2026-11-06 (v2, revised)](../daily/2026-11-06.md#arxiv-2610.31661)
 
 Adds a new high-dynamic-range (HDR) tactile-readout method and hardware experiments. Saturated taxels are reread at lower amplifier gains within the same frame. The real-robot manipulation policy results and previous cross-sensor transfer experiments are unchanged.
-
-## Evo-DexBench: Benchmarking Generalization across Related Tasks for Dexterous Manipulation
-
-- [arXiv 2610.21180](https://arxiv.org/abs/2610.21180) · v2 · [Latest entry](../daily/2026-11-06.md#arxiv-2610.21180)
-- Coverage history: [2026-11-06 (v2, revised)](../daily/2026-11-06.md#arxiv-2610.21180)
-
-Core-Gen functional-transfer benchmark with 30 tasks, six families and 1,248 simulated dexterous-hand multimodal demonstrations including tactile signals.
 
 ## PFM-HR: Pose Flow Matching for Humanoid Robots
 
@@ -2139,13 +3539,6 @@ Controller-bounded demonstration re-timing merges commands only when their summe
 
 WorldSketch makes the VLM construct and validate a minimal kinematic world model, then plans contact and whole-body motion on it.
 
-## TacMind: Benchmarking and Modeling Tactile Interaction States for Robotic Manipulation
-
-- [arXiv 2611.00455](https://arxiv.org/abs/2611.00455) · v1 · [Latest entry](../daily/2026-11-03.md#arxiv-2611.00455)
-- Coverage history: [2026-11-03 (v1, new)](../daily/2026-11-03.md#arxiv-2611.00455)
-
-TacMind learns action-conditioned tactile latent dynamics and uses predicted tactile states to refine manipulation actions.
-
 ## Does Validation Loss Predict Real-Robot Success? Evidence from Four Imitation-Learning Policies on a Low-Cost Arm
 
 - [arXiv 2611.00283](https://arxiv.org/abs/2611.00283) · v1 · [Latest entry](../daily/2026-11-03.md#arxiv-2611.00283)
@@ -2355,13 +3748,6 @@ A recurrent shared scene representation jointly reconstructs camera, scene, bila
 - Coverage history: [2026-11-02 (v1, new)](../daily/2026-11-02.md#arxiv-2610.40828)
 
 Real-robot ablations examine representation choices and whether offline metrics predict dexterous insertion performance.
-
-## CaPtain: A Pipeline for Post-Training Code-as-Policy Robot Agents
-
-- [arXiv 2610.40799](https://arxiv.org/abs/2610.40799) · v1 · [Latest entry](../daily/2026-11-02.md#arxiv-2610.40799)
-- Coverage history: [2026-11-02 (v1, new)](../daily/2026-11-02.md#arxiv-2610.40799)
-
-Post-trains a 4B code-as-policy agent via synthetic SFT and multi-turn RL with a privileged physical-state critic.
 
 ## Learning from Fleet Experience: Collective Experience Learning Across 96 Robots
 
@@ -3574,13 +4960,6 @@ TEAR combines network measurements, CLIP task cues and recent robot state in a c
 
 ALMA trains historical context with action-conditioned future-response prediction and uses LLM-generated arm-motion structures to expand RL training tasks based on failures. Deployment weights are fixed; adaptation is contextual, not test-time gradient training. Physical comparison is only against PID, so the 79.6% reduction is not relative to the strongest simulation baseline. Contact-force control remains future work.
 
-## DeXplicit: Making Physical State Explicit in Dexterous Manipulation World Models
-
-- [arXiv 2610.30781](https://arxiv.org/abs/2610.30781) · v1 · [Latest entry](../daily/2026-10-23.md#arxiv-2610.30781)
-- Coverage history: [2026-10-23 (v1, new)](../daily/2026-10-23.md#arxiv-2610.30781)
-
-DeXplicit predicts object-centric motion and deformation in metric 3D before rendering action-conditioned video. Matched-input comparisons reduce long-horizon moved-point error 27–40% versus adapted PointWorld; explicit geometry improves object fidelity.
-
 ## SmolVLA-MoE: Sparse Mixture-of-Experts for Efficient Multi-Task Robotic Manipulation
 
 - [arXiv 2610.30732](https://arxiv.org/abs/2610.30732) · v1 · [Latest entry](../daily/2026-10-23.md#arxiv-2610.30732)
@@ -3594,13 +4973,6 @@ SmolVLA-MoE adds token-routed sparse FFN experts and a shared expert to the acti
 - Coverage history: [2026-10-23 (v1, new)](../daily/2026-10-23.md#arxiv-2610.30671)
 
 Generates conditional collaborative programs with multi-agent planning, then converts executions into data for decentralized SmolVLA training. The strongest result depends on mixed human single-arm data, so the entire pipeline is not human-free. Generated data alone retains execution bottlenecks. Two tasks and limited trials do not establish general cross-embodiment transfer.
-
-## Self-Distilling Future Video Representations for World Action Models
-
-- [arXiv 2610.30320](https://arxiv.org/abs/2610.30320) · v1 · [Latest entry](../daily/2026-10-23.md#arxiv-2610.30320)
-- Coverage history: [2026-10-23 (v1, new)](../daily/2026-10-23.md#arxiv-2610.30320)
-
-Observation history and EMA self-distillation improve future representations from one video-denoising pass for an action decoder. Appendices allow partial credit, so scores are not uniformly binary full-task success. Transfer instruction following is zero without human videos; cross-embodiment correspondence is implicit.
 
 ## The Bitter Lesson Comes to Robotics
 
@@ -3685,13 +5057,6 @@ Local grasping experts support contextual whole-body manipulation, with strong r
 - Coverage history: [2026-10-22 (v1, new)](../daily/2026-10-22.md#arxiv-2610.28880)
 
 Semantic 3D augmentation turns one human video into robot data with strong controlled gains, but teleoperation comparisons are unmatched and setup remains manual.
-
-## T-WLA: Bridging Slow Vision and Fast Touch
-
-- [arXiv 2610.28814](https://arxiv.org/abs/2610.28814) · v1 · [Latest entry](../daily/2026-10-22.md#arxiv-2610.28814)
-- Coverage history: [2026-10-22 (v1, new)](../daily/2026-10-22.md#arxiv-2610.28814)
-
-A fast tactile editor corrects pending actions, but the no-touch variant nearly matches full performance, limiting how much gain can be attributed to touch.
 
 ## ASPIRE: Agentic /Skills Discovery for Robotics
 

@@ -4,6 +4,18 @@
 
 Full dated entries preserve experimental conditions and limitations. Later revisions do not erase earlier records.
 
+- [2026-12-03](2026-12-03.md): 66 new, 7 revised, 0 supplemental
+- [2026-12-02](2026-12-02.md): 41 new, 6 revised, 0 supplemental
+- [2026-12-01](2026-12-01.md): 53 new, 6 revised, 0 supplemental
+- [2026-11-30](2026-11-30.md): 74 new, 16 revised, 0 supplemental
+- [2026-11-26](2026-11-26.md): 71 new, 11 revised, 0 supplemental
+- [2026-11-25](2026-11-25.md): 59 new, 8 revised, 0 supplemental
+- [2026-11-24](2026-11-24.md): 166 new, 18 revised, 0 supplemental
+- [2026-11-23](2026-11-23.md): 75 new, 7 revised, 0 supplemental
+- [2026-11-20](2026-11-20.md): 51 new, 7 revised, 0 supplemental
+- [2026-11-19](2026-11-19.md): 32 new, 8 revised, 0 supplemental
+- [2026-11-18](2026-11-18.md): 55 new, 8 revised, 0 supplemental
+- [2026-11-17](2026-11-17.md): 87 new, 16 revised, 0 supplemental
 - [2026-11-16](2026-11-16.md): 21 new, 8 revised, 0 supplemental
 - [2026-11-13](2026-11-13.md): 57 new, 15 revised, 0 supplemental
 - [2026-11-11](2026-11-11.md): 32 new, 10 revised, 0 supplemental

@@ -2,7 +2,1589 @@
 
 [English](memory-skills.md) | [简体中文](memory-skills.zh-CN.md) | [所有主题](README.zh-CN.md)
 
-380 篇独立论文。以下为导航摘要；完整数值、实验限制与代码状态见每日归档。
+596 篇独立论文。以下为导航摘要；完整数值、实验限制与代码状态见每日归档。
+
+## Fast and Adaptive Visual Memory for Video and World Models
+
+- [arXiv 2612.04174](https://arxiv.org/abs/2612.04174) · v1 · [最新归档](../daily/2026-12-03.zh-CN.md#arxiv-2612.04174)
+- 收录历史: [2026-12-03 (v1, new)](../daily/2026-12-03.zh-CN.md#arxiv-2612.04174)
+
+以运动补偿压缩长视觉历史，只在运动变形重建失败处存新的时空块。
+
+## DexScale: A Disaggregated, Live-Editable Framework for Continual Robot Learning at Scale
+
+- [arXiv 2612.04162](https://arxiv.org/abs/2612.04162) · v1 · [最新归档](../daily/2026-12-03.zh-CN.md#arxiv-2612.04162)
+- 收录历史: [2026-12-03 (v1, new)](../daily/2026-12-03.zh-CN.md#arxiv-2612.04162)
+
+将学习器、数据生成和任务调度分离，让持续训练可在运行中修改。
+
+## Cog-WM LHMM: Long-Horizon Mobile Manipulation with Explicit Memory and Predictive Supervision
+
+- [arXiv 2612.04008](https://arxiv.org/abs/2612.04008) · v1 · [最新归档](../daily/2026-12-03.zh-CN.md#arxiv-2612.04008)
+- 收录历史: [2026-12-03 (v1, new)](../daily/2026-12-03.zh-CN.md#arxiv-2612.04008)
+
+微调时加预测监督但保持部署输入不变，同时给出模块化记忆接口。
+
+## MotionCast: Motion Forecasting for Dynamic Memory in Real-Time World Models
+
+- [arXiv 2612.03795](https://arxiv.org/abs/2612.03795) · v1 · [最新归档](../daily/2026-12-03.zh-CN.md#arxiv-2612.03795)
+- 收录历史: [2026-12-03 (v1, new)](../daily/2026-12-03.zh-CN.md#arxiv-2612.03795)
+
+先预测对象轨迹，再从历史视觉记忆检索并对齐对应外观。
+
+## ActiveMoMa: Distilling Verified Active Recovery for Efficient Agentic Mobile Manipulation
+
+- [arXiv 2612.03729](https://arxiv.org/abs/2612.03729) · v1 · [最新归档](../daily/2026-12-03.zh-CN.md#arxiv-2612.03729)
+- 收录历史: [2026-12-03 (v1, new)](../daily/2026-12-03.zh-CN.md#arxiv-2612.03729)
+
+从学生失败时的存档状态执行候选重试，用结果而非单靠教师意见标注重试或改计划。
+
+## LongContextVLA: Scaling Robot Memory to Hundreds of Images via Reasoning
+
+- [arXiv 2612.03534](https://arxiv.org/abs/2612.03534) · v1 · [最新归档](../daily/2026-12-03.zh-CN.md#arxiv-2612.03534)
+- 收录历史: [2026-12-03 (v1, new)](../daily/2026-12-03.zh-CN.md#arxiv-2612.03534)
+
+用历史表征缓存、并行推理和成组动作解码来支持长视觉历史。
+
+## SnapAct: Efficient Visual-Action Memory for Long-Horizon Vision-Language-Action Models
+
+- [arXiv 2612.03522](https://arxiv.org/abs/2612.03522) · v1 · [最新归档](../daily/2026-12-03.zh-CN.md#arxiv-2612.03522)
+- 收录历史: [2026-12-03 (v1, new)](../daily/2026-12-03.zh-CN.md#arxiv-2612.03522)
+
+在每次调用保留视觉锚点，另存可还原锚点之间实际动作的 token。
+
+## USDCraft v2: Self-Improving Physics-Typed Programmatic Modeling of Everyday Objects for Simulation
+
+- [arXiv 2612.03411](https://arxiv.org/abs/2612.03411) · v1 · [最新归档](../daily/2026-12-03.zh-CN.md#arxiv-2612.03411)
+- 收录历史: [2026-12-03 (v1, new)](../daily/2026-12-03.zh-CN.md#arxiv-2612.03411)
+
+用带物理类型的程序化资产与交互验收反馈共同改进仿真内容。
+
+## EmbodiEvo: Continual Experience Evolution for Self-Improving Embodied Agents
+
+- [arXiv 2612.03276](https://arxiv.org/abs/2612.03276) · v1 · [最新归档](../daily/2026-12-03.zh-CN.md#arxiv-2612.03276)
+- 收录历史: [2026-12-03 (v1, new)](../daily/2026-12-03.zh-CN.md#arxiv-2612.03276)
+
+以图路径组合经验，并根据执行反馈共同更新经验及其依赖。
+
+## Situated Learning: Grounding Actions in Task Context
+
+- [arXiv 2612.03264](https://arxiv.org/abs/2612.03264) · v1 · [最新归档](../daily/2026-12-03.zh-CN.md#arxiv-2612.03264)
+- 收录历史: [2026-12-03 (v1, new)](../daily/2026-12-03.zh-CN.md#arxiv-2612.03264)
+
+从无阶段标注的示教学阶段图，把物理前提、结果检验与可调用技能绑定。
+
+## On-Policy Distillation for Compact VLM Planners in Physical Harnesses
+
+- [arXiv 2612.03077](https://arxiv.org/abs/2612.03077) · v1 · [最新归档](../daily/2026-12-03.zh-CN.md#arxiv-2612.03077)
+- 收录历史: [2026-12-03 (v1, new)](../daily/2026-12-03.zh-CN.md#arxiv-2612.03077)
+
+让小规划器用当前策略收集成败轨迹，冻结教师在同观测与执行反馈上提供 token 监督。
+
+## ANCHOR: An Executive Runtime Harness for Zero-Shot Vision-Language Navigation and Mobile Manipulation
+
+- [arXiv 2612.02981](https://arxiv.org/abs/2612.02981) · v1 · [最新归档](../daily/2026-12-03.zh-CN.md#arxiv-2612.02981)
+- 收录历史: [2026-12-03 (v1, new)](../daily/2026-12-03.zh-CN.md#arxiv-2612.02981)
+
+类型化执行层从反馈更新任务清单，并在 VLM 动作前后核查定位和执行。
+
+## ReSOAR: Towards Responsive and Self-organizing Agentic Robot Systems
+
+- [arXiv 2612.02952](https://arxiv.org/abs/2612.02952) · v1 · [最新归档](../daily/2026-12-03.zh-CN.md#arxiv-2612.02952)
+- 收录历史: [2026-12-03 (v1, new)](../daily/2026-12-03.zh-CN.md#arxiv-2612.02952)
+
+运行时任务图和快速事件处理器让机器人通过工具暂停、续接或改向，不依赖每步调用规划器。
+
+## Neso: Unlocking Robot-Use Capability in LLMs Efficiently via Reinforcement Learning
+
+- [arXiv 2612.02557](https://arxiv.org/abs/2612.02557) · v1 · [最新归档](../daily/2026-12-03.zh-CN.md#arxiv-2612.02557)
+- 收录历史: [2026-12-03 (v1, new)](../daily/2026-12-03.zh-CN.md#arxiv-2612.02557)
+
+让规划器直接发末端指令，不用专家示教进行强化学习，再将成功轨迹蒸馏到 4B 并做 RL。
+
+## How Far Can a Robot Agent Recursively Improve Its Own Harness?
+
+- [arXiv 2611.39595](https://arxiv.org/abs/2611.39595) · v2 · [最新归档](../daily/2026-12-03.zh-CN.md#arxiv-2611.39595)
+- 收录历史: [2026-12-01 (v1, new)](../daily/2026-12-01.zh-CN.md#arxiv-2611.39595) · [2026-12-03 (v2, revised)](../daily/2026-12-03.zh-CN.md#arxiv-2611.39595)
+
+新标题与正文分开讨论跨任务改善、改写改进流程，以及可验证安全递归改进。
+
+## Relate2Act: A Relationship-Conditioned Policy for Long-Horizon Manipulation
+
+- [arXiv 2612.02433](https://arxiv.org/abs/2612.02433) · v1 · [最新归档](../daily/2026-12-02.zh-CN.md#arxiv-2612.02433)
+- 收录历史: [2026-12-02 (v1, new)](../daily/2026-12-02.zh-CN.md#arxiv-2612.02433)
+
+跟踪目标物体关系，用所选对象几何条件化扩散解码器。
+
+## GigaEvo-Robotics: From Failed Rollouts to Reusable Skills for Long-Horizon Tasks in Simulation and on Real Robots
+
+- [arXiv 2612.02290](https://arxiv.org/abs/2612.02290) · v1 · [最新归档](../daily/2026-12-02.zh-CN.md#arxiv-2612.02290)
+- 收录历史: [2026-12-02 (v1, new)](../daily/2026-12-02.zh-CN.md#arxiv-2612.02290)
+
+将失败回合转成候选程序修改，保留组件用于后续搜索。
+
+## How Should Robots Act? Evaluating Preference-Aligned Mobile Manipulation
+
+- [arXiv 2612.02116](https://arxiv.org/abs/2612.02116) · v1 · [最新归档](../daily/2026-12-02.zh-CN.md#arxiv-2612.02116)
+- 收录历史: [2026-12-02 (v1, new)](../daily/2026-12-02.zh-CN.md#arxiv-2612.02116)
+
+移动操作同时评估偏好遵从、终态正确和动作效率。
+
+## RoboEscape: Generating Verifiable Escape Rooms for Long-Horizon Robot-Use Agents
+
+- [arXiv 2612.02012](https://arxiv.org/abs/2612.02012) · v1 · [最新归档](../daily/2026-12-02.zh-CN.md#arxiv-2612.02012)
+- 收录历史: [2026-12-02 (v1, new)](../daily/2026-12-02.zh-CN.md#arxiv-2612.02012)
+
+用符号规划和 Isaac Sim 执行验证生成的机器人密室。
+
+## PersonaRobotBench: A Benchmark for User-Preference Inference and Personalized Robot Execution
+
+- [arXiv 2612.01475](https://arxiv.org/abs/2612.01475) · v1 · [最新归档](../daily/2026-12-02.zh-CN.md#arxiv-2612.01475)
+- 收录历史: [2026-12-02 (v1, new)](../daily/2026-12-02.zh-CN.md#arxiv-2612.01475)
+
+分开衡量用户偏好推断和机器人能否按偏好执行。
+
+## LATCH-VLA: Binding Historical Events to Closed-Loop Robot Actions
+
+- [arXiv 2612.01416](https://arxiv.org/abs/2612.01416) · v1 · [最新归档](../daily/2026-12-02.zh-CN.md#arxiv-2612.01416)
+- 收录历史: [2026-12-02 (v1, new)](../daily/2026-12-02.zh-CN.md#arxiv-2612.01416)
+
+把历史事件绑定到对象，并以执行证据更新对象账本。
+
+## SCAR: Stage-Contracted Adaptation and Refinement of Executable Code Policies for Robot Manipulation
+
+- [arXiv 2612.01225](https://arxiv.org/abs/2612.01225) · v1 · [最新归档](../daily/2026-12-02.zh-CN.md#arxiv-2612.01225)
+- 收录历史: [2026-12-02 (v1, new)](../daily/2026-12-02.zh-CN.md#arxiv-2612.01225)
+
+通过阶段契约约束可执行操作程序的定点修改。
+
+## TouchMem: Improving Embodied Coding Agents with Tactile Memory
+
+- [arXiv 2612.01109](https://arxiv.org/abs/2612.01109) · v1 · [最新归档](../daily/2026-12-02.zh-CN.md#arxiv-2612.01109)
+- 收录历史: [2026-12-02 (v1, new)](../daily/2026-12-02.zh-CN.md#arxiv-2612.01109)
+
+将触觉交互压缩为接触记录和可复用代码技能，并用在线反馈核验检索结果。
+
+## GESTO: Can Robot Policies Act on What We Mean, Not Just What We Say?
+
+- [arXiv 2612.01063](https://arxiv.org/abs/2612.01063) · v1 · [最新归档](../daily/2026-12-02.zh-CN.md#arxiv-2612.01063)
+- 收录历史: [2026-12-02 (v1, new)](../daily/2026-12-02.zh-CN.md#arxiv-2612.01063)
+
+测试机器人策略能否保留执行开始前已结束的手势信息。
+
+## ORCAs: Orchestrated Coding Agents for Scalable Demonstration Generation via Planning Program Synthesis
+
+- [arXiv 2612.00846](https://arxiv.org/abs/2612.00846) · v1 · [最新归档](../daily/2026-12-02.zh-CN.md#arxiv-2612.00846)
+- 收录历史: [2026-12-02 (v1, new)](../daily/2026-12-02.zh-CN.md#arxiv-2612.00846)
+
+演化已验证规划程序，后续生成演示不再调用编程模型。
+
+## From Internal Evidence to Behavioral Commitment in Embodied Skill Selection
+
+- [arXiv 2612.00018](https://arxiv.org/abs/2612.00018) · v1 · [最新归档](../daily/2026-12-02.zh-CN.md#arxiv-2612.00018)
+- 收录历史: [2026-12-02 (v1, new)](../daily/2026-12-02.zh-CN.md#arxiv-2612.00018)
+
+测试具身代理内部能识别相关技能却选错的原因。
+
+## Harness$^2$: Building Robotic Harnesses with a VLM Harness for Fine-Grained Manipulation
+
+- [arXiv 2611.41846](https://arxiv.org/abs/2611.41846) · v2 · [最新归档](../daily/2026-12-02.zh-CN.md#arxiv-2611.41846)
+- 收录历史: [2026-12-01 (v1, new)](../daily/2026-12-01.zh-CN.md#arxiv-2611.41846) · [2026-12-02 (v2, revised)](../daily/2026-12-02.zh-CN.md#arxiv-2611.41846)
+
+v2 澄清低层精度证据、各随机种子的试验计数与从零构建条件。
+
+## Asynchronous Robot Policies
+
+- [arXiv 2611.05155](https://arxiv.org/abs/2611.05155) · v2 · [最新归档](../daily/2026-12-02.zh-CN.md#arxiv-2611.05155)
+- 收录历史: [2026-11-04 (v1, new)](../daily/2026-11-04.zh-CN.md#arxiv-2611.05155) · [2026-12-02 (v2, revised)](../daily/2026-12-02.zh-CN.md#arxiv-2611.05155)
+
+v2 扩充快速动作条件与慢语义及规划更新的区分，并增加编排比较。
+
+## CaPtain: A Pipeline for Post-Training Code-as-Policy Robot Agents
+
+- [arXiv 2610.40799](https://arxiv.org/abs/2610.40799) · v2 · [最新归档](../daily/2026-12-02.zh-CN.md#arxiv-2610.40799)
+- 收录历史: [2026-11-02 (v1, new)](../daily/2026-11-02.zh-CN.md#arxiv-2610.40799) · [2026-12-02 (v2, revised)](../daily/2026-12-02.zh-CN.md#arxiv-2610.40799)
+
+v2 扩充低层工具框架，详细说明用仅训练阶段的物理评论器后训练 Qwen3.5-4B。
+
+## RoboHarness: Minimal Coding Harness, General Robot Agents
+
+- [arXiv 2610.14018](https://arxiv.org/abs/2610.14018) · v3 · [最新归档](../daily/2026-12-02.zh-CN.md#arxiv-2610.14018)
+- 收录历史: [2026-12-02 (v3, revised)](../daily/2026-12-02.zh-CN.md#arxiv-2610.14018)
+
+v3 增补统一工具契约与多机器人域合并训练的对照。
+
+## 2AM: Grounding Agent-Side Memory as Guidance for Steerable Action Models in Long-Horizon Manipulation
+
+- [arXiv 2609.11308](https://arxiv.org/abs/2609.11308) · v3 · [最新归档](../daily/2026-12-02.zh-CN.md#arxiv-2609.11308)
+- 收录历史: [2026-11-03 (v2, revised)](../daily/2026-11-03.zh-CN.md#arxiv-2609.11308) · [2026-12-02 (v3, revised)](../daily/2026-12-02.zh-CN.md#arxiv-2609.11308)
+
+v3 扩充递归记忆训练，拆分持久历史、语言子目标和空间引导。
+
+## MIKASA-Robo-MMM: Evaluating Memory in Mobile Manipulation
+
+- [arXiv 2611.41642](https://arxiv.org/abs/2611.41642) · v1 · [最新归档](../daily/2026-12-01.zh-CN.md#arxiv-2611.41642)
+- 收录历史: [2026-12-01 (v1, new)](../daily/2026-12-01.zh-CN.md#arxiv-2611.41642)
+
+构建线索后续不可见的移动操作记忆评测。
+
+## SkilledVLA: Integrating Classical Skills into Vision-Language-Action Models
+
+- [arXiv 2611.41634](https://arxiv.org/abs/2611.41634) · v1 · [最新归档](../daily/2026-12-01.zh-CN.md#arxiv-2611.41634)
+- 收录历史: [2026-12-01 (v1, new)](../daily/2026-12-01.zh-CN.md#arxiv-2611.41634)
+
+在 VLA 内整合经典技能，而非全靠外部 VLM 路由。
+
+## Four Logged Interactions for Control of New Shapes: A Frozen Vision-Language Model Meets Latent World Models
+
+- [arXiv 2611.41017](https://arxiv.org/abs/2611.41017) · v1 · [最新归档](../daily/2026-12-01.zh-CN.md#arxiv-2611.41017)
+- 收录历史: [2026-12-01 (v1, new)](../daily/2026-12-01.zh-CN.md#arxiv-2611.41017)
+
+将四组固定转移记录作为上下文，供冻结 VLM 控制器复用。
+
+## RA-RT: Robot Agents in Real Time via Learned Asynchronous Skill Scheduling
+
+- [arXiv 2611.40946](https://arxiv.org/abs/2611.40946) · v1 · [最新归档](../daily/2026-12-01.zh-CN.md#arxiv-2611.40946)
+- 收录历史: [2026-12-01 (v1, new)](../daily/2026-12-01.zh-CN.md#arxiv-2611.40946)
+
+学习异步技能调度，并部署本地9B规划模型。
+
+## RoboVerify: A Self-Verification Framework for Agentic Robotics
+
+- [arXiv 2611.40769](https://arxiv.org/abs/2611.40769) · v1 · [最新归档](../daily/2026-12-01.zh-CN.md#arxiv-2611.40769)
+- 收录历史: [2026-12-01 (v1, new)](../daily/2026-12-01.zh-CN.md#arxiv-2611.40769)
+
+在机器人代理中加入自验证，专门从策略失败状态测试接管。
+
+## CaAP: Code as Adaptive Policies for Cold-Start Robot Manipulation
+
+- [arXiv 2611.40563](https://arxiv.org/abs/2611.40563) · v1 · [最新归档](../daily/2026-12-01.zh-CN.md#arxiv-2611.40563)
+- 收录历史: [2026-12-01 (v1, new)](../daily/2026-12-01.zh-CN.md#arxiv-2611.40563)
+
+从冷启动生成闭环机器人程序并在线备选和验证。
+
+## T4CT: Learning to Act from Test-Time Associative Memory
+
+- [arXiv 2611.40505](https://arxiv.org/abs/2611.40505) · v1 · [最新归档](../daily/2026-12-01.zh-CN.md#arxiv-2611.40505)
+- 收录历史: [2026-12-01 (v1, new)](../daily/2026-12-01.zh-CN.md#arxiv-2611.40505)
+
+用检索的关联历史初始化动作流，而非仅从高斯噪声开始。
+
+## RoboMATCH: Monitoring-Augmented Task and Control Hierarchy for Adaptive Multi-Timescale Coordination in Generalist Robot Manipulation
+
+- [arXiv 2611.40428](https://arxiv.org/abs/2611.40428) · v1 · [最新归档](../daily/2026-12-01.zh-CN.md#arxiv-2611.40428)
+- 收录历史: [2026-12-01 (v1, new)](../daily/2026-12-01.zh-CN.md#arxiv-2611.40428)
+
+按反馈调整动作批次时距，发现异常时可在批次内中断。
+
+## Pixel Code Policy: Discovering Simple Visuomotor Programs from Demonstrations
+
+- [arXiv 2611.40331](https://arxiv.org/abs/2611.40331) · v1 · [最新归档](../daily/2026-12-01.zh-CN.md#arxiv-2611.40331)
+- 收录历史: [2026-12-01 (v1, new)](../daily/2026-12-01.zh-CN.md#arxiv-2611.40331)
+
+从演示合成显式视觉运动程序，执行时无神经网络。
+
+## Demo2Skill: Equipping Robo-Use Agents with Dexterous Skills through Demonstration and Simulation
+
+- [arXiv 2611.39453](https://arxiv.org/abs/2611.39453) · v1 · [最新归档](../daily/2026-12-01.zh-CN.md#arxiv-2611.39453)
+- 收录历史: [2026-12-01 (v1, new)](../daily/2026-12-01.zh-CN.md#arxiv-2611.39453)
+
+结合演示重定向、仿真接触细化和代理技能复用。
+
+## RoboRAM: Random-Access Memory for Robots under Task-Progress Shifts
+
+- [arXiv 2611.39179](https://arxiv.org/abs/2611.39179) · v1 · [最新归档](../daily/2026-12-01.zh-CN.md#arxiv-2611.39179)
+- 收录历史: [2026-12-01 (v1, new)](../daily/2026-12-01.zh-CN.md#arxiv-2611.39179)
+
+人在执行中撤销或补做步骤后，将由已见及预测状态组成的时间线回退或快进。
+
+## Code as Tactile Supervisor: Grounding Robot Agents with Demonstration Priors and Tactile Supervision
+
+- [arXiv 2611.38632](https://arxiv.org/abs/2611.38632) · v1 · [最新归档](../daily/2026-12-01.zh-CN.md#arxiv-2611.38632)
+- 收录历史: [2026-12-01 (v1, new)](../daily/2026-12-01.zh-CN.md#arxiv-2611.38632)
+
+将一条人类 RGB-D 演示转成分阶段局部触觉监督器和机器人程序。
+
+## ReflexMem: Fast, Verified Memory for Agentic Vision-Language-Action Policies
+
+- [arXiv 2611.38435](https://arxiv.org/abs/2611.38435) · v1 · [最新归档](../daily/2026-12-01.zh-CN.md#arxiv-2611.38435)
+- 收录历史: [2026-12-01 (v1, new)](../daily/2026-12-01.zh-CN.md#arxiv-2611.38435)
+
+快速感知程序写入、事件验证与状态变化时的规划读取分离。
+
+## Grounded in Imagination: Belief-Guided Embodied Task Planning in Uncertain, Dynamic Environments
+
+- [arXiv 2611.37955](https://arxiv.org/abs/2611.37955) · v1 · [最新归档](../daily/2026-11-30.zh-CN.md#arxiv-2611.37955)
+- 收录历史: [2026-11-30 (v1, new)](../daily/2026-11-30.zh-CN.md#arxiv-2611.37955)
+
+当物体位置或外部事件不确定时维持并更新任务信念。
+
+## Structuring Robotic Harnesses Through Adversarial and Collaborative Play
+
+- [arXiv 2611.37676](https://arxiv.org/abs/2611.37676) · v1 · [最新归档](../daily/2026-11-30.zh-CN.md#arxiv-2611.37676)
+- 收录历史: [2026-11-30 (v1, new)](../daily/2026-11-30.zh-CN.md#arxiv-2611.37676)
+
+RALLY 用一名代理生成对抗或协作任务，另一名代理改进代码 harness。
+
+## Where Do You Mean? Relational Belief Communication for Functional Robot Cooperation
+
+- [arXiv 2611.37673](https://arxiv.org/abs/2611.37673) · v1 · [最新归档](../daily/2026-11-30.zh-CN.md#arxiv-2611.37673)
+- 收录历史: [2026-11-30 (v1, new)](../daily/2026-11-30.zh-CN.md#arxiv-2611.37673)
+
+以关系信念通信支持多机器人对话、动态分工和恢复。
+
+## Reusing Scene-Graph Readouts Across Asynchronous Robot Updates
+
+- [arXiv 2611.37380](https://arxiv.org/abs/2611.37380) · v1 · [最新归档](../daily/2026-11-30.zh-CN.md#arxiv-2611.37380)
+- 收录历史: [2026-11-30 (v1, new)](../daily/2026-11-30.zh-CN.md#arxiv-2611.37380)
+
+跟踪哪些局部编辑使异步请求失效，以复用场景图读取。
+
+## VimRobo: Empowering Spatio-Temporal Reasoning over Long-Horizon Embodied Experience via In-Context Scene Relation Reconstruction
+
+- [arXiv 2611.37268](https://arxiv.org/abs/2611.37268) · v1 · [最新归档](../daily/2026-11-30.zh-CN.md#arxiv-2611.37268)
+- 收录历史: [2026-11-30 (v1, new)](../daily/2026-11-30.zh-CN.md#arxiv-2611.37268)
+
+在上下文中重构场景关系，让模型对长程交互历史进行时空推理。
+
+## RoboMite: Benchmarking Agentic Robots in Multi-Turn Manipulation with Cross-Task Dependencies
+
+- [arXiv 2611.37041](https://arxiv.org/abs/2611.37041) · v1 · [最新归档](../daily/2026-11-30.zh-CN.md#arxiv-2611.37041)
+- 收录历史: [2026-11-30 (v1, new)](../daily/2026-11-30.zh-CN.md#arxiv-2611.37041)
+
+RoboMite 用跨任务依赖评测多轮操作，而不是把每个任务看成独立回合。
+
+## Gated Recursive Self-Improvement for Robot Policies: From Self-Practice to Program Adaptation
+
+- [arXiv 2611.36868](https://arxiv.org/abs/2611.36868) · v1 · [最新归档](../daily/2026-11-30.zh-CN.md#arxiv-2611.36868)
+- 收录历史: [2026-11-30 (v1, new)](../daily/2026-11-30.zh-CN.md#arxiv-2611.36868)
+
+先测试再接纳机器人策略更新，停滞时还修改训练程序。
+
+## GROW: Grounding with Long-Term Awareness for Skill-Incremental Robotic Manipulation
+
+- [arXiv 2611.36825](https://arxiv.org/abs/2611.36825) · v1 · [最新归档](../daily/2026-11-30.zh-CN.md#arxiv-2611.36825)
+- 收录历史: [2026-11-30 (v1, new)](../daily/2026-11-30.zh-CN.md#arxiv-2611.36825)
+
+以短期及长期指令定位与动作链预测选择技能重放样本。
+
+## MotionMEM: Self-Supervised Motion Tokens as Memory for Vision-Language-Action Policies
+
+- [arXiv 2611.36715](https://arxiv.org/abs/2611.36715) · v1 · [最新归档](../daily/2026-11-30.zh-CN.md#arxiv-2611.36715)
+- 收录历史: [2026-11-30 (v1, new)](../daily/2026-11-30.zh-CN.md#arxiv-2611.36715)
+
+把视频窗口压缩成运动 token，以从首帧重建时间变化来训练。
+
+## LEAF: Do Agent-as-Policy Robots Notice and Fix Their Own Failures?
+
+- [arXiv 2611.36670](https://arxiv.org/abs/2611.36670) · v1 · [最新归档](../daily/2026-11-30.zh-CN.md#arxiv-2611.36670)
+- 收录历史: [2026-11-30 (v1, new)](../daily/2026-11-30.zh-CN.md#arxiv-2611.36670)
+
+LEAF 评测操作代理的失败发现与纠正，并比较保留哪些工具回包和历史观测最能帮助重试。
+
+## EmbodiedExploreGym: Completing Embodied Tasks through Exploration, Interaction, and Memory
+
+- [arXiv 2611.36464](https://arxiv.org/abs/2611.36464) · v1 · [最新归档](../daily/2026-11-30.zh-CN.md#arxiv-2611.36464)
+- 收录历史: [2026-11-30 (v1, new)](../daily/2026-11-30.zh-CN.md#arxiv-2611.36464)
+
+评测代理持续探索、记忆与多阶段交互。
+
+## MoMa-MO: LLM-Guided Mobile Manipulation Among Movable Obstacles with Attribute-Grounded Obstacle Memory
+
+- [arXiv 2611.36101](https://arxiv.org/abs/2611.36101) · v1 · [最新归档](../daily/2026-11-30.zh-CN.md#arxiv-2611.36101)
+- 收录历史: [2026-11-30 (v1, new)](../daily/2026-11-30.zh-CN.md#arxiv-2611.36101)
+
+记住可移动障碍及属性，从而在推开和绕行之间选择。
+
+## GazeSplat: Binding Instantaneous Gaze to Persistent Object Instances for Out-of-View Mobile Manipulation
+
+- [arXiv 2611.36051](https://arxiv.org/abs/2611.36051) · v1 · [最新归档](../daily/2026-11-30.zh-CN.md#arxiv-2611.36051)
+- 收录历史: [2026-11-30 (v1, new)](../daily/2026-11-30.zh-CN.md#arxiv-2611.36051)
+
+把瞬时视线绑定到持久对象实例，让移动机器人处理视野外指代。
+
+## Mem-TTT: Plug-in Memory for Pretrained VLAs via Recall-Supervised Test-Time Training
+
+- [arXiv 2611.35793](https://arxiv.org/abs/2611.35793) · v1 · [最新归档](../daily/2026-11-30.zh-CN.md#arxiv-2611.35793)
+- 收录历史: [2026-11-30 (v1, new)](../daily/2026-11-30.zh-CN.md#arxiv-2611.35793)
+
+从带时间戳的示教训练可插拔回忆模块，在测试时为预训练 VLA 更新持久记忆。
+
+## MemJev: Training Jev for Hierarchical Action Policy with Recurrent Visual Memory
+
+- [arXiv 2611.35688](https://arxiv.org/abs/2611.35688) · v1 · [最新归档](../daily/2026-11-30.zh-CN.md#arxiv-2611.35688)
+- 收录历史: [2026-11-30 (v1, new)](../daily/2026-11-30.zh-CN.md#arxiv-2611.35688)
+
+训练 Jev 为冻结低层策略选子目标，用递归视觉记忆限制历史开销。
+
+## VLAs Execute, Code Recovers: 3D Skill Envelopes Bridge the Compositional Gap in Agentic Manipulation
+
+- [arXiv 2611.32245](https://arxiv.org/abs/2611.32245) · v2 · [最新归档](../daily/2026-11-30.zh-CN.md#arxiv-2611.32245)
+- 收录历史: [2026-11-25 (v1, new)](../daily/2026-11-25.zh-CN.md#arxiv-2611.32245) · [2026-11-30 (v2, revised)](../daily/2026-11-30.zh-CN.md#arxiv-2611.32245)
+
+加强冻结技能交接时几何就绪检查与修复的说明和评估。
+
+## Real2Gym: Building Gyms from Videos, Bringing Skills to Robots
+
+- [arXiv 2609.37089](https://arxiv.org/abs/2609.37089) · v2 · [最新归档](../daily/2026-11-30.zh-CN.md#arxiv-2609.37089)
+- 收录历史: [2026-11-30 (v2, revised)](../daily/2026-11-30.zh-CN.md#arxiv-2609.37089)
+
+实质扩充 Real2Gym 物理验证重建、技能学习流程与评测。
+
+## OpenSPM: Transferable Spatial Pose Memory and Flow-Matching Control for Robotic Manipulation
+
+- [arXiv 2606.29936](https://arxiv.org/abs/2606.29936) · v3 · [最新归档](../daily/2026-11-30.zh-CN.md#arxiv-2606.29936)
+- 收录历史: [2026-11-30 (v3, revised)](../daily/2026-11-30.zh-CN.md#arxiv-2606.29936)
+
+以分阶段物体相对关键位姿和闭环执行重新组织 OpenSPM。
+
+## Memory Is Not Ground Truth: Revising Navigation Authority under Unreliable VLM Evidence for Persistent Semantic Navigation
+
+- [arXiv 2611.34915](https://arxiv.org/abs/2611.34915) · v1 · [最新归档](../daily/2026-11-26.zh-CN.md#arxiv-2611.34915)
+- 收录历史: [2026-11-26 (v1, new)](../daily/2026-11-26.zh-CN.md#arxiv-2611.34915)
+
+保留记忆记录，但在得到新正证据前暂停将其直接作为行动目标。
+
+## Toward Agentic Robotics: A Large-Scale Study of Harness Design for Robot-Use Agents
+
+- [arXiv 2611.34778](https://arxiv.org/abs/2611.34778) · v1 · [最新归档](../daily/2026-11-26.zh-CN.md#arxiv-2611.34778)
+- 收录历史: [2026-11-26 (v1, new)](../daily/2026-11-26.zh-CN.md#arxiv-2611.34778)
+
+研究哪些 Harness 结构帮助机器人代理及 VLA 组件，以及何时在线调用 VLM。
+
+## SOLVE: Sparse, Ordered Keyposes Make LLM Agents Versatile and Efficient Robot Manipulator
+
+- [arXiv 2611.34750](https://arxiv.org/abs/2611.34750) · v1 · [最新归档](../daily/2026-11-26.zh-CN.md#arxiv-2611.34750)
+- 收录历史: [2026-11-26 (v1, new)](../daily/2026-11-26.zh-CN.md#arxiv-2611.34750)
+
+以稀疏有序关键位姿连接规划和执行。
+
+## How Well Do Vision-Language Scene Graphs Serve as Memory for Embodied Question Answering?
+
+- [arXiv 2611.34745](https://arxiv.org/abs/2611.34745) · v1 · [最新归档](../daily/2026-11-26.zh-CN.md#arxiv-2611.34745)
+- 收录历史: [2026-11-26 (v1, new)](../daily/2026-11-26.zh-CN.md#arxiv-2611.34745)
+
+检查预测场景图能否保留具身问答需要的证据。
+
+## RoboEvo$^2$: Recursive Robot Self-Improvement via Harness-Policy Co-Evolution
+
+- [arXiv 2611.34675](https://arxiv.org/abs/2611.34675) · v1 · [最新归档](../daily/2026-11-26.zh-CN.md#arxiv-2611.34675)
+- 收录历史: [2026-11-26 (v1, new)](../daily/2026-11-26.zh-CN.md#arxiv-2611.34675)
+
+复用成功经验，联合迭代 Harness 和学习型策略。
+
+## Long-Horizon Planning with Latent World Models via Graph Anchors
+
+- [arXiv 2611.34509](https://arxiv.org/abs/2611.34509) · v1 · [最新归档](../daily/2026-11-26.zh-CN.md#arxiv-2611.34509)
+- 收录历史: [2026-11-26 (v1, new)](../daily/2026-11-26.zh-CN.md#arxiv-2611.34509)
+
+沿已记录转移的图锚点规划，而非直接优化很长轨迹。
+
+## CHASE: Curiosity-Guided Skill Acquisition for Embodied Task Execution
+
+- [arXiv 2611.34416](https://arxiv.org/abs/2611.34416) · v1 · [最新归档](../daily/2026-11-26.zh-CN.md#arxiv-2611.34416)
+- 收录历史: [2026-11-26 (v1, new)](../daily/2026-11-26.zh-CN.md#arxiv-2611.34416)
+
+用未消除的不确定性选择探索，并据此接纳新的可复用技能。
+
+## Hetero-Associative Visuomotor Memory: Soft Recall as a Base for Learned Residuals in Few-Demonstration Imitation
+
+- [arXiv 2611.34014](https://arxiv.org/abs/2611.34014) · v1 · [最新归档](../daily/2026-11-26.zh-CN.md#arxiv-2611.34014)
+- 收录历史: [2026-11-26 (v1, new)](../daily/2026-11-26.zh-CN.md#arxiv-2611.34014)
+
+少样本模仿中，将视动记忆的软检索作为残差动作的输入。
+
+## SEEK: Self-Evolution through Execution Knowledge for Agentic Robot Manipulation
+
+- [arXiv 2611.33915](https://arxiv.org/abs/2611.33915) · v1 · [最新归档](../daily/2026-11-26.zh-CN.md#arxiv-2611.33915)
+- 收录历史: [2026-11-26 (v1, new)](../daily/2026-11-26.zh-CN.md#arxiv-2611.33915)
+
+保存可执行程序，并以旧程序未覆盖条件的执行证据驱动修订。
+
+## RegHarness: Regulating What Code-as-Policy Agents Keep from Steps to Skills
+
+- [arXiv 2611.33739](https://arxiv.org/abs/2611.33739) · v1 · [最新归档](../daily/2026-11-26.zh-CN.md#arxiv-2611.33739)
+- 收录历史: [2026-11-26 (v1, new)](../daily/2026-11-26.zh-CN.md#arxiv-2611.33739)
+
+在线管理生成代码的执行，并独立跨回合改进复用技能。
+
+## Skeptic: Grounding Failure Diagnosis for Robot Skill Discovery
+
+- [arXiv 2611.33560](https://arxiv.org/abs/2611.33560) · v1 · [最新归档](../daily/2026-11-26.zh-CN.md#arxiv-2611.33560)
+- 收录历史: [2026-11-26 (v1, new)](../daily/2026-11-26.zh-CN.md#arxiv-2611.33560)
+
+核验失败能否复现，并要求原程序在开发集成功后再保留技能。
+
+## Effect-Driven Skill Abstractions for Offline Reinforcement Learning
+
+- [arXiv 2611.33229](https://arxiv.org/abs/2611.33229) · v1 · [最新归档](../daily/2026-11-26.zh-CN.md#arxiv-2611.33229)
+- 收录历史: [2026-11-26 (v1, new)](../daily/2026-11-26.zh-CN.md#arxiv-2611.33229)
+
+按行为效果离散出技能，并训练连续控制器执行。
+
+## From VLM Planners to Robotic Agents: Self-Evolving Harnesses for History-Dependent Manipulation
+
+- [arXiv 2610.29560](https://arxiv.org/abs/2610.29560) · v2 · [最新归档](../daily/2026-11-26.zh-CN.md#arxiv-2610.29560)
+- 收录历史: [2026-10-22 (v1, new)](../daily/2026-10-22.zh-CN.md#arxiv-2610.29560) · [2026-11-26 (v2, revised)](../daily/2026-11-26.zh-CN.md#arxiv-2610.29560)
+
+补充围绕固定 VLA 的候选诊断、修订与核验。
+
+## PyRUA-Dex: Learning Programmatic Policies for Dexterous Bimanual Manipulation with Coding Agents
+
+- [arXiv 2611.33144](https://arxiv.org/abs/2611.33144) · v1 · [最新归档](../daily/2026-11-25.zh-CN.md#arxiv-2611.33144)
+- 收录历史: [2026-11-25 (v1, new)](../daily/2026-11-25.zh-CN.md#arxiv-2611.33144)
+
+编程代理在仿真中探索、优化双手灵巧操作程序，再结合真机反馈与人工输入迭代。
+
+## Atomic Policy: Composing Atomic Manipulation Skills with Agentic Reasoning
+
+- [arXiv 2611.32813](https://arxiv.org/abs/2611.32813) · v1 · [最新归档](../daily/2026-11-25.zh-CN.md#arxiv-2611.32813)
+- 收录历史: [2026-11-25 (v1, new)](../daily/2026-11-25.zh-CN.md#arxiv-2611.32813)
+
+通过统一的阶段接口组合原子技能，并通过推理恢复执行。
+
+## MXI-MemICL: Towards In-Context Robot Manipulation through Self-Retrieved Interaction Memory
+
+- [arXiv 2611.32564](https://arxiv.org/abs/2611.32564) · v1 · [最新归档](../daily/2026-11-25.zh-CN.md#arxiv-2611.32564)
+- 收录历史: [2026-11-25 (v1, new)](../daily/2026-11-25.zh-CN.md#arxiv-2611.32564)
+
+检索过去交互，为当前操作提供上下文指导。
+
+## Next-Manip: On-Demand Agent-Policy Collaboration for Robotic Manipulation
+
+- [arXiv 2611.32533](https://arxiv.org/abs/2611.32533) · v1 · [最新归档](../daily/2026-11-25.zh-CN.md#arxiv-2611.32533)
+- 收录历史: [2026-11-25 (v1, new)](../daily/2026-11-25.zh-CN.md#arxiv-2611.32533)
+
+用轻量调用控制器选择代理或策略，并从示例提取有用的任务动态。
+
+## Any2Act: Scaling In-Context Robot Learning from Heterogeneous Demonstrations
+
+- [arXiv 2611.32353](https://arxiv.org/abs/2611.32353) · v1 · [最新归档](../daily/2026-11-25.zh-CN.md#arxiv-2611.32353)
+- 收录历史: [2026-11-25 (v1, new)](../daily/2026-11-25.zh-CN.md#arxiv-2611.32353)
+
+通过来源专属适配器和进度跟踪，将人类、仿真及其他机器人的示范映射到共同表征。
+
+## RoboDemo: Reconciling Demonstration Intent and Execution Progress for Long-Horizon Manipulation
+
+- [arXiv 2611.32256](https://arxiv.org/abs/2611.32256) · v1 · [最新归档](../daily/2026-11-25.zh-CN.md#arxiv-2611.32256)
+- 收录历史: [2026-11-25 (v1, new)](../daily/2026-11-25.zh-CN.md#arxiv-2611.32256)
+
+分开维护示范意图与实际进度，允许策略适应偏差又不覆盖示范。
+
+## SkillHarness: Execution-Aware Coordination with Plug-and-Play Skills for Long-Horizon Traversal
+
+- [arXiv 2611.32186](https://arxiv.org/abs/2611.32186) · v1 · [最新归档](../daily/2026-11-25.zh-CN.md#arxiv-2611.32186)
+- 收录历史: [2026-11-25 (v1, new)](../daily/2026-11-25.zh-CN.md#arxiv-2611.32186)
+
+通过基于执行反馈的选择接口协调冻结的运动技能。
+
+## CoverMem: Coverage-Constrained Visual Memory for Budgeted Embodied Question Answering
+
+- [arXiv 2611.32119](https://arxiv.org/abs/2611.32119) · v1 · [最新归档](../daily/2026-11-25.zh-CN.md#arxiv-2611.32119)
+- 收录历史: [2026-11-25 (v1, new)](../daily/2026-11-25.zh-CN.md#arxiv-2611.32119)
+
+存储满足覆盖约束的视觉关键帧集合，并局部更新供检索。
+
+## MARGIN: A Risk-Aware Agent for Robot Program Refinement
+
+- [arXiv 2611.32093](https://arxiv.org/abs/2611.32093) · v1 · [最新归档](../daily/2026-11-25.zh-CN.md#arxiv-2611.32093)
+- 收录历史: [2026-11-25 (v1, new)](../daily/2026-11-25.zh-CN.md#arxiv-2611.32093)
+
+用险些失败的轨迹和配对试验改进程序并筛除性能倒退。
+
+## KeyMemVLA: Subtask-Guided Key Memory for Long-Horizon Robotic Manipulation
+
+- [arXiv 2611.32081](https://arxiv.org/abs/2611.32081) · v1 · [最新归档](../daily/2026-11-25.zh-CN.md#arxiv-2611.32081)
+- 收录历史: [2026-11-25 (v1, new)](../daily/2026-11-25.zh-CN.md#arxiv-2611.32081)
+
+按推断的子任务进度读取稀疏关键记忆。
+
+## RESET: One Demonstration, One Verified World, Self-Improved Skills Across Embodiments
+
+- [arXiv 2611.31894](https://arxiv.org/abs/2611.31894) · v1 · [最新归档](../daily/2026-11-25.zh-CN.md#arxiv-2611.31894)
+- 收录历史: [2026-11-25 (v1, new)](../daily/2026-11-25.zh-CN.md#arxiv-2611.31894)
+
+从单条真机示范重建并核验任务场景，在仿真中为不同机器人练习程序化技能。
+
+## VG-GP: Uncertainty-Gated Visuo-Geometric Memory for Negative-Transfer-Resistant Grasp Adaptation
+
+- [arXiv 2611.31826](https://arxiv.org/abs/2611.31826) · v1 · [最新归档](../daily/2026-11-25.zh-CN.md#arxiv-2611.31826)
+- 收录历史: [2026-11-25 (v1, new)](../daily/2026-11-25.zh-CN.md#arxiv-2611.31826)
+
+用预测不确定性限制抓取记忆迁移，并在固定预算下主动选择试探动作。
+
+## EvoMisty: Building, Optimizing, and Evolving Capabilities on a Social Robot
+
+- [arXiv 2611.31341](https://arxiv.org/abs/2611.31341) · v1 · [最新归档](../daily/2026-11-25.zh-CN.md#arxiv-2611.31341)
+- 收录历史: [2026-11-25 (v1, new)](../daily/2026-11-25.zh-CN.md#arxiv-2611.31341)
+
+编程代理依据文档生成机器人接口，在真机验证后把有用功能保留给后续任务。
+
+## Robo-Harness K1: Harnessing Robot-Use Agents via Perception Augmentation
+
+- [arXiv 2609.29389](https://arxiv.org/abs/2609.29389) · v2 · [最新归档](../daily/2026-11-25.zh-CN.md#arxiv-2609.29389)
+- 收录历史: [2026-11-25 (v2, revised)](../daily/2026-11-25.zh-CN.md#arxiv-2609.29389)
+
+新增共享教师感知工具接口的 Qwen3.5-9B 代理后训练，并扩展迁移和部署证据。
+
+## Seeking in Space: Benchmarking Purposeful Active Exploration of Vision-Language Models for Spatial Reasoning
+
+- [arXiv 2611.31215](https://arxiv.org/abs/2611.31215) · v1 · [最新归档](../daily/2026-11-24.zh-CN.md#arxiv-2611.31215)
+- 收录历史: [2026-11-24 (v1, new)](../daily/2026-11-24.zh-CN.md#arxiv-2611.31215)
+
+ActSpace-Bench 固定同一推理器，比较自主探索、等预算随机路线和预言路线。
+
+## ACAP: Asynchronous Coding Agents for Efficient Robot Control
+
+- [arXiv 2611.31205](https://arxiv.org/abs/2611.31205) · v1 · [最新归档](../daily/2026-11-24.zh-CN.md#arxiv-2611.31205)
+- 收录历史: [2026-11-24 (v1, new)](../daily/2026-11-24.zh-CN.md#arxiv-2611.31205)
+
+多持久代码智能体分别操纵可配置机器人子系统，由上层智能体协调耦合动作和分工。
+
+## Embo-Harness: Towards Understanding Frontier-Model-as-Policy Harness
+
+- [arXiv 2611.31201](https://arxiv.org/abs/2611.31201) · v1 · [最新归档](../daily/2026-11-24.zh-CN.md#arxiv-2611.31201)
+- 收录历史: [2026-11-24 (v1, new)](../daily/2026-11-24.zh-CN.md#arxiv-2611.31201)
+
+系统比较前沿模型直控的提示、规划、执行和工具接口，并做模块干预。
+
+## EmboEagle: An Efficient Agentic Embodied Framework for Long-horizon Robotic Manipulation
+
+- [arXiv 2611.31173](https://arxiv.org/abs/2611.31173) · v1 · [最新归档](../daily/2026-11-24.zh-CN.md#arxiv-2611.31173)
+- 收录历史: [2026-11-24 (v1, new)](../daily/2026-11-24.zh-CN.md#arxiv-2611.31173)
+
+根据 WAM 动作专家潜变量变化按需调用 VLM，并借助结构化记忆做几何修复与复验。
+
+## Self-Upgrading Embodied Agents
+
+- [arXiv 2611.31117](https://arxiv.org/abs/2611.31117) · v1 · [最新归档](../daily/2026-11-24.zh-CN.md#arxiv-2611.31117)
+- 收录历史: [2026-11-24 (v1, new)](../daily/2026-11-24.zh-CN.md#arxiv-2611.31117)
+
+代理从运行记录诊断动作前回复被截断的问题，在任务间提出并验证自身权重编辑。
+
+## RUIBench: What Makes a Good Robot-Use Interface?
+
+- [arXiv 2611.31115](https://arxiv.org/abs/2611.31115) · v1 · [最新归档](../daily/2026-11-24.zh-CN.md#arxiv-2611.31115)
+- 收录历史: [2026-11-24 (v1, new)](../daily/2026-11-24.zh-CN.md#arxiv-2611.31115)
+
+在共享感知与控制下改变动作抽象和交互形式，以检验机器人接口的影响。
+
+## ReWeave: Emergent Physical Task Topologies for Embodied Harness Optimization and Cross-Task Meta-Distillation
+
+- [arXiv 2611.31053](https://arxiv.org/abs/2611.31053) · v1 · [最新归档](../daily/2026-11-24.zh-CN.md#arxiv-2611.31053)
+- 收录历史: [2026-11-24 (v1, new)](../daily/2026-11-24.zh-CN.md#arxiv-2611.31053)
+
+冻结感知及执行策略，演化上下文、工作流与控制，并按更新的物理前置条件重新解释旧试验。
+
+## SurgeCount: A Protocol-Guided Composition Harness for Bimanual Surgical Sponge Counting
+
+- [arXiv 2611.31037](https://arxiv.org/abs/2611.31037) · v1 · [最新归档](../daily/2026-11-24.zh-CN.md#arxiv-2611.31037)
+- 收录历史: [2026-11-24 (v1, new)](../daily/2026-11-24.zh-CN.md#arxiv-2611.31037)
+
+按书面流程在子任务边界组合技能、核验顺序放置与失败恢复。
+
+## RoboUniverse-10K: Toward the Scaling Era of Agentic Robotics via Real-to-Sim Environments
+
+- [arXiv 2611.31002](https://arxiv.org/abs/2611.31002) · v1 · [最新归档](../daily/2026-11-24.zh-CN.md#arxiv-2611.31002)
+- 收录历史: [2026-11-24 (v1, new)](../daily/2026-11-24.zh-CN.md#arxiv-2611.31002)
+
+从视频扩展可执行 Real2Sim 场景，并用采集的工具调用轨迹训练机器人代码智能体。
+
+## Generalizing Agentic Robotics via Multi-Teacher On-Policy Distillation
+
+- [arXiv 2611.30997](https://arxiv.org/abs/2611.30997) · v1 · [最新归档](../daily/2026-11-24.zh-CN.md#arxiv-2611.30997)
+- 收录历史: [2026-11-24 (v1, new)](../daily/2026-11-24.zh-CN.md#arxiv-2611.30997)
+
+在自身仿真回合上用匹配领域的冻结专家做 token 级在策略蒸馏。
+
+## WorldLeague: Benchmarking Physical Agency
+
+- [arXiv 2611.30989](https://arxiv.org/abs/2611.30989) · v1 · [最新归档](../daily/2026-11-24.zh-CN.md#arxiv-2611.30989)
+- 收录历史: [2026-11-24 (v1, new)](../daily/2026-11-24.zh-CN.md#arxiv-2611.30989)
+
+从回合轨迹度量物理目标进展，允许各模型类别使用不同控制接口，不依赖最终回答。
+
+## SayDo: Benchmarking the Safety of Frontier Models from Chat to Closed-Loop Robot Control
+
+- [arXiv 2611.30957](https://arxiv.org/abs/2611.30957) · v1 · [最新归档](../daily/2026-11-24.zh-CN.md#arxiv-2611.30957)
+- 收录历史: [2026-11-24 (v1, new)](../daily/2026-11-24.zh-CN.md#arxiv-2611.30957)
+
+用配对对照考察同一 VLM 的文本安全表现能否迁移到模拟机械臂闭环。
+
+## GlanceNav: Efficient Vision-and-Language Navigation with Streaming Memory and Counterfactual Rewind
+
+- [arXiv 2611.30900](https://arxiv.org/abs/2611.30900) · v1 · [最新归档](../daily/2026-11-24.zh-CN.md#arxiv-2611.30900)
+- 收录历史: [2026-11-24 (v1, new)](../daily/2026-11-24.zh-CN.md#arxiv-2611.30900)
+
+流式循环状态保留近期帧和稀疏关键帧，训练时回退并用专家局部纠正分配进度信用。
+
+## Tabular Foundation Models Are Surprisingly Effective In-Context Robot Learners
+
+- [arXiv 2611.30889](https://arxiv.org/abs/2611.30889) · v1 · [最新归档](../daily/2026-11-24.zh-CN.md#arxiv-2611.30889)
+- 收录历史: [2026-11-24 (v1, new)](../daily/2026-11-24.zh-CN.md#arxiv-2611.30889)
+
+TabAct 将示范每步作为视觉与本体特征到未来动作块的上下文样例，表格基础模型不更新。
+
+## Go Far, Look Less: Active Multi-Room Reconstruction with Persistent Goals and Selective Views
+
+- [arXiv 2611.30802](https://arxiv.org/abs/2611.30802) · v1 · [最新归档](../daily/2026-11-24.zh-CN.md#arxiv-2611.30802)
+- 收录历史: [2026-11-24 (v1, new)](../daily/2026-11-24.zh-CN.md#arxiv-2611.30802)
+
+ROAM-GS 保持跨步导航目标，只在规划路径前缀终点选择性采集视图，用重建缺陷和视线方向指导采集。
+
+## Object Count Generalization Is an Interface Problem: Warping a Frozen Skill Instead of Retraining It
+
+- [arXiv 2611.30765](https://arxiv.org/abs/2611.30765) · v1 · [最新归档](../daily/2026-11-24.zh-CN.md#arxiv-2611.30765)
+- 收录历史: [2026-11-24 (v1, new)](../daily/2026-11-24.zh-CN.md#arxiv-2611.30765)
+
+用 PPO 目标选择与仿射输入输出调整封装冻结的单物体专家，保持局部输入维度不随物体数增加。
+
+## LLM-Guided Compositional Continual Learning for Robot Manipulation with Gated Low-Rank Experts
+
+- [arXiv 2611.30667](https://arxiv.org/abs/2611.30667) · v1 · [最新归档](../daily/2026-11-24.zh-CN.md#arxiv-2611.30667)
+- 收录历史: [2026-11-24 (v1, new)](../daily/2026-11-24.zh-CN.md#arxiv-2611.30667)
+
+用渐进式门控低秩专家、冻结 LLM 路由和任务空间动作复用技能。
+
+## Write, Evolve, Read: Streaming Cameras into a Persistent World State for 4D Occupancy Forecasting
+
+- [arXiv 2611.30573](https://arxiv.org/abs/2611.30573) · v1 · [最新归档](../daily/2026-11-24.zh-CN.md#arxiv-2611.30573)
+- 收录历史: [2026-11-24 (v1, new)](../daily/2026-11-24.zh-CN.md#arxiv-2611.30573)
+
+PersistWorld 将流式相机观测写入场景锚定的持久三维状态，再沿自车轨迹演化到指定时刻。
+
+## RoboInF: A Benchmark for Instruction Fidelity in Robotic Manipulation
+
+- [arXiv 2611.30555](https://arxiv.org/abs/2611.30555) · v1 · [最新归档](../daily/2026-11-24.zh-CN.md#arxiv-2611.30555)
+- 收录历史: [2026-11-24 (v1, new)](../daily/2026-11-24.zh-CN.md#arxiv-2611.30555)
+
+固定初态改变目标、操作顺序或操作细节，区分完成任务与忠实执行。
+
+## Body and Soul: Decoupling Robotic Brain and Policy with RoboHarness-Zero
+
+- [arXiv 2611.30550](https://arxiv.org/abs/2611.30550) · v1 · [最新归档](../daily/2026-11-24.zh-CN.md#arxiv-2611.30550)
+- 收录历史: [2026-11-24 (v1, new)](../daily/2026-11-24.zh-CN.md#arxiv-2611.30550)
+
+VLM 监督冻结 VLA，优先重述指令，仍不奏效才以生成代码调用运动原语。
+
+## Why Calibrated BM25 Filtering Barely Reduced Context on LongMemEval
+
+- [arXiv 2611.30500](https://arxiv.org/abs/2611.30500) · v1 · [最新归档](../daily/2026-11-24.zh-CN.md#arxiv-2611.30500)
+- 收录历史: [2026-11-24 (v1, new)](../daily/2026-11-24.zh-CN.md#arxiv-2611.30500)
+
+BM25 过滤在实际提示词装填后几乎没有影响：75 道 LongMemEval 问题中仅一个提示词改变，输入 token 节省 0.096%；自动重复评分下答对的是同一批题。精确装填诊断假定段落固定顺序、整段纳入、超限跳过。
+
+## MMMem: Self-Improving Agents with Task-Aware Multimodal Experience Consolidation
+
+- [arXiv 2611.30287](https://arxiv.org/abs/2611.30287) · v1 · [最新归档](../daily/2026-11-24.zh-CN.md#arxiv-2611.30287)
+- 收录历史: [2026-11-24 (v1, new)](../daily/2026-11-24.zh-CN.md#arxiv-2611.30287)
+
+MMMem 将完成任务压缩成含情境、结论和出处的经验，并与原始多模态记录一同检索核验。
+
+## Innata-0: A Native Embodied World System with Model-Agent Co-Design
+
+- [arXiv 2611.30254](https://arxiv.org/abs/2611.30254) · v1 · [最新归档](../daily/2026-11-24.zh-CN.md#arxiv-2611.30254)
+- 收录历史: [2026-11-24 (v1, new)](../daily/2026-11-24.zh-CN.md#arxiv-2611.30254)
+
+联合设计理解、预测和动作三塔，以及带记忆、验证与恢复的代理。
+
+## Composing Independently Distilled Memory and Retrieval Policies for Long-Term Agents
+
+- [arXiv 2611.30230](https://arxiv.org/abs/2611.30230) · v1 · [最新归档](../daily/2026-11-24.zh-CN.md#arxiv-2611.30230)
+- 收录历史: [2026-11-24 (v1, new)](../daily/2026-11-24.zh-CN.md#arxiv-2611.30230)
+
+独立蒸馏 3B 记忆写入和检索策略，再接同一固定回答模型，不做联合训练。基于 LongMemEval 的设置中，组合准确率 73.1%，对照的已有 RL 专家组合为 36.2%；消融显示模块兼容性重要。该结果来自网页助手或对话记忆，不是真机记忆。
+
+## Calibrating World Action Models: From Adaptive System 2 Takeover to Self-Evolution
+
+- [arXiv 2611.30188](https://arxiv.org/abs/2611.30188) · v1 · [最新归档](../daily/2026-11-24.zh-CN.md#arxiv-2611.30188)
+- 收录历史: [2026-11-24 (v1, new)](../daily/2026-11-24.zh-CN.md#arxiv-2611.30188)
+
+JiL 用回合级二元成败训练动作块判别器，调度冻结 WAM 与代理交替控制；把选择性接管轨迹蒸馏到单独训练的动作专家。
+
+## RMR-VLA: Recurrent Memory Reasoning for Vision-Language-Action Models
+
+- [arXiv 2611.30145](https://arxiv.org/abs/2611.30145) · v1 · [最新归档](../daily/2026-11-24.zh-CN.md#arxiv-2611.30145)
+- 收录历史: [2026-11-24 (v1, new)](../daily/2026-11-24.zh-CN.md#arxiv-2611.30145)
+
+在单个 VLA 内用循环文本表示连接视觉事件、阶段状态与当前子目标。
+
+## RoboThink: Let the Agent Think, Let the Policy Act
+
+- [arXiv 2611.30111](https://arxiv.org/abs/2611.30111) · v1 · [最新归档](../daily/2026-11-24.zh-CN.md#arxiv-2611.30111)
+- 收录历史: [2026-11-24 (v1, new)](../daily/2026-11-24.zh-CN.md#arxiv-2611.30111)
+
+区分任务指令修改与动作模块反馈，后者用代理标注 DAgger 和反向反馈样例训练。
+
+## Agent on Guard: Self-Improving Runtime Intervention for Robust Robotic Manipulation
+
+- [arXiv 2611.30101](https://arxiv.org/abs/2611.30101) · v1 · [最新归档](../daily/2026-11-24.zh-CN.md#arxiv-2611.30101)
+- 收录历史: [2026-11-24 (v1, new)](../daily/2026-11-24.zh-CN.md#arxiv-2611.30101)
+
+编程代理与冻结的机器人策略协作，优化可复用恢复技能、接管和交还条件，显式考虑观测新鲜度与恢复时间窗。
+
+## Context-Grounded Skill Internalization for Vision-Language Agents
+
+- [arXiv 2611.30075](https://arxiv.org/abs/2611.30075) · v1 · [最新归档](../daily/2026-11-24.zh-CN.md#arxiv-2611.30075)
+- 收录历史: [2026-11-24 (v1, new)](../daily/2026-11-24.zh-CN.md#arxiv-2611.30075)
+
+CGSI 在无技能输入的微调前，检测并改写示教轨迹中对已删除技能的无来源引用。
+
+## RoboLiveMem: Is Robot Memory Solved When the World Does Not Wait?
+
+- [arXiv 2611.30047](https://arxiv.org/abs/2611.30047) · v1 · [最新归档](../daily/2026-11-24.zh-CN.md#arxiv-2611.30047)
+- 收录历史: [2026-11-24 (v1, new)](../daily/2026-11-24.zh-CN.md#arxiv-2611.30047)
+
+RoboLiveMem 对 29 类任务做暂停与连续仿真的对照。写实状态改变场景中，8 个 Claude/GPT 模型平均 97%→50%。独立的执行前复看子集中，Astra 写实隐藏条件由 80.8%→95.2%；受控多次交换由 61.2%→81.2%，仍低于持续可见对照的 100%。不含真机。
+
+## STUN-Bench: Truly Unseen Tools for Evaluating Shared Tool Experience
+
+- [arXiv 2611.30034](https://arxiv.org/abs/2611.30034) · v1 · [最新归档](../daily/2026-11-24.zh-CN.md#arxiv-2611.30034)
+- 收录历史: [2026-11-24 (v1, new)](../daily/2026-11-24.zh-CN.md#arxiv-2611.30034)
+
+从经验池和检索器训练中留出 172 个软件工具，并不保证基础模型预训练没见过。共享经验会挤出未见工具说明：Jina-v2 留出工具路由准确率从 0.534 降至 0.278，分开索引可缓解损失。
+
+## MORSE: Optimizing Streaming Memory Design via Open-World Auto-Research
+
+- [arXiv 2611.30011](https://arxiv.org/abs/2611.30011) · v1 · [最新归档](../daily/2026-11-24.zh-CN.md#arxiv-2611.30011)
+- 收录历史: [2026-11-24 (v1, new)](../daily/2026-11-24.zh-CN.md#arxiv-2611.30011)
+
+MORSE 将流式视频的重复错误归类，检索外部技术，并围绕冻结视频语言模型修改感知与记忆。
+
+## SuperNav-1.5: Structured Spatial Memory For Agentic Navigation Systems
+
+- [arXiv 2611.29912](https://arxiv.org/abs/2611.29912) · v1 · [最新归档](../daily/2026-11-24.zh-CN.md#arxiv-2611.29912)
+- 收录历史: [2026-11-24 (v1, new)](../daily/2026-11-24.zh-CN.md#arxiv-2611.29912)
+
+结合分区占据图与智能体维护的记忆节点，用历史区域先验辅助跨会话重定位。证据以导航为主，有四足部署，但不验证跨任务操作技能复用。
+
+## How Should a Home Robot Update Its Memories When Human Routines Change?
+
+- [arXiv 2611.29818](https://arxiv.org/abs/2611.29818) · v1 · [最新归档](../daily/2026-11-24.zh-CN.md#arxiv-2611.29818)
+- 收录历史: [2026-11-24 (v1, new)](../daily/2026-11-24.zh-CN.md#arxiv-2611.29818)
+
+测试住户习惯改变又恢复时的家庭机器人记忆。保留物体目击历史优于只写摘要，原始历史上再加摘要未见可测收益；习惯与环境均为仿真。
+
+## Blind to What They Can Fix: A Detection Gap in Self-Improving Agents
+
+- [arXiv 2611.29807](https://arxiv.org/abs/2611.29807) · v1 · [最新归档](../daily/2026-11-24.zh-CN.md#arxiv-2611.29807)
+- 收录历史: [2026-11-24 (v1, new)](../daily/2026-11-24.zh-CN.md#arxiv-2611.29807)
+
+单独评测自进化代理写出的程序能否自行发现分布变化下的失败，而不仅看任务分数。
+
+## Contact Harness: Enabling VLM Agents to Perform Contact-Rich Manipulation
+
+- [arXiv 2611.29377](https://arxiv.org/abs/2611.29377) · v1 · [最新归档](../daily/2026-11-24.zh-CN.md#arxiv-2611.29377)
+- 收录历史: [2026-11-24 (v1, new)](../daily/2026-11-24.zh-CN.md#arxiv-2611.29377)
+
+用具备接触感知的执行工具封装 VLM 代理；六项仿真任务平均成功率 96.7%，受测微调 VLA 最高 68.3%，另做真机评估。
+
+## A Glimpse of Training VLMs as Foundation Models for Robotic Manipulation
+
+- [arXiv 2611.29338](https://arxiv.org/abs/2611.29338) · v1 · [最新归档](../daily/2026-11-24.zh-CN.md#arxiv-2611.29338)
+- 收录历史: [2026-11-24 (v1, new)](../daily/2026-11-24.zh-CN.md#arxiv-2611.29338)
+
+为操控训练 nanoAstra-9B，并使模型推理与运动重叠；报告随机化 RoboTwin 2.0 零样本成功率 17.8%，机器人空闲时间从 35.0% 降至 6.9%。
+
+## Which Failure Does an Intervention Repair? When Agent Interventions Help, and Where Self-Evolving Skills Stall
+
+- [arXiv 2611.29290](https://arxiv.org/abs/2611.29290) · v1 · [最新归档](../daily/2026-11-24.zh-CN.md#arxiv-2611.29290)
+- 收录历史: [2026-11-24 (v1, new)](../daily/2026-11-24.zh-CN.md#arxiv-2611.29290)
+
+配平模型、技能、Harness 和推理预算，以近 90 万轨迹因子分析每种干预修什么失败。
+
+## SANA-Robot: Efficient World Action Model with Hybrid Memory
+
+- [arXiv 2611.28943](https://arxiv.org/abs/2611.28943) · v1 · [最新归档](../daily/2026-11-24.zh-CN.md#arxiv-2611.28943)
+- 收录历史: [2026-11-24 (v1, new)](../daily/2026-11-24.zh-CN.md#arxiv-2611.28943)
+
+SANA-Robot 将混合记忆与异步执行结合；在 RTX 5090 上报告 FP8 和 NVFP4 对应动作块时延 135 ms、115 ms，真机控制频率 30 Hz。
+
+## STRIDE: Strategy-to-Tactics Retrieval-Guided Skill Disclosure and Evolution for Agentic Reinforcement Learning
+
+- [arXiv 2611.28907](https://arxiv.org/abs/2611.28907) · v1 · [最新归档](../daily/2026-11-24.zh-CN.md#arxiv-2611.28907)
+- 收录历史: [2026-11-24 (v1, new)](../daily/2026-11-24.zh-CN.md#arxiv-2611.28907)
+
+STRIDE 把全程可见的策略和按执行需要检索的战术拆开，每次检索单独分配信用并反馈到技能库。
+
+## Entangle: Scaling Human-Video In-Context World-Action Models across Unseen Tasks and Contexts
+
+- [arXiv 2611.28732](https://arxiv.org/abs/2611.28732) · v1 · [最新归档](../daily/2026-11-24.zh-CN.md#arxiv-2611.28732)
+- 收录历史: [2026-11-24 (v1, new)](../daily/2026-11-24.zh-CN.md#arxiv-2611.28732)
+
+用对齐的人类与机器人数据和任务内对比监督训练视频条件操控。无需任务专门微调，在 Astribot S1 六个未见任务上平均 83.5/100，RoboTwin 七个未见任务上平均成功率 69.5%。
+
+## RecallWorld: Episodic Memory for Persistent Embodied Video World Models
+
+- [arXiv 2611.28666](https://arxiv.org/abs/2611.28666) · v1 · [最新归档](../daily/2026-11-24.zh-CN.md#arxiv-2611.28666)
+- 收录历史: [2026-11-24 (v1, new)](../daily/2026-11-24.zh-CN.md#arxiv-2611.28666)
+
+RecallWorld 把短多视角片段建成持久 Scenelet，以覆盖度检索互补片段，并在融合外观前处理可见性。
+
+## EvoViM: Recursively Self-Evolving Visual Agents for Exploration with Deferred Queries
+
+- [arXiv 2611.28574](https://arxiv.org/abs/2611.28574) · v1 · [最新归档](../daily/2026-11-24.zh-CN.md#arxiv-2611.28574)
+- 收录历史: [2026-11-24 (v1, new)](../daily/2026-11-24.zh-CN.md#arxiv-2611.28574)
+
+EvoViM 用冻结视觉模型从交互失败改写处理像素证据的程序，使其同时充当记忆和技能。
+
+## ScaleEvals: Scaling Generalist Policy Evaluation through Reset-Free Autonomous Play
+
+- [arXiv 2611.28411](https://arxiv.org/abs/2611.28411) · v1 · [最新归档](../daily/2026-11-24.zh-CN.md#arxiv-2611.28411)
+- 收录历史: [2026-11-24 (v1, new)](../daily/2026-11-24.zh-CN.md#arxiv-2611.28411)
+
+用无需重置的自主交互评估通用策略；在覆盖 10 个任务的 240 次前瞻真机试验中，重组行为证据预测三策略排序的成对一致率为 96%。
+
+## Demystifying the Autoresearch Harness: How Context and Skills Shape Self-Evolving Agents
+
+- [arXiv 2611.28244](https://arxiv.org/abs/2611.28244) · v1 · [最新归档](../daily/2026-11-24.zh-CN.md#arxiv-2611.28244)
+- 收录历史: [2026-11-24 (v1, new)](../daily/2026-11-24.zh-CN.md#arxiv-2611.28244)
+
+固定研究代理框架，分开测历史上下文和技能管理。
+
+## AutoPILOT: A Visual Agent Harness for Real-Time Gameplay
+
+- [arXiv 2611.28202](https://arxiv.org/abs/2611.28202) · v1 · [最新归档](../daily/2026-11-24.zh-CN.md#arxiv-2611.28202)
+- 收录历史: [2026-11-24 (v1, new)](../daily/2026-11-24.zh-CN.md#arxiv-2611.28202)
+
+AutoPILOT 把模型输出扩展为原语、宏或持续运行的闭环屏幕控制器。
+
+## VideoJSON: A Minimal Harness Beats Purpose-Built Memory for Ultra-Long Video Understanding
+
+- [arXiv 2611.28167](https://arxiv.org/abs/2611.28167) · v1 · [最新归档](../daily/2026-11-24.zh-CN.md#arxiv-2611.28167)
+- 收录历史: [2026-11-24 (v1, new)](../daily/2026-11-24.zh-CN.md#arxiv-2611.28167)
+
+VideoJSON 每分钟存储描述和结构化证据，查询时由智能体在沙箱里编程检索，无需访问原始视频。
+
+## ENGRAM: Reliability-Weighted Latent Fusion and Occlusion-Aware Layered Readout for Video World Models
+
+- [arXiv 2611.28136](https://arxiv.org/abs/2611.28136) · v1 · [最新归档](../daily/2026-11-24.zh-CN.md#arxiv-2611.28136)
+- 收录历史: [2026-11-24 (v1, new)](../daily/2026-11-24.zh-CN.md#arxiv-2611.28136)
+
+ENGRAM 按可靠性融合相容的潜在观测，并按深度读取多层候选，无需在记忆和生成之间渲染 RGB。
+
+## RecallFlow: Episodic Memory as the Source Distribution of Generative Robot Policies
+
+- [arXiv 2611.23731](https://arxiv.org/abs/2611.23731) · v2 · [最新归档](../daily/2026-11-24.zh-CN.md#arxiv-2611.23731)
+- 收录历史: [2026-11-19 (v1, new)](../daily/2026-11-19.zh-CN.md#arxiv-2611.23731) · [2026-11-24 (v2, revised)](../daily/2026-11-24.zh-CN.md#arxiv-2611.23731)
+
+v2 补充记忆任务构造、匹配基线、图 6 所示真机试验逐任务计数（每任务 24 次，共 96 次）以及推理/积分步数报告。真机试验本身不另计新增。
+
+## What Can a VLA Learn from the Agent That Calls It? Task-Level Experience Distillation for Embodied Navigation
+
+- [arXiv 2611.16246](https://arxiv.org/abs/2611.16246) · v4 · [最新归档](../daily/2026-11-24.zh-CN.md#arxiv-2611.16246)
+- 收录历史: [2026-11-13 (v1, new)](../daily/2026-11-13.zh-CN.md#arxiv-2611.16246) · [2026-11-17 (v2, revised)](../daily/2026-11-17.zh-CN.md#arxiv-2611.16246) · [2026-11-24 (v4, revised)](../daily/2026-11-24.zh-CN.md#arxiv-2611.16246)
+
+v4 新增离散动作 Uni-NaVid 适配与 REVERIE-CE val-unseen 配对测试（3,189 回合）：成功率 21.6% 升至 30.9%，SPL 从 9.3% 升至 18.9%。这是仿真导航扩展，不是真机迁移。
+
+## WorldCrafter: Consistent Video World Model with Implicit 3D-aware Memory
+
+- [arXiv 2609.24984](https://arxiv.org/abs/2609.24984) · v2 · [最新归档](../daily/2026-11-24.zh-CN.md#arxiv-2609.24984)
+- 收录历史: [2026-11-24 (v2, revised)](../daily/2026-11-24.zh-CN.md#arxiv-2609.24984)
+
+v2 新增三维感知记忆、联合训练、位姿条件读出及视野历史检索等消融，并明确长期视觉漂移。重访生成画面不是机器人任务完成。
+
+## CHOREO: From Single Skill to Continuous Humanoid Execution
+
+- [arXiv 2609.22274](https://arxiv.org/abs/2609.22274) · v2 · [最新归档](../daily/2026-11-24.zh-CN.md#arxiv-2609.22274)
+- 收录历史: [2026-11-24 (v2, revised)](../daily/2026-11-24.zh-CN.md#arxiv-2609.22274)
+
+CHOREO 将语言规划、人形动作库、跟踪器分配和状态感知过渡结合。
+
+## Learning from Failure: Robot Self-Improvement via Human Videos
+
+- [arXiv 2606.21406](https://arxiv.org/abs/2606.21406) · v2 · [最新归档](../daily/2026-11-24.zh-CN.md#arxiv-2606.21406)
+- 收录历史: [2026-11-24 (v2, revised)](../daily/2026-11-24.zh-CN.md#arxiv-2606.21406)
+
+利用人类视频学视觉表征，再以机器人失败回合构建针对性的纠正监督。
+
+## EvoTER: Evolving Embodied Agents via Tool-Use Experience and Reflection
+
+- [arXiv 2611.27797](https://arxiv.org/abs/2611.27797) · v1 · [最新归档](../daily/2026-11-23.zh-CN.md#arxiv-2611.27797)
+- 收录历史: [2026-11-23 (v1, new)](../daily/2026-11-23.zh-CN.md#arxiv-2611.27797)
+
+探索、诊断、验证三角色进化可复用程序，只在新会话中改善整任务才采纳。相同模型工具的仿真对照从 53.60% 升至 80.40%，评测冻结技能库；开发特权诊断不供执行。
+
+## Embodied-Harness: Towards Recursive Self-Improvement for Robotic Manipulation
+
+- [arXiv 2611.27689](https://arxiv.org/abs/2611.27689) · v1 · [最新归档](../daily/2026-11-23.zh-CN.md#arxiv-2611.27689)
+- 收录历史: [2026-11-23 (v1, new)](../daily/2026-11-23.zh-CN.md#arxiv-2611.27689)
+
+Actor 操作、Reflector 把轨迹证据变为短期上下文与长期经验，不更新模型权重。三仿真基准 82.4%、76.7%、94.4%；三真机任务均值 96.7% 对 π0.5 的 40.0%，并非单组件配平对照。
+
+## MoHA: Model-Conditioned Harness Adaptation for Long-Video Agents
+
+- [arXiv 2611.27646](https://arxiv.org/abs/2611.27646) · v1 · [最新归档](../daily/2026-11-23.zh-CN.md#arxiv-2611.27646)
+- 收录历史: [2026-11-23 (v1, new)](../daily/2026-11-23.zh-CN.md#arxiv-2611.27646)
+
+以失败校准 Trace 调整规划侧的记忆、概览和验证工具及观察侧能力分配，再单独校准观察执行；底层模型不更新。
+
+## WEIR: Watershed Exploration and Drift-Aware Prefix Shrinkage for Multi-Turn Agent Reinforcement Learning
+
+- [arXiv 2611.27570](https://arxiv.org/abs/2611.27570) · v1 · [最新归档](../daily/2026-11-23.zh-CN.md#arxiv-2611.27570)
+- 收录历史: [2026-11-23 (v1, new)](../daily/2026-11-23.zh-CN.md#arxiv-2611.27570)
+
+WEIR 用跨迭代动作前缀树、考虑历史数据漂移的价值目标，以及由评论器指导的采样预算分配，把多轮 Agent 强化学习集中在关键决策。在文本交互式家务环境 ALFWorld，3B/7B 智能体成功率为 84.83%/87.81%，CAPO 为 81.09%/84.33%。在轨迹条数匹配时，生成的 rollout token 分别是独立链 GRPO 的 0.71 倍/0.72 倍；不等同于实测用时或真实操作结果。
+
+## Fix Where It Fails: Root-Cause-Guided Agentic Harness Optimization for Scene Graph Generation
+
+- [arXiv 2611.27529](https://arxiv.org/abs/2611.27529) · v1 · [最新归档](../daily/2026-11-23.zh-CN.md#arxiv-2611.27529)
+- 收录历史: [2026-11-23 (v1, new)](../daily/2026-11-23.zh-CN.md#arxiv-2611.27529)
+
+RoHa-SGG 用独立归因代理定位场景图丢失关系的环节，再搜索修补冻结模型的推理 Harness。
+
+## NavRSI: Recursive Harness Self-Improvement for Vision-and-Language Navigation
+
+- [arXiv 2611.27499](https://arxiv.org/abs/2611.27499) · v1 · [最新归档](../daily/2026-11-23.zh-CN.md#arxiv-2611.27499)
+- 收录历史: [2026-11-23 (v1, new)](../daily/2026-11-23.zh-CN.md#arxiv-2611.27499)
+
+冻结导航代理，设计者依据失败轨迹改写工具和记忆，仅在开发时用特权诊断。Astra 在 R2R-CE val-unseen 为 85.64%；另有跨数据集和真机导航证据。
+
+## VMSA: Video Memory Skill Agent for Long Video Understanding
+
+- [arXiv 2611.27381](https://arxiv.org/abs/2611.27381) · v1 · [最新归档](../daily/2026-11-23.zh-CN.md#arxiv-2611.27381)
+- 收录历史: [2026-11-23 (v1, new)](../daily/2026-11-23.zh-CN.md#arxiv-2611.27381)
+
+VMSA 把片段、实体事件和事件上下文分开存，从成功轨迹归纳检索与核证技能并持续扩展技能库。
+
+## γ-Scape: An Agent-Centric World for Mobile Embodied Intelligence
+
+- [arXiv 2611.27306](https://arxiv.org/abs/2611.27306) · v1 · [最新归档](../daily/2026-11-23.zh-CN.md#arxiv-2611.27306)
+- 收录历史: [2026-11-23 (v1, new)](../daily/2026-11-23.zh-CN.md#arxiv-2611.27306)
+
+γ-Scape 是移动操作仿真平台。BenchForge 把结构化目标落成带参考程序和物理判据的任务，并保留多种解法；可收集交互痕迹。
+
+## HookEvo: A Framework for Coordinated Plugin Evolution on Hook-Enabled Agent Runtimes
+
+- [arXiv 2611.27294](https://arxiv.org/abs/2611.27294) · v1 · [最新归档](../daily/2026-11-23.zh-CN.md#arxiv-2611.27294)
+- 收录历史: [2026-11-23 (v1, new)](../daily/2026-11-23.zh-CN.md#arxiv-2611.27294)
+
+HookEvo 以日志诊断驱动生命周期插件迭代，候选可同时改共享状态和处理器，匹配任务验证后保留。
+
+## NavTTT: Adaptive Parametric Memory via Hierarchical Test-Time Training for Vision-and-Language Navigation
+
+- [arXiv 2611.27219](https://arxiv.org/abs/2611.27219) · v1 · [最新归档](../daily/2026-11-23.zh-CN.md#arxiv-2611.27219)
+- 收录历史: [2026-11-23 (v1, new)](../daily/2026-11-23.zh-CN.md#arxiv-2611.27219)
+
+导航条件引导快权重写入关键信息，各解码深度维持独立、回合内快权重；评估包含 VLN-CE 和真机导航，不是跨回合经验复用。
+
+## Tripwire: Robot Agents that Program Their Own Interrupts under Human Disturbance
+
+- [arXiv 2611.27182](https://arxiv.org/abs/2611.27182) · v1 · [最新归档](../daily/2026-11-23.zh-CN.md#arxiv-2611.27182)
+- 收录历史: [2026-11-23 (v1, new)](../daily/2026-11-23.zh-CN.md#arxiv-2611.27182)
+
+代理编写可动态改写的事件触发器，运行中可让冻结 VLA/WAM 返回控制。XR 仿真对同代理、工具和提示的轮询式基线，无接触 81.3% 对 61.3%（150 可解场景），任务成功 38.7% 对 31.0%（168 场景）；另有两种真机任务。
+
+## Mem-X: A Memory-Dependent Cross-Episode Benchmark for Vision-and-Language Navigation
+
+- [arXiv 2611.27166](https://arxiv.org/abs/2611.27166) · v1 · [最新归档](../daily/2026-11-23.zh-CN.md#arxiv-2611.27166)
+- 收录历史: [2026-11-23 (v1, new)](../daily/2026-11-23.zh-CN.md#arxiv-2611.27166)
+
+Mem-X 将相关导航回合组成会话，要求重定位和历史索引；2071 回合中 1204 个依赖记忆，不提供跨回合坐标变换。限导航，不能当作操作性能。
+
+## CoEvoBench: Can LLMs Drive Recursive Co-Evolution of Agentic Systems?
+
+- [arXiv 2611.27116](https://arxiv.org/abs/2611.27116) · v1 · [最新归档](../daily/2026-11-23.zh-CN.md#arxiv-2611.27116)
+- 收录历史: [2026-11-23 (v1, new)](../daily/2026-11-23.zh-CN.md#arxiv-2611.27116)
+
+CoEvoBench 让研究代理从共同初始模型和 Harness 出发，在 24 小时内一起改两者，以独立任务评估。
+
+## Exercised, Rarely Recovered: What Public Reports Say About Recovery in 50 AI Agent Harnesses and Runtimes
+
+- [arXiv 2611.27090](https://arxiv.org/abs/2611.27090) · v1 · [最新归档](../daily/2026-11-23.zh-CN.md#arxiv-2611.27090)
+- 收录历史: [2026-11-23 (v1, new)](../daily/2026-11-23.zh-CN.md#arxiv-2611.27090)
+
+按预先固定协议审核 50 个 Agent Harness 或运行时的八类恢复机制，区分公开文档、测试和真实运行证据。
+
+## AstronautBench: Measuring Agent Self-Improvement Across Episodes Through Knowledge, Evidence, and Progress
+
+- [arXiv 2611.26910](https://arxiv.org/abs/2611.26910) · v1 · [最新归档](../daily/2026-11-23.zh-CN.md#arxiv-2611.26910)
+- 收录历史: [2026-11-23 (v1, new)](../daily/2026-11-23.zh-CN.md#arxiv-2611.26910)
+
+AstronautBench 在 Outer Wilds 的世界重置回合中分别测任务进展、世界知识问答和自有轨迹证据，权重固定。
+
+## What Does a Zoom Actually Add? Decomposing Fine-Grained Perception Failures in Vision-Language Models
+
+- [arXiv 2611.26904](https://arxiv.org/abs/2611.26904) · v1 · [最新归档](../daily/2026-11-23.zh-CN.md#arxiv-2611.26904)
+- 收录历史: [2026-11-23 (v1, new)](../daily/2026-11-23.zh-CN.md#arxiv-2611.26904)
+
+把视觉二次查看拆成复用已缓存 token、孤立局部区域、对已有像素重新分词及真正获取新增像素。
+
+## Perceive Once, Escalate on Demand: Handing Off Visual KV Memory from Small to Large VLMs
+
+- [arXiv 2611.26902](https://arxiv.org/abs/2611.26902) · v1 · [最新归档](../daily/2026-11-23.zh-CN.md#arxiv-2611.26902)
+- 收录历史: [2026-11-23 (v1, new)](../daily/2026-11-23.zh-CN.md#arxiv-2611.26902)
+
+Baton 将小模型的视频 KV 映射给按需调用的大模型，后者只编码当前帧。RoboMME 与重看差约一个点，省 28–47% 计算；64 帧时每次升级约省 8 倍计算，非真机时延。
+
+## ProbeAgent: Principled Diagnosis of Agent Failures in Verifiable Environments
+
+- [arXiv 2611.26897](https://arxiv.org/abs/2611.26897) · v1 · [最新归档](../daily/2026-11-23.zh-CN.md#arxiv-2611.26897)
+- 收录历史: [2026-11-23 (v1, new)](../daily/2026-11-23.zh-CN.md#arxiv-2611.26897)
+
+ProbeAgent 从失败轨迹提出假设，并更改背景、保留疑似成因来构造可执行复测，聚类为可区分的失败模式。
+
+## MomentMem: Memorizing Key Moments for Robot Manipulation
+
+- [arXiv 2611.26745](https://arxiv.org/abs/2611.26745) · v1 · [最新归档](../daily/2026-11-23.zh-CN.md#arxiv-2611.26745)
+- 收录历史: [2026-11-23 (v1, new)](../daily/2026-11-23.zh-CN.md#arxiv-2611.26745)
+
+记忆器选关键帧，执行器从稀疏视觉记忆生成动作。VMBench 成功率 49.9%，较最强测试对照高 31.7 个百分点；少量标注新任务 43.7%，完整监督 44.3%。
+
+## Computation, Not Memory: Chain-of-Thought and State Tracking in LLM Agents
+
+- [arXiv 2610.25760](https://arxiv.org/abs/2610.25760) · v2 · [最新归档](../daily/2026-11-23.zh-CN.md#arxiv-2610.25760)
+- 收录历史: [2026-11-23 (v2, revised)](../daily/2026-11-23.zh-CN.md#arxiv-2610.25760)
+
+在小型文件锁状态追踪任务中，分开考察保留旧推理与生成当前推理。
+
+## LexiconVLA: Learning Reusable Atomic Action Codebooks for Manipulation
+
+- [arXiv 2609.36774](https://arxiv.org/abs/2609.36774) · v2 · [最新归档](../daily/2026-11-23.zh-CN.md#arxiv-2609.36774)
+- 收录历史: [2026-11-23 (v2, revised)](../daily/2026-11-23.zh-CN.md#arxiv-2609.36774)
+
+由规划器调度、按场景检索复用原子动作码本。
+
+## MemFolder: Structure-Guided Memory Folding for Efficient Agent Memory Management
+
+- [arXiv 2611.26427](https://arxiv.org/abs/2611.26427) · v1 · [最新归档](../daily/2026-11-20.zh-CN.md#arxiv-2611.26427)
+- 收录历史: [2026-11-20 (v1, new)](../daily/2026-11-20.zh-CN.md#arxiv-2611.26427)
+
+按实体、语义和时间折叠记忆，再核验事实可恢复。Mem0 三个文本榜单平均保留 99.0% 表现、记录少 50%；另测机器人记忆基准，这个数字不是闭环。
+
+## Alignment Drives Reuse: Learning Generalizable Robot-Use Agents from Heterogeneous Experience
+
+- [arXiv 2611.26376](https://arxiv.org/abs/2611.26376) · v1 · [最新归档](../daily/2026-11-20.zh-CN.md#arxiv-2611.26376)
+- 收录历史: [2026-11-20 (v1, new)](../daily/2026-11-20.zh-CN.md#arxiv-2611.26376)
+
+以统一坐标、任务规约与控制接口跨三套基准和六种本体收集经验，优化技能与编排而不更新模型权重。每代理 2700 条学习回合，冻结技能后测四种新本体和五种额外代理；不等于无交互成本。
+
+## Reasoning on Call: Efficient Agentic Robot Control for Long-Horizon Robot Manipulation
+
+- [arXiv 2611.26341](https://arxiv.org/abs/2611.26341) · v1 · [最新归档](../daily/2026-11-20.zh-CN.md#arxiv-2611.26341)
+- 收录历史: [2026-11-20 (v1, new)](../daily/2026-11-20.zh-CN.md#arxiv-2611.26341)
+
+有序交互记忆与时序进度监视器触发高层按需介入，分别处理执行修复和计划重排。RMBench 较最强代理基线成功率高 24.0 个百分点、token 少 65.3%，另有三项真机长程任务。
+
+## EmbodyAgent: Post-Training Embodied VLM Agents via Distillation, SFT, and RL
+
+- [arXiv 2611.26196](https://arxiv.org/abs/2611.26196) · v1 · [最新归档](../daily/2026-11-20.zh-CN.md#arxiv-2611.26196)
+- 收录历史: [2026-11-20 (v1, new)](../daily/2026-11-20.zh-CN.md#arxiv-2611.26196)
+
+在同一低层机器人 Python 工具上做黑盒示教蒸馏、SFT 与在线 RL。100 个隔离仿真初态依次为 0/100、14/100、84/100；不能视为开源 VLM 原生或真机能力。
+
+## LeCompass: Task-Level Execution through State-Indexed Interfaces
+
+- [arXiv 2611.25679](https://arxiv.org/abs/2611.25679) · v1 · [最新归档](../daily/2026-11-20.zh-CN.md#arxiv-2611.25679)
+- 收录历史: [2026-11-20 (v1, new)](../daily/2026-11-20.zh-CN.md#arxiv-2611.25679)
+
+给冻结 LeWM 接上状态索引的目标、潜在计划搜索与有界记忆恢复。Cube 1000 次官方 TEST 的 4 cm 到达率 86.9%；目标到达不等于多步真机操作。
+
+## A$^2$-VLA: Adapting Vision-Language-Action Policies to New Tools through Agentic Affordance Discovery
+
+- [arXiv 2611.25656](https://arxiv.org/abs/2611.25656) · v1 · [最新归档](../daily/2026-11-20.zh-CN.md#arxiv-2611.25656)
+- 收录历史: [2026-11-20 (v1, new)](../daily/2026-11-20.zh-CN.md#arxiv-2611.25656)
+
+代理在重建场景中检验工具功能区假设，复用提取技能，并把功能区编码输入 π0.5。仿真跨工具重定向 86.1%，真机三任务比 π0.5 高 30.7 个百分点；底层策略也以该特征为条件训练。
+
+## CoachSI: Self-Improvement of Robot Policies with a Language Coach
+
+- [arXiv 2611.25529](https://arxiv.org/abs/2611.25529) · v1 · [最新归档](../daily/2026-11-20.zh-CN.md#arxiv-2611.25529)
+- 收录历史: [2026-11-20 (v1, new)](../daily/2026-11-20.zh-CN.md#arxiv-2611.25529)
+
+让语言教练在收集阶段命名下一步，将成功轨迹按原任务重标注后微调。表 1：原策略 47.4%，在线教练不微调 41.9%，用纯图像教练收集后微调 56.8%，用状态教练收集后微调 59.3%；后两者推理端不用教练，结果来自 18 个仿真任务。
+
+## ActMem: From Latent Memory Reasoning to Grounded Robotic Action
+
+- [arXiv 2611.25461](https://arxiv.org/abs/2611.25461) · v1 · [最新归档](../daily/2026-11-20.zh-CN.md#arxiv-2611.25461)
+- 收录历史: [2026-11-20 (v1, new)](../daily/2026-11-20.zh-CN.md#arxiv-2611.25461)
+
+从历史视频推断当前子任务，隐藏态交给另看当前图像的动作专家。RoboMemArena 成功 71.1%；真机三类记忆任务 68.8%，较最强记忆 VLA 高 10.0 个百分点；非跨回合积累。
+
+## Recurrent Vision Language Models Solve the Shell Game
+
+- [arXiv 2611.25210](https://arxiv.org/abs/2611.25210) · v1 · [最新归档](../daily/2026-11-20.zh-CN.md#arxiv-2611.25210)
+- 收录历史: [2026-11-20 (v1, new)](../daily/2026-11-20.zh-CN.md#arxiv-2611.25210)
+
+按时间分帧组，用同层输出来重算已结束帧组的 KV 缓存，并监督每组的球位置。单 token 回答在 VET-Bench 为 100%、MET-Bench 为 99.6%；训练最多 30 次换位，在 50 次换位测试中为 99.0%，同数据同损失的无递归微调为 38.0%。是离线选项题，不是真机选杯或抓取成功率。
+
+## Agentic Harness Engineering Beta: Requirement-Centered Evolution of Agent Harnesses
+
+- [arXiv 2611.24924](https://arxiv.org/abs/2611.24924) · v1 · [最新归档](../daily/2026-11-19.zh-CN.md#arxiv-2611.24924)
+- 收录历史: [2026-11-19 (v1, new)](../daily/2026-11-19.zh-CN.md#arxiv-2611.24924)
+
+在模拟用户要求下多轮改进并验证 Harness。留出软件任务 pass@1 21.9→33.3%，token 少 40.8%；非具身。
+
+## F$^3$: What Makes Good Experience in World-Action Models?
+
+- [arXiv 2611.24708](https://arxiv.org/abs/2611.24708) · v1 · [最新归档](../daily/2026-11-19.zh-CN.md#arxiv-2611.24708)
+- 收录历史: [2026-11-19 (v1, new)](../daily/2026-11-19.zh-CN.md#arxiv-2611.24708)
+
+F³ 把成功和失败回合压缩成经核验的操作记录，学习判断何时有帮助，再通过图文前缀与动作先验注入 WAM。 对原生 Cosmos 3 Nano，MolmoSpaces 成功率 55%→67%，RoboLab 29.2%→40.0%；Fit 用了 200 个例子且未在 RoboLab 训练，但不等于部署无经验或完全不训练。
+
+## Think Offline, Act in Real Time: Self-Improving Visual Game Agents through Code
+
+- [arXiv 2611.24590](https://arxiv.org/abs/2611.24590) · v1 · [最新归档](../daily/2026-11-19.zh-CN.md#arxiv-2611.24590)
+- 收录历史: [2026-11-19 (v1, new)](../daily/2026-11-19.zh-CN.md#arxiv-2611.24590)
+
+试次间生成代码、实时由代码行动。170 关 GameWorld、最多八个试次，平均进展 47.8% 对 30.9%，不是任务成功率或真机。
+
+## Embodied Graph: A Relational World Model for Long-Horizon Tasks
+
+- [arXiv 2611.24115](https://arxiv.org/abs/2611.24115) · v1 · [最新归档](../daily/2026-11-19.zh-CN.md#arxiv-2611.24115)
+- 收录历史: [2026-11-19 (v1, new)](../daily/2026-11-19.zh-CN.md#arxiv-2611.24115)
+
+任务图在线记忆配合节点潜动力学展开；Minecraft 固定预算内取得钻石，证据限游戏及网页环境。
+
+## CoRA-VTLA: Contact-Guided Attention and Queryable Response Memory for Tactile Post-Training
+
+- [arXiv 2611.23963](https://arxiv.org/abs/2611.23963) · v1 · [最新归档](../daily/2026-11-19.zh-CN.md#arxiv-2611.23963)
+- 收录历史: [2026-11-19 (v1, new)](../daily/2026-11-19.zh-CN.md#arxiv-2611.23963)
+
+查询近期动作和接触响应，监督注意力聚焦接触区。MuJoCo 三任务 73.33% 对直接融合 50%，真机三任务 66.7%；不是跨回合记忆。
+
+## ARISE: Practical Self-Evolving Memory for Accurate and Cost-Efficient Enterprise Agents
+
+- [arXiv 2611.23588](https://arxiv.org/abs/2611.23588) · v1 · [最新归档](../daily/2026-11-19.zh-CN.md#arxiv-2611.23588)
+- 收录历史: [2026-11-19 (v1, new)](../daily/2026-11-19.zh-CN.md#arxiv-2611.23588)
+
+失败修正先写成微记忆，再压缩为通过留出测试的规则。企业工作流 SOP-Bench +10.9、τ²-bench +5.8 个百分点，不是具身实验。
+
+## On Agentic Manipulation Policies
+
+- [arXiv 2611.09892](https://arxiv.org/abs/2611.09892) · v2 · [最新归档](../daily/2026-11-19.zh-CN.md#arxiv-2611.09892)
+- 收录历史: [2026-11-09 (v1, new)](../daily/2026-11-09.zh-CN.md#arxiv-2611.09892) · [2026-11-19 (v2, revised)](../daily/2026-11-19.zh-CN.md#arxiv-2611.09892)
+
+修订文本增加图4L–N 记忆控制解读：五次练习后仅代码、仅笔记、无限制为 81.0%、82.2%、84.1%，受限媒体可相互编码，未证任一种不可缺少。
+
+## EmbodiedLab: Benchmarking Embodied Agents That Act to Know
+
+- [arXiv 2610.35385](https://arxiv.org/abs/2610.35385) · v2 · [最新归档](../daily/2026-11-19.zh-CN.md#arxiv-2610.35385)
+- 收录历史: [2026-10-27 (v1, new)](../daily/2026-10-27.zh-CN.md#arxiv-2610.35385) · [2026-11-19 (v2, revised)](../daily/2026-11-19.zh-CN.md#arxiv-2610.35385)
+
+新增判定与优化任务区分，以及容差、预算敏感性和单边消融。
+
+## T-WLA: Bridging Slow Vision and Fast Touch
+
+- [arXiv 2610.28814](https://arxiv.org/abs/2610.28814) · v2 · [最新归档](../daily/2026-11-19.zh-CN.md#arxiv-2610.28814)
+- 收录历史: [2026-10-22 (v1, new)](../daily/2026-10-22.zh-CN.md#arxiv-2610.28814) · [2026-11-19 (v2, revised)](../daily/2026-11-19.zh-CN.md#arxiv-2610.28814)
+
+新增触觉输入／更新时机消融及硬件在环命令时序。395 周期测得视觉 3.31 Hz、编辑器 9.94 Hz；台架未移动机械臂。
+
+## Evolve in Panorama, Render in View: Panoramic World State Evolution for Video World Models
+
+- [arXiv 2611.22733](https://arxiv.org/abs/2611.22733) · v1 · [最新归档](../daily/2026-11-18.zh-CN.md#arxiv-2611.22733)
+- 收录历史: [2026-11-18 (v1, new)](../daily/2026-11-18.zh-CN.md#arxiv-2611.22733)
+
+PanoEvo 在全景潜空间持续更新视野外场景状态，再由独立透视渲染器生成指定视角。
+
+## EvoSkill-S1: Evolving Reusable Skills with Genetic-Inspired Operators
+
+- [arXiv 2611.22610](https://arxiv.org/abs/2611.22610) · v1 · [最新归档](../daily/2026-11-18.zh-CN.md#arxiv-2611.22610)
+- 收录历史: [2026-11-18 (v1, new)](../daily/2026-11-18.zh-CN.md#arxiv-2611.22610)
+
+EvoSkill-S1 根据困难失败选择父技能，应用五类演化算子，并用奖励决定写回哪些候选技能。
+
+## PlaceTally: A Test-Time Memory Model for Constructing Place Graphs
+
+- [arXiv 2611.22608](https://arxiv.org/abs/2611.22608) · v1 · [最新归档](../daily/2026-11-18.zh-CN.md#arxiv-2611.22608)
+- 收录历史: [2026-11-18 (v1, new)](../daily/2026-11-18.zh-CN.md#arxiv-2611.22608)
+
+PlaceTally 在未知查询时建立地点图，再用冻结 VLM 对每个地点计数，避免重访重复计数。
+
+## InteractVLA: Turning VLAs into Interactive Tools for Agentic Robotic Manipulation
+
+- [arXiv 2611.22584](https://arxiv.org/abs/2611.22584) · v1 · [最新归档](../daily/2026-11-18.zh-CN.md#arxiv-2611.22584)
+- 收录历史: [2026-11-18 (v1, new)](../daily/2026-11-18.zh-CN.md#arxiv-2611.22584)
+
+让视觉语言代理经双向几何接口引导预训练流式VLA达到末端位姿，再查看动作提案与相机重投影以修正。
+
+## MillBill: A Machining Agent with Geometric Feedback
+
+- [arXiv 2611.22565](https://arxiv.org/abs/2611.22565) · v1 · [最新归档](../daily/2026-11-18.zh-CN.md#arxiv-2611.22565)
+- 收录历史: [2026-11-18 (v1, new)](../daily/2026-11-18.zh-CN.md#arxiv-2611.22565)
+
+MillBill 将语言模型的加工决策与几何工具路径生成、去料仿真及反馈分开。
+
+## When Agent Skills Go Stale: Runtime Behavior and Selective Maintenance in Evolving Environments
+
+- [arXiv 2611.22525](https://arxiv.org/abs/2611.22525) · v1 · [最新归档](../daily/2026-11-18.zh-CN.md#arxiv-2611.22525)
+- 收录历史: [2026-11-18 (v1, new)](../daily/2026-11-18.zh-CN.md#arxiv-2611.22525)
+
+选择性维护回放成功轨迹中的检查步骤，修复受影响的技能条目并验证，局部无法修复时重建。
+
+## Escaping Latent Traps by Remembering: Training-Free Episodic Kernel Repulsion for World-Model Planning
+
+- [arXiv 2611.22470](https://arxiv.org/abs/2611.22470) · v1 · [最新归档](../daily/2026-11-18.zh-CN.md#arxiv-2611.22470)
+- 收录历史: [2026-11-18 (v1, new)](../daily/2026-11-18.zh-CN.md#arxiv-2611.22470)
+
+EKR 在冻结潜空间规划器上加无需训练的代价项，通过带新颖性门控的回合内记忆，减少对已访问潜状态的重访。
+
+## Think Once, Act Fast: Cost-Effective Recursive Self-Improvement for Decision Model Harness
+
+- [arXiv 2611.22432](https://arxiv.org/abs/2611.22432) · v1 · [最新归档](../daily/2026-11-18.zh-CN.md#arxiv-2611.22432)
+- 收录历史: [2026-11-18 (v1, new)](../daily/2026-11-18.zh-CN.md#arxiv-2611.22432)
+
+JevRSI 将 Jev 式快决策与异步 LLM 开发结合；可更新模块包括程序、状态记忆、世界模型，检索结合上下文相关性和历史效用。
+
+## Beyond Episodic Recall: Experience-to-Knowledge Evolution for Lifelong Embodied Navigation
+
+- [arXiv 2611.22321](https://arxiv.org/abs/2611.22321) · v1 · [最新归档](../daily/2026-11-18.zh-CN.md#arxiv-2611.22321)
+- 收录历史: [2026-11-18 (v1, new)](../daily/2026-11-18.zh-CN.md#arxiv-2611.22321)
+
+EvoNav在线把观测整合成稀疏且关联的经验原子，慢速提取环境结构知识供后续目标检索。
+
+## Inertial Video World Models
+
+- [arXiv 2611.22314](https://arxiv.org/abs/2611.22314) · v1 · [最新归档](../daily/2026-11-18.zh-CN.md#arxiv-2611.22314)
+- 收录历史: [2026-11-18 (v1, new)](../daily/2026-11-18.zh-CN.md#arxiv-2611.22314)
+
+InertialWorld 按动作运输持久局部载体，同时保留场景对齐的密集网格，再通过门控融合至下一视频状态。
+
+## Similar Is Not Useful: Selecting In-Context Demonstrations by Closed-Loop Utility
+
+- [arXiv 2611.22295](https://arxiv.org/abs/2611.22295) · v1 · [最新归档](../daily/2026-11-18.zh-CN.md#arxiv-2611.22295)
+- 收录历史: [2026-11-18 (v1, new)](../daily/2026-11-18.zh-CN.md#arxiv-2611.22295)
+
+保持 RICL／π₀-FAST 冻结，估计示教对闭环任务的实际收益，而非按 DINOv2 相似度筛选示教池。
+
+## Perception into Imagination: Executable Memory for World Models
+
+- [arXiv 2611.22294](https://arxiv.org/abs/2611.22294) · v1 · [最新归档](../daily/2026-11-18.zh-CN.md#arxiv-2611.22294)
+- 收录历史: [2026-11-18 (v1, new)](../daily/2026-11-18.zh-CN.md#arxiv-2611.22294)
+
+显式感知记忆与隐状态动力学同时滚动，让变化的记忆读出参与奖励预测。
+
+## When the World Is the Test Suite: Agentic Intelligence for the Physical World
+
+- [arXiv 2611.22291](https://arxiv.org/abs/2611.22291) · v1 · [最新归档](../daily/2026-11-18.zh-CN.md#arxiv-2611.22291)
+- 收录历史: [2026-11-18 (v1, new)](../daily/2026-11-18.zh-CN.md#arxiv-2611.22291)
+
+以物理执行作为机器人代码代理缺失的测试套件，区分代码生成、验证与经验沉淀。
+
+## Heave-Ho: Decentralized Long-Horizon Multi-Humanoid Collaboration
+
+- [arXiv 2611.22275](https://arxiv.org/abs/2611.22275) · v1 · [最新归档](../daily/2026-11-18.zh-CN.md#arxiv-2611.22275)
+- 收录历史: [2026-11-18 (v1, new)](../daily/2026-11-18.zh-CN.md#arxiv-2611.22275)
+
+结合仅依赖局部观测的全身控制与语音领导者—跟随者同步，支持多人形机器人协作。
+
+## Reconfiguring Procedural Knowledge for Compositional Robot Skill Adaptation
+
+- [arXiv 2611.22174](https://arxiv.org/abs/2611.22174) · v1 · [最新归档](../daily/2026-11-18.zh-CN.md#arxiv-2611.22174)
+- 收录历史: [2026-11-18 (v1, new)](../daily/2026-11-18.zh-CN.md#arxiv-2611.22174)
+
+RecPo 在多视角下存储技能引起的状态转移，部署时从关系库绑定并组合技能，完成只给部分规范的任务。
+
+## EvoDisco: Strategy Discovery for Evolving Agent Memory
+
+- [arXiv 2611.22102](https://arxiv.org/abs/2611.22102) · v1 · [最新归档](../daily/2026-11-18.zh-CN.md#arxiv-2611.22102)
+- 收录历史: [2026-11-18 (v1, new)](../daily/2026-11-18.zh-CN.md#arxiv-2611.22102)
+
+EvoDisco 学习何时及如何压缩、细化、关联和重组记忆；双层适应度分别评价检索效果与近期策略选择。
+
+## SkillBuffBench: Measuring What Agent Skills Contribute across Harnesses, Models, Skill Access Modes and Memory
+
+- [arXiv 2611.22017](https://arxiv.org/abs/2611.22017) · v1 · [最新归档](../daily/2026-11-18.zh-CN.md#arxiv-2611.22017)
+- 收录历史: [2026-11-18 (v1, new)](../daily/2026-11-18.zh-CN.md#arxiv-2611.22017)
+
+SkillBuffBench 在配对任务中交叉比较无技能、人工选对技能和库内自动调用，并控制记忆、模型与执行框架。
+
+## DeltaHarness: Self-Evolving Harnesses for Resource-Adaptive Tool Execution
+
+- [arXiv 2611.21688](https://arxiv.org/abs/2611.21688) · v1 · [最新归档](../daily/2026-11-18.zh-CN.md#arxiv-2611.21688)
+- 收录历史: [2026-11-18 (v1, new)](../daily/2026-11-18.zh-CN.md#arxiv-2611.21688)
+
+DeltaHarness 根据冷启动实测修订调度、执行计划和后续试验，并用独立确认组把关替换。
+
+## AdaRSI: On-Demand Recursive Self-Improvement for Embodied Agents
+
+- [arXiv 2610.20474](https://arxiv.org/abs/2610.20474) · v2 · [最新归档](../daily/2026-11-18.zh-CN.md#arxiv-2610.20474)
+- 收录历史: [2026-11-18 (v2, revised)](../daily/2026-11-18.zh-CN.md#arxiv-2610.20474)
+
+AdaRSI 让具身代理根据失败选择要修复的操作步骤，改写流程并按需收集数据训练专用 VLA。
+
+## Let the Mind Conceive, Let the Hand Achieve: Coupling Grounded Action and Progress Evaluation for Long-Horizon Manipulation
+
+- [arXiv 2610.18352](https://arxiv.org/abs/2610.18352) · v2 · [最新归档](../daily/2026-11-18.zh-CN.md#arxiv-2610.18352)
+- 收录历史: [2026-11-18 (v2, revised)](../daily/2026-11-18.zh-CN.md#arxiv-2610.18352)
+
+Orchestra 让子任务共享完成记录，同时交接时清除旧局部历史并重新定位新目标。
+
+## Lazy-MOSAIC: Accelerating Skill-Centric Manipulation Planning with Learned Skill-Effect World Models
+
+- [arXiv 2611.21517](https://arxiv.org/abs/2611.21517) · v1 · [最新归档](../daily/2026-11-17.zh-CN.md#arxiv-2611.21517)
+- 收录历史: [2026-11-17 (v1, new)](../daily/2026-11-17.zh-CN.md#arxiv-2611.21517)
+
+用低成本技能效果世界模型提出候选，只对有希望的候选执行昂贵物理校验。
+
+## Lost in the Hallway: Benchmarking Persistent Spatial Memory Across Revisits
+
+- [arXiv 2611.21485](https://arxiv.org/abs/2611.21485) · v1 · [最新归档](../daily/2026-11-17.zh-CN.md#arxiv-2611.21485)
+- 收录历史: [2026-11-17 (v1, new)](../daily/2026-11-17.zh-CN.md#arxiv-2611.21485)
+
+ReSpaceBench 通过含同类房间干扰与跨回合物体变化的受控漫游视频，测试重访房间身份、持久状态追踪与下游推理。
+
+## Cooperative Mobile Manipulation using Learned Dynamical Systems
+
+- [arXiv 2611.21198](https://arxiv.org/abs/2611.21198) · v1 · [最新归档](../daily/2026-11-17.zh-CN.md#arxiv-2611.21198)
+- 收录历史: [2026-11-17 (v1, new)](../daily/2026-11-17.zh-CN.md#arxiv-2611.21198)
+
+选择相容的已学单体动力系统，并调整时序以协同执行。
+
+## ReuseMem: One Memory, Multiple Goals in Robot Manipulation
+
+- [arXiv 2611.21115](https://arxiv.org/abs/2611.21115) · v1 · [最新归档](../daily/2026-11-17.zh-CN.md#arxiv-2611.21115)
+- 收录历史: [2026-11-17 (v1, new)](../daily/2026-11-17.zh-CN.md#arxiv-2611.21115)
+
+在目标未知时写入视觉历史，再学习按目标检索证据并与当前场景融合控制。
+
+## ForceHarness: Turning Force into Action and Physics for Frozen Frontier Models
+
+- [arXiv 2611.21099](https://arxiv.org/abs/2611.21099) · v1 · [最新归档](../daily/2026-11-17.zh-CN.md#arxiv-2611.21099)
+- 收录历史: [2026-11-17 (v1, new)](../daily/2026-11-17.zh-CN.md#arxiv-2611.21099)
+
+为冻结多模态智能体增加带局部力控的自主终止接触技能，将力迹转换成物理量摘要。
+
+## Multi-CONDOR: Learning Multistable Motion Primitives from Demonstration
+
+- [arXiv 2611.21059](https://arxiv.org/abs/2611.21059) · v1 · [最新归档](../daily/2026-11-17.zh-CN.md#arxiv-2611.21059)
+- 收录历史: [2026-11-17 (v1, new)](../daily/2026-11-17.zh-CN.md#arxiv-2611.21059)
+
+学习可收敛到不同有效目标的多稳态动力学原语。
+
+## Learning and Verifying Progress: Closed-Loop Agentic Planning with Progress-Enhanced Execution for Long-Horizon Vision-Language Navigation
+
+- [arXiv 2611.20676](https://arxiv.org/abs/2611.20676) · v1 · [最新归档](../daily/2026-11-17.zh-CN.md#arxiv-2611.20676)
+- 收录历史: [2026-11-17 (v1, new)](../daily/2026-11-17.zh-CN.md#arxiv-2611.20676)
+
+LeaP-VLN在推进前核验进展，偏离时显式恢复，用纠正动作和进展标签训练执行器。
+
+## AdMem: Expectation-Grounded Procedural Memory for Long-Horizon Task-Solving Agents
+
+- [arXiv 2611.20605](https://arxiv.org/abs/2611.20605) · v1 · [最新归档](../daily/2026-11-17.zh-CN.md#arxiv-2611.20605)
+- 收录历史: [2026-11-17 (v1, new)](../daily/2026-11-17.zh-CN.md#arxiv-2611.20605)
+
+AdMem 用实际动作结果对照事前预期，再用估计效用辅助文本程序检索、淘汰与整合。
+
+## ReRead: Wrong Predictions, Useful Representations - Correcting Frozen Robot Policies by Re-reading Their Own Representations
+
+- [arXiv 2611.20465](https://arxiv.org/abs/2611.20465) · v1 · [最新归档](../daily/2026-11-17.zh-CN.md#arxiv-2611.20465)
+- 收录历史: [2026-11-17 (v1, new)](../daily/2026-11-17.zh-CN.md#arxiv-2611.20465)
+
+加装离线训练的动作残差头，重读冻结机器人骨干的当前与前两步缓存。
+
+## DexFormer 2.0: Towards a Cross-Embodiment Foundation Policy for Dexterous Grasping
+
+- [arXiv 2611.20273](https://arxiv.org/abs/2611.20273) · v1 · [最新归档](../daily/2026-11-17.zh-CN.md#arxiv-2611.20273)
+- 收录历史: [2026-11-17 (v1, new)](../daily/2026-11-17.zh-CN.md#arxiv-2611.20273)
+
+以带掩码的统一关节接口、运动链注意力和Transformer-XL历史支撑跨本体灵巧策略。
+
+## A Matrix with Steps: An Episodic and Procedural Memory Method for Tool-Using Agents and Robots
+
+- [arXiv 2611.20230](https://arxiv.org/abs/2611.20230) · v1 · [最新归档](../daily/2026-11-17.zh-CN.md#arxiv-2611.20230)
+- 收录历史: [2026-11-17 (v1, new)](../daily/2026-11-17.zh-CN.md#arxiv-2611.20230)
+
+A Matrix with Steps 将关联矩阵检索与有序步骤记录分离，只把外部核验的结果视为证据，不采用代理自报成功。
+
+## EgoSwarm: Learning Decentralized Robot Swarm Intelligence from Human Swarm Demonstrations
+
+- [arXiv 2611.20100](https://arxiv.org/abs/2611.20100) · v1 · [最新归档](../daily/2026-11-17.zh-CN.md#arxiv-2611.20100)
+- 收录历史: [2026-11-17 (v1, new)](../daily/2026-11-17.zh-CN.md#arxiv-2611.20100)
+
+把多人第一视角协作对齐为局部监督，训练仅使用有限邻居消息的去中心化SwarmVLA。
+
+## CRAFT: A Robot-Agent Harness with Scope-Aware Adaptation
+
+- [arXiv 2611.19952](https://arxiv.org/abs/2611.19952) · v1 · [最新归档](../daily/2026-11-17.zh-CN.md#arxiv-2611.19952)
+- 收录历史: [2026-11-17 (v1, new)](../daily/2026-11-17.zh-CN.md#arxiv-2611.19952)
+
+把物理执行成功与满足局部要求分开，用具体记忆、显式规则和学习泛化共同适应纠正。
+
+## AgenticJevNav: Agentic Object Search and Navigation via Event-Driven Verification
+
+- [arXiv 2611.19912](https://arxiv.org/abs/2611.19912) · v1 · [最新归档](../daily/2026-11-17.zh-CN.md#arxiv-2611.19912)
+- 收录历史: [2026-11-17 (v1, new)](../daily/2026-11-17.zh-CN.md#arxiv-2611.19912)
+
+由保留目标控制权的智能体进行受约束执行，并通过证据记忆在失败或进展停滞时触发Jev验证。
+
+## Remember, Replay, Adapt: Learning from Past Experience in Online Vision-and-Language Navigation
+
+- [arXiv 2611.19901](https://arxiv.org/abs/2611.19901) · v1 · [最新归档](../daily/2026-11-17.zh-CN.md#arxiv-2611.19901)
+- 收录历史: [2026-11-17 (v1, new)](../daily/2026-11-17.zh-CN.md#arxiv-2611.19901)
+
+R2A 按新指令检索成功和失败的导航回合，再相对冻结先验适配以限制策略漂移。
+
+## MARS: Dynamic Routing of Reinforcement-Learned Atomic Skills for Multi-Stage Robotic Manipulation
+
+- [arXiv 2611.19324](https://arxiv.org/abs/2611.19324) · v1 · [最新归档](../daily/2026-11-17.zh-CN.md#arxiv-2611.19324)
+- 收录历史: [2026-11-17 (v1, new)](../daily/2026-11-17.zh-CN.md#arxiv-2611.19324)
+
+依靠时序状态与技能语义，在冻结VLA与独立RL训练的阶段策略之间路由。
+
+## VLN-Flash: Parallel Action Decoding with Adaptive Execution for Vision-and-Language Navigation
+
+- [arXiv 2611.19287](https://arxiv.org/abs/2611.19287) · v1 · [最新归档](../daily/2026-11-17.zh-CN.md#arxiv-2611.19287)
+- 收录历史: [2026-11-17 (v1, new)](../daily/2026-11-17.zh-CN.md#arxiv-2611.19287)
+
+并行解码短程导航动作前缀，并根据分数差动态调整执行长度。
+
+## HospitalBench: Diagnosing Where and Why Embodied Agents Fail on Long Hospital Task Chains
+
+- [arXiv 2611.19274](https://arxiv.org/abs/2611.19274) · v1 · [最新归档](../daily/2026-11-17.zh-CN.md#arxiv-2611.19274)
+- 收录历史: [2026-11-17 (v1, new)](../daily/2026-11-17.zh-CN.md#arxiv-2611.19274)
+
+构建具有因果依赖的医院任务链，诊断失败阶段、恢复与位姿漂移。
+
+## Can an Agent Rethink What It Knows? Selective Scene Memory Updates in a Changing World
+
+- [arXiv 2611.19227](https://arxiv.org/abs/2611.19227) · v1 · [最新归档](../daily/2026-11-17.zh-CN.md#arxiv-2611.19227)
+- 收录历史: [2026-11-17 (v1, new)](../daily/2026-11-17.zh-CN.md#arxiv-2611.19227)
+
+用冻结4B模型及后层 LoRA 测试参数化场景记忆的选择性修改，要求改动和保留的事实同时正确。
+
+## Self-Calibrating Vision-Agent-Action: Deploying Pick-and-Place to New Robot Cells without Demonstrations or Fine-Tuning
+
+- [arXiv 2611.19198](https://arxiv.org/abs/2611.19198) · v1 · [最新归档](../daily/2026-11-17.zh-CN.md#arxiv-2611.19198)
+- 收录历史: [2026-11-17 (v1, new)](../daily/2026-11-17.zh-CN.md#arxiv-2611.19198)
+
+通过机器人运动自行标定相机和动作几何，并以实测深度规划抓取，无需示范或微调。
+
+## RoboCoEvo: Expanding Robot Capabilities through Agent-Policy Co-Evolution
+
+- [arXiv 2611.19081](https://arxiv.org/abs/2611.19081) · v1 · [最新归档](../daily/2026-11-17.zh-CN.md#arxiv-2611.19081)
+- 收录历史: [2026-11-17 (v1, new)](../daily/2026-11-17.zh-CN.md#arxiv-2611.19081)
+
+交替修订智能体编写的失败检测与恢复程序，并用纠正经验对VLA后训练。
+
+## Self-Improvement Memory Enables Continual Recursive Self-Improvement
+
+- [arXiv 2611.18856](https://arxiv.org/abs/2611.18856) · v1 · [最新归档](../daily/2026-11-17.zh-CN.md#arxiv-2611.18856)
+- 收录历史: [2026-11-17 (v1, new)](../daily/2026-11-17.zh-CN.md#arxiv-2611.18856)
+
+Self-Improvement Memory 保存 Harness 修改的动机、预期与观察结果、评测背景；这是优化器记忆，不是执行策略记忆。
+
+## ToM-2 Understanding Statements for Teacher-Guided Preference Learning
+
+- [arXiv 2608.11229](https://arxiv.org/abs/2608.11229) · v2 · [最新归档](../daily/2026-11-17.zh-CN.md#arxiv-2608.11229)
+- 收录历史: [2026-11-17 (v2, revised)](../daily/2026-11-17.zh-CN.md#arxiv-2608.11229)
+
+ToM-2 让学习者显式纠正教师对其当前偏好理解的估计。
+
+## DSSP: Diffusion State Space Policy with Full-History Encoding
+
+- [arXiv 2605.14598](https://arxiv.org/abs/2605.14598) · v3 · [最新归档](../daily/2026-11-17.zh-CN.md#arxiv-2605.14598)
+- 收录历史: [2026-11-17 (v3, revised)](../daily/2026-11-17.zh-CN.md#arxiv-2605.14598)
+
+DSSP 以状态空间模型压缩完整观察历史，为扩散动作生成提供条件。
+
+## LLM-Flax: LLM-Generated Rules and Object Guidance for Neuro-Symbolic Task Planning
+
+- [arXiv 2604.26569](https://arxiv.org/abs/2604.26569) · v2 · [最新归档](../daily/2026-11-17.zh-CN.md#arxiv-2604.26569)
+- 收录历史: [2026-11-17 (v2, revised)](../daily/2026-11-17.zh-CN.md#arxiv-2604.26569)
+
+LLM-Flax 让语言模型帮助生成符号规划规则、筛选对象并处理规划超时。
 
 ## Vision-Language-Action Models: A Life-Cycle Survey of Design, Training and Deployment
 
@@ -94,13 +1676,6 @@ Self-Building Labs结合代理生成数字孪生、设备接口和操作流程�
 - 收录历史: [2026-11-13 (v1, new)](../daily/2026-11-13.zh-CN.md#arxiv-2611.16386)
 
 CGEM 在 critic 预测最终成功概率明显改变时写入进展或失败记忆，并在对应子任务完成后删除失败记录。
-
-## What Can a VLA Learn from the Agent That Calls It? Task-Level Experience Distillation for Embodied Navigation
-
-- [arXiv 2611.16246](https://arxiv.org/abs/2611.16246) · v1 · [最新归档](../daily/2026-11-13.zh-CN.md#arxiv-2611.16246)
-- 收录历史: [2026-11-13 (v1, new)](../daily/2026-11-13.zh-CN.md#arxiv-2611.16246)
-
-H2E 将 LLM 调度成功的导航经历蒸馏进 VLA，保留原任务指令，屏蔽绕路动作损失并重标停止状态。
 
 ## BWM-Forge: Agentic World Programming for Embodied Intelligence
 
@@ -451,13 +2026,6 @@ RAGu几何变换检索示范，以相容稠密轨迹引导冻结VLA流推理。
 - 收录历史: [2026-11-10 (v2, revised)](../daily/2026-11-10.zh-CN.md#arxiv-2605.30326)
 
 增加重复评估、全任务分析、示范规模实验及匹配仿真/真机的种子任务到变体比较；变体数量由208修正为200。
-
-## On Agentic Manipulation Policies
-
-- [arXiv 2611.09892](https://arxiv.org/abs/2611.09892) · v1 · [最新归档](../daily/2026-11-09.zh-CN.md#arxiv-2611.09892)
-- 收录历史: [2026-11-09 (v1, new)](../daily/2026-11-09.zh-CN.md#arxiv-2611.09892)
-
-AMP1 让通用模型编写并执行机器人控制代码，并可加入跨回合持久记忆。
 
 ## Computer-Use Agents Are Embodied Generalists
 
@@ -815,13 +2383,6 @@ Auto-E2H 利用简单任务的反向轨迹及迭代过滤数据学习困难操�
 - 收录历史: [2026-11-04 (v1, new)](../daily/2026-11-04.zh-CN.md#arxiv-2611.05320)
 
 代码智能体依据一次校准轨迹构建场景、控制器和判定器，再渲染多视角动作标注数据。
-
-## Asynchronous Robot Policies
-
-- [arXiv 2611.05155](https://arxiv.org/abs/2611.05155) · v1 · [最新归档](../daily/2026-11-04.zh-CN.md#arxiv-2611.05155)
-- 收录历史: [2026-11-04 (v1, new)](../daily/2026-11-04.zh-CN.md#arxiv-2611.05155)
-
-慢速VLM更新语义记忆，快速视觉动作专家控制；训练显式处理记忆过期和延迟。
 
 ## Do Agentic Policies Need to Look at Every Step? Geometric Abstraction for Reasoning and Action
 
@@ -1222,13 +2783,6 @@ RSIFlow依据执行反馈选择模型、Harness或产物干预，并更新元Har
 
 Spotter让具身策略主导执行，由VLM选择性反思和修复。
 
-## 2AM: Grounding Agent-Side Memory as Guidance for Steerable Action Models in Long-Horizon Manipulation
-
-- [arXiv 2609.11308](https://arxiv.org/abs/2609.11308) · v2 · [最新归档](../daily/2026-11-03.zh-CN.md#arxiv-2609.11308)
-- 收录历史: [2026-11-03 (v2, revised)](../daily/2026-11-03.zh-CN.md#arxiv-2609.11308)
-
-Agent侧记忆为动作模型提供结构化指导以执行长时序操作。
-
 ## Macro-Operator Generation and Predicate Selection for TAMP Operator Learning
 
 - [arXiv 2608.23629](https://arxiv.org/abs/2608.23629) · v3 · [最新归档](../daily/2026-11-03.zh-CN.md#arxiv-2608.23629)
@@ -1424,13 +2978,6 @@ P-ContextBench超越事实回忆，评测时间状态重建与证据支持的行
 - 收录历史: [2026-11-02 (v1, new)](../daily/2026-11-02.zh-CN.md#arxiv-2610.40832)
 
 利用循环共享场景表示，从因果单目视频联合重建相机、场景、双手及稠密接触。
-
-## CaPtain: A Pipeline for Post-Training Code-as-Policy Robot Agents
-
-- [arXiv 2610.40799](https://arxiv.org/abs/2610.40799) · v1 · [最新归档](../daily/2026-11-02.zh-CN.md#arxiv-2610.40799)
-- 收录历史: [2026-11-02 (v1, new)](../daily/2026-11-02.zh-CN.md#arxiv-2610.40799)
-
-通过合成SFT与多轮RL训练4B代码策略机器人，利用特权物理状态评论家分配信用。
 
 ## More Rules, Longer Lists? Benchmarking Self-Evolving Agents on a Hidden-Rule Curriculum
 
@@ -2048,13 +3595,6 @@ RoboDoctor通过持久化理由、尝试方法、结果及复用条件，将诊�
 
 WorldPager将int4世界模型KV分存GPU、锁页DRAM和NVMe；依据预测相机位姿预取，未命中使用旧条目而不等待，异步写回并在原生时域外重映射位置。 “零停顿”不含反量化/写回且允许旧检索，并非零开销或16fps实时。计时仅单场景/种子及单实体硬盘，慢盘以软件模拟。质量证据仅MG2，长间隔3场景/5种子；纹理漂移仍存在。基线为重实现，并非原系统。
 
-## EmbodiedLab: Benchmarking Embodied Agents That Act to Know
-
-- [arXiv 2610.35385](https://arxiv.org/abs/2610.35385) · v1 · [最新归档](../daily/2026-10-27.zh-CN.md#arxiv-2610.35385)
-- 收录历史: [2026-10-27 (v1, new)](../daily/2026-10-27.zh-CN.md#arxiv-2610.35385)
-
-EmbodiedLab要求代理通过操作仿真仪器发现未知定量属性，同时检查答案、回合内测量证据及所需物理状态。 完全仿真的科学装置；评估模型加原生编码harness而非孤立模型。技能接收者与教师代理不同，实验数量有限；参考程序可解不代表真机实验室迁移。
-
 ## RetroNav: Scene-Grounded Retrospection and Retry for Self-Evolving Lifelong Navigation
 
 - [arXiv 2610.35172](https://arxiv.org/abs/2610.35172) · v1 · [最新归档](../daily/2026-10-27.zh-CN.md#arxiv-2610.35172)
@@ -2454,26 +3994,12 @@ HEX 结合标准化身体部位状态、混合专家本体状态预测器、紧�
 
 原子子任务信用分配和瓶颈探索改善长程 RL；真机相对 PPO 提高 8.0 个百分点，训练在重建仿真中完成。
 
-## GeoMem-VLA: Internalizing 3D Scene Understanding into Temporal Memory for Vision-Language-Action Models
-
-- [arXiv 2610.29866](https://arxiv.org/abs/2610.29866) · v1 · [最新归档](../daily/2026-10-22.zh-CN.md#arxiv-2610.29866)
-- 收录历史: [2026-10-22 (v1, new)](../daily/2026-10-22.zh-CN.md#arxiv-2610.29866)
-
-仅训练时使用的几何监督与时序记忆改善了同底座 VLA；各基准专门适配且记忆逐回合清空，限制了泛化与记忆结论。
-
 ## CausGround: Causal Interaction Grounding for Adaptive Embodied Planning
 
 - [arXiv 2610.29702](https://arxiv.org/abs/2610.29702) · v1 · [最新归档](../daily/2026-10-22.zh-CN.md#arxiv-2610.29702)
 - 收录历史: [2026-10-22 (v1, new)](../daily/2026-10-22.zh-CN.md#arxiv-2610.29702)
 
 离线因果知识库改善规划，但 RoboCasa 采用回放式高层评估，部署时知识库不增长。
-
-## From VLM Planners to Robotic Agents: Self-Evolving Harnesses for History-Dependent Manipulation
-
-- [arXiv 2610.29560](https://arxiv.org/abs/2610.29560) · v1 · [最新归档](../daily/2026-10-22.zh-CN.md#arxiv-2610.29560)
-- 收录历史: [2026-10-22 (v1, new)](../daily/2026-10-22.zh-CN.md#arxiv-2610.29560)
-
-离线修订 harness 将 RoboMME 成功率从 44.38% 提高到 51.38%；运行上下文重置，所述修复不构成新技能发现。
 
 ## Plan First, Act Later: Streaming Reasoning for Executable Memory in Robot Control
 
@@ -2495,13 +4021,6 @@ critic 加权残差学习被 ACT 吸收：关闭残差后的成功率从 16% 提
 - 收录历史: [2026-10-22 (v1, new)](../daily/2026-10-22.zh-CN.md#arxiv-2610.28882)
 
 用 INR 权重差存储回合视频，问答优于随机水平；离线动作回归尚不能证明闭环控制或可扩展检索。
-
-## T-WLA: Bridging Slow Vision and Fast Touch
-
-- [arXiv 2610.28814](https://arxiv.org/abs/2610.28814) · v1 · [最新归档](../daily/2026-10-22.zh-CN.md#arxiv-2610.28814)
-- 收录历史: [2026-10-22 (v1, new)](../daily/2026-10-22.zh-CN.md#arxiv-2610.28814)
-
-快速触觉编辑器修正待执行动作，但无触觉版本已接近完整模型表现，限制了可归因于触觉的增益。
 
 ## HarnessPAI: An Evolving Harness for Physical AI
 
@@ -2586,13 +4105,6 @@ Skill-DAG 记忆与按状态选择的 Skill-GNN 复用成功技能组合；ALFWo
 - 收录历史: [2026-10-20 (v1, new)](../daily/2026-10-20.zh-CN.md#arxiv-2610.26846)
 
 触觉 RGB 图像接入视觉接口，结合少样本演示与交互记忆做接触操作。
-
-## RoboValue: A Fine-Grained Sim-and-Real Benchmark for Unified Evaluation of Robotic Value Models
-
-- [arXiv 2610.26663](https://arxiv.org/abs/2610.26663) · v1 · [最新归档](../daily/2026-10-20.zh-CN.md#arxiv-2610.26663)
-- 收录历史: [2026-10-20 (v1, new)](../daily/2026-10-20.zh-CN.md#arxiv-2610.26663)
-
-15 个模拟和 20 个真实任务，从任务状态、进度、失败恢复和价值一致性评估 value model，超出成功/失败二分类。
 
 ## Compile Once, Run Cheap: Frozen, Portable Skills for Embodied Agents, and What Recursive Self-Improvement Adds
 

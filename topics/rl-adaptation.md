@@ -2,7 +2,1036 @@
 
 [English](rl-adaptation.md) | [简体中文](rl-adaptation.zh-CN.md) | [All topics](README.md)
 
-306 unique papers. These are navigation summaries; consult the daily entries for full metrics, caveats, and code status.
+451 unique papers. These are navigation summaries; consult the daily entries for full metrics, caveats, and code status.
+
+## Reward-Tilted Noise for Generative Robot Policies
+
+- [arXiv 2612.03730](https://arxiv.org/abs/2612.03730) · v1 · [Latest entry](../daily/2026-12-03.md#arxiv-2612.03730)
+- Coverage history: [2026-12-03 (v1, new)](../daily/2026-12-03.md#arxiv-2612.03730)
+
+Learns a noise actor for a frozen generative robot policy from the critic's actions and values.
+
+## Noise-Space Safety Corrector for Vision-Language-Action Models
+
+- [arXiv 2612.03665](https://arxiv.org/abs/2612.03665) · v1 · [Latest entry](../daily/2026-12-03.md#arxiv-2612.03665)
+- Coverage history: [2026-12-03 (v1, new)](../daily/2026-12-03.md#arxiv-2612.03665)
+
+Corrects a frozen VLA's input noise subject to constraints on the resulting action chunk.
+
+## World-as-Prompt: Rewriting Robot Observations for Robust Policy Execution
+
+- [arXiv 2612.03472](https://arxiv.org/abs/2612.03472) · v1 · [Latest entry](../daily/2026-12-03.md#arxiv-2612.03472)
+- Coverage history: [2026-12-03 (v1, new)](../daily/2026-12-03.md#arxiv-2612.03472)
+
+Re-renders shifted RGB observations into a frozen policy's visual domain using a reference, appearance instructions and estimated depth.
+
+## Safe Recovery from Uncertainty for Learned Robot Policies using Jacobian Descent
+
+- [arXiv 2612.03427](https://arxiv.org/abs/2612.03427) · v1 · [Latest entry](../daily/2026-12-03.md#arxiv-2612.03427)
+- Coverage history: [2026-12-03 (v1, new)](../daily/2026-12-03.md#arxiv-2612.03427)
+
+Uses multi-objective Jacobian descent to recover toward training-domain states under observation ambiguity.
+
+## CHORD: Rollout-Free Off-Policy Replay of the Denoising Chain for Sample-Efficient Diffusion-Policy Reinforcement Learning
+
+- [arXiv 2612.02746](https://arxiv.org/abs/2612.02746) · v1 · [Latest entry](../daily/2026-12-03.md#arxiv-2612.02746)
+- Coverage history: [2026-12-03 (v1, new)](../daily/2026-12-03.md#arxiv-2612.02746)
+
+Reuses a bounded history of denoising-chain transitions for off-policy diffusion-policy improvement.
+
+## ReViSE: From Expert Intervention to Corrective Visual Supervision for Iterative Policy Improvement
+
+- [arXiv 2612.01887](https://arxiv.org/abs/2612.01887) · v1 · [Latest entry](../daily/2026-12-02.md#arxiv-2612.01887)
+- Coverage history: [2026-12-02 (v1, new)](../daily/2026-12-02.md#arxiv-2612.01887)
+
+Derives corrective visual supervision from expert-labeled failures and mixes it with action training.
+
+## PONIX: Pseudo-Task-Free Continual Adaptation of Vision-Language-Action Models
+
+- [arXiv 2612.01467](https://arxiv.org/abs/2612.01467) · v1 · [Latest entry](../daily/2026-12-02.md#arxiv-2612.01467)
+- Coverage history: [2026-12-02 (v1, new)](../daily/2026-12-02.md#arxiv-2612.01467)
+
+Adapts continually without task IDs or stored exemplars.
+
+## Regularized Online Residual RL for High-Dimensional Action Chunks
+
+- [arXiv 2612.01035](https://arxiv.org/abs/2612.01035) · v1 · [Latest entry](../daily/2026-12-02.md#arxiv-2612.01035)
+- Coverage history: [2026-12-02 (v1, new)](../daily/2026-12-02.md#arxiv-2612.01035)
+
+Uses bounded residual policies with offline and asynchronous support for high-dimensional action chunks.
+
+## RoboFailAtlas: Structured Reward Learning from Diverse Robot Failures
+
+- [arXiv 2611.41560](https://arxiv.org/abs/2611.41560) · v1 · [Latest entry](../daily/2026-12-01.md#arxiv-2611.41560)
+- Coverage history: [2026-12-01 (v1, new)](../daily/2026-12-01.md#arxiv-2611.41560)
+
+Uses structured failure labels to build rewards and select corrective demonstrations.
+
+## ReCal-VLA: Sample-Efficient VLA Reinforcement Learning via Replay-Calibrated World-Model Mixing
+
+- [arXiv 2611.41252](https://arxiv.org/abs/2611.41252) · v1 · [Latest entry](../daily/2026-12-01.md#arxiv-2611.41252)
+- Coverage history: [2026-12-01 (v1, new)](../daily/2026-12-01.md#arxiv-2611.41252)
+
+Calibrates the mixture of simulator or robot rollouts and world-model rollouts during VLA RL.
+
+## Hindsight Unlocks Robot Test-Time Compute
+
+- [arXiv 2611.39882](https://arxiv.org/abs/2611.39882) · v1 · [Latest entry](../daily/2026-12-01.md#arxiv-2611.39882)
+- Coverage history: [2026-12-01 (v1, new)](../daily/2026-12-01.md#arxiv-2611.39882)
+
+Trains a candidate verifier from hindsight outcomes while keeping the action generator fixed.
+
+## Parameter-Efficient Multi-Task Reinforcement Learning for Vision-Language-Action Models
+
+- [arXiv 2611.39685](https://arxiv.org/abs/2611.39685) · v1 · [Latest entry](../daily/2026-12-01.md#arxiv-2611.39685)
+- Coverage history: [2026-12-01 (v1, new)](../daily/2026-12-01.md#arxiv-2611.39685)
+
+Fits one compact low-rank adapter using principal directions and closed-loop step-size regulation.
+
+## Lifted Bellman Linear Programming over Action Chunks for Steering VLA Policies
+
+- [arXiv 2611.39337](https://arxiv.org/abs/2611.39337) · v1 · [Latest entry](../daily/2026-12-01.md#arxiv-2611.39337)
+- Coverage history: [2026-12-01 (v1, new)](../daily/2026-12-01.md#arxiv-2611.39337)
+
+Learns a chunk critic through a macro-action Bellman program to select frozen VLA samples.
+
+## ProgressFlip: Learning Frame-Level Relative Progress for Long-Horizon Tasks from Human Interventions
+
+- [arXiv 2611.38804](https://arxiv.org/abs/2611.38804) · v1 · [Latest entry](../daily/2026-12-01.md#arxiv-2611.38804)
+- Coverage history: [2026-12-01 (v1, new)](../daily/2026-12-01.md#arxiv-2611.38804)
+
+Uses signed progress offsets from interventions to weight learning on mixed-quality episodes.
+
+## Sharing Corrections across Tasks: A Study of Generalizable Action Editing for Pretrained Robot Policies
+
+- [arXiv 2611.38517](https://arxiv.org/abs/2611.38517) · v1 · [Latest entry](../daily/2026-12-01.md#arxiv-2611.38517)
+- Coverage history: [2026-12-01 (v1, new)](../daily/2026-12-01.md#arxiv-2611.38517)
+
+Trains shared residual editors for frozen robot policies across tasks.
+
+## Many Ways to Succeed: Diversity-Driven RL Fine-Tuning for VLA Generalization
+
+- [arXiv 2610.09943](https://arxiv.org/abs/2610.09943) · v2 · [Latest entry](../daily/2026-12-01.md#arxiv-2610.09943)
+- Coverage history: [2026-12-01 (v2, revised)](../daily/2026-12-01.md#arxiv-2610.09943)
+
+v2 updates the existing PiPER-X physical comparison and expands the successful-mode analysis.
+
+## Long-horizon Compositional Manipulation via Meta-Network Dynamic Adaptation
+
+- [arXiv 2611.37211](https://arxiv.org/abs/2611.37211) · v1 · [Latest entry](../daily/2026-11-30.md#arxiv-2611.37211)
+- Coverage history: [2026-11-30 (v1, new)](../daily/2026-11-30.md#arxiv-2611.37211)
+
+Composes skill-specific weights using a meta-network to execute new sequences.
+
+## FlashRFCL: Demonstration-Efficient Sparse Reward RL via Reverse-Forward Curriculum Learning in High-Throughput GPU Simulation
+
+- [arXiv 2611.36860](https://arxiv.org/abs/2611.36860) · v1 · [Latest entry](../daily/2026-11-30.md#arxiv-2611.36860)
+- Coverage history: [2026-11-30 (v1, new)](../daily/2026-11-30.md#arxiv-2611.36860)
+
+Uses reverse-then-forward curricula in batched GPU simulation to train sparse-reward manipulation from one demo per task.
+
+## Perceptive SONIC: Terrain-Aware Residual Adaptation of a Frozen Behavior Foundation Model
+
+- [arXiv 2611.35752](https://arxiv.org/abs/2611.35752) · v1 · [Latest entry](../daily/2026-11-30.md#arxiv-2611.35752)
+- Coverage history: [2026-11-30 (v1, new)](../daily/2026-11-30.md#arxiv-2611.35752)
+
+Adds a terrain-aware learned residual to a frozen motion-tracking foundation model.
+
+## Ada-BFM: Adapting Behavior Foundation Models for Humanoid Scene Interaction
+
+- [arXiv 2611.31863](https://arxiv.org/abs/2611.31863) · v2 · [Latest entry](../daily/2026-11-30.md#arxiv-2611.31863)
+- Coverage history: [2026-11-30 (v2, revised)](../daily/2026-11-30.md#arxiv-2611.31863)
+
+Adds adapter branch and depth ablations to the humanoid foundation-model adaptation analysis.
+
+## Do We Still Need Reinforcement Learning When We Can Read the World Model?
+
+- [arXiv 2611.34656](https://arxiv.org/abs/2611.34656) · v1 · [Latest entry](../daily/2026-11-26.md#arxiv-2611.34656)
+- Coverage history: [2026-11-26 (v1, new)](../daily/2026-11-26.md#arxiv-2611.34656)
+
+Synthesizes controller code from an inspectable world model instead of collecting all learning signals through trial and error.
+
+## WISER-RL: A Wake-Sleep Learning Mechanism for Robot Reinforcement Learning from One Demonstration
+
+- [arXiv 2611.34043](https://arxiv.org/abs/2611.34043) · v1 · [Latest entry](../daily/2026-11-26.md#arxiv-2611.34043)
+- Coverage history: [2026-11-26 (v1, new)](../daily/2026-11-26.md#arxiv-2611.34043)
+
+Alternates collection with offline learning that downweights conflicting successful trajectories, then applies online PPO.
+
+## iMFPO: Improving Mean Flow Policy Optimization with Drift-Aware Velocity Alignment for Embodied Control
+
+- [arXiv 2611.33922](https://arxiv.org/abs/2611.33922) · v1 · [Latest entry](../daily/2026-11-26.md#arxiv-2611.33922)
+- Coverage history: [2026-11-26 (v1, new)](../daily/2026-11-26.md#arxiv-2611.33922)
+
+Aligns mean-flow policy velocities for faster action sampling.
+
+## Practice Makes Fluent: Learning to Use Earlier Predictions in Looped Models
+
+- [arXiv 2611.33722](https://arxiv.org/abs/2611.33722) · v1 · [Latest entry](../daily/2026-11-26.md#arxiv-2611.33722)
+- Coverage history: [2026-11-26 (v1, new)](../daily/2026-11-26.md#arxiv-2611.33722)
+
+Trains looped models to exploit their own earlier predictions at smaller inference depth.
+
+## EqC: Equilibrium Energy Control for Introspective Lifelong Robot Learning
+
+- [arXiv 2610.18790](https://arxiv.org/abs/2610.18790) · v2 · [Latest entry](../daily/2026-11-26.md#arxiv-2610.18790)
+- Coverage history: [2026-11-26 (v2, revised)](../daily/2026-11-26.md#arxiv-2610.18790)
+
+Expands competence-monitoring and intervention evidence with an automated agent case and additional deployment detail.
+
+## Exploratory Midtraining for Robot Policies
+
+- [arXiv 2611.33130](https://arxiv.org/abs/2611.33130) · v1 · [Latest entry](../daily/2026-11-25.md#arxiv-2611.33130)
+- Coverage history: [2026-11-25 (v1, new)](../daily/2026-11-25.md#arxiv-2611.33130)
+
+Uses exploratory behavior for policy midtraining before offline and online adaptation.
+
+## ReFocus: Progress-Guided Adaptive Practice for Long-Horizon Robotic Manipulation Reinforcement Learning
+
+- [arXiv 2611.32639](https://arxiv.org/abs/2611.32639) · v1 · [Latest entry](../daily/2026-11-25.md#arxiv-2611.32639)
+- Coverage history: [2026-11-25 (v1, new)](../daily/2026-11-25.md#arxiv-2611.32639)
+
+Allocates practice to stages where execution progress indicates a bottleneck.
+
+## Boundary-Aware Policy Learning for Agent-Orchestrated Robot Manipulation
+
+- [arXiv 2611.32238](https://arxiv.org/abs/2611.32238) · v1 · [Latest entry](../daily/2026-11-25.md#arxiv-2611.32238)
+- Coverage history: [2026-11-25 (v1, new)](../daily/2026-11-25.md#arxiv-2611.32238)
+
+Learns the handoff boundary between agent and policy and expands it by training on successful system rollouts.
+
+## RoboHarness-RL: Agentic Reinforcement Learning for VLM-Based Robot Manipulation
+
+- [arXiv 2611.32016](https://arxiv.org/abs/2611.32016) · v1 · [Latest entry](../daily/2026-11-25.md#arxiv-2611.32016)
+- Coverage history: [2026-11-25 (v1, new)](../daily/2026-11-25.md#arxiv-2611.32016)
+
+Applies reinforcement learning to a VLM acting through a tool-based manipulation harness.
+
+## Two-Stage Post-Training for Flow-Based Embodied Foundation Models
+
+- [arXiv 2611.31850](https://arxiv.org/abs/2611.31850) · v1 · [Latest entry](../daily/2026-11-25.md#arxiv-2611.31850)
+- Coverage history: [2026-11-25 (v1, new)](../daily/2026-11-25.md#arxiv-2611.31850)
+
+Adds failure-only, noise-weighted teacher distillation to reinforcement post-training of flow policies.
+
+## One Phase Is Enough: Sim-to-Real Transfer with Direct Visual Reinforcement Learning
+
+- [arXiv 2611.31588](https://arxiv.org/abs/2611.31588) · v1 · [Latest entry](../daily/2026-11-25.md#arxiv-2611.31588)
+- Coverage history: [2026-11-25 (v1, new)](../daily/2026-11-25.md#arxiv-2611.31588)
+
+Learns visual control directly in simulation as an alternative to two-stage distillation.
+
+## Learning from Human Corrections through Temporal Preferences
+
+- [arXiv 2611.31446](https://arxiv.org/abs/2611.31446) · v1 · [Latest entry](../daily/2026-11-25.md#arxiv-2611.31446)
+- Coverage history: [2026-11-25 (v1, new)](../daily/2026-11-25.md#arxiv-2611.31446)
+
+Learns separate preferences from behavior before and after a human correction.
+
+## Self-Upgrading Embodied Agents
+
+- [arXiv 2611.31117](https://arxiv.org/abs/2611.31117) · v1 · [Latest entry](../daily/2026-11-24.md#arxiv-2611.31117)
+- Coverage history: [2026-11-24 (v1, new)](../daily/2026-11-24.md#arxiv-2611.31117)
+
+Between tasks an embodied agent proposes and tests a weight edit addressing truncated actionless replies.
+
+## Boltz-Flow: Generating High-Quality Robot Action from Boltzmann Machine
+
+- [arXiv 2611.31038](https://arxiv.org/abs/2611.31038) · v1 · [Latest entry](../daily/2026-11-24.md#arxiv-2611.31038)
+- Coverage history: [2026-11-24 (v1, new)](../daily/2026-11-24.md#arxiv-2611.31038)
+
+Replaces the Gaussian source of a frozen VLA with a demonstration-trained conditional energy model.
+
+## Generalizing Agentic Robotics via Multi-Teacher On-Policy Distillation
+
+- [arXiv 2611.30997](https://arxiv.org/abs/2611.30997) · v1 · [Latest entry](../daily/2026-11-24.md#arxiv-2611.30997)
+- Coverage history: [2026-11-24 (v1, new)](../daily/2026-11-24.md#arxiv-2611.30997)
+
+Trains a general robot planner on its own simulated rollouts with scenario-matched specialist token supervision.
+
+## Beyond Domain Randomization: Real-World Policy Adaptation in Learned Dynamics for Legged Robots
+
+- [arXiv 2611.30784](https://arxiv.org/abs/2611.30784) · v1 · [Latest entry](../daily/2026-11-24.md#arxiv-2611.30784)
+- Coverage history: [2026-11-24 (v1, new)](../daily/2026-11-24.md#arxiv-2611.30784)
+
+Uses learned dynamics adapted to target conditions and teacher–student training to retune bipedal policies.
+
+## Object Count Generalization Is an Interface Problem: Warping a Frozen Skill Instead of Retraining It
+
+- [arXiv 2611.30765](https://arxiv.org/abs/2611.30765) · v1 · [Latest entry](../daily/2026-11-24.md#arxiv-2611.30765)
+- Coverage history: [2026-11-24 (v1, new)](../daily/2026-11-24.md#arxiv-2611.30765)
+
+Wraps a frozen single-object expert with a PPO object selector and affine input/output warp from constant-size local views.
+
+## ABI: Actor-Free Behavior-Induced Representations for Zero-Shot Test-Time Guidance
+
+- [arXiv 2611.30636](https://arxiv.org/abs/2611.30636) · v1 · [Latest entry](../daily/2026-11-24.md#arxiv-2611.30636)
+- Coverage history: [2026-11-24 (v1, new)](../daily/2026-11-24.md#arxiv-2611.30636)
+
+Learns reward-free action-chunk successor features under data behavior, then adds lightweight goal-specific readouts to guide external actors.
+
+## GeoMerge-OPD: Balanced Skill Integration in Vision-Language-Action Models
+
+- [arXiv 2611.30632](https://arxiv.org/abs/2611.30632) · v1 · [Latest entry](../daily/2026-11-24.md#arxiv-2611.30632)
+- Coverage history: [2026-11-24 (v1, new)](../daily/2026-11-24.md#arxiv-2611.30632)
+
+Regularizes individual skill updates in response space before merging and uses on-policy teacher distillation to repair merged actions.
+
+## Policy Invariance Is Not Learning Invariance: Potential-Based Reward Shaping for Navigation with a Limited View
+
+- [arXiv 2611.30492](https://arxiv.org/abs/2611.30492) · v1 · [Latest entry](../daily/2026-11-24.md#arxiv-2611.30492)
+- Coverage history: [2026-11-24 (v1, new)](../daily/2026-11-24.md#arxiv-2611.30492)
+
+Potential shaping preserves optimal-policy guarantees but did not uniformly improve learning in 160 PPO MiniGrid runs. On LavaCrossing a geodesic potential beats sparse or Euclidean rewards in learning-curve AUC by 0.27–0.39; some SimpleCrossing runs with limited vision still loop and fail to learn.
+
+## OVOGO: Offline Value-Guided On-Policy Generative Optimization for Flow-Based Vision-Language-Action Models
+
+- [arXiv 2611.30477](https://arxiv.org/abs/2611.30477) · v1 · [Latest entry](../daily/2026-11-24.md#arxiv-2611.30477)
+- Coverage history: [2026-11-24 (v1, new)](../daily/2026-11-24.md#arxiv-2611.30477)
+
+OVOGO separates critic learning from offline robot logs and fresh flow-policy action sampling at replay observations.
+
+## SOAR: temporal Structure-guided One-step Action generation for Robotic manipulation
+
+- [arXiv 2611.30363](https://arxiv.org/abs/2611.30363) · v1 · [Latest entry](../daily/2026-11-24.md#arxiv-2611.30363)
+- Coverage history: [2026-11-24 (v1, new)](../daily/2026-11-24.md#arxiv-2611.30363)
+
+SOAR generates clean action trajectories in one step, using frequency-domain action structure as a correction without another backbone evaluation.
+
+## Skill-Adaptive Noise Scheduling for Diffusion Policies
+
+- [arXiv 2611.30264](https://arxiv.org/abs/2611.30264) · v1 · [Latest entry](../daily/2026-11-24.md#arxiv-2611.30264)
+- Coverage history: [2026-11-24 (v1, new)](../daily/2026-11-24.md#arxiv-2611.30264)
+
+SaND learns skill-conditioned diffusion noise schedules per action dimension, using a reconstruction objective to preserve skill distinctions and a variable inference budget.
+
+## RoboAda: Adapting Frozen Robot Policies at Test Time to Physics They Cannot See
+
+- [arXiv 2611.30209](https://arxiv.org/abs/2611.30209) · v1 · [Latest entry](../daily/2026-11-24.md#arxiv-2611.30209)
+- Coverage history: [2026-11-24 (v1, new)](../daily/2026-11-24.md#arxiv-2611.30209)
+
+Infers actuator-response hypotheses from proprioceptive inverse-dynamics labels, correcting commands without changing the frozen policy’s plan or taking gradient steps.
+
+## Policy-intrinsic Demonstration Curation
+
+- [arXiv 2611.30099](https://arxiv.org/abs/2611.30099) · v1 · [Latest entry](../daily/2026-11-24.md#arxiv-2611.30099)
+- Coverage history: [2026-11-24 (v1, new)](../daily/2026-11-24.md#arxiv-2611.30099)
+
+PICKER selects demonstrations whose prediction errors align with errors on target demos using forward passes of the pretrained policy.
+
+## PushMimic: Learning Adaptive Humanoid Box Pushing via Dynamic Motion Augmentation and Reference Distillation
+
+- [arXiv 2611.30077](https://arxiv.org/abs/2611.30077) · v1 · [Latest entry](../daily/2026-11-24.md#arxiv-2611.30077)
+- Coverage history: [2026-11-24 (v1, new)](../daily/2026-11-24.md#arxiv-2611.30077)
+
+Uses one kinematic pushing reference to synthesize dynamically feasible variants and distill a tracking controller. Simulated success 57.8%→88.8% vs the original-reference tracker; Unitree G1 experiments show adaptation up to 19 kg and 12.6 degrees in treadmill conditions, not general locomotion-manipulation transfer.
+
+## Context-Grounded Skill Internalization for Vision-Language Agents
+
+- [arXiv 2611.30075](https://arxiv.org/abs/2611.30075) · v1 · [Latest entry](../daily/2026-11-24.md#arxiv-2611.30075)
+- Coverage history: [2026-11-24 (v1, new)](../daily/2026-11-24.md#arxiv-2611.30075)
+
+Grounds skill internalization by masking or rewriting trajectory references to absent skill instructions.
+
+## Bridging the Gap between Continual Learning and Test-Time Adaptation with Domain Preview
+
+- [arXiv 2611.29905](https://arxiv.org/abs/2611.29905) · v1 · [Latest entry](../daily/2026-11-24.md#arxiv-2611.29905)
+- Coverage history: [2026-11-24 (v1, new)](../daily/2026-11-24.md#arxiv-2611.29905)
+
+DOSE keeps adaptation statistics separate by domain and routes test images according to inferred membership in a preview domain. Across 24 image settings it matches or improves on continual learning alone in all cases and on the naive CL/TTA combination in all but one; future-domain preview is an explicit assumption.
+
+## ProMix: Efficient Data Mixture Optimization for Robotic Imitation via Proxy-Reference DRO
+
+- [arXiv 2611.29873](https://arxiv.org/abs/2611.29873) · v1 · [Latest entry](../daily/2026-11-24.md#arxiv-2611.29873)
+- Coverage history: [2026-11-24 (v1, new)](../daily/2026-11-24.md#arxiv-2611.29873)
+
+Learns mixture weights with a 15M proxy and frozen reference, reusing them at up to 7B. Table I (50M policies, physical closed-loop rollouts) reports 68.4%→76.2% versus uniform; mixture search costs 11 GPU-hours versus 192 for the full-scale 7B search, excluding final-policy training and hyperparameter search.
+
+## JKO-GRPO: Augmenting GRPO with Wasserstein Proximal Steps for Flow-Matching VLAs
+
+- [arXiv 2611.29646](https://arxiv.org/abs/2611.29646) · v1 · [Latest entry](../daily/2026-11-24.md#arxiv-2611.29646)
+- Coverage history: [2026-11-24 (v1, new)](../daily/2026-11-24.md#arxiv-2611.29646)
+
+Treats action-group samples as an empirical distribution and uses a Wasserstein proximal update with random-time rollout branching, complementing Flow-GRPO. The abstract does not state quantitative or hardware results.
+
+## Dr. Grasp-RL: Diverse and Robust Dexterous Grasping via Reinforcement Learning
+
+- [arXiv 2611.29610](https://arxiv.org/abs/2611.29610) · v1 · [Latest entry](../daily/2026-11-24.md#arxiv-2611.29610)
+- Coverage history: [2026-11-24 (v1, new)](../daily/2026-11-24.md#arxiv-2611.29610)
+
+Time-reversed curriculum and coordinated resets help a PPO policy retain diverse grasp strategies under closed-loop control. Authors train on about 400 objects and evaluate on more than 20,000 unseen objects; object counts do not imply hardware trials.
+
+## Reset Dependence Is Embodied: Training Protocol Changes Which Morphologies Appear Optimal
+
+- [arXiv 2611.29518](https://arxiv.org/abs/2611.29518) · v1 · [Latest entry](../daily/2026-11-24.md#arxiv-2611.29518)
+- Coverage history: [2026-11-24 (v1, new)](../daily/2026-11-24.md#arxiv-2611.29518)
+
+Finds that reset protocols affect learned morphology rankings under PPO and SAC; robustly selected bodies retain over 80% of protocol-optimal reward on average over held-out seeds.
+
+## Representation Alignment Is Only as Good as the Teacher's Behavioral Structure
+
+- [arXiv 2611.29483](https://arxiv.org/abs/2611.29483) · v1 · [Latest entry](../daily/2026-11-24.md#arxiv-2611.29483)
+- Coverage history: [2026-11-24 (v1, new)](../daily/2026-11-24.md#arxiv-2611.29483)
+
+Chooses alignment teachers by behavioral structure and stops alignment early; on SmolVLA it matches continuous alignment with one third of the alignment budget and beats no alignment by 4.6 points.
+
+## What Test-Time Training Corrects in Latent World Models? A Slow-Fast Approach
+
+- [arXiv 2611.29453](https://arxiv.org/abs/2611.29453) · v1 · [Latest entry](../daily/2026-11-24.md#arxiv-2611.29453)
+- Coverage history: [2026-11-24 (v1, new)](../daily/2026-11-24.md#arxiv-2611.29453)
+
+Uses a within-episode fast update and across-episode slow LoRA for latent world models; reports up to 22 points of planning improvement over AdaJEPA.
+
+## Self-Refining VLA Sampling
+
+- [arXiv 2611.29383](https://arxiv.org/abs/2611.29383) · v1 · [Latest entry](../daily/2026-11-24.md#arxiv-2611.29383)
+- Coverage history: [2026-11-24 (v1, new)](../daily/2026-11-24.md#arxiv-2611.29383)
+
+Adapts Plug-and-Play sampling to action structure; adds 5.3 points over stock SmolVLA over 400 LIBERO episodes, with failure-detection AUC 0.851 for episode uncertainty.
+
+## FunGrasp-Zero: Field-Conditioned Graph Attention Policy for Zero-Shot Cross-Embodiment Dexterous Functional Grasping
+
+- [arXiv 2611.29195](https://arxiv.org/abs/2611.29195) · v1 · [Latest entry](../daily/2026-11-24.md#arxiv-2611.29195)
+- Coverage history: [2026-11-24 (v1, new)](../daily/2026-11-24.md#arxiv-2611.29195)
+
+Trains a cross-hand functional grasping policy on four embodiments; reports 86% mean performance on five unseen simulated hands and 80% on four unseen physical hands without tuning.
+
+## STRIDE: Strategy-to-Tactics Retrieval-Guided Skill Disclosure and Evolution for Agentic Reinforcement Learning
+
+- [arXiv 2611.28907](https://arxiv.org/abs/2611.28907) · v1 · [Latest entry](../daily/2026-11-24.md#arxiv-2611.28907)
+- Coverage history: [2026-11-24 (v1, new)](../daily/2026-11-24.md#arxiv-2611.28907)
+
+Keeps strategy visible and loads tactics only on explicit retrieval; retrieval gets event-level credit.
+
+## DeRail: Escaping Trajectory Priors via Counterfactual Action Steering for Mid-Execution Instruction Switching
+
+- [arXiv 2611.28803](https://arxiv.org/abs/2611.28803) · v1 · [Latest entry](../daily/2026-11-24.md#arxiv-2611.28803)
+- Coverage history: [2026-11-24 (v1, new)](../daily/2026-11-24.md#arxiv-2611.28803)
+
+Uses counterfactual differences to steer action generation on instruction switches; π0.5 switching success rises from 5.8% to 54.6% on the reported CALVIN-Custom-Switch timing interval.
+
+## VTLA-RL: Learning Visuotactile Policies for Load-Adaptive Grasping
+
+- [arXiv 2611.28752](https://arxiv.org/abs/2611.28752) · v1 · [Latest entry](../daily/2026-11-24.md#arxiv-2611.28752)
+- Coverage history: [2026-11-24 (v1, new)](../daily/2026-11-24.md#arxiv-2611.28752)
+
+Initializes a visuotactile grasping policy from demonstrations, then runs two-stage, success-reward RL in simulation and evaluates hardware generalization under load and placement variation.
+
+## Distilling Visual Agents from Limited Interaction Experience
+
+- [arXiv 2611.28618](https://arxiv.org/abs/2611.28618) · v1 · [Latest entry](../daily/2026-11-24.md#arxiv-2611.28618)
+- Coverage history: [2026-11-24 (v1, new)](../daily/2026-11-24.md#arxiv-2611.28618)
+
+Selects representative histories for compact visual-agent on-policy distillation.
+
+## Fast World Planner: Advantage-Aware Action-Chunk Policy for Online Planning
+
+- [arXiv 2611.28616](https://arxiv.org/abs/2611.28616) · v1 · [Latest entry](../daily/2026-11-24.md#arxiv-2611.28616)
+- Coverage history: [2026-11-24 (v1, new)](../daily/2026-11-24.md#arxiv-2611.28616)
+
+Trains an action-chunk policy from advantage-weighted targets constructed from an MPPI planner; reports 50% fewer refinement iterations across the tested setup and zero-shot Go2 velocity tracking.
+
+## AsyncMixVLA: Runtime Asynchronous Robot Policy Switching for Adaptation to Dynamic Environments
+
+- [arXiv 2611.28585](https://arxiv.org/abs/2611.28585) · v1 · [Latest entry](../daily/2026-11-24.md#arxiv-2611.28585)
+- Coverage history: [2026-11-24 (v1, new)](../daily/2026-11-24.md#arxiv-2611.28585)
+
+Overlaps inference of a higher-compute policy with committed actions and aligns context to the predicted takeover state; LIBERO-Long perturbed success improves from 69.5% to 77.1%, with exposed median handoff latency 0.1 ms versus 226.5 ms for synchronous switching.
+
+## Probing Invisible Actuation Shifts for Test-time Calibration of Visuomotor Policies
+
+- [arXiv 2611.28308](https://arxiv.org/abs/2611.28308) · v1 · [Latest entry](../daily/2026-11-24.md#arxiv-2611.28308)
+- Coverage history: [2026-11-24 (v1, new)](../daily/2026-11-24.md#arxiv-2611.28308)
+
+Probe motions estimate visually hidden actuator changes for action correction, with optional low-rank adaptation for coupled visual shifts; LIBERO-Spatial Cosmos-Policy improves from 61.0% to 89.7% in a tested setting.
+
+## CaPS: A causal world model for out-of-distribution physical parameter shifts
+
+- [arXiv 2610.29088](https://arxiv.org/abs/2610.29088) · v2 · [Latest entry](../daily/2026-11-24.md#arxiv-2610.29088)
+- Coverage history: [2026-11-24 (v2, revised)](../daily/2026-11-24.md#arxiv-2610.29088)
+
+v2 substantially recasts the experimental protocol around ten task–seed runs and reports 100-step results over three mass ranges plus paired component ablations. CaPS median joint R² is 0.773/0.779/0.750 on those ranges; these are prediction metrics, not control success.
+
+## λ-Reachability: Geometric-Horizon Safety Bellman Equations for Humanoid Safety
+
+- [arXiv 2606.16022](https://arxiv.org/abs/2606.16022) · v2 · [Latest entry](../daily/2026-11-24.md#arxiv-2606.16022)
+- Coverage history: [2026-11-24 (v2, revised)](../daily/2026-11-24.md#arxiv-2606.16022)
+
+Uses geometric-horizon safety Bellman values for humanoid action screening.
+
+## HaM-World: Soft-Hamiltonian World Models with Selective Memory for Planning
+
+- [arXiv 2605.05951](https://arxiv.org/abs/2605.05951) · v3 · [Latest entry](../daily/2026-11-24.md#arxiv-2605.05951)
+- Coverage history: [2026-11-24 (v3, revised)](../daily/2026-11-24.md#arxiv-2605.05951)
+
+Uses soft-Hamiltonian latent dynamics and selective memory for planning.
+
+## Trust What Repeats: Capped World-Model Policy Gradients for Humanoid Motion Tracking
+
+- [arXiv 2611.27648](https://arxiv.org/abs/2611.27648) · v1 · [Latest entry](../daily/2026-11-23.md#arxiv-2611.27648)
+- Coverage history: [2026-11-23 (v1, new)](../daily/2026-11-23.md#arxiv-2611.27648)
+
+Validates imagined gradients against another rollout and simulator response before capping unreliable extremes. Unitree G1 simulation bottom 1% normalized return rises from 0.65 to 0.76; not hardware evidence.
+
+## Efficient VLA Reinforcement Learning via Subchunk Rollouts in Latent World Models
+
+- [arXiv 2611.27645](https://arxiv.org/abs/2611.27645) · v1 · [Latest entry](../daily/2026-11-23.md#arxiv-2611.27645)
+- Coverage history: [2026-11-23 (v1, new)](../daily/2026-11-23.md#arxiv-2611.27645)
+
+LS-MBPO freezes π0.5 and trains a residual policy with short latent subchunk rollouts. Hierarchical forcing and a progress-conditioned start curriculum address recursive error and horizon length. LIBERO Long: 71.2% vs 69.6% Dreamer-style residual baseline and 52.0% π0.5-SFT. Both real ALOHA tasks also improve over those baselines; there were 20 evaluation episodes, 400 offline trajectories and 100 expert episodes per task. The reported VLA-MBPO compute comparison uses different GPUs.
+
+## WEIR: Watershed Exploration and Drift-Aware Prefix Shrinkage for Multi-Turn Agent Reinforcement Learning
+
+- [arXiv 2611.27570](https://arxiv.org/abs/2611.27570) · v1 · [Latest entry](../daily/2026-11-23.md#arxiv-2611.27570)
+- Coverage history: [2026-11-23 (v1, new)](../daily/2026-11-23.md#arxiv-2611.27570)
+
+WEIR uses a cross-iteration action-prefix tree, drift-aware value targets and critic-guided rollout allocation to concentrate multi-turn agent RL on consequential decisions. On the text-based household benchmark ALFWorld, 3B/7B agents reach 84.83%/87.81% success versus CAPO at 81.09%/84.33%. At matched trajectory counts, generated rollout-token ratios are 0.71×/0.72× relative to independent-chain GRPO; these are not wall-clock speedups or physical manipulation results.
+
+## S-BFM: A Behavioral Foundation Model for Humanoid Control from Sparse Spatiotemporal Goals
+
+- [arXiv 2611.27552](https://arxiv.org/abs/2611.27552) · v1 · [Latest entry](../daily/2026-11-23.md#arxiv-2611.27552)
+- Coverage history: [2026-11-23 (v1, new)](../daily/2026-11-23.md#arxiv-2611.27552)
+
+Generates whole-body motions from sparse posture, pose and arrival-time goals without dense references. Simulation fixed-goal reach 43.5→74.6%, with separate AGIBOT A3 deployment.
+
+## Latent Jacobian Steer: Eliciting Contact-Rich Out-of-Distribution Behaviors from Pretrained Humanoid Controllers
+
+- [arXiv 2611.27338](https://arxiv.org/abs/2611.27338) · v1 · [Latest entry](../daily/2026-11-23.md#arxiv-2611.27338)
+- Coverage history: [2026-11-23 (v1, new)](../daily/2026-11-23.md#arxiv-2611.27338)
+
+Maps joint perturbations to frozen controller latents with a local Jacobian, combining direct and latent search. Improves tested simulated contact tasks over single-space search, without hardware validation.
+
+## AceVLN: Asynchronous Cloud Edge Deployment of VLNs via Latent Scheduling and Compensation
+
+- [arXiv 2611.27255](https://arxiv.org/abs/2611.27255) · v1 · [Latest entry](../daily/2026-11-23.md#arxiv-2611.27255)
+- Coverage history: [2026-11-23 (v1, new)](../daily/2026-11-23.md#arxiv-2611.27255)
+
+Uses fast-feature drift to trigger slow latent refresh and compensate delay. On tested VLN tasks, +1.7–2.4 pp success and 2.7–10.0% less amortized compute time.
+
+## LiDAR Signals for Robot Locomotion: Spherical Range Images Enable Robust Sim-to-Real Transfer
+
+- [arXiv 2611.27223](https://arxiv.org/abs/2611.27223) · v1 · [Latest entry](../daily/2026-11-23.md#arxiv-2611.27223)
+- Coverage history: [2026-11-23 (v1, new)](../daily/2026-11-23.md#arxiv-2611.27223)
+
+Replays measured LiDAR angular sampling in simulation and shares spherical range-image encoding with hardware.
+
+## Bel: Step-Level Policy Improvement of Visual Agents Without Training
+
+- [arXiv 2611.27222](https://arxiv.org/abs/2611.27222) · v1 · [Latest entry](../daily/2026-11-23.md#arxiv-2611.27222)
+- Coverage history: [2026-11-23 (v1, new)](../daily/2026-11-23.md#arxiv-2611.27222)
+
+Bel draws action candidates on the current frame and uses a decision-model score to replace weak greedy actions without training.
+
+## From Acting to Learning: Experience Selection toward Continually Learning Agents
+
+- [arXiv 2611.27159](https://arxiv.org/abs/2611.27159) · v1 · [Latest entry](../daily/2026-11-23.md#arxiv-2611.27159)
+- Coverage history: [2026-11-23 (v1, new)](../daily/2026-11-23.md#arxiv-2611.27159)
+
+Compares experience selection at fixed pools and budgets. Held-out replication favors gradient selection by 7.03 pp over random and 5.03 pp over high NLL; language-agent retraining, not hardware.
+
+## Portable Active Recovery under Timed and Position-Dependent Visual Outages
+
+- [arXiv 2611.27121](https://arxiv.org/abs/2611.27121) · v1 · [Latest entry](../daily/2026-11-23.md#arxiv-2611.27121)
+- Coverage history: [2026-11-23 (v1, new)](../daily/2026-11-23.md#arxiv-2611.27121)
+
+Distinguishes timed and position-dependent vision loss using a telemetry-driven recovery module on unchanged controllers. Across 48 preregistered simulated scenes, worst-condition completion is 88.5%.
+
+## PACE: Policy Augmentation and Compensation With Explicit Disturbance Estimation for Robust Locomotion
+
+- [arXiv 2611.27061](https://arxiv.org/abs/2611.27061) · v1 · [Latest entry](../daily/2026-11-23.md#arxiv-2611.27061)
+- Coverage history: [2026-11-23 (v1, new)](../daily/2026-11-23.md#arxiv-2611.27061)
+
+Feeds joint disturbance estimates into both torque compensation and policy observations. Simulation tracking error drops 18.1–57.0%; hardware demonstrations include a quadruped carrying 11.5 kg.
+
+## Coherent Moment Propagation: Epistemic Uncertainty for Pre-trained Robot Policies
+
+- [arXiv 2611.26855](https://arxiv.org/abs/2611.26855) · v1 · [Latest entry](../daily/2026-11-23.md#arxiv-2611.26855)
+- Coverage history: [2026-11-23 (v1, new)](../daily/2026-11-23.md#arxiv-2611.26855)
+
+Propagates state-weight cross-covariance through flow-matching integration to avoid variance collapse. Tests failure detection and demonstration selection on three manipulation benchmarks, not a safety guarantee.
+
+## Co-Design Gym: A Unified Benchmark for Embodiment-Policy Co-optimization
+
+- [arXiv 2610.02366](https://arxiv.org/abs/2610.02366) · v2 · [Latest entry](../daily/2026-11-23.md#arxiv-2610.02366)
+- Coverage history: [2026-11-23 (v2, revised)](../daily/2026-11-23.md#arxiv-2610.02366)
+
+Extends the embodiment-policy co-design benchmark with two additional black-box optimizers (LA-MCTS and SPSA) and fixed-design policy-only and frozen-policy design-only controls.
+
+## Object-Centric World Models for Causality-Aware Reinforcement Learning
+
+- [arXiv 2511.14262](https://arxiv.org/abs/2511.14262) · v4 · [Latest entry](../daily/2026-11-23.md#arxiv-2511.14262)
+- Coverage history: [2026-11-23 (v4, revised)](../daily/2026-11-23.md#arxiv-2511.14262)
+
+Uses a slot-based world model and causal actor/critic modules for object-centric model-based RL.
+
+## Risk-Controlled Test-Time Adaptation for Vision-Language-Action Models
+
+- [arXiv 2611.26438](https://arxiv.org/abs/2611.26438) · v1 · [Latest entry](../daily/2026-11-20.md#arxiv-2611.26438)
+- Coverage history: [2026-11-20 (v1, new)](../daily/2026-11-20.md#arxiv-2611.26438)
+
+Action uncertainty gates expert help and corrections update memory. Across 3 backbones and 4 LIBERO suites, gains 9.2–11.2 pp; depends on expert assistance and calibration.
+
+## ECHO: In-Context Behavior foundation model for Humanoid Whole-Body Control
+
+- [arXiv 2611.25778](https://arxiv.org/abs/2611.25778) · v1 · [Latest entry](../daily/2026-11-20.md#arxiv-2611.25778)
+- Coverage history: [2026-11-20 (v1, new)](../daily/2026-11-20.md#arxiv-2611.25778)
+
+Infers dynamics from interaction history and applies residuals to a frozen humanoid behavior prior without test-time weight updates. Unitree G1 evidence includes whole-body teleoperation and payload adaptation, not fully autonomous long-horizon execution.
+
+## LoongForge-Embodied: A Unified Framework for Training Heterogeneous Embodied Models
+
+- [arXiv 2611.25460](https://arxiv.org/abs/2611.25460) · v1 · [Latest entry](../daily/2026-11-20.md#arxiv-2611.25460)
+- Coverage history: [2026-11-20 (v1, new)](../daily/2026-11-20.md#arxiv-2611.25460)
+
+Unifies PyTorch infrastructure and distributed/data/hardware optimization. 1.47–4.38× training throughput and 4.1–23.2× evaluation speed under the same protocols, not control gains.
+
+## Dune: A Zeroth-Order Optimizer with Time-Conditioned Historical Error Regression for VLA Test-Time Adaptation
+
+- [arXiv 2611.25400](https://arxiv.org/abs/2611.25400) · v1 · [Latest entry](../daily/2026-11-20.md#arxiv-2611.25400)
+- Coverage history: [2026-11-20 (v1, new)](../daily/2026-11-20.md#arxiv-2611.25400)
+
+Predicts historical estimation errors and combines them with zeroth-order perturbations for more stable long-run adaptation without backpropagation. Studied in LIBERO and on hardware; still updates during deployment.
+
+## RefreshGrad: An Online Adaptive Data-sampling Method for Diffusion-based Visuomotor Learning
+
+- [arXiv 2611.25398](https://arxiv.org/abs/2611.25398) · v1 · [Latest entry](../daily/2026-11-20.md#arxiv-2611.25398)
+- Coverage history: [2026-11-20 (v1, new)](../daily/2026-11-20.md#arxiv-2611.25398)
+
+Periodically rescores demonstration windows during training without changing architecture or inference cost. Across ten visually perturbed LIBERO-Plus tasks: 76.1% versus 60.7% uniform and 68.2% FAKTUAL; not deployment adaptation.
+
+## Improving Imitation Policies for Multi-Phase Tasks through Residual Learning Allocation
+
+- [arXiv 2611.25320](https://arxiv.org/abs/2611.25320) · v1 · [Latest entry](../daily/2026-11-20.md#arxiv-2611.25320)
+- Coverage history: [2026-11-20 (v1, new)](../daily/2026-11-20.md#arxiv-2611.25320)
+
+Uses paired trials to allocate residual training by whole-task completion gain rather than failure counts. In simulated bimanual assembly, residual training on release improves completion by 16.9% conditional on release-start states, not overall episode gain.
+
+## VG-Steer: Visual-Geometric Policy Steering from In-Context Aligned Abstractions
+
+- [arXiv 2611.25199](https://arxiv.org/abs/2611.25199) · v1 · [Latest entry](../daily/2026-11-20.md#arxiv-2611.25199)
+- Coverage history: [2026-11-20 (v1, new)](../daily/2026-11-20.md#arxiv-2611.25199)
+
+Projects successful rollouts onto task-relevant object-pair distances to steer a frozen policy at inference. Hardware cable-placement success more than doubles one grid step outside training, not across arbitrary tasks.
+
+## Grana: Compositional Reward Modeling for Long-Horizon Robot Manipulation
+
+- [arXiv 2611.24926](https://arxiv.org/abs/2611.24926) · v1 · [Latest entry](../daily/2026-11-19.md#arxiv-2611.24926)
+- Coverage history: [2026-11-19 (v1, new)](../daily/2026-11-19.md#arxiv-2611.24926)
+
+Composes progress reward from unfinished-subtask matching; pretraining on ~200 mostly short tasks and adaptation on five long tasks.
+
+## Old Experience, New Lessons: Relabeling Autonomous Robot Rollouts in Interactive Imitation Learning
+
+- [arXiv 2611.24273](https://arxiv.org/abs/2611.24273) · v1 · [Latest entry](../daily/2026-11-19.md#arxiv-2611.24273)
+- Coverage history: [2026-11-19 (v1, new)](../daily/2026-11-19.md#arxiv-2611.24273)
+
+Later checkpoints relabel rollouts with agreement and set supervision; tomato picking 80% vs 40% with matched budgets.
+
+## Finetuning VLAs for Dexterous Manipulation: The Right Checkpoint Is All You Need
+
+- [arXiv 2611.23676](https://arxiv.org/abs/2611.23676) · v1 · [Latest entry](../daily/2026-11-19.md#arxiv-2611.23676)
+- Coverage history: [2026-11-19 (v1, new)](../daily/2026-11-19.md#arxiv-2611.23676)
+
+Frozen-VLM action-expert fine-tuning of π0.5 on LEAP yields the best downstream DSRL steerability on two simulated dexterity tasks, unlike selection by SFT success. No hardware evaluation.
+
+## LoRN: Low-Rank Noise Steering for Generative Robot Policies
+
+- [arXiv 2611.23628](https://arxiv.org/abs/2611.23628) · v1 · [Latest entry](../daily/2026-11-19.md#arxiv-2611.23628)
+- Coverage history: [2026-11-19 (v1, new)](../daily/2026-11-19.md#arxiv-2611.23628)
+
+RL steers low-rank noise of frozen policies; video +26.2 pp vs DSRL action +7.1 pp; three hardware tasks with sim-trained steering.
+
+## How Uncertain Is My Action? Self-Correcting Visual Planning with Frozen World Models
+
+- [arXiv 2611.23620](https://arxiv.org/abs/2611.23620) · v1 · [Latest entry](../daily/2026-11-19.md#arxiv-2611.23620)
+- Coverage history: [2026-11-19 (v1, new)](../daily/2026-11-19.md#arxiv-2611.23620)
+
+Frozen predictive model adapts to structured actuation shifts; PushT 0.650 to 0.862; reach error 36 to 3–5 mm under a joint offset.
+
+## Learning to Undo: Transfer Reinforcement Learning under State Space Transformations
+
+- [arXiv 2611.23081](https://arxiv.org/abs/2611.23081) · v1 · [Latest entry](../daily/2026-11-18.md#arxiv-2611.23081)
+- Coverage history: [2026-11-18 (v1, new)](../daily/2026-11-18.md#arxiv-2611.23081)
+
+The method learns an undo map from features of source and target processes and uses it to transfer the source policy.
+
+## Residual-Guided Lightweight Reinforcement Learning for Risk-Aware Trajectory Selection with a Frozen World Model
+
+- [arXiv 2611.22998](https://arxiv.org/abs/2611.22998) · v1 · [Latest entry](../daily/2026-11-18.md#arxiv-2611.22998)
+- Coverage history: [2026-11-18 (v1, new)](../daily/2026-11-18.md#arxiv-2611.22998)
+
+Trains a lightweight PPO trajectory selector using residual exploration over a frozen driving world model and a fixed candidate bank.
+
+## Outcome-Balanced PPO and Policy-Induced Flow Rectification for Flow-Based VLA Policies
+
+- [arXiv 2611.22878](https://arxiv.org/abs/2611.22878) · v1 · [Latest entry](../daily/2026-11-18.md#arxiv-2611.22878)
+- Coverage history: [2026-11-18 (v1, new)](../daily/2026-11-18.md#arxiv-2611.22878)
+
+The framework reweights positive advantages by estimated task difficulty, rescales advantages by sign, and periodically refits the current flow from policy-generated ODE endpoints.
+
+## Stochastic Diversity Windows: Diagnosing Noise Influence in Robotic Diffusion Sampling
+
+- [arXiv 2611.22743](https://arxiv.org/abs/2611.22743) · v1 · [Latest entry](../daily/2026-11-18.md#arxiv-2611.22743)
+- Coverage history: [2026-11-18 (v1, new)](../daily/2026-11-18.md#arxiv-2611.22743)
+
+Perturbs noise one denoising step at a time to locate stochastic diversity windows, then skips less sensitive steps.
+
+## Learning Accurate End-Effector Trajectory Tracking with Inertial Feedback for a Quadruped Manipulator
+
+- [arXiv 2611.22695](https://arxiv.org/abs/2611.22695) · v1 · [Latest entry](../daily/2026-11-18.md#arxiv-2611.22695)
+- Coverage history: [2026-11-18 (v1, new)](../daily/2026-11-18.md#arxiv-2611.22695)
+
+Adds end-effector inertial feedback to RL tracking for a quadruped manipulator with fixed support configuration.
+
+## EvoSkill-S1: Evolving Reusable Skills with Genetic-Inspired Operators
+
+- [arXiv 2611.22610](https://arxiv.org/abs/2611.22610) · v1 · [Latest entry](../daily/2026-11-18.md#arxiv-2611.22610)
+- Coverage history: [2026-11-18 (v1, new)](../daily/2026-11-18.md#arxiv-2611.22610)
+
+EvoSkill-S1 uses hard failures, reusable parent skills, five evolution operators and reward-gated write-back to improve a skill bank.
+
+## Task Convergent Flow Matching for Generative Robotics
+
+- [arXiv 2611.22609](https://arxiv.org/abs/2611.22609) · v1 · [Latest entry](../daily/2026-11-18.md#arxiv-2611.22609)
+- Coverage history: [2026-11-18 (v1, new)](../daily/2026-11-18.md#arxiv-2611.22609)
+
+Uses parallel physics rollouts and bounded task-progress funnels to search for safer action chunks at inference.
+
+## Think Once, Act Fast: Cost-Effective Recursive Self-Improvement for Decision Model Harness
+
+- [arXiv 2611.22432](https://arxiv.org/abs/2611.22432) · v1 · [Latest entry](../daily/2026-11-18.md#arxiv-2611.22432)
+- Coverage history: [2026-11-18 (v1, new)](../daily/2026-11-18.md#arxiv-2611.22432)
+
+JevRSI pairs a Jev-style fast decision model with asynchronous LLM development of procedures, state memory and world models; retrieval weights context match and past utility.
+
+## Towards Optimism-Pessimism Trade-off in Model-based Offline-to-Online Reinforcement Learning
+
+- [arXiv 2611.22172](https://arxiv.org/abs/2611.22172) · v1 · [Latest entry](../daily/2026-11-18.md#arxiv-2611.22172)
+- Coverage history: [2026-11-18 (v1, new)](../daily/2026-11-18.md#arxiv-2611.22172)
+
+HiP3 trains a Pareto pool of optimistic and pessimistic policies offline and uses a contextual bandit to choose one for online fine-tuning.
+
+## EvoDisco: Strategy Discovery for Evolving Agent Memory
+
+- [arXiv 2611.22102](https://arxiv.org/abs/2611.22102) · v1 · [Latest entry](../daily/2026-11-18.md#arxiv-2611.22102)
+- Coverage history: [2026-11-18 (v1, new)](../daily/2026-11-18.md#arxiv-2611.22102)
+
+EvoDisco learns when and how to compress, refine, bridge or reframe memories, using retrieval fitness and a separate strategic fitness over recent choices.
+
+## From Human Videos to Bimanual Dexterous Manipulation Data: Confidence-Guided RL Refinement of Video Priors
+
+- [arXiv 2611.21908](https://arxiv.org/abs/2611.21908) · v1 · [Latest entry](../daily/2026-11-18.md#arxiv-2611.21908)
+- Coverage history: [2026-11-18 (v1, new)](../daily/2026-11-18.md#arxiv-2611.21908)
+
+Confidence-weighted object and wrist priors guide RL retargeting to generate bimanual dexterous robot demonstrations.
+
+## Latent Q-Barrier Shielding for Safe In-Context Reinforcement Learning
+
+- [arXiv 2605.25267](https://arxiv.org/abs/2605.25267) · v2 · [Latest entry](../daily/2026-11-18.md#arxiv-2605.25267)
+- Coverage history: [2026-11-18 (v2, revised)](../daily/2026-11-18.md#arxiv-2605.25267)
+
+Latent Q-Barrier learns values and constraints from in-context trajectories and reweights candidate actions using a latent barrier.
+
+## Learning Generalizable Hand-Object Tracking from Synthetic Demonstrations
+
+- [arXiv 2512.19583](https://arxiv.org/abs/2512.19583) · v2 · [Latest entry](../daily/2026-11-18.md#arxiv-2512.19583)
+- Coverage history: [2026-11-18 (v2, revised)](../daily/2026-11-18.md#arxiv-2512.19583)
+
+HOT trains specialist tracking teachers on hand-object trajectories and distills them into multi-skill tracking policies.
+
+## SADL: On the Demand-Supply Geometry of Representation Collapse
+
+- [arXiv 2611.21596](https://arxiv.org/abs/2611.21596) · v1 · [Latest entry](../daily/2026-11-17.md#arxiv-2611.21596)
+- Coverage history: [2026-11-17 (v1, new)](../daily/2026-11-17.md#arxiv-2611.21596)
+
+Adds an encoder-level regularizer when projected latent differences exceed the encoder's ability to retain them.
+
+## BoBDeLaN: Bounded-Bandwidth Context Adaptation for Deep Lagrangian Robot Control
+
+- [arXiv 2611.21209](https://arxiv.org/abs/2611.21209) · v1 · [Latest entry](../daily/2026-11-17.md#arxiv-2611.21209)
+- Coverage history: [2026-11-17 (v1, new)](../daily/2026-11-17.md#arxiv-2611.21209)
+
+Bounds the sensitivity of a dynamics context encoder used by control under changed payloads and noise.
+
+## FAVR: Flow-Aware Visual Residual Alignment for Vision-Language-Action Policies
+
+- [arXiv 2611.20971](https://arxiv.org/abs/2611.20971) · v1 · [Latest entry](../daily/2026-11-17.md#arxiv-2611.20971)
+- Coverage history: [2026-11-17 (v1, new)](../daily/2026-11-17.md#arxiv-2611.20971)
+
+FAVR conditions a frozen flow-based VLA on compact temporal video state, updating it with linear test-time training and selecting visual residuals during action generation.
+
+## Driving the Style: Velocity-Conditioned Whole-Body Control from Motion Demonstrations
+
+- [arXiv 2611.20888](https://arxiv.org/abs/2611.20888) · v1 · [Latest entry](../daily/2026-11-17.md#arxiv-2611.20888)
+- Coverage history: [2026-11-17 (v1, new)](../daily/2026-11-17.md#arxiv-2611.20888)
+
+Trains a velocity-conditioned policy to reproduce motion style without feeding the actor reference joint trajectories.
+
+## QTOP: Scaling Humanoid Motion Tracking with Quantile Critics
+
+- [arXiv 2611.20791](https://arxiv.org/abs/2611.20791) · v1 · [Latest entry](../daily/2026-11-17.md#arxiv-2611.20791)
+- Coverage history: [2026-11-17 (v1, new)](../daily/2026-11-17.md#arxiv-2611.20791)
+
+Uses a reference-conditioned distributional advantage for more compute-efficient humanoid motion tracking.
+
+## Robotic Reward Models in the Foundation-Model Era
+
+- [arXiv 2611.20741](https://arxiv.org/abs/2611.20741) · v1 · [Latest entry](../daily/2026-11-17.md#arxiv-2611.20741)
+- Coverage history: [2026-11-17 (v1, new)](../daily/2026-11-17.md#arxiv-2611.20741)
+
+Builds real-robot reward-model evaluation around task states, visible evidence and controlled contrast suites.
+
+## Stochastic Self-Distillation for Flow-Based Vision-Language-Action Models
+
+- [arXiv 2611.20460](https://arxiv.org/abs/2611.20460) · v1 · [Latest entry](../daily/2026-11-17.md#arxiv-2611.20460)
+- Coverage history: [2026-11-17 (v1, new)](../daily/2026-11-17.md#arxiv-2611.20460)
+
+Distills a stochastic one-step action generator for flow VLAs, enabling likelihood-ratio reinforcement learning.
+
+## XMimic and XSoma: Learning Humanoid Motion Tracking and Locomotion in Under a Minute
+
+- [arXiv 2611.20452](https://arxiv.org/abs/2611.20452) · v1 · [Latest entry](../daily/2026-11-17.md#arxiv-2611.20452)
+- Coverage history: [2026-11-17 (v1, new)](../daily/2026-11-17.md#arxiv-2611.20452)
+
+Compiles and stages world-model training and imagined policy updates for humanoid locomotion across GPUs.
+
+## Making Koopman Control Guarantees Hold on Robots
+
+- [arXiv 2611.20402](https://arxiv.org/abs/2611.20402) · v1 · [Latest entry](../daily/2026-11-17.md#arxiv-2611.20402)
+- Coverage history: [2026-11-17 (v1, new)](../daily/2026-11-17.md#arxiv-2611.20402)
+
+Constrains a Koopman predictor to match nonlinear closed-loop dynamics to first order at the target.
+
+## NF-VLA: A Normalizing-Flow Baseline for Vision-Language-Action Learning
+
+- [arXiv 2611.20314](https://arxiv.org/abs/2611.20314) · v1 · [Latest entry](../daily/2026-11-17.md#arxiv-2611.20314)
+- Coverage history: [2026-11-17 (v1, new)](../daily/2026-11-17.md#arxiv-2611.20314)
+
+Learns a conditional autoregressive action flow under exact likelihood and uses its learned score for one-step refinement.
+
+## Ontology-Compiled Control Barrier Functions for Heterogeneous Robot Teams
+
+- [arXiv 2611.20306](https://arxiv.org/abs/2611.20306) · v1 · [Latest entry](../daily/2026-11-17.md#arxiv-2611.20306)
+- Coverage history: [2026-11-17 (v1, new)](../daily/2026-11-17.md#arxiv-2611.20306)
+
+Compiles heterogeneous robot safety constraints from an ontology into per-agent barrier filters and analyzes multi-way infeasibility.
+
+## Right Goal, Wrong Body: Re-grounding Frozen VLAs under Actuation Shift
+
+- [arXiv 2611.20244](https://arxiv.org/abs/2611.20244) · v1 · [Latest entry](../daily/2026-11-17.md#arxiv-2611.20244)
+- Coverage history: [2026-11-17 (v1, new)](../daily/2026-11-17.md#arxiv-2611.20244)
+
+Identifies target actuation from task-agnostic motions and tracks a frozen VLA's intended trajectory only when a shift is detected.
+
+## DAPPT: Domain-Aware Policies from Procedural Trajectories for Sim-to-Real Dexterous Tool Use
+
+- [arXiv 2611.20202](https://arxiv.org/abs/2611.20202) · v1 · [Latest entry](../daily/2026-11-17.md#arxiv-2611.20202)
+- Coverage history: [2026-11-17 (v1, new)](../daily/2026-11-17.md#arxiv-2611.20202)
+
+Trains domain-conditioned tool policies to track procedural references and distills them without simulating the deformable media.
+
+## RoboKit: Accelerating Parallel Differentiable Optimization for Robot Learning
+
+- [arXiv 2611.20185](https://arxiv.org/abs/2611.20185) · v1 · [Latest entry](../daily/2026-11-17.md#arxiv-2611.20185)
+- Coverage history: [2026-11-17 (v1, new)](../daily/2026-11-17.md#arxiv-2611.20185)
+
+Integrates GPU-parallel multi-seed optimization, simulation and differentiable robot geometry with policy learning.
+
+## Cleanly-DINO: Efficiently Learning Visual Task Spaces for Robotics
+
+- [arXiv 2611.20137](https://arxiv.org/abs/2611.20137) · v1 · [Latest entry](../daily/2026-11-17.md#arxiv-2611.20137)
+- Coverage history: [2026-11-17 (v1, new)](../daily/2026-11-17.md#arxiv-2611.20137)
+
+Projects frozen ViT features in a user-specified mask into a visual progress space learned from few cleaning demonstrations.
+
+## Prompt Re-Specification and Target-Mask Availability in Mask-Conditioned Visual Reinforcement Learning for Moving-Platform Landing
+
+- [arXiv 2611.20075](https://arxiv.org/abs/2611.20075) · v1 · [Latest entry](../daily/2026-11-17.md#arxiv-2611.20075)
+- Coverage history: [2026-11-17 (v1, new)](../daily/2026-11-17.md#arxiv-2611.20075)
+
+Tests adapting target prompts while keeping a mask-conditioned landing RL policy frozen.
+
+## PlanDiv: Test-Time Scaling with Latent Plans for Vision-Language-Action Models
+
+- [arXiv 2611.20010](https://arxiv.org/abs/2611.20010) · v1 · [Latest entry](../daily/2026-11-17.md#arxiv-2611.20010)
+- Coverage history: [2026-11-17 (v1, new)](../daily/2026-11-17.md#arxiv-2611.20010)
+
+Uses several learned latent plans rather than merely resampling one plan's actions, with shared action decoding and likelihood-based selection.
+
+## Practice Is Not Free: Measuring the Embodied Cost of Reset-Free Robot Practice
+
+- [arXiv 2611.19979](https://arxiv.org/abs/2611.19979) · v1 · [Latest entry](../daily/2026-11-17.md#arxiv-2611.19979)
+- Coverage history: [2026-11-17 (v1, new)](../daily/2026-11-17.md#arxiv-2611.19979)
+
+Tracks wall time, joint travel, and interventions when two demonstration-trained ACT policies reset each other on an SO-101.
+
+## Remember, Replay, Adapt: Learning from Past Experience in Online Vision-and-Language Navigation
+
+- [arXiv 2611.19901](https://arxiv.org/abs/2611.19901) · v1 · [Latest entry](../daily/2026-11-17.md#arxiv-2611.19901)
+- Coverage history: [2026-11-17 (v1, new)](../daily/2026-11-17.md#arxiv-2611.19901)
+
+R2A retrieves successful and failed navigation episodes matched to the next instruction, then adapts relative to a frozen prior to limit policy drift.
+
+## Foundation Pareto Flow Policy for Multi-Objective Reinforcement Learning
+
+- [arXiv 2611.19825](https://arxiv.org/abs/2611.19825) · v1 · [Latest entry](../daily/2026-11-17.md#arxiv-2611.19825)
+- Coverage history: [2026-11-17 (v1, new)](../daily/2026-11-17.md#arxiv-2611.19825)
+
+FP2 learns conditional Pareto trade-off trajectories for offline continuous control with a flow policy and a pre/mid/post-training pipeline.
+
+## The Sense Paradigm for World Models
+
+- [arXiv 2611.19796](https://arxiv.org/abs/2611.19796) · v1 · [Latest entry](../daily/2026-11-17.md#arxiv-2611.19796)
+- Coverage history: [2026-11-17 (v1, new)](../daily/2026-11-17.md#arxiv-2611.19796)
+
+Sense learns directed latent distances using a cross-entropy objective, then fits standalone latent dynamics by regression on fixed embeddings.
+
+## Recovery-Guided Model-Based Diffusion for Safety-Critical Legged Locomotion
+
+- [arXiv 2611.19775](https://arxiv.org/abs/2611.19775) · v1 · [Latest entry](../daily/2026-11-17.md#arxiv-2611.19775)
+- Coverage history: [2026-11-17 (v1, new)](../daily/2026-11-17.md#arxiv-2611.19775)
+
+Uses a learned terminal recovery critic in short-horizon diffusion planning to represent safety beyond the explicit horizon.
+
+## Cache or Denoise Less? Residual Reuse in a Flow-Matching World Action Model
+
+- [arXiv 2611.19709](https://arxiv.org/abs/2611.19709) · v1 · [Latest entry](../daily/2026-11-17.md#arxiv-2611.19709)
+- Coverage history: [2026-11-17 (v1, new)](../daily/2026-11-17.md#arxiv-2611.19709)
+
+Compares cross-cycle residual caching with simply using fewer denoising steps in Fast-WAM.
+
+## Towards Probabilistically Safe Reinforcement Learning: Theory and Deployment on Humanoid and Aerial Robots
+
+- [arXiv 2611.19616](https://arxiv.org/abs/2611.19616) · v1 · [Latest entry](../daily/2026-11-17.md#arxiv-2611.19616)
+- Coverage history: [2026-11-17 (v1, new)](../daily/2026-11-17.md#arxiv-2611.19616)
+
+Extends safe gradient-flow RL to trajectory-level chance constraints and biased PPO-style estimators.
+
+## Successive Convexification in Learned World Models for Safe Offline Planning
+
+- [arXiv 2611.19466](https://arxiv.org/abs/2611.19466) · v1 · [Latest entry](../daily/2026-11-17.md#arxiv-2611.19466)
+- Coverage history: [2026-11-17 (v1, new)](../daily/2026-11-17.md#arxiv-2611.19466)
+
+Combines sample initialization with constrained successive convexification inside a learned latent world model.
+
+## Test-Time Constraint-Aware Diffusion Predictive Control
+
+- [arXiv 2611.19380](https://arxiv.org/abs/2611.19380) · v1 · [Latest entry](../daily/2026-11-17.md#arxiv-2611.19380)
+- Coverage history: [2026-11-17 (v1, new)](../daily/2026-11-17.md#arxiv-2611.19380)
+
+TCA-DPC tilts a pretrained diffusion predictive controller toward satisfying newly added constraints and adjusts tilt strength using verification feedback without retraining.
+
+## MARS: Dynamic Routing of Reinforcement-Learned Atomic Skills for Multi-Stage Robotic Manipulation
+
+- [arXiv 2611.19324](https://arxiv.org/abs/2611.19324) · v1 · [Latest entry](../daily/2026-11-17.md#arxiv-2611.19324)
+- Coverage history: [2026-11-17 (v1, new)](../daily/2026-11-17.md#arxiv-2611.19324)
+
+Routes between a frozen VLA and independently RL-trained stage-specific policies using temporal state and skill semantics.
+
+## Residual Reinforcement Learning for Visual Servo Control with Zero-Shot Sim-to-Real Transfer
+
+- [arXiv 2611.19318](https://arxiv.org/abs/2611.19318) · v1 · [Latest entry](../daily/2026-11-17.md#arxiv-2611.19318)
+- Coverage history: [2026-11-17 (v1, new)](../daily/2026-11-17.md#arxiv-2611.19318)
+
+Adds a simulated SAC residual and delay-aware filtering to a model-based moving-target visual servo.
+
+## Physics-Informed Causal Reasoning for Nonstationary Robot Dynamics
+
+- [arXiv 2611.19251](https://arxiv.org/abs/2611.19251) · v1 · [Latest entry](../daily/2026-11-17.md#arxiv-2611.19251)
+- Coverage history: [2026-11-17 (v1, new)](../daily/2026-11-17.md#arxiv-2611.19251)
+
+Re-infers a payload context from recent transitions while keeping a physics-structured dynamics network fixed.
+
+## Can an Agent Rethink What It Knows? Selective Scene Memory Updates in a Changing World
+
+- [arXiv 2611.19227](https://arxiv.org/abs/2611.19227) · v1 · [Latest entry](../daily/2026-11-17.md#arxiv-2611.19227)
+- Coverage history: [2026-11-17 (v1, new)](../daily/2026-11-17.md#arxiv-2611.19227)
+
+Tests selective edits to parametric scene memory with a frozen 4B model and late-layer LoRA by requiring both corrected and preserved facts to be right.
+
+## ImpedanceMimic: Learned Impedance as Action Space for Force-Accurate Motion Imitation
+
+- [arXiv 2611.19153](https://arxiv.org/abs/2611.19153) · v1 · [Latest entry](../daily/2026-11-17.md#arxiv-2611.19153)
+- Coverage history: [2026-11-17 (v1, new)](../daily/2026-11-17.md#arxiv-2611.19153)
+
+Learns variable impedance instead of fixed gains for force-aware motion imitation.
+
+## Wireless Edge-Assisted Adaptive Latent Reasoning for Vision-Language-Action Models in Physical AI
+
+- [arXiv 2611.19131](https://arxiv.org/abs/2611.19131) · v1 · [Latest entry](../daily/2026-11-17.md#arxiv-2611.19131)
+- Coverage history: [2026-11-17 (v1, new)](../daily/2026-11-17.md#arxiv-2611.19131)
+
+Learns when wireless edge offloading and extra latent reasoning are worthwhile for VLA inference.
+
+## RoboCoEvo: Expanding Robot Capabilities through Agent-Policy Co-Evolution
+
+- [arXiv 2611.19081](https://arxiv.org/abs/2611.19081) · v1 · [Latest entry](../daily/2026-11-17.md#arxiv-2611.19081)
+- Coverage history: [2026-11-17 (v1, new)](../daily/2026-11-17.md#arxiv-2611.19081)
+
+Alternates agent-written detection/recovery program refinement with VLA post-training on corrective experience.
+
+## Certify, Then Select: Viability-Aware Runtime Steering of Frozen Diffusion Policies
+
+- [arXiv 2611.19047](https://arxiv.org/abs/2611.19047) · v1 · [Latest entry](../daily/2026-11-17.md#arxiv-2611.19047)
+- Coverage history: [2026-11-17 (v1, new)](../daily/2026-11-17.md#arxiv-2611.19047)
+
+CAST certifies candidate chunks from a frozen diffusion policy before value-based selection; its viability variants address future dead ends.
+
+## Refinement vs. Replanning: Inference Compute Allocation in Robot Policies
+
+- [arXiv 2611.19034](https://arxiv.org/abs/2611.19034) · v1 · [Latest entry](../daily/2026-11-17.md#arxiv-2611.19034)
+- Coverage history: [2026-11-17 (v1, new)](../daily/2026-11-17.md#arxiv-2611.19034)
+
+Tests within-call denoising against more frequent replanning under matched test-time accounting.
+
+## TMA: Sim-to-Real Forceful Humanoid Manipulation via Tactile-Driven Motor Adaptation
+
+- [arXiv 2611.18976](https://arxiv.org/abs/2611.18976) · v1 · [Latest entry](../daily/2026-11-17.md#arxiv-2611.18976)
+- Coverage history: [2026-11-17 (v1, new)](../daily/2026-11-17.md#arxiv-2611.18976)
+
+Uses tactile history to adapt motor control for whole-body, forceful doorknob manipulation.
+
+## Correcting Persistent Failures in Point-Cloud Grasping Policies using Human Demonstrations in Virtual Reality
+
+- [arXiv 2611.18919](https://arxiv.org/abs/2611.18919) · v1 · [Latest entry](../daily/2026-11-17.md#arxiv-2611.18919)
+- Coverage history: [2026-11-17 (v1, new)](../daily/2026-11-17.md#arxiv-2611.18919)
+
+Mines persistent point-cloud grasping failures and adds human VR demonstrations as grasp points.
+
+## Bring Back Language to Actions: Restoring VLM capabilities in VLA Models via Parameter Merging
+
+- [arXiv 2611.18891](https://arxiv.org/abs/2611.18891) · v1 · [Latest entry](../daily/2026-11-17.md#arxiv-2611.18891)
+- Coverage history: [2026-11-17 (v1, new)](../daily/2026-11-17.md#arxiv-2611.18891)
+
+Learns scalar mixing coefficients on singular components of the VLM-to-VLA weight delta, keeping both source checkpoints frozen.
+
+## Robustness as a Transferable Skill: Cross-Task Adversarial Defense for Vision-Language-Action Policies
+
+- [arXiv 2611.18702](https://arxiv.org/abs/2611.18702) · v1 · [Latest entry](../daily/2026-11-17.md#arxiv-2611.18702)
+- Coverage history: [2026-11-17 (v1, new)](../daily/2026-11-17.md#arxiv-2611.18702)
+
+Reuses source-task defensive updates in a target VLA visual encoder without target-task adversarial training.
+
+## Fast Inference-Time Policy Refinement via Action-Affine World Models
+
+- [arXiv 2611.15011](https://arxiv.org/abs/2611.15011) · v2 · [Latest entry](../daily/2026-11-17.md#arxiv-2611.15011)
+- Coverage history: [2026-11-13 (v1, new)](../daily/2026-11-13.md#arxiv-2611.15011) · [2026-11-17 (v2, revised)](../daily/2026-11-17.md#arxiv-2611.15011)
+
+A2WM turns action refinement around a frozen imitation policy into a convex quadratic program.
+
+## World-Model Gradient Refinement in CEM: An Empirical Study
+
+- [arXiv 2610.00921](https://arxiv.org/abs/2610.00921) · v2 · [Latest entry](../daily/2026-11-17.md#arxiv-2610.00921)
+- Coverage history: [2026-11-17 (v2, revised)](../daily/2026-11-17.md#arxiv-2610.00921)
+
+Studies gradient refinement of candidates within world-model CEM planning.
+
+## GRACE: Gradient-Free Robot Action Generation via Combined Diffusion-MPPI Posterior Mean Estimation
+
+- [arXiv 2607.21661](https://arxiv.org/abs/2607.21661) · v2 · [Latest entry](../daily/2026-11-17.md#arxiv-2607.21661)
+- Coverage history: [2026-11-17 (v2, revised)](../daily/2026-11-17.md#arxiv-2607.21661)
+
+GRACE adds gradient-free sampled constraint guidance to diffusion action generation.
 
 ## Training Reasoning Models in Simulation to Natively Use Real Robots
 
@@ -143,13 +1172,6 @@ BlinkMimic trains a humanoid tracking policy by differentiating through a world 
 - Coverage history: [2026-11-13 (v1, new)](../daily/2026-11-13.md#arxiv-2611.16312)
 
 Alloy couples rigid, cloth, cable, liquid, granular and soft-body simulation in parallel and exposes training tools to coding agents.
-
-## What Can a VLA Learn from the Agent That Calls It? Task-Level Experience Distillation for Embodied Navigation
-
-- [arXiv 2611.16246](https://arxiv.org/abs/2611.16246) · v1 · [Latest entry](../daily/2026-11-13.md#arxiv-2611.16246)
-- Coverage history: [2026-11-13 (v1, new)](../daily/2026-11-13.md#arxiv-2611.16246)
-
-H2E distills successful LLM-orchestrated navigation sessions into a VLA, retaining the original task instruction, masking detours and relabeling stop states.
 
 ## PERA: Plug-in Experts for Robotic Actions in Continual Whole-Body Control
 
@@ -1333,13 +2355,6 @@ Read-only evidence acquisition and executable computation simulate hypothetical 
 - Coverage history: [2026-11-02 (v1, new)](../daily/2026-11-02.md#arxiv-2610.40857)
 
 Studies forgetting when Walrus-1.3B moves from PDE pretraining to cylinder simulation and real experimental flow.
-
-## CaPtain: A Pipeline for Post-Training Code-as-Policy Robot Agents
-
-- [arXiv 2610.40799](https://arxiv.org/abs/2610.40799) · v1 · [Latest entry](../daily/2026-11-02.md#arxiv-2610.40799)
-- Coverage history: [2026-11-02 (v1, new)](../daily/2026-11-02.md#arxiv-2610.40799)
-
-Post-trains a 4B code-as-policy agent via synthetic SFT and multi-turn RL with a privileged physical-state critic.
 
 ## AutoHebb: Self-Modifying Neural Networks that Zero-Shot Infer and Continually Learn
 

@@ -2,7 +2,1253 @@
 
 [English](vla.md) | [简体中文](vla.zh-CN.md) | [All topics](README.md)
 
-310 unique papers. These are navigation summaries; consult the daily entries for full metrics, caveats, and code status.
+476 unique papers. These are navigation summaries; consult the daily entries for full metrics, caveats, and code status.
+
+## AnyH: One Action-Chunking Policy for Any Execution Horizon
+
+- [arXiv 2612.04360](https://arxiv.org/abs/2612.04360) · v1 · [Latest entry](../daily/2026-12-03.md#arxiv-2612.04360)
+- Coverage history: [2026-12-03 (v1, new)](../daily/2026-12-03.md#arxiv-2612.04360)
+
+Conditions one action-chunk policy on a runtime execution horizon, including lengths not used in training.
+
+## PACE: Progress Actively-internalized Conditioning Execution for Long-horizon Manipulation
+
+- [arXiv 2612.04051](https://arxiv.org/abs/2612.04051) · v1 · [Latest entry](../daily/2026-12-03.md#arxiv-2612.04051)
+- Coverage history: [2026-12-03 (v1, new)](../daily/2026-12-03.md#arxiv-2612.04051)
+
+Learns progress jointly with control and uses progress consistency as a lightweight failure cue.
+
+## Denoising-Time Heterogeneity in VLA Action Generation: A Controlled Study via Step-Wise Expert Aggregation
+
+- [arXiv 2612.03961](https://arxiv.org/abs/2612.03961) · v1 · [Latest entry](../daily/2026-12-03.md#arxiv-2612.03961)
+- Coverage history: [2026-12-03 (v1, new)](../daily/2026-12-03.md#arxiv-2612.03961)
+
+Studies expert mixing as a function of denoising time rather than treating all denoising stages alike.
+
+## DuAG: Dual-Path Hopfield Attention Guidance for Flow-Based Vision-Language-Action Policies
+
+- [arXiv 2612.03855](https://arxiv.org/abs/2612.03855) · v1 · [Latest entry](../daily/2026-12-03.md#arxiv-2612.03855)
+- Coverage history: [2026-12-03 (v1, new)](../daily/2026-12-03.md#arxiv-2612.03855)
+
+Uses training-free dual attention guidance inside one evaluation of a flow-based VLA.
+
+## Action from a Reference Image
+
+- [arXiv 2612.03827](https://arxiv.org/abs/2612.03827) · v1 · [Latest entry](../daily/2026-12-03.md#arxiv-2612.03827)
+- Coverage history: [2026-12-03 (v1, new)](../daily/2026-12-03.md#arxiv-2612.03827)
+
+Conditions robot action on an image of the intended operation and builds aligned construction trajectories.
+
+## KnowinBrain-1.5: Building an Embodied Vision-Language Model through Supervision and Capability Integration
+
+- [arXiv 2612.03702](https://arxiv.org/abs/2612.03702) · v1 · [Latest entry](../daily/2026-12-03.md#arxiv-2612.03702)
+- Coverage history: [2026-12-03 (v1, new)](../daily/2026-12-03.md#arxiv-2612.03702)
+
+Trains an embodied VLM from multisource supervision, then distills from separate specialty teachers using student-generated responses.
+
+## Beyond Text Coordinates: A Dorsal Pathway for Vision-Language-Action Models
+
+- [arXiv 2612.03325](https://arxiv.org/abs/2612.03325) · v1 · [Latest entry](../daily/2026-12-03.md#arxiv-2612.03325)
+- Coverage history: [2026-12-03 (v1, new)](../daily/2026-12-03.md#arxiv-2612.03325)
+
+Reads geometric quantities through typed spatial tokens rather than text coordinate decoding.
+
+## RCVA: Reality-Consistent Visual Augmentation for Trajectory-Compatible Task Transfer and Instruction Grounding in VLA Models
+
+- [arXiv 2612.03293](https://arxiv.org/abs/2612.03293) · v1 · [Latest entry](../daily/2026-12-03.md#arxiv-2612.03293)
+- Coverage history: [2026-12-03 (v1, new)](../daily/2026-12-03.md#arxiv-2612.03293)
+
+Edits demonstrations while preserving robot trajectories, and trains contrastive instruction grounding for clutter.
+
+## AUC-CoT: Action-Uncertainty-Conditioned Chain-of-Thought Reasoning for Vision-Language-Action Models
+
+- [arXiv 2612.03209](https://arxiv.org/abs/2612.03209) · v1 · [Latest entry](../daily/2026-12-03.md#arxiv-2612.03209)
+- Coverage history: [2026-12-03 (v1, new)](../daily/2026-12-03.md#arxiv-2612.03209)
+
+Triggers reasoning only when action-token uncertainty is high, accounting for distances between discretized motion bins.
+
+## Language-Guided Vision-Token Selection for Communication-Efficient Split Inference of Vision-Language-Action Models
+
+- [arXiv 2612.03186](https://arxiv.org/abs/2612.03186) · v1 · [Latest entry](../daily/2026-12-03.md#arxiv-2612.03186)
+- Coverage history: [2026-12-03 (v1, new)](../daily/2026-12-03.md#arxiv-2612.03186)
+
+Uses language attention to select visual tokens for robot-to-server split inference.
+
+## Scaling Gain Estimator: Learning to Allocate Test-Time Compute Dynamically for Vision-Language-Action Models
+
+- [arXiv 2612.02941](https://arxiv.org/abs/2612.02941) · v1 · [Latest entry](../daily/2026-12-03.md#arxiv-2612.02941)
+- Coverage history: [2026-12-03 (v1, new)](../daily/2026-12-03.md#arxiv-2612.02941)
+
+A linear estimator on frozen VLA representations predicts when extra action sampling should pay off.
+
+## SageVLA-D0: A Dual-System Framework for High-Frequency Interaction-Aware Dexterous Manipulation
+
+- [arXiv 2612.02556](https://arxiv.org/abs/2612.02556) · v1 · [Latest entry](../daily/2026-12-03.md#arxiv-2612.02556)
+- Coverage history: [2026-12-03 (v1, new)](../daily/2026-12-03.md#arxiv-2612.02556)
+
+A frozen task-level planner supplies cached visual-language context and arm trajectories to a pose-wrench interaction expert.
+
+## Eq.Bot: Model-Agnostic Canonicalization for Equivariant Robotic Manipulation
+
+- [arXiv 2511.15194](https://arxiv.org/abs/2511.15194) · v2 · [Latest entry](../daily/2026-12-03.md#arxiv-2511.15194)
+- Coverage history: [2026-12-03 (v2, revised)](../daily/2026-12-03.md#arxiv-2511.15194)
+
+The canonical revision expands architecture-specific canonicalization and action-recovery mappings; arXiv flags 2611.40348 as an erroneous duplicate submission.
+
+## ProLA: Proprioception-Aware Low-Rank Adaptation for Vision-Language-Action Models
+
+- [arXiv 2612.01526](https://arxiv.org/abs/2612.01526) · v1 · [Latest entry](../daily/2026-12-02.md#arxiv-2612.01526)
+- Coverage history: [2026-12-02 (v1, new)](../daily/2026-12-02.md#arxiv-2612.01526)
+
+Balances proprioception against language and images within a low-rank adaptation module.
+
+## CUE-VLA: Adaptive Reuse and Grounded Refinement for Efficient and Reliable Manipulation
+
+- [arXiv 2612.01383](https://arxiv.org/abs/2612.01383) · v1 · [Latest entry](../daily/2026-12-02.md#arxiv-2612.01383)
+- Coverage history: [2026-12-02 (v1, new)](../daily/2026-12-02.md#arxiv-2612.01383)
+
+Learns whether to reuse a retained action plan or run a fresh image-conditioned policy.
+
+## Consecutive Action Chunks Generation for Vision-Language-Action Models
+
+- [arXiv 2612.01298](https://arxiv.org/abs/2612.01298) · v1 · [Latest entry](../daily/2026-12-02.md#arxiv-2612.01298)
+- Coverage history: [2026-12-02 (v1, new)](../daily/2026-12-02.md#arxiv-2612.01298)
+
+Predicts action-chunk dispersion, then uses history to select a candidate only when predicted ambiguity is high.
+
+## Resource-Efficient Cloud-Assisted VLA Robot Manipulation Robust Against Communication Delay
+
+- [arXiv 2612.00984](https://arxiv.org/abs/2612.00984) · v1 · [Latest entry](../daily/2026-12-02.md#arxiv-2612.00984)
+- Coverage history: [2026-12-02 (v1, new)](../daily/2026-12-02.md#arxiv-2612.00984)
+
+Shares low-rate compressed cloud VLM features with a local VLA that still sees current observations.
+
+## MIKU: Training-Free Adaptation of Vision-Language-Action Models via Retrieval-Augmented Flow Steering
+
+- [arXiv 2612.00519](https://arxiv.org/abs/2612.00519) · v1 · [Latest entry](../daily/2026-12-02.md#arxiv-2612.00519)
+- Coverage history: [2026-12-02 (v1, new)](../daily/2026-12-02.md#arxiv-2612.00519)
+
+Stores a controller latent key and a human intervention direction, and reuses the direction by retrieval without training.
+
+## SimVLA 2.0: Instruction-Conditioned Control without Language Pretraining
+
+- [arXiv 2611.39682](https://arxiv.org/abs/2611.39682) · v1 · [Latest entry](../daily/2026-12-01.md#arxiv-2611.39682)
+- Coverage history: [2026-12-01 (v1, new)](../daily/2026-12-01.md#arxiv-2611.39682)
+
+Tests action-trained instruction embeddings without pretrained language components.
+
+## CogACT2: Pretraining Simple Vision-Language-Action Models for Strong and Generalizable Robotic Manipulation
+
+- [arXiv 2611.37948](https://arxiv.org/abs/2611.37948) · v1 · [Latest entry](../daily/2026-11-30.md#arxiv-2611.37948)
+- Coverage history: [2026-11-30 (v1, new)](../daily/2026-11-30.md#arxiv-2611.37948)
+
+Pretrains a simple VLA with ImageAct, constructing motion targets from still images and scene geometry.
+
+## COMPASS: Bridging Agentic Reasoning and Dexterous Policies via Compiled Task Fields
+
+- [arXiv 2611.37941](https://arxiv.org/abs/2611.37941) · v1 · [Latest entry](../daily/2026-11-30.md#arxiv-2611.37941)
+- Coverage history: [2026-11-30 (v1, new)](../daily/2026-11-30.md#arxiv-2611.37941)
+
+Compiles agent decisions into a task field that scores and corrects chunks from a frozen controller without online agent calls.
+
+## Metric-VLA: Closing the Loop Between 3D Object Pose and Action
+
+- [arXiv 2611.37830](https://arxiv.org/abs/2611.37830) · v1 · [Latest entry](../daily/2026-11-30.md#arxiv-2611.37830)
+- Coverage history: [2026-11-30 (v1, new)](../daily/2026-11-30.md#arxiv-2611.37830)
+
+Closes the loop around achieved metric object pose instead of just issuing an action from an image.
+
+## Reinforcement Learning for VLAs Requires Updating Only a Single Layer
+
+- [arXiv 2611.37735](https://arxiv.org/abs/2611.37735) · v1 · [Latest entry](../daily/2026-11-30.md#arxiv-2611.37735)
+- Coverage history: [2026-11-30 (v1, new)](../daily/2026-11-30.md#arxiv-2611.37735)
+
+Tests how much of a VLA needs online RL updates, focusing on single transformer layers and subcomponents.
+
+## Less Fusion, Same Action: Revisiting Redundant Connectivity in Mixture-of-Transformer based Robot Policy Models
+
+- [arXiv 2611.37247](https://arxiv.org/abs/2611.37247) · v1 · [Latest entry](../daily/2026-11-30.md#arxiv-2611.37247)
+- Coverage history: [2026-11-30 (v1, new)](../daily/2026-11-30.md#arxiv-2611.37247)
+
+Prunes expensive cross-expert connectivity in pretrained mixture-of-transformer robot policies.
+
+## Beyond Global Instructions: Stage-Aware Coordination for Long-Horizon VLA Manipulation
+
+- [arXiv 2611.37013](https://arxiv.org/abs/2611.37013) · v1 · [Latest entry](../daily/2026-11-30.md#arxiv-2611.37013)
+- Coverage history: [2026-11-30 (v1, new)](../daily/2026-11-30.md#arxiv-2611.37013)
+
+Uses explicit stage coordination to condition a VLA on its current long-horizon subgoal.
+
+## SAGE-3D: Semantic-Aware 3D Representations for Generalizable Vision-Language-Action Models
+
+- [arXiv 2611.36815](https://arxiv.org/abs/2611.36815) · v1 · [Latest entry](../daily/2026-11-30.md#arxiv-2611.36815)
+- Coverage history: [2026-11-30 (v1, new)](../daily/2026-11-30.md#arxiv-2611.36815)
+
+Uses semantic 3D representations for spatially grounded VLA manipulation.
+
+## How Force Enters Matters: FiLM Conditioning for Behavior-Cloned VLA Policies
+
+- [arXiv 2611.36786](https://arxiv.org/abs/2611.36786) · v1 · [Latest entry](../daily/2026-11-30.md#arxiv-2611.36786)
+- Coverage history: [2026-11-30 (v1, new)](../daily/2026-11-30.md#arxiv-2611.36786)
+
+Uses FiLM to inject force signals into a behavior-cloned VLA and probes whether its stopping decisions follow the force input.
+
+## PACE-Bench: Physical-interaction Attribution and Capability Evaluation for Vision-Language-Action Policies
+
+- [arXiv 2611.36256](https://arxiv.org/abs/2611.36256) · v1 · [Latest entry](../daily/2026-11-30.md#arxiv-2611.36256)
+- Coverage history: [2026-11-30 (v1, new)](../daily/2026-11-30.md#arxiv-2611.36256)
+
+Attributes aggregate VLA gaps to physical interaction stages rather than reporting success alone.
+
+## Grasping in the Dark with In-Hand Proximity: Integrating and Verifying a New Modality in VLAs
+
+- [arXiv 2611.36143](https://arxiv.org/abs/2611.36143) · v1 · [Latest entry](../daily/2026-11-30.md#arxiv-2611.36143)
+- Coverage history: [2026-11-30 (v1, new)](../daily/2026-11-30.md#arxiv-2611.36143)
+
+Adds in-hand time-of-flight proximity sensing and tests whether it changes VLA grasp decisions.
+
+## TrailBlazer-R: Speculative Decoding for Autoregressive Vision-Language-Action Models in Robotics
+
+- [arXiv 2611.36064](https://arxiv.org/abs/2611.36064) · v1 · [Latest entry](../daily/2026-11-30.md#arxiv-2611.36064)
+- Coverage history: [2026-11-30 (v1, new)](../daily/2026-11-30.md#arxiv-2611.36064)
+
+Applies speculative decoding to autoregressive VLA policies and measures task completion as well as model speed.
+
+## Stage by Stage: Coordinating Vision-Language-Action Policy and Code-as-Policy for Long-Horizon Manipulation
+
+- [arXiv 2611.35981](https://arxiv.org/abs/2611.35981) · v1 · [Latest entry](../daily/2026-11-30.md#arxiv-2611.35981)
+- Coverage history: [2026-11-30 (v1, new)](../daily/2026-11-30.md#arxiv-2611.35981)
+
+Uses stage-dependent VLA and code executors, preserving VLA context within a stage and resetting it at stage transitions.
+
+## Anchoring Attention in Clutter: Mask-Guided Latent Distillation for Vision-Language-Action Towards Dexterous Grasping
+
+- [arXiv 2611.35840](https://arxiv.org/abs/2611.35840) · v1 · [Latest entry](../daily/2026-11-30.md#arxiv-2611.35840)
+- Coverage history: [2026-11-30 (v1, new)](../daily/2026-11-30.md#arxiv-2611.35840)
+
+Distills task masks into VLA latents to direct dexterous grasps toward the intended object amid clutter.
+
+## Focus and Follow: Action-Guided Patch Allocation with Temporal Priors for Vision-Language-Action Models
+
+- [arXiv 2611.35694](https://arxiv.org/abs/2611.35694) · v1 · [Latest entry](../daily/2026-11-30.md#arxiv-2611.35694)
+- Coverage history: [2026-11-30 (v1, new)](../daily/2026-11-30.md#arxiv-2611.35694)
+
+Allocates vision patches using the proposed action and temporal priors.
+
+## CarryQ: Temporal Error Compensation for Robot Action Tokenization
+
+- [arXiv 2611.35389](https://arxiv.org/abs/2611.35389) · v1 · [Latest entry](../daily/2026-11-30.md#arxiv-2611.35389)
+- Coverage history: [2026-11-30 (v1, new)](../daily/2026-11-30.md#arxiv-2611.35389)
+
+Coordinates low-bit robot action-token quantization errors over time instead of minimizing independent timestep errors.
+
+## What Transfers from Judging Grasps? Graded Action Assessment as Pre-Training for Vision-Language-Action Models
+
+- [arXiv 2611.35161](https://arxiv.org/abs/2611.35161) · v1 · [Latest entry](../daily/2026-11-30.md#arxiv-2611.35161)
+- Coverage history: [2026-11-30 (v1, new)](../daily/2026-11-30.md#arxiv-2611.35161)
+
+Pretrains a VLA with graded assessments that link grasp candidates to simulation traces and ranking scores.
+
+## FurnitureVLA: Learning Long-Horizon Bimanual Furniture Assembly with Vision-Language-Action Model
+
+- [arXiv 2607.01212](https://arxiv.org/abs/2607.01212) · v2 · [Latest entry](../daily/2026-11-30.md#arxiv-2607.01212)
+- Coverage history: [2026-11-30 (v2, revised)](../daily/2026-11-30.md#arxiv-2607.01212)
+
+Expands FurnitureVLA real-robot and sensitivity analysis with post-retreat stage transitions.
+
+## Contact-Aware Modality Augmentation for Fine-Tuning Robot Foundation Policies
+
+- [arXiv 2512.01358](https://arxiv.org/abs/2512.01358) · v2 · [Latest entry](../daily/2026-11-30.md#arxiv-2512.01358)
+- Coverage history: [2026-11-30 (v2, revised)](../daily/2026-11-30.md#arxiv-2512.01358)
+
+Substantially rewrites the contact-augmentation study around GR00T N1.5 and multi-finger humanoid hands.
+
+## Cairn: Object-Centric 3D Trajectory Priors for Steering Frozen VLAs
+
+- [arXiv 2611.34914](https://arxiv.org/abs/2611.34914) · v1 · [Latest entry](../daily/2026-11-26.md#arxiv-2611.34914)
+- Coverage history: [2026-11-26 (v1, new)](../daily/2026-11-26.md#arxiv-2611.34914)
+
+Steers frozen VLAs through object-centric 3D trajectory priors.
+
+## RePace: Reasoning about Demonstration Speedup for Faster Vision-Language-Action Policies
+
+- [arXiv 2611.34864](https://arxiv.org/abs/2611.34864) · v1 · [Latest entry](../daily/2026-11-26.md#arxiv-2611.34864)
+- Coverage history: [2026-11-26 (v1, new)](../daily/2026-11-26.md#arxiv-2611.34864)
+
+Retimes demonstration segments using predicted speedup effects and semantic reasoning.
+
+## ELMO: Emergent Representations In Imitation Learning Via Dynamic Hierarchical Action Chunking
+
+- [arXiv 2611.34741](https://arxiv.org/abs/2611.34741) · v1 · [Latest entry](../daily/2026-11-26.md#arxiv-2611.34741)
+- Coverage history: [2026-11-26 (v1, new)](../daily/2026-11-26.md#arxiv-2611.34741)
+
+Learns hierarchical action chunks intended to match demonstration semantics.
+
+## Beyond Natural-Language Instructions: Temporal Logic as a Task Language for VLA Models with Visual-Logical Fusion
+
+- [arXiv 2611.34352](https://arxiv.org/abs/2611.34352) · v1 · [Latest entry](../daily/2026-11-26.md#arxiv-2611.34352)
+- Coverage history: [2026-11-26 (v1, new)](../daily/2026-11-26.md#arxiv-2611.34352)
+
+Uses temporal logic as an explicit task-conditioning channel for a VLA.
+
+## DataForgeVLA: Fully Synthetic Manipulation Demonstrations for Vision-Language-Action Training
+
+- [arXiv 2611.34287](https://arxiv.org/abs/2611.34287) · v1 · [Latest entry](../daily/2026-11-26.md#arxiv-2611.34287)
+- Coverage history: [2026-11-26 (v1, new)](../daily/2026-11-26.md#arxiv-2611.34287)
+
+Uses only accepted synthetic demonstrations for downstream VLA fine-tuning.
+
+## Escapingthe instruction blackhole of vision-language-action policies via optimal-transport wormholes
+
+- [arXiv 2611.34280](https://arxiv.org/abs/2611.34280) · v1 · [Latest entry](../daily/2026-11-26.md#arxiv-2611.34280)
+- Coverage history: [2026-11-26 (v1, new)](../daily/2026-11-26.md#arxiv-2611.34280)
+
+When a frozen policy ignores a changed instruction, chooses a compatible approach state for the new goal before handing back control.
+
+## Ground Your Steps: Optimizing Sampling Schedules in Flow Matching Robot Policies
+
+- [arXiv 2611.34148](https://arxiv.org/abs/2611.34148) · v1 · [Latest entry](../daily/2026-11-26.md#arxiv-2611.34148)
+- Coverage history: [2026-11-26 (v1, new)](../daily/2026-11-26.md#arxiv-2611.34148)
+
+Optimizes flow-policy sampling schedules at constrained inference budgets.
+
+## $\widetilde{\varepsilon}$: Does Initial Noise Induce Directional Bias in Vision-Language-Action Models?
+
+- [arXiv 2611.33816](https://arxiv.org/abs/2611.33816) · v1 · [Latest entry](../daily/2026-11-26.md#arxiv-2611.33816)
+- Coverage history: [2026-11-26 (v1, new)](../daily/2026-11-26.md#arxiv-2611.33816)
+
+Suppresses action-direction bias tied to initial flow noise using antithetic training and mean removal.
+
+## Keep or Roll Back? Out-of-Loop Judges for Self-Improving VLA and End-to-End Embodied Policies
+
+- [arXiv 2611.33794](https://arxiv.org/abs/2611.33794) · v1 · [Latest entry](../daily/2026-11-26.md#arxiv-2611.33794)
+- Coverage history: [2026-11-26 (v1, new)](../daily/2026-11-26.md#arxiv-2611.33794)
+
+Uses sealed out-of-loop tests to decide whether to retain policy updates.
+
+## FreshVLA: Frequency-Regularized Time Scale Hierarchical Latent Actions for Vision-Language-Action Models
+
+- [arXiv 2611.33635](https://arxiv.org/abs/2611.33635) · v1 · [Latest entry](../daily/2026-11-26.md#arxiv-2611.33635)
+- Coverage history: [2026-11-26 (v1, new)](../daily/2026-11-26.md#arxiv-2611.33635)
+
+Uses frequency-regularized latent actions at multiple temporal scales.
+
+## Best-of-$N$ Test-Time Steering Can Lead to Reward Hacking in Vision-Language-Action Models
+
+- [arXiv 2611.33398](https://arxiv.org/abs/2611.33398) · v1 · [Latest entry](../daily/2026-11-26.md#arxiv-2611.33398)
+- Coverage history: [2026-11-26 (v1, new)](../daily/2026-11-26.md#arxiv-2611.33398)
+
+Separates verifier score from accurate trajectory score when selecting more VLA candidates.
+
+## PriorVLA: Prior-Preserving Adaptation for Vision-Language-Action Models
+
+- [arXiv 2605.10925](https://arxiv.org/abs/2605.10925) · v2 · [Latest entry](../daily/2026-11-26.md#arxiv-2605.10925)
+- Coverage history: [2026-11-26 (v2, revised)](../daily/2026-11-26.md#arxiv-2605.10925)
+
+Adds Query-count sensitivity details and training and disturbance protocols.
+
+## Perception Is Enough, at the Right Scale: Scale-Adaptive Token Pruning for Vision-Language-Action Models
+
+- [arXiv 2611.31954](https://arxiv.org/abs/2611.31954) · v1 · [Latest entry](../daily/2026-11-25.md#arxiv-2611.31954)
+- Coverage history: [2026-11-25 (v1, new)](../daily/2026-11-25.md#arxiv-2611.31954)
+
+Prunes visual tokens adaptively and schedules token selection asynchronously using adjacent observations.
+
+## Beyond Expert Replay: Cross-Instruction Anchoring for Continual Vision-Language-Action Learning
+
+- [arXiv 2611.31903](https://arxiv.org/abs/2611.31903) · v1 · [Latest entry](../daily/2026-11-25.md#arxiv-2611.31903)
+- Coverage history: [2026-11-25 (v1, new)](../daily/2026-11-25.md#arxiv-2611.31903)
+
+Adds cross-instruction anchoring to expert replay for continual VLA learning.
+
+## Hi3R-VLA: Grounding Semantics and Actions in 3D
+
+- [arXiv 2611.31535](https://arxiv.org/abs/2611.31535) · v1 · [Latest entry](../daily/2026-11-25.md#arxiv-2611.31535)
+- Coverage history: [2026-11-25 (v1, new)](../daily/2026-11-25.md#arxiv-2611.31535)
+
+Uses a shared 3D representation for semantic grounding and action prediction in a compact VLA.
+
+## Near-Zero Forgetting Is Not Enough: Out-of-Distribution Robustness in Continual Learning of Pretrained VLAs
+
+- [arXiv 2611.31511](https://arxiv.org/abs/2611.31511) · v1 · [Latest entry](../daily/2026-11-25.md#arxiv-2611.31511)
+- Coverage history: [2026-11-25 (v1, new)](../daily/2026-11-25.md#arxiv-2611.31511)
+
+Measures distribution-shift robustness separately from in-distribution forgetting in continual VLA learning.
+
+## GeoMem-VLA: Internalizing 3D Scene Understanding into Temporal Memory for Vision-Language-Action Models
+
+- [arXiv 2610.29866](https://arxiv.org/abs/2610.29866) · v2 · [Latest entry](../daily/2026-11-25.md#arxiv-2610.29866)
+- Coverage history: [2026-10-22 (v1, new)](../daily/2026-10-22.md#arxiv-2610.29866) · [2026-11-25 (v2, revised)](../daily/2026-11-25.md#arxiv-2610.29866)
+
+Adds separate histories for the latent geometry plan and visual stream in memory ablations and details coordinate alignment.
+
+## Resolving State-Representation Mismatch: State-Space Visual Reasoning for Open-Loop VLA Planning
+
+- [arXiv 2609.33412](https://arxiv.org/abs/2609.33412) · v2 · [Latest entry](../daily/2026-11-25.md#arxiv-2609.33412)
+- Coverage history: [2026-11-25 (v2, revised)](../daily/2026-11-25.md#arxiv-2609.33412)
+
+Adds perturbation, recurrent-architecture and state-capacity controls to the open-loop visual planning study.
+
+## FAVLA: A Force-Adaptive Multi-Rate VLA Model for Contact-Rich Robotic Manipulation
+
+- [arXiv 2602.23648](https://arxiv.org/abs/2602.23648) · v2 · [Latest entry](../daily/2026-11-25.md#arxiv-2602.23648)
+- Coverage history: [2026-11-25 (v2, revised)](../daily/2026-11-25.md#arxiv-2602.23648)
+
+Reworks the description of the dual-rate force/vision system and adds detailed component and inference-rate ablations.
+
+## WeaveVLA: 3D Relational Grounding for Vision-Language-Action Models
+
+- [arXiv 2611.31126](https://arxiv.org/abs/2611.31126) · v1 · [Latest entry](../daily/2026-11-24.md#arxiv-2611.31126)
+- Coverage history: [2026-11-24 (v1, new)](../daily/2026-11-24.md#arxiv-2611.31126)
+
+Maintains recurrent sparse 3D relationship edges and injects relational tokens into the action expert.
+
+## NoveltyGate: Novelty, Not Error, Decides Which VLA Prefix Tokens to Compute Exactly
+
+- [arXiv 2611.31099](https://arxiv.org/abs/2611.31099) · v1 · [Latest entry](../daily/2026-11-24.md#arxiv-2611.31099)
+- Coverage history: [2026-11-24 (v1, new)](../daily/2026-11-24.md#arxiv-2611.31099)
+
+Routes prefix tokens to full or low-rank MLPs using novelty from a calibration subspace rather than reconstruction error.
+
+## Boltz-Flow: Generating High-Quality Robot Action from Boltzmann Machine
+
+- [arXiv 2611.31038](https://arxiv.org/abs/2611.31038) · v1 · [Latest entry](../daily/2026-11-24.md#arxiv-2611.31038)
+- Coverage history: [2026-11-24 (v1, new)](../daily/2026-11-24.md#arxiv-2611.31038)
+
+Replaces the Gaussian source of a frozen VLA with a demonstration-trained conditional energy model.
+
+## Foresight Forcing: Learning Spatial Foresight for Robotic Manipulation
+
+- [arXiv 2611.30963](https://arxiv.org/abs/2611.30963) · v1 · [Latest entry](../daily/2026-11-24.md#arxiv-2611.30963)
+- Coverage history: [2026-11-24 (v1, new)](../daily/2026-11-24.md#arxiv-2611.30963)
+
+Distills patch-level 3D feature transitions into spatial queries that condition action generation without future frames at deployment.
+
+## World Models as Native Latent Action Models
+
+- [arXiv 2611.30898](https://arxiv.org/abs/2611.30898) · v1 · [Latest entry](../daily/2026-11-24.md#arxiv-2611.30898)
+- Coverage history: [2026-11-24 (v1, new)](../daily/2026-11-24.md#arxiv-2611.30898)
+
+Uses one video diffusion network as both inverse and forward dynamics with a compact latent action bridge; distilled motion pretrains VLA without video generation.
+
+## SWEEP-Bench: Do Embodied Policies Act on the Speed They See?
+
+- [arXiv 2611.30637](https://arxiv.org/abs/2611.30637) · v1 · [Latest entry](../daily/2026-11-24.md#arxiv-2611.30637)
+- Coverage history: [2026-11-24 (v1, new)](../daily/2026-11-24.md#arxiv-2611.30637)
+
+Paired speed conditions probe whether robot policies track observed conveyor speed rather than average demonstration speed.
+
+## GeoMerge-OPD: Balanced Skill Integration in Vision-Language-Action Models
+
+- [arXiv 2611.30632](https://arxiv.org/abs/2611.30632) · v1 · [Latest entry](../daily/2026-11-24.md#arxiv-2611.30632)
+- Coverage history: [2026-11-24 (v1, new)](../daily/2026-11-24.md#arxiv-2611.30632)
+
+Regularizes individual skill updates in response space before merging and uses on-policy teacher distillation to repair merged actions.
+
+## RoboInF: A Benchmark for Instruction Fidelity in Robotic Manipulation
+
+- [arXiv 2611.30555](https://arxiv.org/abs/2611.30555) · v1 · [Latest entry](../daily/2026-11-24.md#arxiv-2611.30555)
+- Coverage history: [2026-11-24 (v1, new)](../daily/2026-11-24.md#arxiv-2611.30555)
+
+Pairs variants of natural-language goals, procedures and details with identical starting states to distinguish completion from instruction fidelity.
+
+## Body and Soul: Decoupling Robotic Brain and Policy with RoboHarness-Zero
+
+- [arXiv 2611.30550](https://arxiv.org/abs/2611.30550) · v1 · [Latest entry](../daily/2026-11-24.md#arxiv-2611.30550)
+- Coverage history: [2026-11-24 (v1, new)](../daily/2026-11-24.md#arxiv-2611.30550)
+
+A VLM monitors a frozen VLA, first rephrasing commands and using generated primitive code only as fallback.
+
+## DelayOPSD: On-Policy Self-Distillation from a Synchronous Teacher for Real-time Asynchronous Policies
+
+- [arXiv 2611.30534](https://arxiv.org/abs/2611.30534) · v1 · [Latest entry](../daily/2026-11-24.md#arxiv-2611.30534)
+- Coverage history: [2026-11-24 (v1, new)](../daily/2026-11-24.md#arxiv-2611.30534)
+
+Distills an asynchronous policy from its synchronous counterpart at execution-time observations, using delayed self-rollouts.
+
+## EgoStudy: How Does Scaling Egocentric Data Affect VLA and WAM Pretraining?
+
+- [arXiv 2611.30490](https://arxiv.org/abs/2611.30490) · v1 · [Latest entry](../daily/2026-11-24.md#arxiv-2611.30490)
+- Coverage history: [2026-11-24 (v1, new)](../daily/2026-11-24.md#arxiv-2611.30490)
+
+Varies human egocentric data diversity, scale, processing and co-training while holding the robot dataset fixed.
+
+## OVOGO: Offline Value-Guided On-Policy Generative Optimization for Flow-Based Vision-Language-Action Models
+
+- [arXiv 2611.30477](https://arxiv.org/abs/2611.30477) · v1 · [Latest entry](../daily/2026-11-24.md#arxiv-2611.30477)
+- Coverage history: [2026-11-24 (v1, new)](../daily/2026-11-24.md#arxiv-2611.30477)
+
+OVOGO separates critic learning from offline robot logs and fresh flow-policy action sampling at replay observations.
+
+## SOAR: temporal Structure-guided One-step Action generation for Robotic manipulation
+
+- [arXiv 2611.30363](https://arxiv.org/abs/2611.30363) · v1 · [Latest entry](../daily/2026-11-24.md#arxiv-2611.30363)
+- Coverage history: [2026-11-24 (v1, new)](../daily/2026-11-24.md#arxiv-2611.30363)
+
+SOAR generates clean action trajectories in one step, using frequency-domain action structure as a correction without another backbone evaluation.
+
+## ConsisX: Cross-View Consistency Thinking in 3D for Vision-Language-Action Models
+
+- [arXiv 2611.30308](https://arxiv.org/abs/2611.30308) · v1 · [Latest entry](../daily/2026-11-24.md#arxiv-2611.30308)
+- Coverage history: [2026-11-24 (v1, new)](../daily/2026-11-24.md#arxiv-2611.30308)
+
+ConsisX associates observations in shared 3D space, aggregates coherent entity evidence, and conditions action prediction on it.
+
+## Beyond Which: Where, How, and When in Vision-Language-Action Models
+
+- [arXiv 2611.30291](https://arxiv.org/abs/2611.30291) · v1 · [Latest entry](../daily/2026-11-24.md#arxiv-2611.30291)
+- Coverage history: [2026-11-24 (v1, new)](../daily/2026-11-24.md#arxiv-2611.30291)
+
+Adds spatial distance, geometry and adaptive weighting to VLM-based semantic grounding for action prediction.
+
+## Quantization for Action, Execution for Deployment: Joint Precision and Execution Selection for World Action Models
+
+- [arXiv 2611.30195](https://arxiv.org/abs/2611.30195) · v1 · [Latest entry](../daily/2026-11-24.md#arxiv-2611.30195)
+- Coverage history: [2026-11-24 (v1, new)](../daily/2026-11-24.md#arxiv-2611.30195)
+
+PTQ4WAM searches layer-wise bit assignments jointly with execution routes, profiling GPU feasibility before spending task trials.
+
+## Quantizing in the Loop: Drift-Aware Ultra-Low-Bit Vision-Language-Action Models
+
+- [arXiv 2611.30178](https://arxiv.org/abs/2611.30178) · v1 · [Latest entry](../daily/2026-11-24.md#arxiv-2611.30178)
+- Coverage history: [2026-11-24 (v1, new)](../daily/2026-11-24.md#arxiv-2611.30178)
+
+LoopQ calibrates on its own quantized rollouts and adjusts lightweight codebooks and scales to match action-readout representations.
+
+## RMR-VLA: Recurrent Memory Reasoning for Vision-Language-Action Models
+
+- [arXiv 2611.30145](https://arxiv.org/abs/2611.30145) · v1 · [Latest entry](../daily/2026-11-24.md#arxiv-2611.30145)
+- Coverage history: [2026-11-24 (v1, new)](../daily/2026-11-24.md#arxiv-2611.30145)
+
+Integrates recurrent textual event interpretation, task state, and current grounded subgoal inside one VLA.
+
+## RoboThink: Let the Agent Think, Let the Policy Act
+
+- [arXiv 2611.30111](https://arxiv.org/abs/2611.30111) · v1 · [Latest entry](../daily/2026-11-24.md#arxiv-2611.30111)
+- Coverage history: [2026-11-24 (v1, new)](../daily/2026-11-24.md#arxiv-2611.30111)
+
+Separates task-instruction edits from action-module feedback; the latter is learned through agent-labelled DAgger and opposing feedback examples.
+
+## MotionServe: Efficient Multi-Robot Serving by Exploiting Robot Execution Slack
+
+- [arXiv 2611.30083](https://arxiv.org/abs/2611.30083) · v1 · [Latest entry](../daily/2026-11-24.md#arxiv-2611.30083)
+- Coverage history: [2026-11-24 (v1, new)](../daily/2026-11-24.md#arxiv-2611.30083)
+
+Motion-aware observation timing and per-robot slack-aware batching share a GPU across LoRA policies.
+
+## Hierarchical Reasoning Action Head for Tiny Vision-Language-Action Models
+
+- [arXiv 2611.29813](https://arxiv.org/abs/2611.29813) · v1 · [Latest entry](../daily/2026-11-24.md#arxiv-2611.29813)
+- Coverage history: [2026-11-24 (v1, new)](../daily/2026-11-24.md#arxiv-2611.29813)
+
+A small recurrent action head exchanges fast proprioceptive/action and slow visual/language latent states after one backbone pass.
+
+## SparQ4D: Learning to Act through Sparse 4D Queries
+
+- [arXiv 2611.29682](https://arxiv.org/abs/2611.29682) · v1 · [Latest entry](../daily/2026-11-24.md#arxiv-2611.29682)
+- Coverage history: [2026-11-24 (v1, new)](../daily/2026-11-24.md#arxiv-2611.29682)
+
+Trains a removable sparse 4D query decoder for depth, motion, correspondence, and hand-eye geometry. Reports up to 5× faster training in tested comparisons plus simulation and hardware results; the decoder is removed at deployment, and the speedup is not inference speed.
+
+## Detecting Is Not Choosing: What a World Model Needs to Keep a VLA Policy Safe
+
+- [arXiv 2611.29553](https://arxiv.org/abs/2611.29553) · v1 · [Latest entry](../daily/2026-11-24.md#arxiv-2611.29553)
+- Coverage history: [2026-11-24 (v1, new)](../daily/2026-11-24.md#arxiv-2611.29553)
+
+Exact-simulator action-chunk selection improves safety by 11.5–30.8 points across eight simulated policy–benchmark pairs. Learned critics reach pooled AUROC 0.864 but only 0.551–0.560 within-decision ranking; training data come from one policy.
+
+## Representation Alignment Is Only as Good as the Teacher's Behavioral Structure
+
+- [arXiv 2611.29483](https://arxiv.org/abs/2611.29483) · v1 · [Latest entry](../daily/2026-11-24.md#arxiv-2611.29483)
+- Coverage history: [2026-11-24 (v1, new)](../daily/2026-11-24.md#arxiv-2611.29483)
+
+Chooses alignment teachers by behavioral structure and stops alignment early; on SmolVLA it matches continuous alignment with one third of the alignment budget and beats no alignment by 4.6 points.
+
+## Self-Refining VLA Sampling
+
+- [arXiv 2611.29383](https://arxiv.org/abs/2611.29383) · v1 · [Latest entry](../daily/2026-11-24.md#arxiv-2611.29383)
+- Coverage history: [2026-11-24 (v1, new)](../daily/2026-11-24.md#arxiv-2611.29383)
+
+Adapts Plug-and-Play sampling to action structure; adds 5.3 points over stock SmolVLA over 400 LIBERO episodes, with failure-detection AUC 0.851 for episode uncertainty.
+
+## More Than Picturing the Future: Motion-Oriented Latent Reasoning for Generalizable Robot Manipulation
+
+- [arXiv 2611.29339](https://arxiv.org/abs/2611.29339) · v1 · [Latest entry](../daily/2026-11-24.md#arxiv-2611.29339)
+- Coverage history: [2026-11-24 (v1, new)](../daily/2026-11-24.md#arxiv-2611.29339)
+
+Grounds latent planning in motion around the manipulated object and destination; on an AgileX Piper system reports 90.8% in training scenes and 37.5% under environmental shifts.
+
+## A Glimpse of Training VLMs as Foundation Models for Robotic Manipulation
+
+- [arXiv 2611.29338](https://arxiv.org/abs/2611.29338) · v1 · [Latest entry](../daily/2026-11-24.md#arxiv-2611.29338)
+- Coverage history: [2026-11-24 (v1, new)](../daily/2026-11-24.md#arxiv-2611.29338)
+
+Trains nanoAstra-9B for robot manipulation and overlaps model inference with motion; reports 17.8% zero-shot success on randomized RoboTwin 2.0 and idle time reduced from 35.0% to 6.9%.
+
+## A2I-VLA: A Two-Stage Vision-Language-Action model with Semantic-Physical Alignment and Integration
+
+- [arXiv 2611.29279](https://arxiv.org/abs/2611.29279) · v1 · [Latest entry](../daily/2026-11-24.md#arxiv-2611.29279)
+- Coverage history: [2026-11-24 (v1, new)](../daily/2026-11-24.md#arxiv-2611.29279)
+
+Aligns physical and semantic representations, then uses gated cross-attention to inject physical features into a VLA; reported physical trial success rises from 70% to 95% across three tasks.
+
+## DUO Policy: Bridging Human Video Coverage and Robot Precision for Fine-Grained Manipulation
+
+- [arXiv 2611.29101](https://arxiv.org/abs/2611.29101) · v1 · [Latest entry](../daily/2026-11-24.md#arxiv-2611.29101)
+- Coverage history: [2026-11-24 (v1, new)](../daily/2026-11-24.md#arxiv-2611.29101)
+
+Switches between a human-video policy and a robot policy for precise local corrections using an intervention-trained gate; reports gains of 12.9 and 51.7 points over the strongest mean baselines over four sim and three real tasks.
+
+## JEPA-Tuner: From Predictive Fine-Tuning to Asynchronous Execution of Vision-Language-Action Models
+
+- [arXiv 2611.29096](https://arxiv.org/abs/2611.29096) · v1 · [Latest entry](../daily/2026-11-24.md#arxiv-2611.29096)
+- Coverage history: [2026-11-24 (v1, new)](../daily/2026-11-24.md#arxiv-2611.29096)
+
+Predictively fine-tunes VLA guidance so the next chunk can start at its first action despite pre-computation; tested on LIBERO, Meta-World and real-robot asynchronous settings.
+
+## ViewPACT: Multi-View Geometric Augmentation and Pose-Action Co-Training for Viewpoint-Robust Manipulation
+
+- [arXiv 2611.29068](https://arxiv.org/abs/2611.29068) · v1 · [Latest entry](../daily/2026-11-24.md#arxiv-2611.29068)
+- Coverage history: [2026-11-24 (v1, new)](../daily/2026-11-24.md#arxiv-2611.29068)
+
+Joint pose/action supervision improves novel-view simulation success from 37.4% to 78.4%; on four physical tasks it reports 68.1% versus 30.6% for the strongest evaluated alternative.
+
+## NAT: Scaling Causal Neural Action Tokenizers Across Embodiments
+
+- [arXiv 2611.28873](https://arxiv.org/abs/2611.28873) · v1 · [Latest entry](../daily/2026-11-24.md#arxiv-2611.28873)
+- Coverage history: [2026-11-24 (v1, new)](../daily/2026-11-24.md#arxiv-2611.28873)
+
+Causal action tokens permit execution as tokens arrive; evaluations cover unseen embodiments, latency to first action, and an alternative tokenizer trained only on human hand motion.
+
+## LIBERO-MOR: A Multimodal Robustness Benchmark Across the Vision-Language-Action Pipeline
+
+- [arXiv 2611.28867](https://arxiv.org/abs/2611.28867) · v1 · [Latest entry](../daily/2026-11-24.md#arxiv-2611.28867)
+- Coverage history: [2026-11-24 (v1, new)](../daily/2026-11-24.md#arxiv-2611.28867)
+
+Benchmarks perturbations across multiple points in the VLA pipeline and severity levels; strong clean-task results can coexist with large and model-specific robustness losses.
+
+## Spatially Grounded Latent Lookahead for Vision-Language-Action Models
+
+- [arXiv 2611.28839](https://arxiv.org/abs/2611.28839) · v1 · [Latest entry](../daily/2026-11-24.md#arxiv-2611.28839)
+- Coverage history: [2026-11-24 (v1, new)](../daily/2026-11-24.md#arxiv-2611.28839)
+
+Predicts compact spatial lookahead latents conditioned on geometrically grounded present and fuses them into the action expert.
+
+## DeRail: Escaping Trajectory Priors via Counterfactual Action Steering for Mid-Execution Instruction Switching
+
+- [arXiv 2611.28803](https://arxiv.org/abs/2611.28803) · v1 · [Latest entry](../daily/2026-11-24.md#arxiv-2611.28803)
+- Coverage history: [2026-11-24 (v1, new)](../daily/2026-11-24.md#arxiv-2611.28803)
+
+Uses counterfactual differences to steer action generation on instruction switches; π0.5 switching success rises from 5.8% to 54.6% on the reported CALVIN-Custom-Switch timing interval.
+
+## Distilling Touch into Vision-Only Policies for Contact-Rich Manipulation
+
+- [arXiv 2611.28697](https://arxiv.org/abs/2611.28697) · v1 · [Latest entry](../daily/2026-11-24.md#arxiv-2611.28697)
+- Coverage history: [2026-11-24 (v1, new)](../daily/2026-11-24.md#arxiv-2611.28697)
+
+Distills a tactile teacher into a vision-only policy by matching flow and intermediate representations; mean success improves by 16.0 points in simulation and 22.5 points on hardware over vision-only control.
+
+## AsyncMixVLA: Runtime Asynchronous Robot Policy Switching for Adaptation to Dynamic Environments
+
+- [arXiv 2611.28585](https://arxiv.org/abs/2611.28585) · v1 · [Latest entry](../daily/2026-11-24.md#arxiv-2611.28585)
+- Coverage history: [2026-11-24 (v1, new)](../daily/2026-11-24.md#arxiv-2611.28585)
+
+Overlaps inference of a higher-compute policy with committed actions and aligns context to the predicted takeover state; LIBERO-Long perturbed success improves from 69.5% to 77.1%, with exposed median handoff latency 0.1 ms versus 226.5 ms for synchronous switching.
+
+## PhysPPF: Learning Robotic Manipulation with Past, Present, and Future Physical Representations
+
+- [arXiv 2611.28551](https://arxiv.org/abs/2611.28551) · v1 · [Latest entry](../daily/2026-11-24.md#arxiv-2611.28551)
+- Coverage history: [2026-11-24 (v1, new)](../daily/2026-11-24.md#arxiv-2611.28551)
+
+Injects separate past, present, and future physical features into a flow-matching policy; reports improvements of 17.2, 29.3, and 3.5 points over StarVLA on SimplerEnv, CALVIN, and LIBERO respectively.
+
+## Defending Vision-Language-Action Models against Transferable Attacks via Visual-Proprioceptive Consistency
+
+- [arXiv 2611.28346](https://arxiv.org/abs/2611.28346) · v1 · [Latest entry](../daily/2026-11-24.md#arxiv-2611.28346)
+- Coverage history: [2026-11-24 (v1, new)](../daily/2026-11-24.md#arxiv-2611.28346)
+
+Uses agreement between proprioceptive geometry and visually inferred robot position as an attack-detection signal; evaluated on transferable visual perturbations in closed-loop and physical robot tests.
+
+## Probing Invisible Actuation Shifts for Test-time Calibration of Visuomotor Policies
+
+- [arXiv 2611.28308](https://arxiv.org/abs/2611.28308) · v1 · [Latest entry](../daily/2026-11-24.md#arxiv-2611.28308)
+- Coverage history: [2026-11-24 (v1, new)](../daily/2026-11-24.md#arxiv-2611.28308)
+
+Probe motions estimate visually hidden actuator changes for action correction, with optional low-rank adaptation for coupled visual shifts; LIBERO-Spatial Cosmos-Policy improves from 61.0% to 89.7% in a tested setting.
+
+## Intervention-Robust VLA: Diverse Demonstrations for Robot Deployment with Safety Filters
+
+- [arXiv 2611.28289](https://arxiv.org/abs/2611.28289) · v1 · [Latest entry](../daily/2026-11-24.md#arxiv-2611.28289)
+- Coverage history: [2026-11-24 (v1, new)](../daily/2026-11-24.md#arxiv-2611.28289)
+
+Intervention robustness is learned from diverse task-completing demonstrations, with a separate geometry safety filter at deployment. On real drawer closure with π0.5, safe completion is 5% with filtered nominal data, 75% with obstacle-free diverse data, and 90% with obstacle-aware multimodal data; 20 rollouts per cell.
+
+## FlowPAC: Flow-Guided Visual Pruning and Action Caching for Efficient VLA Inference
+
+- [arXiv 2611.28256](https://arxiv.org/abs/2611.28256) · v1 · [Latest entry](../daily/2026-11-24.md#arxiv-2611.28256)
+- Coverage history: [2026-11-24 (v1, new)](../daily/2026-11-24.md#arxiv-2611.28256)
+
+Uses flow-guided visual token pruning and action caching in VLA inference; reports 2.13× end-to-end speedup with 30% visual tokens and near-baseline LIBERO success.
+
+## SR-VLA: Stall-Reduced VLA Execution via Predicted-Input Lookahead and Selective KV Cache Repair
+
+- [arXiv 2611.22356](https://arxiv.org/abs/2611.22356) · v2 · [Latest entry](../daily/2026-11-24.md#arxiv-2611.22356)
+- Coverage history: [2026-11-18 (v1, new)](../daily/2026-11-18.md#arxiv-2611.22356) · [2026-11-24 (v2, revised)](../daily/2026-11-24.md#arxiv-2611.22356)
+
+v2 details predictor training and adds a matched selector/gate ablation; full repair on LIBERO-Spatial matches synchronous π0.5 at 97.8% success with a 31.68% repair rate. The rates measure different outcomes; lower stall is not end-to-end speedup.
+
+## What Can a VLA Learn from the Agent That Calls It? Task-Level Experience Distillation for Embodied Navigation
+
+- [arXiv 2611.16246](https://arxiv.org/abs/2611.16246) · v4 · [Latest entry](../daily/2026-11-24.md#arxiv-2611.16246)
+- Coverage history: [2026-11-13 (v1, new)](../daily/2026-11-13.md#arxiv-2611.16246) · [2026-11-17 (v2, revised)](../daily/2026-11-17.md#arxiv-2611.16246) · [2026-11-24 (v4, revised)](../daily/2026-11-24.md#arxiv-2611.16246)
+
+v4 adds a discrete-action Uni-NaVid adaptation and matched REVERIE-CE val-unseen test (3,189 episodes): success 21.6% to 30.9%, SPL 9.3% to 18.9%. This is a simulator navigation extension, not hardware transfer.
+
+## GraSLA: A Lightweight Spatial-Language-Action Model with Grasp Hypotheses as Geometric Priors
+
+- [arXiv 2611.15659](https://arxiv.org/abs/2611.15659) · v3 · [Latest entry](../daily/2026-11-24.md#arxiv-2611.15659)
+- Coverage history: [2026-11-13 (v1, new)](../daily/2026-11-13.md#arxiv-2611.15659) · [2026-11-18 (v2, revised)](../daily/2026-11-18.md#arxiv-2611.15659) · [2026-11-24 (v3, revised)](../daily/2026-11-24.md#arxiv-2611.15659)
+
+v3 expands the geometry-prior policy specification and supplement, including which components are frozen (BERT and GSNet) and detailed encoder replacement analysis. Table 9’s headline LIBERO results are not newly demonstrated.
+
+## RoboScope Kit: Unified Interfaces for Fast and Scalable Embodied-AI Evaluation
+
+- [arXiv 2611.03850](https://arxiv.org/abs/2611.03850) · v2 · [Latest entry](../daily/2026-11-24.md#arxiv-2611.03850)
+- Coverage history: [2026-11-04 (v1, new)](../daily/2026-11-04.md#arxiv-2611.03850) · [2026-11-24 (v2, revised)](../daily/2026-11-24.md#arxiv-2611.03850)
+
+RoboScope Kit separates simulator workers from inference and autotunes concurrency.
+
+## From Predictive Geometry to Action: Learning Complementary Predictive Representations for Embodied Manipulation
+
+- [arXiv 2610.28164](https://arxiv.org/abs/2610.28164) · v2 · [Latest entry](../daily/2026-11-24.md#arxiv-2610.28164)
+- Coverage history: [2026-11-24 (v2, revised)](../daily/2026-11-24.md#arxiv-2610.28164)
+
+CPR transfers complementary predictive geometric and motor representations to downstream policies.
+
+## YUBI: Yielding Universal Bidigital Interface for Bimanual Dexterous Manipulation at Scale
+
+- [arXiv 2606.10244](https://arxiv.org/abs/2606.10244) · v2 · [Latest entry](../daily/2026-11-24.md#arxiv-2606.10244)
+- Coverage history: [2026-11-24 (v2, revised)](../daily/2026-11-24.md#arxiv-2606.10244)
+
+YUBI enables bimanual demonstration collection and deployment across embodiments.
+
+## 3DVLA: Enhancing Vision-Language-Action Models via 3D Spatial and Instance Understanding
+
+- [arXiv 2605.29416](https://arxiv.org/abs/2605.29416) · v2 · [Latest entry](../daily/2026-11-24.md#arxiv-2605.29416)
+- Coverage history: [2026-11-24 (v2, revised)](../daily/2026-11-24.md#arxiv-2605.29416)
+
+3DVLA incorporates 3D spatial and instance information into a VLA.
+
+## Efficient VLA Reinforcement Learning via Subchunk Rollouts in Latent World Models
+
+- [arXiv 2611.27645](https://arxiv.org/abs/2611.27645) · v1 · [Latest entry](../daily/2026-11-23.md#arxiv-2611.27645)
+- Coverage history: [2026-11-23 (v1, new)](../daily/2026-11-23.md#arxiv-2611.27645)
+
+LS-MBPO freezes π0.5 and trains a residual policy with short latent subchunk rollouts. Hierarchical forcing and a progress-conditioned start curriculum address recursive error and horizon length. LIBERO Long: 71.2% vs 69.6% Dreamer-style residual baseline and 52.0% π0.5-SFT. Both real ALOHA tasks also improve over those baselines; there were 20 evaluation episodes, 400 offline trajectories and 100 expert episodes per task. The reported VLA-MBPO compute comparison uses different GPUs.
+
+## GenPA: Image Generators as Efficient Robot Policies
+
+- [arXiv 2611.27446](https://arxiv.org/abs/2611.27446) · v1 · [Latest entry](../daily/2026-11-23.md#arxiv-2611.27446)
+- Coverage history: [2026-11-23 (v1, new)](../daily/2026-11-23.md#arxiv-2611.27446)
+
+Adapts an image generator with action regression and current-scene perception supervision; deploys with one backbone pass and no video generation. LIBERO 99.10% and Plus 83.79%; 20.9 ms per chunk on H100.
+
+## Beyond Linear Decodability: Understanding and Improving Instruction Following in World Action Models
+
+- [arXiv 2611.27401](https://arxiv.org/abs/2611.27401) · v1 · [Latest entry](../daily/2026-11-23.md#arxiv-2611.27401)
+- Coverage history: [2026-11-23 (v1, new)](../daily/2026-11-23.md#arxiv-2611.27401)
+
+Linear-decodability supervision strengthens target signals in a WAM; training-free interventions test competition between learned priors and instruction cues.
+
+## ReActWAM: Action-Consistent Caching for Efficient World-Action Models
+
+- [arXiv 2611.27372](https://arxiv.org/abs/2611.27372) · v1 · [Latest entry](../daily/2026-11-23.md#arxiv-2611.27372)
+- Coverage history: [2026-11-23 (v1, new)](../daily/2026-11-23.md#arxiv-2611.27372)
+
+ReActWAM conditionally skips redundant denoising prefixes and reuses within-chunk predictions, gated by action and visual consistency.
+
+## Bel: Step-Level Policy Improvement of Visual Agents Without Training
+
+- [arXiv 2611.27222](https://arxiv.org/abs/2611.27222) · v1 · [Latest entry](../daily/2026-11-23.md#arxiv-2611.27222)
+- Coverage history: [2026-11-23 (v1, new)](../daily/2026-11-23.md#arxiv-2611.27222)
+
+Bel draws action candidates on the current frame and uses a decision-model score to replace weak greedy actions without training.
+
+## SCAP: Stochastic Context for Action Expert Pretraining
+
+- [arXiv 2611.27187](https://arxiv.org/abs/2611.27187) · v1 · [Latest entry](../daily/2026-11-23.md#arxiv-2611.27187)
+- Coverage history: [2026-11-23 (v1, new)](../daily/2026-11-23.md#arxiv-2611.27187)
+
+Randomly masks visual and text tokens at action-expert pretraining to preserve joint conditioning. Three hardware tasks average 76.67%, +25 pp over full-input pretraining; not evidence of arbitrary modality dropout at deployment.
+
+## Learning from Incomplete Actions: Interval Motion Supervision for Vision-Language-Action Policies
+
+- [arXiv 2611.27171](https://arxiv.org/abs/2611.27171) · v1 · [Latest entry](../daily/2026-11-23.md#arxiv-2611.27171)
+- Coverage history: [2026-11-23 (v1, new)](../daily/2026-11-23.md#arxiv-2611.27171)
+
+Uses reliable endpoints to constrain motion in unlabeled segments while retaining flow matching on known actions. Five hardware tasks: 59.6% vs 54.8% interval flow matching and 48.8% masking.
+
+## ViewDreamer: A Robot World Model beyond Fixed Camera Setups
+
+- [arXiv 2611.26981](https://arxiv.org/abs/2611.26981) · v1 · [Latest entry](../daily/2026-11-23.md#arxiv-2611.26981)
+- Coverage history: [2026-11-23 (v1, new)](../daily/2026-11-23.md#arxiv-2611.26981)
+
+Cross-view slot tokens let a pretrained single-view generator share context over variable camera sets, with view-count curriculum and slot-alignment supervision.
+
+## Analysis of Multi-Client Inference Techniques for Vision-Language-Action Models
+
+- [arXiv 2611.26944](https://arxiv.org/abs/2611.26944) · v1 · [Latest entry](../daily/2026-11-23.md#arxiv-2611.26944)
+- Coverage history: [2026-11-23 (v1, new)](../daily/2026-11-23.md#arxiv-2611.26944)
+
+Characterizes batching and co-execution tradeoffs for multi-client VLA serving, including throughput, latency, power and utilization; not a policy-success gain.
+
+## La-JEPA: Compact Robot Policies with Latent World Modeling
+
+- [arXiv 2611.08156](https://arxiv.org/abs/2611.08156) · v2 · [Latest entry](../daily/2026-11-23.md#arxiv-2611.08156)
+- Coverage history: [2026-11-06 (v1, new)](../daily/2026-11-06.md#arxiv-2611.08156) · [2026-11-23 (v2, revised)](../daily/2026-11-23.md#arxiv-2611.08156)
+
+Trains a robot policy on frozen V-JEPA features with joint future-latent and action supervision, using only action generation at inference.
+
+## LexiconVLA: Learning Reusable Atomic Action Codebooks for Manipulation
+
+- [arXiv 2609.36774](https://arxiv.org/abs/2609.36774) · v2 · [Latest entry](../daily/2026-11-23.md#arxiv-2609.36774)
+- Coverage history: [2026-11-23 (v2, revised)](../daily/2026-11-23.md#arxiv-2609.36774)
+
+Reuses atomic action codebooks conditioned on the scene and scheduled by a planner.
+
+## DIDO: Distilling Interaction-Centric Dynamics into One-Step Denoising for World Action Models
+
+- [arXiv 2609.15570](https://arxiv.org/abs/2609.15570) · v4 · [Latest entry](../daily/2026-11-23.md#arxiv-2609.15570)
+- Coverage history: [2026-11-23 (v4, revised)](../daily/2026-11-23.md#arxiv-2609.15570)
+
+Distills interaction-relevant future dynamics into a one-step world-action model and conditions the action expert on compact interaction tokens.
+
+## 2D or 3D? Rethinking Token Pruning in 3D VLAs with Cross-Modal Correlation Awareness
+
+- [arXiv 2604.09244](https://arxiv.org/abs/2604.09244) · v3 · [Latest entry](../daily/2026-11-23.md#arxiv-2604.09244)
+- Coverage history: [2026-11-23 (v3, revised)](../daily/2026-11-23.md#arxiv-2604.09244)
+
+Recasts tri-stage modality-salience pruning as fixed-budget joint image/point-cloud token selection, using residual compensation, neighborhood-entropy search, coupled rescoring and fused GPU packing.
+
+## Beyond the Sink Interpretation: Radial Attention in Flow-Based VLA Policies
+
+- [arXiv 2611.26385](https://arxiv.org/abs/2611.26385) · v1 · [Latest entry](../daily/2026-11-20.md#arxiv-2611.26385)
+- Coverage history: [2026-11-20 (v1, new)](../daily/2026-11-20.md#arxiv-2611.26385)
+
+Separates attention mass from causal contribution in one π0.5 checkpoint. Across 250 paired rollouts, masking or zeroing endpoint values changes success less than 4 pp; replacing two non-endpoint values within the executed prefix lowers success by 28.4 pp.
+
+## One View, One Action: Spatially Generalizable VLAs through Observation-Aligned Experts and Cross Graph Consistency
+
+- [arXiv 2611.26161](https://arxiv.org/abs/2611.26161) · v1 · [Latest entry](../daily/2026-11-20.md#arxiv-2611.26161)
+- Coverage history: [2026-11-20 (v1, new)](../daily/2026-11-20.md#arxiv-2611.26161)
+
+Supervises the same motion in camera and base frames and aligns graph outputs. Base-only inference reaches 58.3% vs π0.5 at 28.3% across three hardware spatial-shift tasks; it still uses multiview inputs.
+
+## Hindsight Self-Distillation: Teaching Robots to Act from the Present
+
+- [arXiv 2611.25777](https://arxiv.org/abs/2611.25777) · v1 · [Latest entry](../daily/2026-11-20.md#arxiv-2611.25777)
+- Coverage history: [2026-11-20 (v1, new)](../daily/2026-11-20.md#arxiv-2611.25777)
+
+Uses a future-aware teacher during training to distill visual summaries and denoising to a present-only student. LIBERO 98.50%, RoboTwin 2.0 92.31%; no future frames at deployment.
+
+## Trajectory-Calibrated Merging of Embodied Policies
+
+- [arXiv 2611.25575](https://arxiv.org/abs/2611.25575) · v1 · [Latest entry](../daily/2026-11-20.md#arxiv-2611.25575)
+- Coverage history: [2026-11-20 (v1, new)](../daily/2026-11-20.md#arxiv-2611.25575)
+
+Uses expert execution and denoising states as inputs to blockwise regression for specialist merging without gradient retraining. Four π0.5 specialists: 77.83% across 1200 LIBERO episodes, 9.50 pp over FeatCal.
+
+## RAVEL: Asynchronous Rolling Inference for Flow-Based Vision-Language-Action Models
+
+- [arXiv 2609.34170](https://arxiv.org/abs/2609.34170) · v2 · [Latest entry](../daily/2026-11-20.md#arxiv-2609.34170)
+- Coverage history: [2026-11-20 (v2, revised)](../daily/2026-11-20.md#arxiv-2609.34170)
+
+Adds real tennis-ball grasping and controlled latency/update studies. At 20 trials per method, RAVEL and vanilla async both reach 45%, but high-frequency residual power is 7.01 vs 19.43 mm²; no success gain over the best baseline.
+
+## Flatness Preserves Instruction Following in Vision-Language-Action Models
+
+- [arXiv 2606.23641](https://arxiv.org/abs/2606.23641) · v2 · [Latest entry](../daily/2026-11-20.md#arxiv-2606.23641)
+- Coverage history: [2026-11-20 (v2, revised)](../daily/2026-11-20.md#arxiv-2606.23641)
+
+Adds regularization comparisons across three counterfactual instruction suites at 50 rollouts per task and matched learning-rate schedules, with training-distribution results separated. Hardware gains already appeared in v1.
+
+## SimVLA: Attributing Gains in VLA Models Through Controlled Ablation
+
+- [arXiv 2602.18224](https://arxiv.org/abs/2602.18224) · v2 · [Latest entry](../daily/2026-11-20.md#arxiv-2602.18224)
+- Coverage history: [2026-11-20 (v2, revised)](../daily/2026-11-20.md#arxiv-2602.18224)
+
+Adds one-factor ablations in CALVIN, WidowX and Google Robot. Training dynamics have more impact than task settings and architecture within the tested family, not across all VLAs.
+
+## Adaptive Action Horizon Selection via Flow-Field Uncertainty
+
+- [arXiv 2611.24178](https://arxiv.org/abs/2611.24178) · v1 · [Latest entry](../daily/2026-11-19.md#arxiv-2611.24178)
+- Coverage history: [2026-11-19 (v1, new)](../daily/2026-11-19.md#arxiv-2611.24178)
+
+Single-sample local flow uncertainty adapts execution horizon on four simulation suites; not global dispersion.
+
+## RePlan-VLA: Progress-Aware Replanning for Long-Horizon Vision-Language-Action Models
+
+- [arXiv 2611.23843](https://arxiv.org/abs/2611.23843) · v1 · [Latest entry](../daily/2026-11-19.md#arxiv-2611.23843)
+- Coverage history: [2026-11-19 (v1, new)](../daily/2026-11-19.md#arxiv-2611.23843)
+
+Wraps frozen VLA in progress-triggered replanning, tested on RoboCasa365, CALVIN and Franka.
+
+## RageVLA: Augmentation-Trained Perception and Action for State-of-the-Art Robustness on LIBERO
+
+- [arXiv 2611.23517](https://arxiv.org/abs/2611.23517) · v1 · [Latest entry](../daily/2026-11-19.md#arxiv-2611.23517)
+- Coverage history: [2026-11-19 (v1, new)](../daily/2026-11-19.md#arxiv-2611.23517)
+
+Augmentation plus explicit object states; LIBERO-PRO 0.72 vs 0.53 and shuffling positions cuts 0.965 to 0.215.
+
+## BiCAT: Bimanual Coordination Action Tokenization
+
+- [arXiv 2611.23499](https://arxiv.org/abs/2611.23499) · v1 · [Latest entry](../daily/2026-11-19.md#arxiv-2611.23499)
+- Coverage history: [2026-11-19 (v1, new)](../daily/2026-11-19.md#arxiv-2611.23499)
+
+Shared vocabulary and joint decoding; +17.6 pp across ten RoboTwin 2.0 tasks; six hardware tasks on three embodiments and 40.5 ms per chunk.
+
+## T-WLA: Bridging Slow Vision and Fast Touch
+
+- [arXiv 2610.28814](https://arxiv.org/abs/2610.28814) · v2 · [Latest entry](../daily/2026-11-19.md#arxiv-2610.28814)
+- Coverage history: [2026-10-22 (v1, new)](../daily/2026-10-22.md#arxiv-2610.28814) · [2026-11-19 (v2, revised)](../daily/2026-11-19.md#arxiv-2610.28814)
+
+Adds tactile/timing ablations and hardware-in-loop timing (3.31/9.94 Hz across 395 cycles), not moving-arm closed-loop performance.
+
+## Think Before You Distill: Generalization Recovery in Quantized VLAs via Selective Policy Distillation
+
+- [arXiv 2610.05745](https://arxiv.org/abs/2610.05745) · v3 · [Latest entry](../daily/2026-11-19.md#arxiv-2610.05745)
+- Coverage history: [2026-11-19 (v3, revised)](../daily/2026-11-19.md#arxiv-2610.05745)
+
+Adds an explicit in-distribution preservation analysis and evaluation protocol to existing selective VLA distillation.
+
+## TCP4D: A Unified Tool-Center-Point Tracking and Generation Model for Robot Manipulation
+
+- [arXiv 2611.23143](https://arxiv.org/abs/2611.23143) · v1 · [Latest entry](../daily/2026-11-18.md#arxiv-2611.23143)
+- Coverage history: [2026-11-18 (v1, new)](../daily/2026-11-18.md#arxiv-2611.23143)
+
+Shares a 4D representation for monocular tool-center-point tracking and future command generation; retargets RGB-only videos into alternate embodiments.
+
+## Making Future-Predictive Representations Actionable
+
+- [arXiv 2611.22994](https://arxiv.org/abs/2611.22994) · v1 · [Latest entry](../daily/2026-11-18.md#arxiv-2611.22994)
+- Coverage history: [2026-11-18 (v1, new)](../daily/2026-11-18.md#arxiv-2611.22994)
+
+RelayWAM adds a recurrent transition space to directly inject actionable predictive cues across visual depths, without rendering future frames at inference.
+
+## Learning Agent-Centric Vision-Language-Action World Models for Autonomous Driving
+
+- [arXiv 2611.22880](https://arxiv.org/abs/2611.22880) · v1 · [Latest entry](../daily/2026-11-18.md#arxiv-2611.22880)
+- Coverage history: [2026-11-18 (v1, new)](../daily/2026-11-18.md#arxiv-2611.22880)
+
+AgentWorld uses discrete surrounding-agent tokens grounded in geometry, motion and interactions instead of dense future pixels to plan a driving trajectory.
+
+## Outcome-Balanced PPO and Policy-Induced Flow Rectification for Flow-Based VLA Policies
+
+- [arXiv 2611.22878](https://arxiv.org/abs/2611.22878) · v1 · [Latest entry](../daily/2026-11-18.md#arxiv-2611.22878)
+- Coverage history: [2026-11-18 (v1, new)](../daily/2026-11-18.md#arxiv-2611.22878)
+
+The framework reweights positive advantages by estimated task difficulty, rescales advantages by sign, and periodically refits the current flow from policy-generated ODE endpoints.
+
+## Zero-Shot Compositional Generalization for Embodied Manipulation
+
+- [arXiv 2611.22797](https://arxiv.org/abs/2611.22797) · v1 · [Latest entry](../daily/2026-11-18.md#arxiv-2611.22797)
+- Coverage history: [2026-11-18 (v1, new)](../daily/2026-11-18.md#arxiv-2611.22797)
+
+Forward kinematics and reachability checks supervise tool-space targets across source and foreign robot-native action interfaces.
+
+## Body Schema Policy: Body as the Vision-Action Interface for Efficient Robot Loco-Manipulation
+
+- [arXiv 2611.22713](https://arxiv.org/abs/2611.22713) · v1 · [Latest entry](../daily/2026-11-18.md#arxiv-2611.22713)
+- Coverage history: [2026-11-18 (v1, new)](../daily/2026-11-18.md#arxiv-2611.22713)
+
+Uses robot-tree joint and link tokens to query vision locally for whole-body action denoising.
+
+## VSpark: Speculative Decoding for Autoregressive Vision-Language-Action Models
+
+- [arXiv 2611.22666](https://arxiv.org/abs/2611.22666) · v1 · [Latest entry](../daily/2026-11-18.md#arxiv-2611.22666)
+- Coverage history: [2026-11-18 (v1, new)](../daily/2026-11-18.md#arxiv-2611.22666)
+
+Trains draft representations and reuses candidate continuations for lossless autoregressive VLA speculative decoding.
+
+## Distilling World Action Models for Efficient Bimanual Manipulation via Anchored Path Matching
+
+- [arXiv 2611.22592](https://arxiv.org/abs/2611.22592) · v1 · [Latest entry](../daily/2026-11-18.md#arxiv-2611.22592)
+- Coverage history: [2026-11-18 (v1, new)](../daily/2026-11-18.md#arxiv-2611.22592)
+
+Distills joint video-action WAM denoising using teacher endpoints and local transitions starting at student-visited states, with anchor-priority handling of gradient conflict.
+
+## InteractVLA: Turning VLAs into Interactive Tools for Agentic Robotic Manipulation
+
+- [arXiv 2611.22584](https://arxiv.org/abs/2611.22584) · v1 · [Latest entry](../daily/2026-11-18.md#arxiv-2611.22584)
+- Coverage history: [2026-11-18 (v1, new)](../daily/2026-11-18.md#arxiv-2611.22584)
+
+Exposes bidirectional geometry to a vision-language agent: guide a pretrained flow VLA toward an end-effector pose, then inspect proposed motion and camera reprojections to adjust it.
+
+## VoxelSBFL: Voxel-Level Spectrum-Based Failure Prediction for Vision-Language-Action Models
+
+- [arXiv 2611.22453](https://arxiv.org/abs/2611.22453) · v1 · [Latest entry](../daily/2026-11-18.md#arxiv-2611.22453)
+- Coverage history: [2026-11-18 (v1, new)](../daily/2026-11-18.md#arxiv-2611.22453)
+
+Builds black-box failure association maps from TCP voxel visitation and rollout outcomes.
+
+## CoBoVLA: Decoupling Language from Action with Discrete Codes for Robust and Interpretable Robot Manipulation
+
+- [arXiv 2611.22395](https://arxiv.org/abs/2611.22395) · v1 · [Latest entry](../daily/2026-11-18.md#arxiv-2611.22395)
+- Coverage history: [2026-11-18 (v1, new)](../daily/2026-11-18.md#arxiv-2611.22395)
+
+Separates language, visual planning and control with learned interpretable discrete codes.
+
+## Similar Is Not Useful: Selecting In-Context Demonstrations by Closed-Loop Utility
+
+- [arXiv 2611.22295](https://arxiv.org/abs/2611.22295) · v1 · [Latest entry](../daily/2026-11-18.md#arxiv-2611.22295)
+- Coverage history: [2026-11-18 (v1, new)](../daily/2026-11-18.md#arxiv-2611.22295)
+
+For frozen RICL/π₀-FAST, estimate which demonstrations improve the closed-loop task, rather than selecting a pool by DINOv2 similarity.
+
+## ReLAP: Latent Action Pretraining through Recurrent Video Prediction in JEPA Space
+
+- [arXiv 2611.22077](https://arxiv.org/abs/2611.22077) · v1 · [Latest entry](../daily/2026-11-18.md#arxiv-2611.22077)
+- Coverage history: [2026-11-18 (v1, new)](../daily/2026-11-18.md#arxiv-2611.22077)
+
+Learns latent actions with recurrent prediction in frozen JEPA feature space, then removes the future and latent branches when deploying the adapted VLM.
+
+## AdaRSI: On-Demand Recursive Self-Improvement for Embodied Agents
+
+- [arXiv 2610.20474](https://arxiv.org/abs/2610.20474) · v2 · [Latest entry](../daily/2026-11-18.md#arxiv-2610.20474)
+- Coverage history: [2026-11-18 (v2, revised)](../daily/2026-11-18.md#arxiv-2610.20474)
+
+AdaRSI uses failures to select affected manipulation steps, revise the harness, and collect targeted data to train specialist VLAs as needed.
+
+## Let the Mind Conceive, Let the Hand Achieve: Coupling Grounded Action and Progress Evaluation for Long-Horizon Manipulation
+
+- [arXiv 2610.18352](https://arxiv.org/abs/2610.18352) · v2 · [Latest entry](../daily/2026-11-18.md#arxiv-2610.18352)
+- Coverage history: [2026-11-18 (v2, revised)](../daily/2026-11-18.md#arxiv-2610.18352)
+
+Orchestra preserves completed-task records while resetting local history and re-grounding references at subtask handoff.
+
+## Agent-Centric Observation Adaptation for Robust Visual Control under Dynamic Perturbations
+
+- [arXiv 2604.24661](https://arxiv.org/abs/2604.24661) · v4 · [Latest entry](../daily/2026-11-18.md#arxiv-2604.24661)
+- Coverage history: [2026-11-18 (v4, revised)](../daily/2026-11-18.md#arxiv-2604.24661)
+
+ACO-MoE restores agent- and task-relevant image content before feeding a frozen controller.
+
+## ScaleVLA: Scaling Vision-Language-Action Models to 552 Billion Parameters
+
+- [arXiv 2611.21607](https://arxiv.org/abs/2611.21607) · v1 · [Latest entry](../daily/2026-11-17.md#arxiv-2611.21607)
+- Coverage history: [2026-11-17 (v1, new)](../daily/2026-11-17.md#arxiv-2611.21607)
+
+Pairs a 552B DeepSeek frontier VLM backbone with a trainable diffusion-transformer action head.
+
+## ReuseMem: One Memory, Multiple Goals in Robot Manipulation
+
+- [arXiv 2611.21115](https://arxiv.org/abs/2611.21115) · v1 · [Latest entry](../daily/2026-11-17.md#arxiv-2611.21115)
+- Coverage history: [2026-11-17 (v1, new)](../daily/2026-11-17.md#arxiv-2611.21115)
+
+Writes visual history before goals are known, then learns goal-conditioned evidence retrieval and current-scene action fusion.
+
+## WiTac: Wrist-Informed Tactile Representations for Contact-Rich Manipulation
+
+- [arXiv 2611.21057](https://arxiv.org/abs/2611.21057) · v1 · [Latest entry](../daily/2026-11-17.md#arxiv-2611.21057)
+- Coverage history: [2026-11-17 (v1, new)](../daily/2026-11-17.md#arxiv-2611.21057)
+
+Pretrains a contact encoder that fuses touch, hand motion and wrist vision before VLA action generation.
+
+## POKE: Probe Offline, Keep Efficiently for Vision-Language-Action Models
+
+- [arXiv 2611.21033](https://arxiv.org/abs/2611.21033) · v1 · [Latest entry](../daily/2026-11-17.md#arxiv-2611.21033)
+- Coverage history: [2026-11-17 (v1, new)](../daily/2026-11-17.md#arxiv-2611.21033)
+
+POKE distills full-graph offline action-sensitivity probes into a small token-pruning student that scores the current observation without online backpropagation or a previous mask.
+
+## FAVR: Flow-Aware Visual Residual Alignment for Vision-Language-Action Policies
+
+- [arXiv 2611.20971](https://arxiv.org/abs/2611.20971) · v1 · [Latest entry](../daily/2026-11-17.md#arxiv-2611.20971)
+- Coverage history: [2026-11-17 (v1, new)](../daily/2026-11-17.md#arxiv-2611.20971)
+
+FAVR conditions a frozen flow-based VLA on compact temporal video state, updating it with linear test-time training and selecting visual residuals during action generation.
+
+## UNITE: Consolidating Embodied VLM Specialists via Shared-Anchor One-Bit Factorization
+
+- [arXiv 2611.20767](https://arxiv.org/abs/2611.20767) · v1 · [Latest entry](../daily/2026-11-17.md#arxiv-2611.20767)
+- Coverage history: [2026-11-17 (v1, new)](../daily/2026-11-17.md#arxiv-2611.20767)
+
+UNITE combines embodied vision-language specialists into a shared-backbone mixture of experts using one-bit expert deviations and a lightweight learned router.
+
+## ACiT: Proprioceptive-Prior Action Chunking with Inverted Transformers
+
+- [arXiv 2611.20719](https://arxiv.org/abs/2611.20719) · v1 · [Latest entry](../daily/2026-11-17.md#arxiv-2611.20719)
+- Coverage history: [2026-11-17 (v1, new)](../daily/2026-11-17.md#arxiv-2611.20719)
+
+Uses joint-token proprioceptive history as the prior and visual cross-attention as a later correction for action chunking.
+
+## Learning and Verifying Progress: Closed-Loop Agentic Planning with Progress-Enhanced Execution for Long-Horizon Vision-Language Navigation
+
+- [arXiv 2611.20676](https://arxiv.org/abs/2611.20676) · v1 · [Latest entry](../daily/2026-11-17.md#arxiv-2611.20676)
+- Coverage history: [2026-11-17 (v1, new)](../daily/2026-11-17.md#arxiv-2611.20676)
+
+LeaP-VLN checks progress before advancing and explicitly recovers from deviations, using an executor trained on corrective policies and progress labels.
+
+## AsymEEF: Bimanual Manipulation with Asymmetric End Effectors
+
+- [arXiv 2611.20557](https://arxiv.org/abs/2611.20557) · v1 · [Latest entry](../daily/2026-11-17.md#arxiv-2611.20557)
+- Coverage history: [2026-11-17 (v1, new)](../daily/2026-11-17.md#arxiv-2611.20557)
+
+Transfers bimanual demonstrations across two-, three-, and five-finger end-effectors using morphology-conditioned commands and sparse hardware calibration.
+
+## Lift, See, Act: Hierarchical Robot Policy Pretraining with 3D Foundation Models
+
+- [arXiv 2611.20481](https://arxiv.org/abs/2611.20481) · v1 · [Latest entry](../daily/2026-11-17.md#arxiv-2611.20481)
+- Coverage history: [2026-11-17 (v1, new)](../daily/2026-11-17.md#arxiv-2611.20481)
+
+Uses intermediate 3D foundation-model features, depth reconstruction, and hand-region guidance to pretrain robot policies from human videos.
+
+## ReRead: Wrong Predictions, Useful Representations - Correcting Frozen Robot Policies by Re-reading Their Own Representations
+
+- [arXiv 2611.20465](https://arxiv.org/abs/2611.20465) · v1 · [Latest entry](../daily/2026-11-17.md#arxiv-2611.20465)
+- Coverage history: [2026-11-17 (v1, new)](../daily/2026-11-17.md#arxiv-2611.20465)
+
+Adds an offline-trained action residual that rereads current and two prior caches from the frozen robot backbone.
+
+## Stochastic Self-Distillation for Flow-Based Vision-Language-Action Models
+
+- [arXiv 2611.20460](https://arxiv.org/abs/2611.20460) · v1 · [Latest entry](../daily/2026-11-17.md#arxiv-2611.20460)
+- Coverage history: [2026-11-17 (v1, new)](../daily/2026-11-17.md#arxiv-2611.20460)
+
+Distills a stochastic one-step action generator for flow VLAs, enabling likelihood-ratio reinforcement learning.
+
+## NF-VLA: A Normalizing-Flow Baseline for Vision-Language-Action Learning
+
+- [arXiv 2611.20314](https://arxiv.org/abs/2611.20314) · v1 · [Latest entry](../daily/2026-11-17.md#arxiv-2611.20314)
+- Coverage history: [2026-11-17 (v1, new)](../daily/2026-11-17.md#arxiv-2611.20314)
+
+Learns a conditional autoregressive action flow under exact likelihood and uses its learned score for one-step refinement.
+
+## Right Goal, Wrong Body: Re-grounding Frozen VLAs under Actuation Shift
+
+- [arXiv 2611.20244](https://arxiv.org/abs/2611.20244) · v1 · [Latest entry](../daily/2026-11-17.md#arxiv-2611.20244)
+- Coverage history: [2026-11-17 (v1, new)](../daily/2026-11-17.md#arxiv-2611.20244)
+
+Identifies target actuation from task-agnostic motions and tracks a frozen VLA's intended trajectory only when a shift is detected.
+
+## EgoSwarm: Learning Decentralized Robot Swarm Intelligence from Human Swarm Demonstrations
+
+- [arXiv 2611.20100](https://arxiv.org/abs/2611.20100) · v1 · [Latest entry](../daily/2026-11-17.md#arxiv-2611.20100)
+- Coverage history: [2026-11-17 (v1, new)](../daily/2026-11-17.md#arxiv-2611.20100)
+
+Aligns multi-person egocentric collaboration into local supervision for decentralized SwarmVLA with limited neighbor messages.
+
+## Prompt Re-Specification and Target-Mask Availability in Mask-Conditioned Visual Reinforcement Learning for Moving-Platform Landing
+
+- [arXiv 2611.20075](https://arxiv.org/abs/2611.20075) · v1 · [Latest entry](../daily/2026-11-17.md#arxiv-2611.20075)
+- Coverage history: [2026-11-17 (v1, new)](../daily/2026-11-17.md#arxiv-2611.20075)
+
+Tests adapting target prompts while keeping a mask-conditioned landing RL policy frozen.
+
+## PlanDiv: Test-Time Scaling with Latent Plans for Vision-Language-Action Models
+
+- [arXiv 2611.20010](https://arxiv.org/abs/2611.20010) · v1 · [Latest entry](../daily/2026-11-17.md#arxiv-2611.20010)
+- Coverage history: [2026-11-17 (v1, new)](../daily/2026-11-17.md#arxiv-2611.20010)
+
+Uses several learned latent plans rather than merely resampling one plan's actions, with shared action decoding and likelihood-based selection.
+
+## MoViC: Real-Time Humanoid Whole-Body Control from Monocular Video Streams
+
+- [arXiv 2611.19998](https://arxiv.org/abs/2611.19998) · v1 · [Latest entry](../daily/2026-11-17.md#arxiv-2611.19998)
+- Coverage history: [2026-11-17 (v1, new)](../daily/2026-11-17.md#arxiv-2611.19998)
+
+Retargets monocular human video into a humanoid whole-body control reference with asynchronous execution.
+
+## DiffWAM: Learning World Action Model from Consecutive Visual Difference
+
+- [arXiv 2611.19904](https://arxiv.org/abs/2611.19904) · v1 · [Latest entry](../daily/2026-11-17.md#arxiv-2611.19904)
+- Coverage history: [2026-11-17 (v1, new)](../daily/2026-11-17.md#arxiv-2611.19904)
+
+Jointly predicts future observations, consecutive visual latent differences and actions; drops the world and difference experts at inference.
+
+## ResWAM: Learning What Changes, Not What Stays, for World-Action Models
+
+- [arXiv 2611.19559](https://arxiv.org/abs/2611.19559) · v1 · [Latest entry](../daily/2026-11-17.md#arxiv-2611.19559)
+- Coverage history: [2026-11-17 (v1, new)](../daily/2026-11-17.md#arxiv-2611.19559)
+
+Trains a lightweight world-action model to predict changes in frozen DINOv3 features rather than complete future features.
+
+## MARS: Dynamic Routing of Reinforcement-Learned Atomic Skills for Multi-Stage Robotic Manipulation
+
+- [arXiv 2611.19324](https://arxiv.org/abs/2611.19324) · v1 · [Latest entry](../daily/2026-11-17.md#arxiv-2611.19324)
+- Coverage history: [2026-11-17 (v1, new)](../daily/2026-11-17.md#arxiv-2611.19324)
+
+Routes between a frozen VLA and independently RL-trained stage-specific policies using temporal state and skill semantics.
+
+## VLN-Flash: Parallel Action Decoding with Adaptive Execution for Vision-and-Language Navigation
+
+- [arXiv 2611.19287](https://arxiv.org/abs/2611.19287) · v1 · [Latest entry](../daily/2026-11-17.md#arxiv-2611.19287)
+- Coverage history: [2026-11-17 (v1, new)](../daily/2026-11-17.md#arxiv-2611.19287)
+
+Parallelizes short navigation action prefixes and adapts their execution length using the score margin.
+
+## Self-Calibrating Vision-Agent-Action: Deploying Pick-and-Place to New Robot Cells without Demonstrations or Fine-Tuning
+
+- [arXiv 2611.19198](https://arxiv.org/abs/2611.19198) · v1 · [Latest entry](../daily/2026-11-17.md#arxiv-2611.19198)
+- Coverage history: [2026-11-17 (v1, new)](../daily/2026-11-17.md#arxiv-2611.19198)
+
+Self-calibrates camera and action geometry through robot motion, then plans depth-grounded grasps without demonstrations or fine-tuning.
+
+## Ego2Sim2Humanoid: Agentic Real-to-Sim for Learning Loco-Manipulation VLAs without Robot Demonstrations
+
+- [arXiv 2611.19196](https://arxiv.org/abs/2611.19196) · v1 · [Latest entry](../daily/2026-11-17.md#arxiv-2611.19196)
+- Coverage history: [2026-11-17 (v1, new)](../daily/2026-11-17.md#arxiv-2611.19196)
+
+Turns egocentric human recordings into simulation-verified robot training rollouts via reconstruction, contact planning and whole-body motion correction.
+
+## Wireless Edge-Assisted Adaptive Latent Reasoning for Vision-Language-Action Models in Physical AI
+
+- [arXiv 2611.19131](https://arxiv.org/abs/2611.19131) · v1 · [Latest entry](../daily/2026-11-17.md#arxiv-2611.19131)
+- Coverage history: [2026-11-17 (v1, new)](../daily/2026-11-17.md#arxiv-2611.19131)
+
+Learns when wireless edge offloading and extra latent reasoning are worthwhile for VLA inference.
+
+## RoboCoEvo: Expanding Robot Capabilities through Agent-Policy Co-Evolution
+
+- [arXiv 2611.19081](https://arxiv.org/abs/2611.19081) · v1 · [Latest entry](../daily/2026-11-17.md#arxiv-2611.19081)
+- Coverage history: [2026-11-17 (v1, new)](../daily/2026-11-17.md#arxiv-2611.19081)
+
+Alternates agent-written detection/recovery program refinement with VLA post-training on corrective experience.
+
+## Refinement vs. Replanning: Inference Compute Allocation in Robot Policies
+
+- [arXiv 2611.19034](https://arxiv.org/abs/2611.19034) · v1 · [Latest entry](../daily/2026-11-17.md#arxiv-2611.19034)
+- Coverage history: [2026-11-17 (v1, new)](../daily/2026-11-17.md#arxiv-2611.19034)
+
+Tests within-call denoising against more frequent replanning under matched test-time accounting.
+
+## Bring Back Language to Actions: Restoring VLM capabilities in VLA Models via Parameter Merging
+
+- [arXiv 2611.18891](https://arxiv.org/abs/2611.18891) · v1 · [Latest entry](../daily/2026-11-17.md#arxiv-2611.18891)
+- Coverage history: [2026-11-17 (v1, new)](../daily/2026-11-17.md#arxiv-2611.18891)
+
+Learns scalar mixing coefficients on singular components of the VLM-to-VLA weight delta, keeping both source checkpoints frozen.
+
+## Robustness as a Transferable Skill: Cross-Task Adversarial Defense for Vision-Language-Action Policies
+
+- [arXiv 2611.18702](https://arxiv.org/abs/2611.18702) · v1 · [Latest entry](../daily/2026-11-17.md#arxiv-2611.18702)
+- Coverage history: [2026-11-17 (v1, new)](../daily/2026-11-17.md#arxiv-2611.18702)
+
+Reuses source-task defensive updates in a target VLA visual encoder without target-task adversarial training.
+
+## SALA: Semantically Aligned Latent Actions Enable Dual-Axis Scaling of Embodied Foundation Models
+
+- [arXiv 2611.17110](https://arxiv.org/abs/2611.17110) · v2 · [Latest entry](../daily/2026-11-17.md#arxiv-2611.17110)
+- Coverage history: [2026-11-13 (v1, new)](../daily/2026-11-13.md#arxiv-2611.17110) · [2026-11-17 (v2, revised)](../daily/2026-11-17.md#arxiv-2611.17110)
+
+SALA aligns latent actions between human and robot videos using language semantics.
+
+## APS-VLA: Action-Guided and Future-Aware Token Pruning for Efficient Vision-Language-Action Models
+
+- [arXiv 2611.13030](https://arxiv.org/abs/2611.13030) · v2 · [Latest entry](../daily/2026-11-17.md#arxiv-2611.13030)
+- Coverage history: [2026-11-11 (v1, new)](../daily/2026-11-11.md#arxiv-2611.13030) · [2026-11-17 (v2, revised)](../daily/2026-11-17.md#arxiv-2611.13030)
+
+APS-VLA learns visual-token pruning for a frozen VLA through action guidance and future visual supervision.
 
 ## Training Reasoning Models in Simulation to Natively Use Real Robots
 
@@ -74,13 +1320,6 @@ D-VLA decouples trajectory communication, weight synchronization and asynchronou
 
 E0 uses Tweedie discrete diffusion over quantized action tokens for fine-grained action generation.
 
-## SALA: Semantically Aligned Latent Actions Enable Dual-Axis Scaling of Embodied Foundation Models
-
-- [arXiv 2611.17110](https://arxiv.org/abs/2611.17110) · v1 · [Latest entry](../daily/2026-11-13.md#arxiv-2611.17110)
-- Coverage history: [2026-11-13 (v1, new)](../daily/2026-11-13.md#arxiv-2611.17110)
-
-Language-derived semantic neighborhoods align latent actions across unpaired human and robot videos, with robot action reconstruction grounding control.
-
 ## STVLA: Spatial-aware and Temporal-memory forVision-Language-Action Models
 
 - [arXiv 2611.16589](https://arxiv.org/abs/2611.16589) · v1 · [Latest entry](../daily/2026-11-13.md#arxiv-2611.16589)
@@ -109,13 +1348,6 @@ Evaluates physical caption accuracy and coverage along seven dimensions using 1,
 
 VI AMO/VIM infer action and mission from a short teleoperation history so that a VLA can take over during execution.
 
-## What Can a VLA Learn from the Agent That Calls It? Task-Level Experience Distillation for Embodied Navigation
-
-- [arXiv 2611.16246](https://arxiv.org/abs/2611.16246) · v1 · [Latest entry](../daily/2026-11-13.md#arxiv-2611.16246)
-- Coverage history: [2026-11-13 (v1, new)](../daily/2026-11-13.md#arxiv-2611.16246)
-
-H2E distills successful LLM-orchestrated navigation sessions into a VLA, retaining the original task instruction, masking detours and relabeling stop states.
-
 ## Video-Action Models for Data-Efficient Industrial Manipulation
 
 - [arXiv 2611.15974](https://arxiv.org/abs/2611.15974) · v1 · [Latest entry](../daily/2026-11-13.md#arxiv-2611.15974)
@@ -129,13 +1361,6 @@ FLUX-mimic jointly trains video prediction and action generation using a backbon
 - Coverage history: [2026-11-13 (v1, new)](../daily/2026-11-13.md#arxiv-2611.15937)
 
 MOSAIC adds role-specific masks, estimated 3D geometry and obstacle attention to the action expert of a pretrained VLA.
-
-## GraSLA: A Lightweight Spatial-Language-Action Model with Grasp Hypotheses as Geometric Priors
-
-- [arXiv 2611.15659](https://arxiv.org/abs/2611.15659) · v1 · [Latest entry](../daily/2026-11-13.md#arxiv-2611.15659)
-- Coverage history: [2026-11-13 (v1, new)](../daily/2026-11-13.md#arxiv-2611.15659)
-
-GraSLA uses spatial/language encoders and bidirectional fusion with candidate grasps to generate continuous control.
 
 ## Recover, Don't Just Continue: Learning from Feedback for Physical Failure Understanding and Correction
 
@@ -290,13 +1515,6 @@ Robo-MLT combines a protocol-based skill plan, explicit skill pointer, learned m
 - Coverage history: [2026-11-11 (v1, new)](../daily/2026-11-11.md#arxiv-2611.13034)
 
 RoboACE alternately revises curriculum and execution harnesses around frozen models. Admitted challenges become fixed comparison snapshots; reusable prompts, skills, interfaces, and accessible memory persist across rounds.
-
-## APS-VLA: Action-Guided and Future-Aware Token Pruning for Efficient Vision-Language-Action Models
-
-- [arXiv 2611.13030](https://arxiv.org/abs/2611.13030) · v1 · [Latest entry](../daily/2026-11-11.md#arxiv-2611.13030)
-- Coverage history: [2026-11-11 (v1, new)](../daily/2026-11-11.md#arxiv-2611.13030)
-
-APS-VLA trains a visual-token selector using action imitation and a training-only future-feature objective while freezing the VLA. Inference packs selected current tokens and preserves the native action head.
 
 ## How Many Demonstrations Does a VLA Need? On the Sample Efficiency of VLA Finetuning
 
@@ -641,13 +1859,6 @@ SLA maintains 3D teacher alignment through continual pretraining and downstream 
 
 Shape-teacher alignment transfers Point-MAE object geometry into image-policy features during training only.
 
-## La-JEPA: Compact Robot Policies with Latent World Modeling
-
-- [arXiv 2611.08156](https://arxiv.org/abs/2611.08156) · v1 · [Latest entry](../daily/2026-11-06.md#arxiv-2611.08156)
-- Coverage history: [2026-11-06 (v1, new)](../daily/2026-11-06.md#arxiv-2611.08156)
-
-La-JEPA trains compact action/world transformers from scratch over pretrained V-JEPA2.1 features, skipping future prediction at inference.
-
 ## HITCH: Teaching a Vision-Language Model to Operate a Humanoid through a Whole-Body Harness
 
 - [arXiv 2611.08039](https://arxiv.org/abs/2611.08039) · v1 · [Latest entry](../daily/2026-11-06.md#arxiv-2611.08039)
@@ -801,13 +2012,6 @@ Extracts four latent-action tokens per latent frame from a pretrained video diff
 - Coverage history: [2026-11-04 (v1, new)](../daily/2026-11-04.md#arxiv-2611.05249)
 
 Separately ablates action-token supervision and action-expert gradient coupling/insulation.
-
-## Asynchronous Robot Policies
-
-- [arXiv 2611.05155](https://arxiv.org/abs/2611.05155) · v1 · [Latest entry](../daily/2026-11-04.md#arxiv-2611.05155)
-- Coverage history: [2026-11-04 (v1, new)](../daily/2026-11-04.md#arxiv-2611.05155)
-
-Slow VLM updates semantic memory while a fast vision-action expert controls; training models stale semantics and delay.
 
 ## LoopQ: Fair, Closed-Loop Evaluation of Quantized Vision-Language-Action Models
 
@@ -1068,13 +2272,6 @@ TurboWAM bounds world-model layer aggregation and modulates training gradients f
 
 Spotter lets the embodied policy act while a VLM selectively reflects and repairs.
 
-## 2AM: Grounding Agent-Side Memory as Guidance for Steerable Action Models in Long-Horizon Manipulation
-
-- [arXiv 2609.11308](https://arxiv.org/abs/2609.11308) · v2 · [Latest entry](../daily/2026-11-03.md#arxiv-2609.11308)
-- Coverage history: [2026-11-03 (v2, revised)](../daily/2026-11-03.md#arxiv-2609.11308)
-
-Agent-side memory provides structured guidance to an action model for long-horizon manipulation.
-
 ## OpenHLM: An Empirical Recipe for Whole-Body Humanoid Loco-Manipulation
 
 - [arXiv 2606.22174](https://arxiv.org/abs/2606.22174) · v2 · [Latest entry](../daily/2026-11-03.md#arxiv-2606.22174)
@@ -1123,13 +2320,6 @@ Nonblocking runtime combines historical-success routing, boundary-triggered judg
 - Coverage history: [2026-11-02 (v1, new)](../daily/2026-11-02.md#arxiv-2610.42021)
 
 Joint human–robot training aligns intent and fine interactions into action latents.
-
-## When the Simulator Fails, Not the Policy: Auditing Contact Artifacts in Simulated Robot Benchmarks
-
-- [arXiv 2610.41857](https://arxiv.org/abs/2610.41857) · v1 · [Latest entry](../daily/2026-11-02.md#arxiv-2610.41857)
-- Coverage history: [2026-11-02 (v1, new)](../daily/2026-11-02.md#arxiv-2610.41857)
-
-SimuGuard detects contact artifacts with replay and single-parameter counterfactual reruns.
 
 ## VLA Policies Do Not Know When Not to Act: Unintended Task Execution and Start Suppression
 
@@ -1943,13 +3133,6 @@ SmolVLA-MoE adds token-routed sparse FFN experts and a shared expert to the acti
 
 Generates conditional collaborative programs with multi-agent planning, then converts executions into data for decentralized SmolVLA training. The strongest result depends on mixed human single-arm data, so the entire pipeline is not human-free. Generated data alone retains execution bottlenecks. Two tasks and limited trials do not establish general cross-embodiment transfer.
 
-## Self-Distilling Future Video Representations for World Action Models
-
-- [arXiv 2610.30320](https://arxiv.org/abs/2610.30320) · v1 · [Latest entry](../daily/2026-10-23.md#arxiv-2610.30320)
-- Coverage history: [2026-10-23 (v1, new)](../daily/2026-10-23.md#arxiv-2610.30320)
-
-Observation history and EMA self-distillation improve future representations from one video-denoising pass for an action decoder. Appendices allow partial credit, so scores are not uniformly binary full-task success. Transfer instruction following is zero without human videos; cross-embodiment correspondence is implicit.
-
 ## Scale and Selection: What Makes Automatic Harness Evolution Work for Visual-Interface Robot Agents
 
 - [arXiv 2609.39304](https://arxiv.org/abs/2609.39304) · v4 · [Latest entry](../daily/2026-10-23.md#arxiv-2609.39304)
@@ -1992,20 +3175,6 @@ Joint code–video–action denoising connects agent planning and control, but r
 
 Atomic subtask credit assignment and bottleneck exploration improve long-horizon RL; the real-robot gain is 8.0 points over PPO, with training performed in reconstructed simulation.
 
-## GeoMem-VLA: Internalizing 3D Scene Understanding into Temporal Memory for Vision-Language-Action Models
-
-- [arXiv 2610.29866](https://arxiv.org/abs/2610.29866) · v1 · [Latest entry](../daily/2026-10-22.md#arxiv-2610.29866)
-- Coverage history: [2026-10-22 (v1, new)](../daily/2026-10-22.md#arxiv-2610.29866)
-
-Training-only geometry supervision and temporal memory improve a shared VLA backbone; benchmark-specific adaptation and episode resets bound the generalization and memory claims.
-
-## From VLM Planners to Robotic Agents: Self-Evolving Harnesses for History-Dependent Manipulation
-
-- [arXiv 2610.29560](https://arxiv.org/abs/2610.29560) · v1 · [Latest entry](../daily/2026-10-22.md#arxiv-2610.29560)
-- Coverage history: [2026-10-22 (v1, new)](../daily/2026-10-22.md#arxiv-2610.29560)
-
-Offline harness revision raises RoboMME success from 44.38% to 51.38%; runtime context resets, and the reported repair does not establish new skill discovery.
-
 ## Plan First, Act Later: Streaming Reasoning for Executable Memory in Robot Control
 
 - [arXiv 2610.29329](https://arxiv.org/abs/2610.29329) · v1 · [Latest entry](../daily/2026-10-22.md#arxiv-2610.29329)
@@ -2033,13 +3202,6 @@ Episode videos are stored as INR weight deltas; QA improves over chance, but off
 - Coverage history: [2026-10-22 (v1, new)](../daily/2026-10-22.md#arxiv-2610.28880)
 
 Semantic 3D augmentation turns one human video into robot data with strong controlled gains, but teleoperation comparisons are unmatched and setup remains manual.
-
-## T-WLA: Bridging Slow Vision and Fast Touch
-
-- [arXiv 2610.28814](https://arxiv.org/abs/2610.28814) · v1 · [Latest entry](../daily/2026-10-22.md#arxiv-2610.28814)
-- Coverage history: [2026-10-22 (v1, new)](../daily/2026-10-22.md#arxiv-2610.28814)
-
-A fast tactile editor corrects pending actions, but the no-touch variant nearly matches full performance, limiting how much gain can be attributed to touch.
 
 ## SafeDojo: Safe Reinforcement Learning for VLA via Interactive World Model
 

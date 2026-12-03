@@ -2,7 +2,2002 @@
 
 [English](world-models.md) | [简体中文](world-models.zh-CN.md) | [所有主题](README.zh-CN.md)
 
-293 篇独立论文。以下为导航摘要；完整数值、实验限制与代码状态见每日归档。
+570 篇独立论文。以下为导航摘要；完整数值、实验限制与代码状态见每日归档。
+
+## SomaWAM: Learning How the Body Meets the World
+
+- [arXiv 2612.04358](https://arxiv.org/abs/2612.04358) · v1 · [最新归档](../daily/2026-12-03.zh-CN.md#arxiv-2612.04358)
+- 收录历史: [2026-12-03 (v1, new)](../daily/2026-12-03.zh-CN.md#arxiv-2612.04358)
+
+在视频与动作联合预测中加入以力矩着色的骨架图及身体与环境的结构化关系代码。
+
+## Praxis-1: From Video Pretraining to Robot Control
+
+- [arXiv 2612.04352](https://arxiv.org/abs/2612.04352) · v1 · [最新归档](../daily/2026-12-03.zh-CN.md#arxiv-2612.04352)
+- 收录历史: [2026-12-03 (v1, new)](../daily/2026-12-03.zh-CN.md#arxiv-2612.04352)
+
+让小动作专家读入 27B 视频骨干的预测未来，联合去噪视频与动作。
+
+## AfterMath: Predicting 3D World Motion from Human and Robot Actions
+
+- [arXiv 2612.04328](https://arxiv.org/abs/2612.04328) · v1 · [最新归档](../daily/2026-12-03.zh-CN.md#arxiv-2612.04328)
+- 收录历史: [2026-12-03 (v1, new)](../daily/2026-12-03.zh-CN.md#arxiv-2612.04328)
+
+以人手和机器人手臂的共用几何表征为条件，预测动作后的3D 场景点轨迹。
+
+## Synchro: Learning a Unified Video World Model with View-Time Autoregression
+
+- [arXiv 2612.04228](https://arxiv.org/abs/2612.04228) · v1 · [最新归档](../daily/2026-12-03.zh-CN.md#arxiv-2612.04228)
+- 收录历史: [2026-12-03 (v1, new)](../daily/2026-12-03.zh-CN.md#arxiv-2612.04228)
+
+按视角与时间自回归生成片段，让多视角共享记忆。
+
+## Plan Where You Land: Closed-Loop Adaptation for Hierarchical World Models
+
+- [arXiv 2612.04158](https://arxiv.org/abs/2612.04158) · v1 · [最新归档](../daily/2026-12-03.zh-CN.md#arxiv-2612.04158)
+- 收录历史: [2026-12-03 (v1, new)](../daily/2026-12-03.zh-CN.md#arxiv-2612.04158)
+
+学习自身低层控制器真正到达的位置，再依据预测归因决定更新哪一层规划器。
+
+## Look Back, Look Ahead, Act Now: Bridging World Prediction and Robot Action
+
+- [arXiv 2612.04141](https://arxiv.org/abs/2612.04141) · v1 · [最新归档](../daily/2026-12-03.zh-CN.md#arxiv-2612.04141)
+- 收录历史: [2026-12-03 (v1, new)](../daily/2026-12-03.zh-CN.md#arxiv-2612.04141)
+
+用预测可靠性线索，在依赖预测未来的动作与不依赖未来的动作间选择。
+
+## JudgeJEPA: Outcome-Aware Latent World Modeling via Group-Relative Feedback
+
+- [arXiv 2612.04116](https://arxiv.org/abs/2612.04116) · v1 · [最新归档](../daily/2026-12-03.zh-CN.md#arxiv-2612.04116)
+- 收录历史: [2026-12-03 (v1, new)](../daily/2026-12-03.zh-CN.md#arxiv-2612.04116)
+
+用评委加几何反馈评价解码的多个未来假设，并将偏好传回潜在世界模型训练。
+
+## C-PHAST: Compositional Port-Hamiltonian World Models for Structured Dynamics Transfer
+
+- [arXiv 2612.03677](https://arxiv.org/abs/2612.03677) · v1 · [最新归档](../daily/2026-12-03.zh-CN.md#arxiv-2612.03677)
+- 收录历史: [2026-12-03 (v1, new)](../daily/2026-12-03.zh-CN.md#arxiv-2612.03677)
+
+通过保功率互连来组合局部动力学，预测结构改动过的物理系统。
+
+## From World Dynamics to Task Progress: Task-State World Models for Embodied Decision-Making
+
+- [arXiv 2612.03548](https://arxiv.org/abs/2612.03548) · v1 · [最新归档](../daily/2026-12-03.zh-CN.md#arxiv-2612.03548)
+- 收录历史: [2026-12-03 (v1, new)](../daily/2026-12-03.zh-CN.md#arxiv-2612.03548)
+
+独立于环境动态预测，把指令条件下的阶段进展作为潜在动态过程跟踪。
+
+## Meta-Learned Test-Time Adaptation of Latent World Models via Counterfactual Supervision
+
+- [arXiv 2612.03543](https://arxiv.org/abs/2612.03543) · v1 · [最新归档](../daily/2026-12-03.zh-CN.md#arxiv-2612.03543)
+- 收录历史: [2026-12-03 (v1, new)](../daily/2026-12-03.zh-CN.md#arxiv-2612.03543)
+
+在元训练用仿真分支未来监督对未执行候选的预测，部署只根据已执行转移适应。
+
+## EPGS-World: Contactable Physical Gaussian Worlds for Real-Time Simulation of Robot Interaction with Elastoplastic Environments
+
+- [arXiv 2612.03496](https://arxiv.org/abs/2612.03496) · v1 · [最新归档](../daily/2026-12-03.zh-CN.md#arxiv-2612.03496)
+- 收录历史: [2026-12-03 (v1, new)](../daily/2026-12-03.zh-CN.md#arxiv-2612.03496)
+
+使用统一可变形高斯描述渲染与接触，并在机器人周围进行多分辨率仿真。
+
+## MemE-WAM: Memory-Efficient World Action Models with Multiscale Context and Latent Transition Supervision
+
+- [arXiv 2612.03426](https://arxiv.org/abs/2612.03426) · v1 · [最新归档](../daily/2026-12-03.zh-CN.md#arxiv-2612.03426)
+- 收录历史: [2026-12-03 (v1, new)](../daily/2026-12-03.zh-CN.md#arxiv-2612.03426)
+
+近处历史保留高分辨率，训练期用潜在转移监督让远处压缩历史保留任务信息。
+
+## UA-WAM: Unified Action Representation For World Action Model
+
+- [arXiv 2612.03374](https://arxiv.org/abs/2612.03374) · v1 · [最新归档](../daily/2026-12-03.zh-CN.md#arxiv-2612.03374)
+- 收录历史: [2026-12-03 (v1, new)](../daily/2026-12-03.zh-CN.md#arxiv-2612.03374)
+
+以统一灵巧手动作表征，让世界动作模型利用不同机器人手及人手数据。
+
+## Mid-JEPA: Learning Representations and Control through Multiscale Goal Decomposition
+
+- [arXiv 2612.03235](https://arxiv.org/abs/2612.03235) · v1 · [最新归档](../daily/2026-12-03.zh-CN.md#arxiv-2612.03235)
+- 收录历史: [2026-12-03 (v1, new)](../daily/2026-12-03.zh-CN.md#arxiv-2612.03235)
+
+从离线轨迹递归预测潜在中间目标，并学习跨时间尺度控制。
+
+## RobotZero: Learning Embodiment-Agnostic Action-Contact World Modeling from Human Videos
+
+- [arXiv 2612.03019](https://arxiv.org/abs/2612.03019) · v1 · [最新归档](../daily/2026-12-03.zh-CN.md#arxiv-2612.03019)
+- 收录历史: [2026-12-03 (v1, new)](../daily/2026-12-03.zh-CN.md#arxiv-2612.03019)
+
+用人类第一视角视频训练世界模型，借统一相机坐标系表达不同本体的动作和接触。
+
+## To Imagine Is to Decide: Post-Training World-Action Models with Hierarchical Credit Assignment
+
+- [arXiv 2612.03011](https://arxiv.org/abs/2612.03011) · v1 · [最新归档](../daily/2026-12-03.zh-CN.md#arxiv-2612.03011)
+- 收录历史: [2026-12-03 (v1, new)](../daily/2026-12-03.zh-CN.md#arxiv-2612.03011)
+
+WACA 从匹配的历史出发，用当前动作专家执行后的结果给想象未来分配信用。
+
+## Velox: Spatial Memory Makes World Models Efficient
+
+- [arXiv 2610.22311](https://arxiv.org/abs/2610.22311) · v2 · [最新归档](../daily/2026-12-03.zh-CN.md#arxiv-2610.22311)
+- 收录历史: [2026-12-03 (v2, revised)](../daily/2026-12-03.zh-CN.md#arxiv-2610.22311)
+
+增加密集、纯模型块稀疏及几何引导三者对照，并扩写滚动生成分析。
+
+## EgoExo-WM: Unlocking Exo Video for Ego World Models
+
+- [arXiv 2605.15477](https://arxiv.org/abs/2605.15477) · v3 · [最新归档](../daily/2026-12-03.zh-CN.md#arxiv-2605.15477)
+- 收录历史: [2026-12-03 (v3, revised)](../daily/2026-12-03.zh-CN.md#arxiv-2605.15477)
+
+v3 扩写3D 人体姿态条件、手腕位置一致性监督与评估细节。
+
+## SpeedWAM: Motion-Aware Adaptive Speed Control for Robot Manipulation
+
+- [arXiv 2612.02078](https://arxiv.org/abs/2612.02078) · v1 · [最新归档](../daily/2026-12-02.zh-CN.md#arxiv-2612.02078)
+- 收录历史: [2026-12-02 (v1, new)](../daily/2026-12-02.zh-CN.md#arxiv-2612.02078)
+
+按阶段选择执行速度，不在所有环节都用最快速度。
+
+## LeanWAM: Lean Imagination for Efficient World Action Model Training
+
+- [arXiv 2612.02077](https://arxiv.org/abs/2612.02077) · v1 · [最新归档](../daily/2026-12-02.zh-CN.md#arxiv-2612.02077)
+- 收录历史: [2026-12-02 (v1, new)](../daily/2026-12-02.zh-CN.md#arxiv-2612.02077)
+
+为 WAM 引入不对称稀疏层路由，保留视频预测目标。
+
+## CliffStop: How many steps do WAMs need?
+
+- [arXiv 2612.02072](https://arxiv.org/abs/2612.02072) · v1 · [最新归档](../daily/2026-12-02.zh-CN.md#arxiv-2612.02072)
+- 收录历史: [2026-12-02 (v1, new)](../daily/2026-12-02.zh-CN.md#arxiv-2612.02072)
+
+用轨迹回放寻找继续去噪不再显著改进动作的点。
+
+## World Action Models Are Strong Semi-Supervised Imitation Learners
+
+- [arXiv 2612.02020](https://arxiv.org/abs/2612.02020) · v1 · [最新归档](../daily/2026-12-02.zh-CN.md#arxiv-2612.02020)
+- 收录历史: [2026-12-02 (v1, new)](../daily/2026-12-02.zh-CN.md#arxiv-2612.02020)
+
+用无机器人动作标签视频训练未来预测，用少量动作标签训练动作读出。
+
+## CueBridge-WAM: Learning to Follow Human Demonstrations from Robot-Derived Task Contexts
+
+- [arXiv 2612.01901](https://arxiv.org/abs/2612.01901) · v1 · [最新归档](../daily/2026-12-02.zh-CN.md#arxiv-2612.01901)
+- 收录历史: [2026-12-02 (v1, new)](../daily/2026-12-02.zh-CN.md#arxiv-2612.01901)
+
+训练时用机器人来源的上下文，在部署时跟随人类视觉演示。
+
+## DyWAM: World Action Models with Imagination Dynamics for Efficient Robotic Manipulation
+
+- [arXiv 2612.01719](https://arxiv.org/abs/2612.01719) · v1 · [最新归档](../daily/2026-12-02.zh-CN.md#arxiv-2612.01719)
+- 收录历史: [2026-12-02 (v1, new)](../daily/2026-12-02.zh-CN.md#arxiv-2612.01719)
+
+为 WAM 推理学习 token、层和步级动态路由。
+
+## World Models on Segmentation Features enable Mask-Guided Planning
+
+- [arXiv 2612.01651](https://arxiv.org/abs/2612.01651) · v1 · [最新归档](../daily/2026-12-02.zh-CN.md#arxiv-2612.01651)
+- 收录历史: [2026-12-02 (v1, new)](../daily/2026-12-02.zh-CN.md#arxiv-2612.01651)
+
+在冻结 SAM3 特征空间用语言定位目标掩膜进行规划。
+
+## ContextWorld: Benchmarking In-Context Dynamics Adaptation in Latent World Models
+
+- [arXiv 2612.01530](https://arxiv.org/abs/2612.01530) · v1 · [最新归档](../daily/2026-12-02.zh-CN.md#arxiv-2612.01530)
+- 收录历史: [2026-12-02 (v1, new)](../daily/2026-12-02.zh-CN.md#arxiv-2612.01530)
+
+测试冻结的潜在世界模型是否依靠近期转移推断动力学。
+
+## DexUnity: Towards Unified Cross-Embodiment World Models for Dexterous Manipulation
+
+- [arXiv 2612.01411](https://arxiv.org/abs/2612.01411) · v1 · [最新归档](../daily/2026-12-02.zh-CN.md#arxiv-2612.01411)
+- 收录历史: [2026-12-02 (v1, new)](../daily/2026-12-02.zh-CN.md#arxiv-2612.01411)
+
+共享几何手部动作表示，用于跨本体第一视角视频生成。
+
+## ShiftWM-Bench: Planning with Frozen Latent World Models under Hidden Within-Episode Dynamics Shifts
+
+- [arXiv 2612.01237](https://arxiv.org/abs/2612.01237) · v1 · [最新归档](../daily/2026-12-02.zh-CN.md#arxiv-2612.01237)
+- 收录历史: [2026-12-02 (v1, new)](../daily/2026-12-02.zh-CN.md#arxiv-2612.01237)
+
+把回合中隐蔽动力学变化后的候选搜索收益与条件恢复收益分开。
+
+## BiWAM: A Lightweight Bimanual World-Action Model with Causal Interaction Modeling
+
+- [arXiv 2612.01138](https://arxiv.org/abs/2612.01138) · v1 · [最新归档](../daily/2026-12-02.zh-CN.md#arxiv-2612.01138)
+- 收录历史: [2026-12-02 (v1, new)](../daily/2026-12-02.zh-CN.md#arxiv-2612.01138)
+
+按因果时序，从双臂动作预测各臂中间后果。
+
+## Contact-WAM: Unifying Geometry and Touch in World Action Models
+
+- [arXiv 2612.01086](https://arxiv.org/abs/2612.01086) · v1 · [最新归档](../daily/2026-12-02.zh-CN.md#arxiv-2612.01086)
+- 收录历史: [2026-12-02 (v1, new)](../daily/2026-12-02.zh-CN.md#arxiv-2612.01086)
+
+在同一 WAM 学习几何和触觉后果，用单次前向 ODE 解码动作块。
+
+## DexLaWAM: Geometry-Grounded Latent World Action Model for Dexterous Manipulation
+
+- [arXiv 2612.00916](https://arxiv.org/abs/2612.00916) · v1 · [最新归档](../daily/2026-12-02.zh-CN.md#arxiv-2612.00916)
+- 收录历史: [2026-12-02 (v1, new)](../daily/2026-12-02.zh-CN.md#arxiv-2612.00916)
+
+用未来物体位姿与手物关系监督潜在 token，再条件化动作专家。
+
+## What do elite plans tell us? Matched controls for visual world-model planning
+
+- [arXiv 2612.00814](https://arxiv.org/abs/2612.00814) · v1 · [最新归档](../daily/2026-12-02.zh-CN.md#arxiv-2612.00814)
+- 收录历史: [2026-12-02 (v1, new)](../daily/2026-12-02.zh-CN.md#arxiv-2612.00814)
+
+用匹配的训练与搜索对照检验候选排序和自适应搜索。
+
+## Reciprocal World-Action Pretraining for Action-Only Control Across Embodiments
+
+- [arXiv 2612.00657](https://arxiv.org/abs/2612.00657) · v1 · [最新归档](../daily/2026-12-02.zh-CN.md#arxiv-2612.00657)
+- 收录历史: [2026-12-02 (v1, new)](../daily/2026-12-02.zh-CN.md#arxiv-2612.00657)
+
+预训练时世界流与动作流双向耦合，部署可不采样未来。
+
+## Training-Time Partial Visual Evidence in World-Action Models: An Empirical Study
+
+- [arXiv 2611.41666](https://arxiv.org/abs/2611.41666) · v1 · [最新归档](../daily/2026-12-01.zh-CN.md#arxiv-2611.41666)
+- 收录历史: [2026-12-01 (v1, new)](../daily/2026-12-01.zh-CN.md#arxiv-2611.41666)
+
+对比训练时视觉缺损的不同分配方式。
+
+## GOLeWM: Learning Object-Centric World Models with Joint Global and Slot Prediction
+
+- [arXiv 2611.41536](https://arxiv.org/abs/2611.41536) · v1 · [最新归档](../daily/2026-12-01.zh-CN.md#arxiv-2611.41536)
+- 收录历史: [2026-12-01 (v1, new)](../daily/2026-12-01.zh-CN.md#arxiv-2611.41536)
+
+无需像素重建，联合预测全局和对象槽位动力学。
+
+## DINO-WAM: What Matters for Compact World-Action Learning in Visual Feature Space
+
+- [arXiv 2611.41489](https://arxiv.org/abs/2611.41489) · v1 · [最新归档](../daily/2026-12-01.zh-CN.md#arxiv-2611.41489)
+- 收录历史: [2026-12-01 (v1, new)](../daily/2026-12-01.zh-CN.md#arxiv-2611.41489)
+
+用遮罩式未来视觉特征学习辅助动作生成。
+
+## Elucidating the Design Space of End-to-end Latent Representation Learning in World Action Models
+
+- [arXiv 2611.41351](https://arxiv.org/abs/2611.41351) · v1 · [最新归档](../daily/2026-12-01.zh-CN.md#arxiv-2611.41351)
+- 收录历史: [2026-12-01 (v1, new)](../daily/2026-12-01.zh-CN.md#arxiv-2611.41351)
+
+分析端到端潜在世界动作学习的捷径，并扩大抑制该捷径的设计。
+
+## GOALPOST: Where Does the Planning Gain from Test-Time Adaptation Come From?
+
+- [arXiv 2611.41101](https://arxiv.org/abs/2611.41101) · v1 · [最新归档](../daily/2026-12-01.zh-CN.md#arxiv-2611.41101)
+- 收录历史: [2026-12-01 (v1, new)](../daily/2026-12-01.zh-CN.md#arxiv-2611.41101)
+
+用干预拆开测试时适应后共享预测位移与候选动作特异变化。
+
+## Measuring the Planner in Latent World Model Evaluation
+
+- [arXiv 2611.41001](https://arxiv.org/abs/2611.41001) · v1 · [最新归档](../daily/2026-12-01.zh-CN.md#arxiv-2611.41001)
+- 收录历史: [2026-12-01 (v1, new)](../daily/2026-12-01.zh-CN.md#arxiv-2611.41001)
+
+将规划搜索粒度匹配模型训练动作块。
+
+## Coarse Intent, Fine Physics: Returning Latent Forecasts to a Planning Agent
+
+- [arXiv 2611.40988](https://arxiv.org/abs/2611.40988) · v1 · [最新归档](../daily/2026-12-01.zh-CN.md#arxiv-2611.40988)
+- 收录历史: [2026-12-01 (v1, new)](../daily/2026-12-01.zh-CN.md#arxiv-2611.40988)
+
+把动作条件潜在预测以空间对齐反馈返给规划代理。
+
+## ActTrail: Action-Faithful Video World Modeling with Predicted Point Trajectories
+
+- [arXiv 2611.40621](https://arxiv.org/abs/2611.40621) · v1 · [最新归档](../daily/2026-12-01.zh-CN.md#arxiv-2611.40621)
+- 收录历史: [2026-12-01 (v1, new)](../daily/2026-12-01.zh-CN.md#arxiv-2611.40621)
+
+以预测点轨迹和时序运动监督约束动作条件视频合成。
+
+## Streaming Visual Memory for Generative World-Action Models
+
+- [arXiv 2611.40433](https://arxiv.org/abs/2611.40433) · v1 · [最新归档](../daily/2026-12-01.zh-CN.md#arxiv-2611.40433)
+- 收录历史: [2026-12-01 (v1, new)](../daily/2026-12-01.zh-CN.md#arxiv-2611.40433)
+
+为生成式世界动作模型将视觉历史流式压缩到固定容量。
+
+## Persistence Floors: What Copying the Last Frame Already Scores in World-Model Evaluation
+
+- [arXiv 2611.39709](https://arxiv.org/abs/2611.39709) · v1 · [最新归档](../daily/2026-12-01.zh-CN.md#arxiv-2611.39709)
+- 收录历史: [2026-12-01 (v1, new)](../daily/2026-12-01.zh-CN.md#arxiv-2611.39709)
+
+把复制最后一帧作为世界模型评估的基础对照。
+
+## Label-free Self-repair of Visual Fragility in World Action Models
+
+- [arXiv 2611.39284](https://arxiv.org/abs/2611.39284) · v1 · [最新归档](../daily/2026-12-01.zh-CN.md#arxiv-2611.39284)
+- 收录历史: [2026-12-01 (v1, new)](../daily/2026-12-01.zh-CN.md#arxiv-2611.39284)
+
+训练后自修复提升视觉鲁棒性，不使用目标标签或目标数据。
+
+## A Case of Mistaken Identity: Repairing Consequence Identity in World Action Models
+
+- [arXiv 2611.39268](https://arxiv.org/abs/2611.39268) · v1 · [最新归档](../daily/2026-12-01.zh-CN.md#arxiv-2611.39268)
+- 收录历史: [2026-12-01 (v1, new)](../daily/2026-12-01.zh-CN.md#arxiv-2611.39268)
+
+训练小型适配器，让想象结果对应其实际候选动作。
+
+## LeMÃ©moire: Memory-Conditioned JEPA World Models for Planning in Changing Worlds
+
+- [arXiv 2611.38780](https://arxiv.org/abs/2611.38780) · v1 · [最新归档](../daily/2026-12-01.zh-CN.md#arxiv-2611.38780)
+- 收录历史: [2026-12-01 (v1, new)](../daily/2026-12-01.zh-CN.md#arxiv-2611.38780)
+
+让 JEPA 动力学预测读取跨回合保留的转移经验。
+
+## Nothing to Disagree About: Ensemble Disagreement as an Uncertainty Estimate in Frozen-Feature World Models
+
+- [arXiv 2611.38748](https://arxiv.org/abs/2611.38748) · v1 · [最新归档](../daily/2026-12-01.zh-CN.md#arxiv-2611.38748)
+- 收录历史: [2026-12-01 (v1, new)](../daily/2026-12-01.zh-CN.md#arxiv-2611.38748)
+
+测试使用冻结视觉特征的世界模型能否凭集成分歧提示动力学变化。
+
+## DexWM-Bench: Evaluating Fine-Grained Control and Interaction Fidelity for Dexterous World Models
+
+- [arXiv 2611.38699](https://arxiv.org/abs/2611.38699) · v1 · [最新归档](../daily/2026-12-01.zh-CN.md#arxiv-2611.38699)
+- 收录历史: [2026-12-01 (v1, new)](../daily/2026-12-01.zh-CN.md#arxiv-2611.38699)
+
+以手物交互和下游动作解码评估灵巧手世界模型。
+
+## Scaling to Adapt: Amortized In-Context Dynamics Adaptation in Visual World Models
+
+- [arXiv 2611.38657](https://arxiv.org/abs/2611.38657) · v1 · [最新归档](../daily/2026-12-01.zh-CN.md#arxiv-2611.38657)
+- 收录历史: [2026-12-01 (v1, new)](../daily/2026-12-01.zh-CN.md#arxiv-2611.38657)
+
+预训练模型用上下文转移示例推断动力学，部署时不更新权重。
+
+## Contingency Planning with Latent World Models under Irreversible Outcomes
+
+- [arXiv 2611.38195](https://arxiv.org/abs/2611.38195) · v1 · [最新归档](../daily/2026-12-01.zh-CN.md#arxiv-2611.38195)
+- 收录历史: [2026-12-01 (v1, new)](../daily/2026-12-01.zh-CN.md#arxiv-2611.38195)
+
+让潜在规划按后续观察分支，并使用考虑可达性的非对称代价。
+
+## TacMind: Benchmarking and Modeling Tactile Interaction States for Robotic Manipulation
+
+- [arXiv 2611.00455](https://arxiv.org/abs/2611.00455) · v2 · [最新归档](../daily/2026-12-01.zh-CN.md#arxiv-2611.00455)
+- 收录历史: [2026-11-03 (v1, new)](../daily/2026-11-03.zh-CN.md#arxiv-2611.00455) · [2026-12-01 (v2, revised)](../daily/2026-12-01.zh-CN.md#arxiv-2611.00455)
+
+v2 改写基准设置，更清楚地区分流式触觉和反事实接触预测。
+
+## What Does World Modeling Actually Improve in Robot Action Learning?
+
+- [arXiv 2610.34593](https://arxiv.org/abs/2610.34593) · v4 · [最新归档](../daily/2026-12-01.zh-CN.md#arxiv-2610.34593)
+- 收录历史: [2026-10-27 (v1, new)](../daily/2026-10-27.zh-CN.md#arxiv-2610.34593) · [2026-11-18 (v3, revised)](../daily/2026-11-18.zh-CN.md#arxiv-2610.34593) · [2026-12-01 (v4, revised)](../daily/2026-12-01.zh-CN.md#arxiv-2610.34593)
+
+v4 新增长附录，详列数据、梯度路径和评测协议。
+
+## RAP-WAM: Learning World-Action Models through Predictive Rehearsal and Action Perturbations
+
+- [arXiv 2610.16443](https://arxiv.org/abs/2610.16443) · v3 · [最新归档](../daily/2026-12-01.zh-CN.md#arxiv-2610.16443)
+- 收录历史: [2026-12-01 (v3, revised)](../daily/2026-12-01.zh-CN.md#arxiv-2610.16443)
+
+v3 大幅重写匹配动作扰动、预测演练协议，并扩充多动作块续作证据。
+
+## Parvulus: A 10M-Scale World Action Model for Robot Manipulation
+
+- [arXiv 2611.37870](https://arxiv.org/abs/2611.37870) · v1 · [最新归档](../daily/2026-11-30.zh-CN.md#arxiv-2611.37870)
+- 收录历史: [2026-11-30 (v1, new)](../daily/2026-11-30.zh-CN.md#arxiv-2611.37870)
+
+用空间和动力学辅助解码器训练小型策略，推理时移除解码器。
+
+## M-WAM: Motion-Centric World Action Model
+
+- [arXiv 2611.37674](https://arxiv.org/abs/2611.37674) · v1 · [最新归档](../daily/2026-11-30.zh-CN.md#arxiv-2611.37674)
+- 收录历史: [2026-11-30 (v1, new)](../daily/2026-11-30.zh-CN.md#arxiv-2611.37674)
+
+训练时预测显式三维运动，部署直接生成动作，不预测未来运动。
+
+## CMC-WAM: Causal Mechanism Coupling for World Action Models
+
+- [arXiv 2611.37450](https://arxiv.org/abs/2611.37450) · v1 · [最新归档](../daily/2026-11-30.zh-CN.md#arxiv-2611.37450)
+- 收录历史: [2026-11-30 (v1, new)](../daily/2026-11-30.zh-CN.md#arxiv-2611.37450)
+
+用路由专家拆分动作和世界演化，采用不对称双向耦合。
+
+## Episode-Calibrated Action Prefixes from Robot-Object Graph Forecasts
+
+- [arXiv 2611.37403](https://arxiv.org/abs/2611.37403) · v1 · [最新归档](../daily/2026-11-30.zh-CN.md#arxiv-2611.37403)
+- 收录历史: [2026-11-30 (v1, new)](../daily/2026-11-30.zh-CN.md#arxiv-2611.37403)
+
+依据机器人与物体关系图预测，校准动作计划可放行的前缀长度。
+
+## Imagination Needs the Right History: World-Action Models versus VLAs for Long-Horizon Dexterous Bimanual Manipulation
+
+- [arXiv 2611.37173](https://arxiv.org/abs/2611.37173) · v1 · [最新归档](../daily/2026-11-30.zh-CN.md#arxiv-2611.37173)
+- 收录历史: [2026-11-30 (v1, new)](../daily/2026-11-30.zh-CN.md#arxiv-2611.37173)
+
+用对齐的历史输入、实测延迟和动作块交界比较双臂灵巧 VLA 与 WAM。
+
+## GroundedDream: Aligning Physical Dynamics in World Models for Policy Optimization
+
+- [arXiv 2611.36926](https://arxiv.org/abs/2611.36926) · v1 · [最新归档](../daily/2026-11-30.zh-CN.md#arxiv-2611.36926)
+- 收录历史: [2026-11-30 (v1, new)](../daily/2026-11-30.zh-CN.md#arxiv-2611.36926)
+
+约束世界模型轨迹符合物理，用于评估和改进操作策略。
+
+## Predictive Code Worlds: Write the World First, Then Predict It, for Robot Code Agents
+
+- [arXiv 2611.36808](https://arxiv.org/abs/2611.36808) · v1 · [最新归档](../daily/2026-11-30.zh-CN.md#arxiv-2611.36808)
+- 收录历史: [2026-11-30 (v1, new)](../daily/2026-11-30.zh-CN.md#arxiv-2611.36808)
+
+代码代理写可执行子目标预测，预测器先通过开发期注错验证，才获准触发回滚。
+
+## SReWAM: JEPA-Written TTT-Memory for One-Step World-Action Models
+
+- [arXiv 2611.36798](https://arxiv.org/abs/2611.36798) · v1 · [最新归档](../daily/2026-11-30.zh-CN.md#arxiv-2611.36798)
+- 收录历史: [2026-11-30 (v1, new)](../daily/2026-11-30.zh-CN.md#arxiv-2611.36798)
+
+把 JEPA 残差写入单步 WAM 的稀疏测试时记忆层。
+
+## Peeled Depth as a Unified Action Interface for Dexterous World Models
+
+- [arXiv 2611.36535](https://arxiv.org/abs/2611.36535) · v1 · [最新归档](../daily/2026-11-30.zh-CN.md#arxiv-2611.36535)
+- 收录历史: [2026-11-30 (v1, new)](../daily/2026-11-30.zh-CN.md#arxiv-2611.36535)
+
+将手部和物体动作表示为分层深度，作为灵巧世界模型的统一输入。
+
+## SAVE-WAM: Speculative Action Verification with Environment Feedback for Asynchronous World-Action Models
+
+- [arXiv 2611.36361](https://arxiv.org/abs/2611.36361) · v1 · [最新归档](../daily/2026-11-30.zh-CN.md#arxiv-2611.36361)
+- 收录历史: [2026-11-30 (v1, new)](../daily/2026-11-30.zh-CN.md#arxiv-2611.36361)
+
+用新到达的环境反馈验证异步 WAM 生成的动作块，并修正偏差。
+
+## ChangeWAM: Bidirectional Change Guidance for World-Action Models
+
+- [arXiv 2611.36356](https://arxiv.org/abs/2611.36356) · v1 · [最新归档](../daily/2026-11-30.zh-CN.md#arxiv-2611.36356)
+- 收录历史: [2026-11-30 (v1, new)](../daily/2026-11-30.zh-CN.md#arxiv-2611.36356)
+
+用双向变化引导对齐预测与动作，部署时无需渲染未来视频。
+
+## Looped-WAM: Efficient Robotic Manipulation via Looped World Action Modeling
+
+- [arXiv 2611.36219](https://arxiv.org/abs/2611.36219) · v1 · [最新归档](../daily/2026-11-30.zh-CN.md#arxiv-2611.36219)
+- 收录历史: [2026-11-30 (v1, new)](../daily/2026-11-30.zh-CN.md#arxiv-2611.36219)
+
+循环复用 WAM 计算，推理时调节循环深度以减少执行步数。
+
+## Speculative Action Generation for World Action Models
+
+- [arXiv 2611.36009](https://arxiv.org/abs/2611.36009) · v1 · [最新归档](../daily/2026-11-30.zh-CN.md#arxiv-2611.36009)
+- 收录历史: [2026-11-30 (v1, new)](../daily/2026-11-30.zh-CN.md#arxiv-2611.36009)
+
+针对确定性和随机流式动作生成，引入动作更新的推测与校验。
+
+## Endogenous and Exogenous Memory for World Action Models
+
+- [arXiv 2611.35690](https://arxiv.org/abs/2611.35690) · v1 · [最新归档](../daily/2026-11-30.zh-CN.md#arxiv-2611.35690)
+- 收录历史: [2026-11-30 (v1, new)](../daily/2026-11-30.zh-CN.md#arxiv-2611.35690)
+
+在 WAM 中结合常态视觉历史的门控压缩和意外事件的选择性记忆。
+
+## SeGo-WAM: Does Action Need Appearance? Semantics and Geometry Suffice
+
+- [arXiv 2611.35609](https://arxiv.org/abs/2611.35609) · v1 · [最新归档](../daily/2026-11-30.zh-CN.md#arxiv-2611.35609)
+- 收录历史: [2026-11-30 (v1, new)](../daily/2026-11-30.zh-CN.md#arxiv-2611.35609)
+
+动作依赖语义与几何，外观预测留在训练阶段。
+
+## A World Model for Assembly Sequence Planning
+
+- [arXiv 2611.35251](https://arxiv.org/abs/2611.35251) · v1 · [最新归档](../daily/2026-11-30.zh-CN.md#arxiv-2611.35251)
+- 收录历史: [2026-11-30 (v1, new)](../daily/2026-11-30.zh-CN.md#arxiv-2611.35251)
+
+学习世界模型筛选候选积木放置，再调用精确装配检查。
+
+## The Content-Geometry Tradeoff in World Models: When JEPA Learns Latent Maps
+
+- [arXiv 2611.35007](https://arxiv.org/abs/2611.35007) · v1 · [最新归档](../daily/2026-11-30.zh-CN.md#arxiv-2611.35007)
+- 收录历史: [2026-11-30 (v1, new)](../daily/2026-11-30.zh-CN.md#arxiv-2611.35007)
+
+研究 JEPA 的潜在几何是否保留慢变物理因素，提出 Slow SVReg。
+
+## JEPA-ICL: Progress-Aligned Latent Plans for In-Context Robotic Manipulation
+
+- [arXiv 2611.30516](https://arxiv.org/abs/2611.30516) · v2 · [最新归档](../daily/2026-11-30.zh-CN.md#arxiv-2611.30516)
+- 收录历史: [2026-11-24 (v1, new)](../daily/2026-11-24.zh-CN.md#arxiv-2611.30516) · [2026-11-30 (v2, revised)](../daily/2026-11-30.zh-CN.md#arxiv-2611.30516)
+
+澄清真人视频与文本基线的输入差别，以及部署变体与测试预算。
+
+## InJePA: Intention-First Latent Planning with Coupled JEPA World Models for Visual Navigation
+
+- [arXiv 2610.23896](https://arxiv.org/abs/2610.23896) · v2 · [最新归档](../daily/2026-11-30.zh-CN.md#arxiv-2610.23896)
+- 收录历史: [2026-11-30 (v2, revised)](../daily/2026-11-30.zh-CN.md#arxiv-2610.23896)
+
+扩充 InJePA 规划设计与编码器对照。
+
+## SteerQuant: Steering Quantization Error with Action-Guided Scaling in World-Action Models
+
+- [arXiv 2609.39056](https://arxiv.org/abs/2609.39056) · v2 · [最新归档](../daily/2026-11-30.zh-CN.md#arxiv-2609.39056)
+- 收录历史: [2026-11-30 (v2, revised)](../daily/2026-11-30.zh-CN.md#arxiv-2609.39056)
+
+SteerQuant 增加 RoboCasa 结果、量化对照与内核分析。
+
+## WAMachine: Rethinking World-Action Models through State Continuity
+
+- [arXiv 2609.34608](https://arxiv.org/abs/2609.34608) · v2 · [最新归档](../daily/2026-11-30.zh-CN.md#arxiv-2609.34608)
+- 收录历史: [2026-11-30 (v2, revised)](../daily/2026-11-30.zh-CN.md#arxiv-2609.34608)
+
+改写 WAMachine 的观测重绑定与状态保留机制，并报告明确延迟口径。
+
+## Progress-JEPA: Plan-Aware Representation Learning for Latent World Model Predictive Control
+
+- [arXiv 2607.25337](https://arxiv.org/abs/2607.25337) · v3 · [最新归档](../daily/2026-11-30.zh-CN.md#arxiv-2607.25337)
+- 收录历史: [2026-11-30 (v3, revised)](../daily/2026-11-30.zh-CN.md#arxiv-2607.25337)
+
+修订隐空间 MPC 中挖掘规划代价与实际采用该代价的区别。
+
+## OmniVTA: Visuo-Tactile World Modeling for Contact-Rich Robotic Manipulation
+
+- [arXiv 2603.19201](https://arxiv.org/abs/2603.19201) · v4 · [最新归档](../daily/2026-11-30.zh-CN.md#arxiv-2603.19201)
+- 收录历史: [2026-11-30 (v4, revised)](../daily/2026-11-30.zh-CN.md#arxiv-2603.19201)
+
+更新 OmniVTA 真机操作与触觉重建评估。
+
+## Not all world models can doubt: how training objective and architecture shape epistemic uncertainty in JEPA and RSSM world models
+
+- [arXiv 2611.34830](https://arxiv.org/abs/2611.34830) · v1 · [最新归档](../daily/2026-11-26.zh-CN.md#arxiv-2611.34830)
+- 收录历史: [2026-11-26 (v1, new)](../daily/2026-11-26.zh-CN.md#arxiv-2611.34830)
+
+比较 JEPA 与 RSSM 的不确定性如何反映可见分布变化。
+
+## HOG-WAM: Improving Visual Robustness through Future Gradient Prediction
+
+- [arXiv 2611.34811](https://arxiv.org/abs/2611.34811) · v1 · [最新归档](../daily/2026-11-26.zh-CN.md#arxiv-2611.34811)
+- 收录历史: [2026-11-26 (v1, new)](../daily/2026-11-26.zh-CN.md#arxiv-2611.34811)
+
+在 RGB 观测上增加未来图像梯度预测监督。
+
+## Was the Model Given the Right Action? Auditing and Repairing Action Interfaces in Navigation World Models
+
+- [arXiv 2611.34739](https://arxiv.org/abs/2611.34739) · v1 · [最新归档](../daily/2026-11-26.zh-CN.md#arxiv-2611.34739)
+- 收录历史: [2026-11-26 (v1, new)](../daily/2026-11-26.zh-CN.md#arxiv-2611.34739)
+
+检查导航世界模型的动作编码是否与训练一致，并修复可确认的偏差。
+
+## Motion Beyond Pixels: Learning Future Visual Representations for Object-Centric Dynamics
+
+- [arXiv 2611.34644](https://arxiv.org/abs/2611.34644) · v1 · [最新归档](../daily/2026-11-26.zh-CN.md#arxiv-2611.34644)
+- 收录历史: [2026-11-26 (v1, new)](../daily/2026-11-26.zh-CN.md#arxiv-2611.34644)
+
+用未来视觉特征而不是渲染像素预测三维物体运动。
+
+## M$^{2}$AdaptVLA: Multimodal Memory-Augmented Vision-Language-Action Model with Predictive Test-Time Adaptation
+
+- [arXiv 2611.34560](https://arxiv.org/abs/2611.34560) · v1 · [最新归档](../daily/2026-11-26.zh-CN.md#arxiv-2611.34560)
+- 收录历史: [2026-11-26 (v1, new)](../daily/2026-11-26.zh-CN.md#arxiv-2611.34560)
+
+融合视觉和力矩力信息的记忆，并用预测进行测试时适应。
+
+## Most of the Way There: Turning a Strong Video Prior into an Action-Conditioned World Model
+
+- [arXiv 2611.34435](https://arxiv.org/abs/2611.34435) · v1 · [最新归档](../daily/2026-11-26.zh-CN.md#arxiv-2611.34435)
+- 收录历史: [2026-11-26 (v1, new)](../daily/2026-11-26.zh-CN.md#arxiv-2611.34435)
+
+适配视频先验，使未来预测以机器人动作为条件。
+
+## Co-World Model for Human-Video-to-Robot Transfer via Co-Constructed Shared Latent Dynamics
+
+- [arXiv 2611.34302](https://arxiv.org/abs/2611.34302) · v1 · [最新归档](../daily/2026-11-26.zh-CN.md#arxiv-2611.34302)
+- 收录历史: [2026-11-26 (v1, new)](../daily/2026-11-26.zh-CN.md#arxiv-2611.34302)
+
+在共享潜在世界模型中，把人类视频推断出的动作投影到机器人可执行范围。
+
+## Rehearse in 3D, Render in 2D: Physically Consistent and Editable Robot World Models
+
+- [arXiv 2611.34288](https://arxiv.org/abs/2611.34288) · v1 · [最新归档](../daily/2026-11-26.zh-CN.md#arxiv-2611.34288)
+- 收录历史: [2026-11-26 (v1, new)](../daily/2026-11-26.zh-CN.md#arxiv-2611.34288)
+
+将可编辑三维物理运动与二维视频渲染分离。
+
+## Loop4D: Embodied World Modeling with 4D VAEs and Looped Diffusion Transformers
+
+- [arXiv 2611.34199](https://arxiv.org/abs/2611.34199) · v1 · [最新归档](../daily/2026-11-26.zh-CN.md#arxiv-2611.34199)
+- 收录历史: [2026-11-26 (v1, new)](../daily/2026-11-26.zh-CN.md#arxiv-2611.34199)
+
+结合四维 VAE 与循环的几何、外观扩散流。
+
+## CoTacWAM: Joint Modeling of Vision and Touch for Robotic Manipulation
+
+- [arXiv 2611.34117](https://arxiv.org/abs/2611.34117) · v1 · [最新归档](../daily/2026-11-26.zh-CN.md#arxiv-2611.34117)
+- 收录历史: [2026-11-26 (v1, new)](../daily/2026-11-26.zh-CN.md#arxiv-2611.34117)
+
+让视觉和触觉共享接触表征，同时保留各自线索。
+
+## CARE-WM: Same-Horizon Self-Conditioning with Constraint-Adaptive Regularization for Latent World Models
+
+- [arXiv 2611.34054](https://arxiv.org/abs/2611.34054) · v1 · [最新归档](../daily/2026-11-26.zh-CN.md#arxiv-2611.34054)
+- 收录历史: [2026-11-26 (v1, new)](../daily/2026-11-26.zh-CN.md#arxiv-2611.34054)
+
+以相同预测范围训练模型使用自己的潜在预测，并自适应正则化。
+
+## Aegis-VLA: Reliability-Gated Action Refinement via a Trajectory World Model for Dynamic Object Manipulation
+
+- [arXiv 2611.33993](https://arxiv.org/abs/2611.33993) · v1 · [最新归档](../daily/2026-11-26.zh-CN.md#arxiv-2611.33993)
+- 收录历史: [2026-11-26 (v1, new)](../daily/2026-11-26.zh-CN.md#arxiv-2611.33993)
+
+用未来轨迹提出有界动作修正，并另行判断是否采纳。
+
+## Targeted Adaptation of World-Action Models via Interaction and Motion Heads
+
+- [arXiv 2611.33963](https://arxiv.org/abs/2611.33963) · v1 · [最新归档](../daily/2026-11-26.zh-CN.md#arxiv-2611.33963)
+- 收录历史: [2026-11-26 (v1, new)](../daily/2026-11-26.zh-CN.md#arxiv-2611.33963)
+
+识别 WAM 中与运动及下一次交互相关的注意力头，定向适应。
+
+## Beyond the Happy Path: Generalizing Robot World Models from Simulated Failures
+
+- [arXiv 2611.33925](https://arxiv.org/abs/2611.33925) · v1 · [最新归档](../daily/2026-11-26.zh-CN.md#arxiv-2611.33925)
+- 收录历史: [2026-11-26 (v1, new)](../daily/2026-11-26.zh-CN.md#arxiv-2611.33925)
+
+用成功持物与接触失败轨迹共同训练世界模型。
+
+## X-World: Transferring Video Priors to Cross-Embodiment Robot Control
+
+- [arXiv 2611.33914](https://arxiv.org/abs/2611.33914) · v1 · [最新归档](../daily/2026-11-26.zh-CN.md#arxiv-2611.33914)
+- 收录历史: [2026-11-26 (v1, new)](../daily/2026-11-26.zh-CN.md#arxiv-2611.33914)
+
+用跨本体动作表征及异步动作块迁移视频先验。
+
+## Normalizing Flows are Capable World Models
+
+- [arXiv 2611.33872](https://arxiv.org/abs/2611.33872) · v1 · [最新归档](../daily/2026-11-26.zh-CN.md#arxiv-2611.33872)
+- 收录历史: [2026-11-26 (v1, new)](../daily/2026-11-26.zh-CN.md#arxiv-2611.33872)
+
+用归一化流进行前向模拟和候选序列打分。
+
+## Dynamic Forcing: Learning Action-Grounded Sparse Dynamic Representations with Dense Future Guidance for World Action Models
+
+- [arXiv 2611.33799](https://arxiv.org/abs/2611.33799) · v1 · [最新归档](../daily/2026-11-26.zh-CN.md#arxiv-2611.33799)
+- 收录历史: [2026-11-26 (v1, new)](../daily/2026-11-26.zh-CN.md#arxiv-2611.33799)
+
+训练用稠密未来监督，推理用稀疏动力学 token。
+
+## DriftWAM: Faster World-Action Models via Action-Aware Video Drifting
+
+- [arXiv 2611.33797](https://arxiv.org/abs/2611.33797) · v1 · [最新归档](../daily/2026-11-26.zh-CN.md#arxiv-2611.33797)
+- 收录历史: [2026-11-26 (v1, new)](../daily/2026-11-26.zh-CN.md#arxiv-2611.33797)
+
+用视觉及动作相似性蒸馏 WAM 的视频预测步。
+
+## WhatIf: Counterfactual World Models over Action-Grounded Causal Graphs for Robotic Manipulation
+
+- [arXiv 2611.33745](https://arxiv.org/abs/2611.33745) · v1 · [最新归档](../daily/2026-11-26.zh-CN.md#arxiv-2611.33745)
+- 收录历史: [2026-11-26 (v1, new)](../daily/2026-11-26.zh-CN.md#arxiv-2611.33745)
+
+通过因果图建模动作效果，并用仿真干预测试反事实。
+
+## $\mathrm{M}^{2}$-WAM: Efficient Hierarchical Memory Across Modalities and Timescales for World-Action Models
+
+- [arXiv 2611.33710](https://arxiv.org/abs/2611.33710) · v1 · [最新归档](../daily/2026-11-26.zh-CN.md#arxiv-2611.33710)
+- 收录历史: [2026-11-26 (v1, new)](../daily/2026-11-26.zh-CN.md#arxiv-2611.33710)
+
+为 WAM 组织跨模态、长短时间尺度的记忆。
+
+## SplatWAM: Splatting World Action Models for Real-Time 3D Imagination
+
+- [arXiv 2611.33467](https://arxiv.org/abs/2611.33467) · v1 · [最新归档](../daily/2026-11-26.zh-CN.md#arxiv-2611.33467)
+- 收录历史: [2026-11-26 (v1, new)](../daily/2026-11-26.zh-CN.md#arxiv-2611.33467)
+
+用粒子和溅射表征进行 WAM 状态与动作预测。
+
+## EffectWAM: Learning Action-Grounded Effects for Robot Manipulation
+
+- [arXiv 2611.32053](https://arxiv.org/abs/2611.32053) · v2 · [最新归档](../daily/2026-11-26.zh-CN.md#arxiv-2611.32053)
+- 收录历史: [2026-11-25 (v1, new)](../daily/2026-11-25.zh-CN.md#arxiv-2611.32053) · [2026-11-26 (v2, revised)](../daily/2026-11-26.zh-CN.md#arxiv-2611.32053)
+
+增加 RoboDojo 定性执行与 Effect 监督下的注意力分析。
+
+## Self-Distilling Future Video Representations for World Action Models
+
+- [arXiv 2610.30320](https://arxiv.org/abs/2610.30320) · v3 · [最新归档](../daily/2026-11-26.zh-CN.md#arxiv-2610.30320)
+- 收录历史: [2026-10-23 (v1, new)](../daily/2026-10-23.zh-CN.md#arxiv-2610.30320) · [2026-11-26 (v3, revised)](../daily/2026-11-26.zh-CN.md#arxiv-2610.30320)
+
+补充 FRED 的历史上下文设置与预测、控制评估。
+
+## Sparse-WAM: Accelerating World Action Models via Action-Guided Sparse Imagination
+
+- [arXiv 2609.38984](https://arxiv.org/abs/2609.38984) · v2 · [最新归档](../daily/2026-11-26.zh-CN.md#arxiv-2609.38984)
+- 收录历史: [2026-11-26 (v2, revised)](../daily/2026-11-26.zh-CN.md#arxiv-2609.38984)
+
+扩展稀疏想象实验，补充扰动、token 分配与真机比较。
+
+## LongScape: Advancing Long-Horizon Embodied World Models with Context-Aware MoE
+
+- [arXiv 2509.21790](https://arxiv.org/abs/2509.21790) · v2 · [最新归档](../daily/2026-11-26.zh-CN.md#arxiv-2509.21790)
+- 收录历史: [2026-11-26 (v2, revised)](../daily/2026-11-26.zh-CN.md#arxiv-2509.21790)
+
+扩展长程生成对比与上下文 MoE 消融，增加吞吐和未见任务的设置。
+
+## iWAM: Efficient Action Prediction from World Models without Explicit Future Prediction
+
+- [arXiv 2611.33141](https://arxiv.org/abs/2611.33141) · v1 · [最新归档](../daily/2026-11-25.zh-CN.md#arxiv-2611.33141)
+- 收录历史: [2026-11-25 (v1, new)](../daily/2026-11-25.zh-CN.md#arxiv-2611.33141)
+
+用双向流映射摊销未来条件计算，推理时无需显式预测未来视频。
+
+## Simulator-as-Proxy World Model for Robot Manipulation
+
+- [arXiv 2611.32786](https://arxiv.org/abs/2611.32786) · v1 · [最新归档](../daily/2026-11-25.zh-CN.md#arxiv-2611.32786)
+- 收录历史: [2026-11-25 (v1, new)](../daily/2026-11-25.zh-CN.md#arxiv-2611.32786)
+
+用机器人和物体的仿真代理约束视频动力学。
+
+## AG-WAM: Attention-Guided World Action Model for Accurate and Efficient Robot Manipulation
+
+- [arXiv 2611.32722](https://arxiv.org/abs/2611.32722) · v1 · [最新归档](../daily/2026-11-25.zh-CN.md#arxiv-2611.32722)
+- 收录历史: [2026-11-25 (v1, new)](../daily/2026-11-25.zh-CN.md#arxiv-2611.32722)
+
+基于输入内容、空间引导点和机器人状态引导 WAM 注意力。
+
+## DexWAC: A Unified World-Actor-Critic Model for Dexterous Robot Manipulation
+
+- [arXiv 2611.32654](https://arxiv.org/abs/2611.32654) · v1 · [最新归档](../daily/2026-11-25.zh-CN.md#arxiv-2611.32654)
+- 收录历史: [2026-11-25 (v1, new)](../daily/2026-11-25.zh-CN.md#arxiv-2611.32654)
+
+统一潜在动力学、动作生成器和 critic，再通过想象轨迹 PPO 或 critic 筛选改善动作。
+
+## CriticJEPA: World Models Are Better Critics Than Optimizers
+
+- [arXiv 2611.32357](https://arxiv.org/abs/2611.32357) · v1 · [最新归档](../daily/2026-11-25.zh-CN.md#arxiv-2611.32357)
+- 收录历史: [2026-11-25 (v1, new)](../daily/2026-11-25.zh-CN.md#arxiv-2611.32357)
+
+生成目标条件动作候选，用冻结潜在动力学展开筛选，而非长程迭代优化。
+
+## PreWAM: Exploring the Design of Latent Future Prediction for World-Action Modeling
+
+- [arXiv 2611.31901](https://arxiv.org/abs/2611.31901) · v1 · [最新归档](../daily/2026-11-25.zh-CN.md#arxiv-2611.31901)
+- 收录历史: [2026-11-25 (v1, new)](../daily/2026-11-25.zh-CN.md#arxiv-2611.31901)
+
+用潜在未来预测和时间距离条件共同训练世界查询。
+
+## Many Senses, One World: Learning Hierarchical Multimodal World Representations for Bimanual Dexterous Manipulation
+
+- [arXiv 2611.31782](https://arxiv.org/abs/2611.31782) · v1 · [最新归档](../daily/2026-11-25.zh-CN.md#arxiv-2611.31782)
+- 收录历史: [2026-11-25 (v1, new)](../daily/2026-11-25.zh-CN.md#arxiv-2611.31782)
+
+为双臂灵巧操作学习分层的多模态预测表征。
+
+## LeanWAM: Learning Latent World Action Models from Frozen Video Models
+
+- [arXiv 2611.31740](https://arxiv.org/abs/2611.31740) · v1 · [最新归档](../daily/2026-11-25.zh-CN.md#arxiv-2611.31740)
+- 收录历史: [2026-11-25 (v1, new)](../daily/2026-11-25.zh-CN.md#arxiv-2611.31740)
+
+将冻结视频模型的紧凑潜在预测监督迁移给动作策略。
+
+## FoveaWAM: Role-Aware 4D World-Action Modeling for Dynamic Manipulation
+
+- [arXiv 2611.31705](https://arxiv.org/abs/2611.31705) · v1 · [最新归档](../daily/2026-11-25.zh-CN.md#arxiv-2611.31705)
+- 收录历史: [2026-11-25 (v1, new)](../daily/2026-11-25.zh-CN.md#arxiv-2611.31705)
+
+按对象在任务中的角色进行四维预测，并在推理期间持续推进场景动力学。
+
+## GeoMVGen: Joint Appearance-Geometry Modeling for Multi-View Video Generation in Robotic Manipulation
+
+- [arXiv 2611.31689](https://arxiv.org/abs/2611.31689) · v1 · [最新归档](../daily/2026-11-25.zh-CN.md#arxiv-2611.31689)
+- 收录历史: [2026-11-25 (v1, new)](../daily/2026-11-25.zh-CN.md#arxiv-2611.31689)
+
+耦合外观与几何生成跨视角一致的机器人视频。
+
+## DOCK: Dual-Stream-Inspired Self-Supervised Object-Centric Representations Grounded in Robot Kinematics
+
+- [arXiv 2611.23578](https://arxiv.org/abs/2611.23578) · v2 · [最新归档](../daily/2026-11-25.zh-CN.md#arxiv-2611.23578)
+- 收录历史: [2026-11-25 (v2, revised)](../daily/2026-11-25.zh-CN.md#arxiv-2611.23578)
+
+新增持物运输轨迹采集、留出划分和读出及基准协议的细节。
+
+## VITA-WAM: Manifold-Aligned World-Action Modeling for Real-Time Robot Control
+
+- [arXiv 2611.31195](https://arxiv.org/abs/2611.31195) · v1 · [最新归档](../daily/2026-11-24.zh-CN.md#arxiv-2611.31195)
+- 收录历史: [2026-11-24 (v1, new)](../daily/2026-11-24.zh-CN.md#arxiv-2611.31195)
+
+对齐观测与动作潜变量流形，缩短流迁移并避免去噪中反复注入条件。
+
+## EmboEagle: An Efficient Agentic Embodied Framework for Long-horizon Robotic Manipulation
+
+- [arXiv 2611.31173](https://arxiv.org/abs/2611.31173) · v1 · [最新归档](../daily/2026-11-24.zh-CN.md#arxiv-2611.31173)
+- 收录历史: [2026-11-24 (v1, new)](../daily/2026-11-24.zh-CN.md#arxiv-2611.31173)
+
+根据 WAM 动作专家潜变量变化按需调用 VLM，并借助结构化记忆做几何修复与复验。
+
+## Wrist-Camera Video Diffusion as Generalizable Robot Policies
+
+- [arXiv 2611.31079](https://arxiv.org/abs/2611.31079) · v1 · [最新归档](../daily/2026-11-24.zh-CN.md#arxiv-2611.31079)
+- 收录历史: [2026-11-24 (v1, new)](../daily/2026-11-24.zh-CN.md#arxiv-2611.31079)
+
+从腕部视频潜变量还原相机位姿，再以标定手眼变换恢复末端运动。
+
+## Foresight Forcing: Learning Spatial Foresight for Robotic Manipulation
+
+- [arXiv 2611.30963](https://arxiv.org/abs/2611.30963) · v1 · [最新归档](../daily/2026-11-24.zh-CN.md#arxiv-2611.30963)
+- 收录历史: [2026-11-24 (v1, new)](../daily/2026-11-24.zh-CN.md#arxiv-2611.30963)
+
+将三维特征补丁变化蒸馏为条件化动作的空间查询，部署不使用未来帧。
+
+## DexLatentWorld: 3D Cross-Embodiment Latent Action World Models for Zero-Shot Robotic Manipulation
+
+- [arXiv 2611.30907](https://arxiv.org/abs/2611.30907) · v1 · [最新归档](../daily/2026-11-24.zh-CN.md#arxiv-2611.30907)
+- 收录历史: [2026-11-24 (v1, new)](../daily/2026-11-24.zh-CN.md#arxiv-2611.30907)
+
+从重定向人类示范的点云学习跨本体潜动作，并以粒子预测做模型预测控制。
+
+## World Models as Native Latent Action Models
+
+- [arXiv 2611.30898](https://arxiv.org/abs/2611.30898) · v1 · [最新归档](../daily/2026-11-24.zh-CN.md#arxiv-2611.30898)
+- 收录历史: [2026-11-24 (v1, new)](../daily/2026-11-24.zh-CN.md#arxiv-2611.30898)
+
+同一视频扩散网络兼任逆/前向动力学，经紧凑潜动作接口提取运动监督；下游 VLA 不必生成视频。
+
+## Can Multimodal Fusion MakeSense for Embodied Vision in Degraded Sensing?
+
+- [arXiv 2611.30836](https://arxiv.org/abs/2611.30836) · v1 · [最新归档](../daily/2026-11-24.zh-CN.md#arxiv-2611.30836)
+- 收录历史: [2026-11-24 (v1, new)](../daily/2026-11-24.zh-CN.md#arxiv-2611.30836)
+
+保留传感器私有流，通过共享瓶颈融合和配对训练惩罚增加传感器却变差的情况。
+
+## Zhengrong: World Models with Pole-Based Action-Response Factorization for Direct Visual Planning
+
+- [arXiv 2611.30666](https://arxiv.org/abs/2611.30666) · v1 · [最新归档](../daily/2026-11-24.zh-CN.md#arxiv-2611.30666)
+- 收录历史: [2026-11-24 (v1, new)](../daily/2026-11-24.zh-CN.md#arxiv-2611.30666)
+
+Zhengrong-PoleWM 将动作响应分解为有界、因果的基函数，用于直接图像目标规划。
+
+## ActField: Learning Action Effects as Continuous-Time Latent Dynamics
+
+- [arXiv 2611.30659](https://arxiv.org/abs/2611.30659) · v1 · [最新归档](../daily/2026-11-24.zh-CN.md#arxiv-2611.30659)
+- 收录历史: [2026-11-24 (v1, new)](../daily/2026-11-24.zh-CN.md#arxiv-2611.30659)
+
+ActField 用连续时间潜在向量场区分自然演化与动作诱导变化，并训练多步预测。
+
+## SWEEP-Bench: Do Embodied Policies Act on the Speed They See?
+
+- [arXiv 2611.30637](https://arxiv.org/abs/2611.30637) · v1 · [最新归档](../daily/2026-11-24.zh-CN.md#arxiv-2611.30637)
+- 收录历史: [2026-11-24 (v1, new)](../daily/2026-11-24.zh-CN.md#arxiv-2611.30637)
+
+在配对传送带速度下检验策略是否依据实际速度而不是演示均值行动。
+
+## Write, Evolve, Read: Streaming Cameras into a Persistent World State for 4D Occupancy Forecasting
+
+- [arXiv 2611.30573](https://arxiv.org/abs/2611.30573) · v1 · [最新归档](../daily/2026-11-24.zh-CN.md#arxiv-2611.30573)
+- 收录历史: [2026-11-24 (v1, new)](../daily/2026-11-24.zh-CN.md#arxiv-2611.30573)
+
+PersistWorld 将流式相机观测写入场景锚定的持久三维状态，再沿自车轨迹演化到指定时刻。
+
+## VeriTouch: Verified Visuo-Tactile World Models that Improve Robot Policy Learning
+
+- [arXiv 2611.30572](https://arxiv.org/abs/2611.30572) · v1 · [最新归档](../daily/2026-11-24.zh-CN.md#arxiv-2611.30572)
+- 收录历史: [2026-11-24 (v1, new)](../daily/2026-11-24.zh-CN.md#arxiv-2611.30572)
+
+生成双视角和触觉轨迹，经接触合理性与时序一致性筛选后用逆动力学恢复动作。
+
+## Assembly-JEPA: Using World Models for Fine-Grained Industrial Image Verification
+
+- [arXiv 2611.30530](https://arxiv.org/abs/2611.30530) · v1 · [最新归档](../daily/2026-11-24.zh-CN.md#arxiv-2611.30530)
+- 收录历史: [2026-11-24 (v1, new)](../daily/2026-11-24.zh-CN.md#arxiv-2611.30530)
+
+Assembly-JEPA 改造 LeWorldModel，用操作前后观测辨识装配错误和动作—状态错配；作者报告新装配验证数据集 AUROC 为 86.9%，属于视觉验证，而非机器人闭环控制。
+
+## EgoStudy: How Does Scaling Egocentric Data Affect VLA and WAM Pretraining?
+
+- [arXiv 2611.30490](https://arxiv.org/abs/2611.30490) · v1 · [最新归档](../daily/2026-11-24.zh-CN.md#arxiv-2611.30490)
+- 收录历史: [2026-11-24 (v1, new)](../daily/2026-11-24.zh-CN.md#arxiv-2611.30490)
+
+固定机器人数据集，改变人类第一视角数据的多样性、规模、处理与联合训练。
+
+## Innata-0: A Native Embodied World System with Model-Agent Co-Design
+
+- [arXiv 2611.30254](https://arxiv.org/abs/2611.30254) · v1 · [最新归档](../daily/2026-11-24.zh-CN.md#arxiv-2611.30254)
+- 收录历史: [2026-11-24 (v1, new)](../daily/2026-11-24.zh-CN.md#arxiv-2611.30254)
+
+联合设计理解、预测和动作三塔，以及带记忆、验证与恢复的代理。
+
+## Counterfactual Velocity Steering for World Action Models
+
+- [arXiv 2611.30204](https://arxiv.org/abs/2611.30204) · v1 · [最新归档](../daily/2026-11-24.zh-CN.md#arxiv-2611.30204)
+- 收录历史: [2026-11-24 (v1, new)](../daily/2026-11-24.zh-CN.md#arxiv-2611.30204)
+
+分析任务条件流与参考流的共享传输分量，并提出带收缩系数的正交修正。
+
+## Quantization for Action, Execution for Deployment: Joint Precision and Execution Selection for World Action Models
+
+- [arXiv 2611.30195](https://arxiv.org/abs/2611.30195) · v1 · [最新归档](../daily/2026-11-24.zh-CN.md#arxiv-2611.30195)
+- 收录历史: [2026-11-24 (v1, new)](../daily/2026-11-24.zh-CN.md#arxiv-2611.30195)
+
+PTQ4WAM 联合搜索逐层量化位宽和执行路径，先验证 GPU 可执行性，再投入任务试验。
+
+## Calibrating World Action Models: From Adaptive System 2 Takeover to Self-Evolution
+
+- [arXiv 2611.30188](https://arxiv.org/abs/2611.30188) · v1 · [最新归档](../daily/2026-11-24.zh-CN.md#arxiv-2611.30188)
+- 收录历史: [2026-11-24 (v1, new)](../daily/2026-11-24.zh-CN.md#arxiv-2611.30188)
+
+JiL 用回合级二元成败训练动作块判别器，调度冻结 WAM 与代理交替控制；把选择性接管轨迹蒸馏到单独训练的动作专家。
+
+## AxE: Benchmarking Agent-Environment Generalization of Video World Models via Grounded Events
+
+- [arXiv 2611.30120](https://arxiv.org/abs/2611.30120) · v1 · [最新归档](../daily/2026-11-24.zh-CN.md#arxiv-2611.30120)
+- 收录历史: [2026-11-24 (v1, new)](../daily/2026-11-24.zh-CN.md#arxiv-2611.30120)
+
+AxE 为原场景构造受控的智能体与环境变化，并用视频证据比较事件时间及语义。
+
+## How Latent Transition Geometry Matters for Planning in World Models
+
+- [arXiv 2611.30064](https://arxiv.org/abs/2611.30064) · v1 · [最新归档](../daily/2026-11-24.zh-CN.md#arxiv-2611.30064)
+- 收录历史: [2026-11-24 (v1, new)](../daily/2026-11-24.zh-CN.md#arxiv-2611.30064)
+
+干预潜状态转移曲率与非仿射动作响应，观察对区分未来候选和闭环规划的影响。
+
+## Spiking World-Action Models for Robotic Manipulation
+
+- [arXiv 2611.30041](https://arxiv.org/abs/2611.30041) · v1 · [最新归档](../daily/2026-11-24.zh-CN.md#arxiv-2611.30041)
+- 收录历史: [2026-11-24 (v1, new)](../daily/2026-11-24.zh-CN.md#arxiv-2611.30041)
+
+SpikingWAM 用任务物体和机械臂关键点组成稀疏世界状态代替稠密视频，作者报告仿真对照及真机验证；摘要未给出同硬件功耗测量或真机成功次数。
+
+## FlexWAM: Learning Flexible Visual Routing for World Action Models
+
+- [arXiv 2611.30024](https://arxiv.org/abs/2611.30024) · v1 · [最新归档](../daily/2026-11-24.zh-CN.md#arxiv-2611.30024)
+- 收录历史: [2026-11-24 (v1, new)](../daily/2026-11-24.zh-CN.md#arxiv-2611.30024)
+
+动作专家按观测对视角分配注意，训练用屏蔽单视角的损失变化估计贡献。2 种机器人平台、5 项真机任务中，2 个骨干相较最强基线分别提升 16.4 和 23.0 个百分点；结论限所测设备与相机条件。
+
+## MOVER: Planning Beyond Motion
+
+- [arXiv 2611.30022](https://arxiv.org/abs/2611.30022) · v1 · [最新归档](../daily/2026-11-24.zh-CN.md#arxiv-2611.30022)
+- 收录历史: [2026-11-24 (v1, new)](../daily/2026-11-24.zh-CN.md#arxiv-2611.30022)
+
+用历史敏感性教师蒸馏事件路由，保留驾驶预测中的低时变证据。
+
+## Ego2Wrist: Bootstrapping Wrist-View Synthesis from Egocentric Video
+
+- [arXiv 2611.29850](https://arxiv.org/abs/2611.29850) · v1 · [最新归档](../daily/2026-11-24.zh-CN.md#arxiv-2611.29850)
+- 收录历史: [2026-11-24 (v1, new)](../daily/2026-11-24.zh-CN.md#arxiv-2611.29850)
+
+Ego2Wrist 由人类第一视角视频和任务文本合成同步腕部视角，并根据以手部为中心的指标筛选真实场景生成样本再训练。
+
+## Dynamics Forcing: Mitigating Error Accumulation in Causal Video World Models
+
+- [arXiv 2611.29839](https://arxiv.org/abs/2611.29839) · v1 · [最新归档](../daily/2026-11-24.zh-CN.md#arxiv-2611.29839)
+- 收录历史: [2026-11-24 (v1, new)](../daily/2026-11-24.zh-CN.md#arxiv-2611.29839)
+
+对因果视频模型训练时扰动历史，并将历史与首帧锚点约束内化到训练。
+
+## What Should World Models Plan Over? Learning Geometry-Aligned Representations of Body Motion
+
+- [arXiv 2611.29759](https://arxiv.org/abs/2611.29759) · v1 · [最新归档](../daily/2026-11-24.zh-CN.md#arxiv-2611.29759)
+- 收录历史: [2026-11-24 (v1, new)](../daily/2026-11-24.zh-CN.md#arxiv-2611.29759)
+
+MotionPort 将身体运动轨迹按相似性组织成潜在空间，在其中规划，而不是直接搜索仅为预测学习的动作块。三种骨干、七种设置下，作者报告平均目标到达率从 37.9% 到 87.8%；AntMaze-OGBench 为 72%，最强对照为 4%。这是基准结果，不是真机验证。
+
+## CarlHOI: Counterfactual Predictive Imagination for Generalizable Multi-Humanoid Object Interaction under Constrained Environments
+
+- [arXiv 2611.29749](https://arxiv.org/abs/2611.29749) · v1 · [最新归档](../daily/2026-11-24.zh-CN.md#arxiv-2611.29749)
+- 收录历史: [2026-11-24 (v1, new)](../daily/2026-11-24.zh-CN.md#arxiv-2611.29749)
+
+用离线反事实仿真预测物体与团队耦合动力学，为冻结协作控制器选共享路点。从 4 个仿真人形训练，推广到 2–10 个及新障碍和物体；这不是去中心化真机控制。
+
+## Grounded in Contact: Reducing Floating and Interpenetration Artifacts with Multimodal Skill-Effect Models
+
+- [arXiv 2611.29662](https://arxiv.org/abs/2611.29662) · v1 · [最新归档](../daily/2026-11-24.zh-CN.md#arxiv-2611.29662)
+- 收录历史: [2026-11-24 (v1, new)](../daily/2026-11-24.zh-CN.md#arxiv-2611.29662)
+
+显式建模滑动、倾倒等不同接触结果，不把它们平均成单一预测。流匹配在所报多步规划中领先，概率模型真机抓取成功约为确定性基线的两倍；该真机对照针对抓取。
+
+## Detecting Is Not Choosing: What a World Model Needs to Keep a VLA Policy Safe
+
+- [arXiv 2611.29553](https://arxiv.org/abs/2611.29553) · v1 · [最新归档](../daily/2026-11-24.zh-CN.md#arxiv-2611.29553)
+- 收录历史: [2026-11-24 (v1, new)](../daily/2026-11-24.zh-CN.md#arxiv-2611.29553)
+
+使用精确模拟器筛选动作块，在八组仿真策略与测试组合中安全率提高 11.5–30.8 个百分点；基于单个策略数据训练的判别器汇总 AUROC 最高为 0.864，但同一决策内仅为 0.551–0.560。
+
+## MAWAM: Joint Imagination for Collaborative Robot Manipulation with a Multi-Agent World Action Model
+
+- [arXiv 2611.29501](https://arxiv.org/abs/2611.29501) · v1 · [最新归档](../daily/2026-11-24.zh-CN.md#arxiv-2611.29501)
+- 收录历史: [2026-11-24 (v1, new)](../daily/2026-11-24.zh-CN.md#arxiv-2611.29501)
+
+联合预测多机器人的未来及动作；七项任务的 MA-Bench 评估联合成功率与角色协作，报告平均联合成功率 82.7%，另有真机演示。
+
+## What Test-Time Training Corrects in Latent World Models? A Slow-Fast Approach
+
+- [arXiv 2611.29453](https://arxiv.org/abs/2611.29453) · v1 · [最新归档](../daily/2026-11-24.zh-CN.md#arxiv-2611.29453)
+- 收录历史: [2026-11-24 (v1, new)](../daily/2026-11-24.zh-CN.md#arxiv-2611.29453)
+
+在潜世界模型中加入回合内快速更新和跨回合慢速 LoRA；相对 AdaJEPA，规划成功率最高提高 22 个百分点。
+
+## ClothCast: Generative Cloth World Modeling under Partial Observability
+
+- [arXiv 2611.29369](https://arxiv.org/abs/2611.29369) · v1 · [最新归档](../daily/2026-11-24.zh-CN.md#arxiv-2611.29369)
+- 收录历史: [2026-11-24 (v1, new)](../daily/2026-11-24.zh-CN.md#arxiv-2611.29369)
+
+ClothCast 用夹爪运动先验与学习的点流残差预测部分可见布料的变形，再渲染变形后的几何。
+
+## More Than Picturing the Future: Motion-Oriented Latent Reasoning for Generalizable Robot Manipulation
+
+- [arXiv 2611.29339](https://arxiv.org/abs/2611.29339) · v1 · [最新归档](../daily/2026-11-24.zh-CN.md#arxiv-2611.29339)
+- 收录历史: [2026-11-24 (v1, new)](../daily/2026-11-24.zh-CN.md#arxiv-2611.29339)
+
+将潜空间推理聚焦在操作物体和目标位置相关的运动；AgileX Piper 真机在训练场景中为 90.8%，环境变化后为 37.5%。
+
+## $ζ_0$: A Framework for World Action Models with Joint Scene and Body Foresight in Humanoid Control
+
+- [arXiv 2611.29277](https://arxiv.org/abs/2611.29277) · v1 · [最新归档](../daily/2026-11-24.zh-CN.md#arxiv-2611.29277)
+- 收录历史: [2026-11-24 (v1, new)](../daily/2026-11-24.zh-CN.md#arxiv-2611.29277)
+
+给人形策略加入场景与身体的联合未来预测；在 GR00T N1.7 上，七项仿真任务平均 79.5%，六项真机任务平均 85.0%。
+
+## InfoField3D: Differentiable Information Field for Embodied Task-Oriented View Planning
+
+- [arXiv 2611.29230](https://arxiv.org/abs/2611.29230) · v1 · [最新归档](../daily/2026-11-24.zh-CN.md#arxiv-2611.29230)
+- 收录历史: [2026-11-24 (v1, new)](../daily/2026-11-24.zh-CN.md#arxiv-2611.29230)
+
+用可微三维信息场按任务选择视点；从初始信息不足的视角出发，检验冻结 VLA 的下游表现。
+
+## SilentWAM: Planning in the Masked State of a Diffusion World Model
+
+- [arXiv 2611.29125](https://arxiv.org/abs/2611.29125) · v1 · [最新归档](../daily/2026-11-24.zh-CN.md#arxiv-2611.29125)
+- 收录历史: [2026-11-24 (v1, new)](../daily/2026-11-24.zh-CN.md#arxiv-2611.29125)
+
+SilentWAM 直接读取未来帧掩码位置的隐状态规划，不先解码未来视频再预测轨迹。
+
+## JEPA-Tuner: From Predictive Fine-Tuning to Asynchronous Execution of Vision-Language-Action Models
+
+- [arXiv 2611.29096](https://arxiv.org/abs/2611.29096) · v1 · [最新归档](../daily/2026-11-24.zh-CN.md#arxiv-2611.29096)
+- 收录历史: [2026-11-24 (v1, new)](../daily/2026-11-24.zh-CN.md#arxiv-2611.29096)
+
+通过预测式微调让 VLA 提前计算下一动作块而无需丢弃其首动作；在 LIBERO、Meta-World 和真机异步设置中评估。
+
+## SANA-Robot: Efficient World Action Model with Hybrid Memory
+
+- [arXiv 2611.28943](https://arxiv.org/abs/2611.28943) · v1 · [最新归档](../daily/2026-11-24.zh-CN.md#arxiv-2611.28943)
+- 收录历史: [2026-11-24 (v1, new)](../daily/2026-11-24.zh-CN.md#arxiv-2611.28943)
+
+SANA-Robot 将混合记忆与异步执行结合；在 RTX 5090 上报告 FP8 和 NVFP4 对应动作块时延 135 ms、115 ms，真机控制频率 30 Hz。
+
+## When Do Better Visual World Models Make Better Plans? Decision-Aligned Selection for Latent Planning
+
+- [arXiv 2611.28919](https://arxiv.org/abs/2611.28919) · v1 · [最新归档](../daily/2026-11-24.zh-CN.md#arxiv-2611.28919)
+- 收录历史: [2026-11-24 (v1, new)](../daily/2026-11-24.zh-CN.md#arxiv-2611.28919)
+
+区分预测误差与改变候选排序的决策残差，以独立检查点的标准化共识打分。
+
+## Eidetic Code World Model
+
+- [arXiv 2611.28878](https://arxiv.org/abs/2611.28878) · v1 · [最新归档](../daily/2026-11-24.zh-CN.md#arxiv-2611.28878)
+- 收录历史: [2026-11-24 (v1, new)](../daily/2026-11-24.zh-CN.md#arxiv-2611.28878)
+
+Paintress 将可执行几何和持久高斯外观记忆分离，并为回访合成单独优化读取副本。
+
+## Learning How a Body Moves: Few-Shot Body Inference for Visual World Models of Animated Characters
+
+- [arXiv 2611.28842](https://arxiv.org/abs/2611.28842) · v1 · [最新归档](../daily/2026-11-24.zh-CN.md#arxiv-2611.28842)
+- 收录历史: [2026-11-24 (v1, new)](../daily/2026-11-24.zh-CN.md#arxiv-2611.28842)
+
+利用上下文动作片段区分外观相同但动力学不同的动画角色。新形状上，身体编码辨识率 85.9%，使用相同片段但无身体摘要的对照 76.7%；像素世界模型最多恢复成对角色跳跃高度差的 25%。并非机器人形态迁移结果。
+
+## Spatially Grounded Latent Lookahead for Vision-Language-Action Models
+
+- [arXiv 2611.28839](https://arxiv.org/abs/2611.28839) · v1 · [最新归档](../daily/2026-11-24.zh-CN.md#arxiv-2611.28839)
+- 收录历史: [2026-11-24 (v1, new)](../daily/2026-11-24.zh-CN.md#arxiv-2611.28839)
+
+从三维几何约束的当前表征预测紧凑未来潜变量，并融合至动作专家。
+
+## ViTrust: Learning 3D Observation Trust for Deformable Physical World Models
+
+- [arXiv 2611.28815](https://arxiv.org/abs/2611.28815) · v1 · [最新归档](../daily/2026-11-24.zh-CN.md#arxiv-2611.28815)
+- 收录历史: [2026-11-24 (v1, new)](../daily/2026-11-24.zh-CN.md#arxiv-2611.28815)
+
+ViTrust 利用跟踪的三维证据与接触历史，从观测前缀学习随时间变化的置信权重，用于可变形物体物理参数辨识。
+
+## PSC-Gen: Physical Sequence Conditioning for Video Generation via Agentic Visual Planning
+
+- [arXiv 2611.28756](https://arxiv.org/abs/2611.28756) · v1 · [最新归档](../daily/2026-11-24.zh-CN.md#arxiv-2611.28756)
+- 收录历史: [2026-11-24 (v1, new)](../daily/2026-11-24.zh-CN.md#arxiv-2611.28756)
+
+PSC-Gen 规划并核验物理关键帧，在插值序列中提取低频动态用于条件视频扩散。
+
+## Entangle: Scaling Human-Video In-Context World-Action Models across Unseen Tasks and Contexts
+
+- [arXiv 2611.28732](https://arxiv.org/abs/2611.28732) · v1 · [最新归档](../daily/2026-11-24.zh-CN.md#arxiv-2611.28732)
+- 收录历史: [2026-11-24 (v1, new)](../daily/2026-11-24.zh-CN.md#arxiv-2611.28732)
+
+用对齐的人类与机器人数据和任务内对比监督训练视频条件操控。无需任务专门微调，在 Astribot S1 六个未见任务上平均 83.5/100，RoboTwin 七个未见任务上平均成功率 69.5%。
+
+## IRIS: Inverse Dynamics from Random Exploration with Eye-in-hand Sensing
+
+- [arXiv 2611.28707](https://arxiv.org/abs/2611.28707) · v1 · [最新归档](../daily/2026-11-24.zh-CN.md#arxiv-2611.28707)
+- 收录历史: [2026-11-24 (v1, new)](../daily/2026-11-24.zh-CN.md#arxiv-2611.28707)
+
+先用任务无关的随机交互预训练视觉逆动力学，再引入腕部视角执行，无需用腕部视频规划；在仿真和真机上评估。
+
+## RecallWorld: Episodic Memory for Persistent Embodied Video World Models
+
+- [arXiv 2611.28666](https://arxiv.org/abs/2611.28666) · v1 · [最新归档](../daily/2026-11-24.zh-CN.md#arxiv-2611.28666)
+- 收录历史: [2026-11-24 (v1, new)](../daily/2026-11-24.zh-CN.md#arxiv-2611.28666)
+
+RecallWorld 把短多视角片段建成持久 Scenelet，以覆盖度检索互补片段，并在融合外观前处理可见性。
+
+## Fast World Planner: Advantage-Aware Action-Chunk Policy for Online Planning
+
+- [arXiv 2611.28616](https://arxiv.org/abs/2611.28616) · v1 · [最新归档](../daily/2026-11-24.zh-CN.md#arxiv-2611.28616)
+- 收录历史: [2026-11-24 (v1, new)](../daily/2026-11-24.zh-CN.md#arxiv-2611.28616)
+
+利用 MPPI 构造的优势加权目标训练动作块策略；作者报告测试中细化迭代减少 50%，并零样本迁移到 Go2 速度跟踪。
+
+## WorldWeave: Rethinking Embodied Navigation through Cross-Task World Modeling
+
+- [arXiv 2611.28553](https://arxiv.org/abs/2611.28553) · v1 · [最新归档](../daily/2026-11-24.zh-CN.md#arxiv-2611.28553)
+- 收录历史: [2026-11-24 (v1, new)](../daily/2026-11-24.zh-CN.md#arxiv-2611.28553)
+
+WorldWeave 为视觉语言导航与具身视觉跟踪学习共享的潜在逆／前向动力学，再通过任务适配融合预测。
+
+## PhysPPF: Learning Robotic Manipulation with Past, Present, and Future Physical Representations
+
+- [arXiv 2611.28551](https://arxiv.org/abs/2611.28551) · v1 · [最新归档](../daily/2026-11-24.zh-CN.md#arxiv-2611.28551)
+- 收录历史: [2026-11-24 (v1, new)](../daily/2026-11-24.zh-CN.md#arxiv-2611.28551)
+
+将过去、当前、未来的物理特征分别注入流匹配策略；相对 StarVLA，在 SimplerEnv、CALVIN、LIBERO 分别提高 17.2、29.3、3.5 个百分点。
+
+## Knowing What You Carry: Scalable Physics-Anchored World Models for Robotic Planning with Liquid Payloads
+
+- [arXiv 2611.28387](https://arxiv.org/abs/2611.28387) · v1 · [最新归档](../daily/2026-11-24.zh-CN.md#arxiv-2611.28387)
+- 收录历史: [2026-11-24 (v1, new)](../daily/2026-11-24.zh-CN.md#arxiv-2611.28387)
+
+以物理模型约束液体动力学学习，用于液体载荷规划；宽容器中利用车辆历史将临界状态预测误差减半，受测案例的不安全方案选择减少。
+
+## Two Actions from One State: Fork Futures Teach JEPA World Models to Compare
+
+- [arXiv 2611.28350](https://arxiv.org/abs/2611.28350) · v1 · [最新归档](../daily/2026-11-24.zh-CN.md#arxiv-2611.28350)
+- 收录历史: [2026-11-24 (v1, new)](../daily/2026-11-24.zh-CN.md#arxiv-2611.28350)
+
+Fork-JEPA 从同一恢复状态实际执行两条候选动作，以后继差分监督反事实动作效应；不改变规划。
+
+## Toward Adversarially Robust World Models
+
+- [arXiv 2611.28345](https://arxiv.org/abs/2611.28345) · v1 · [最新归档](../daily/2026-11-24.zh-CN.md#arxiv-2611.28345)
+- 收录历史: [2026-11-24 (v1, new)](../daily/2026-11-24.zh-CN.md#arxiv-2611.28345)
+
+作者在 DINO-WM、LeWM、r2Dreamer 和 Cosmos 3 四类潜在世界模型上评估状态和动态预测遭干扰时的鲁棒性，报告鲁棒编码器训练带来收益；结论限于所测模型及扰动，不代表普遍部署安全。
+
+## Learning a Food World Model That Predicts the Next State from Production Data
+
+- [arXiv 2611.28319](https://arxiv.org/abs/2611.28319) · v1 · [最新归档](../daily/2026-11-24.zh-CN.md#arxiv-2611.28319)
+- 收录历史: [2026-11-24 (v1, new)](../daily/2026-11-24.zh-CN.md#arxiv-2611.28319)
+
+用工厂记录学习食材取料预测模型；覆盖 89.4% 的取料，均方根误差 10.28 g，但对动作变化不敏感，且在未见目标重量上失效。
+
+## ENGRAM: Reliability-Weighted Latent Fusion and Occlusion-Aware Layered Readout for Video World Models
+
+- [arXiv 2611.28136](https://arxiv.org/abs/2611.28136) · v1 · [最新归档](../daily/2026-11-24.zh-CN.md#arxiv-2611.28136)
+- 收录历史: [2026-11-24 (v1, new)](../daily/2026-11-24.zh-CN.md#arxiv-2611.28136)
+
+ENGRAM 按可靠性融合相容的潜在观测，并按深度读取多层候选，无需在记忆和生成之间渲染 RGB。
+
+## HandWorldBench: A Unified Benchmark for Hand-Centric World Models
+
+- [arXiv 2611.24731](https://arxiv.org/abs/2611.24731) · v2 · [最新归档](../daily/2026-11-24.zh-CN.md#arxiv-2611.24731)
+- 收录历史: [2026-11-19 (v1, new)](../daily/2026-11-19.zh-CN.md#arxiv-2611.24731) · [2026-11-24 (v2, revised)](../daily/2026-11-24.zh-CN.md#arxiv-2611.24731)
+
+v2 大幅补充 500 个手部中心参考用例的评分与复现细节，包括相机/覆盖控制，并披露五次完整评估的开销：8 张 H20 评 500 个视频的用时中位数为 7.96 小时。这是评分开销，不是模型推理时延。
+
+## JointGV: Structure-Aware Correction of Visual World Models with Parallel Graph Dynamics for Long-Horizon Modeling
+
+- [arXiv 2611.22543](https://arxiv.org/abs/2611.22543) · v2 · [最新归档](../daily/2026-11-24.zh-CN.md#arxiv-2611.22543)
+- 收录历史: [2026-11-18 (v1, new)](../daily/2026-11-18.zh-CN.md#arxiv-2611.22543) · [2026-11-24 (v2, revised)](../daily/2026-11-24.zh-CN.md#arxiv-2611.22543)
+
+v2 扩展多随机种子匹配开环与官方检查点 Push-T 协议，并明确真机证据：七个早期配对中两组均触发角度停止，六对 JointGV 稳持时间更长，不能证明稳定平衡。
+
+## CaPS: A causal world model for out-of-distribution physical parameter shifts
+
+- [arXiv 2610.29088](https://arxiv.org/abs/2610.29088) · v2 · [最新归档](../daily/2026-11-24.zh-CN.md#arxiv-2610.29088)
+- 收录历史: [2026-11-24 (v2, revised)](../daily/2026-11-24.zh-CN.md#arxiv-2610.29088)
+
+v2 实质改写实验协议，以十个任务–种子运行报告三个质量区间的百步结果及成对组件消融；CaPS 关节 R² 中位数依次为 0.773/0.779/0.750，这是预测指标，不是控制成功率。
+
+## From Predictive Geometry to Action: Learning Complementary Predictive Representations for Embodied Manipulation
+
+- [arXiv 2610.28164](https://arxiv.org/abs/2610.28164) · v2 · [最新归档](../daily/2026-11-24.zh-CN.md#arxiv-2610.28164)
+- 收录历史: [2026-11-24 (v2, revised)](../daily/2026-11-24.zh-CN.md#arxiv-2610.28164)
+
+CPR 以未来几何和动作相关表示作为下游策略的互补预测信号。
+
+## LeHami: Symplectic Latent Dynamics Toward Long-Horizon Rollouts in World Models
+
+- [arXiv 2610.15267](https://arxiv.org/abs/2610.15267) · v2 · [最新归档](../daily/2026-11-24.zh-CN.md#arxiv-2610.15267)
+- 收录历史: [2026-11-24 (v2, revised)](../daily/2026-11-24.zh-CN.md#arxiv-2610.15267)
+
+v2 扩展体积保持保证的前提与边界，并新增保守摆三种子等训练算力比较。保持潜空间体积本身不能约束预测误差。
+
+## WorldCrafter: Consistent Video World Model with Implicit 3D-aware Memory
+
+- [arXiv 2609.24984](https://arxiv.org/abs/2609.24984) · v2 · [最新归档](../daily/2026-11-24.zh-CN.md#arxiv-2609.24984)
+- 收录历史: [2026-11-24 (v2, revised)](../daily/2026-11-24.zh-CN.md#arxiv-2609.24984)
+
+v2 新增三维感知记忆、联合训练、位姿条件读出及视野历史检索等消融，并明确长期视觉漂移。重访生成画面不是机器人任务完成。
+
+## HaM-World: Soft-Hamiltonian World Models with Selective Memory for Planning
+
+- [arXiv 2605.05951](https://arxiv.org/abs/2605.05951) · v3 · [最新归档](../daily/2026-11-24.zh-CN.md#arxiv-2605.05951)
+- 收录历史: [2026-11-24 (v3, revised)](../daily/2026-11-24.zh-CN.md#arxiv-2605.05951)
+
+HaM-World 用软哈密顿潜变量动力学与选择性记忆支持规划。
+
+## Non-penetrating World Models
+
+- [arXiv 2611.27963](https://arxiv.org/abs/2611.27963) · v1 · [最新归档](../daily/2026-11-23.zh-CN.md#arxiv-2611.27963)
+- 收录历史: [2026-11-23 (v1, new)](../daily/2026-11-23.zh-CN.md#arxiv-2611.27963)
+
+NoPeBench 评测交互视频世界模型中的穿透，NoPeWorld 从冻结 DiT 隐状态判断候选动作并替换会穿透的动作。
+
+## Beyond Visual Fidelity: Comparing Categorical and Continuous World Models
+
+- [arXiv 2611.27870](https://arxiv.org/abs/2611.27870) · v1 · [最新归档](../daily/2026-11-23.zh-CN.md#arxiv-2611.27870)
+- 收录历史: [2026-11-23 (v1, new)](../daily/2026-11-23.zh-CN.md#arxiv-2611.27870)
+
+在受控 2D／3D 环境下解耦分类／连续预测及自回归／全帧生成，分别测视频质量、校准、动力学有效性。
+
+## Efficient VLA Reinforcement Learning via Subchunk Rollouts in Latent World Models
+
+- [arXiv 2611.27645](https://arxiv.org/abs/2611.27645) · v1 · [最新归档](../daily/2026-11-23.zh-CN.md#arxiv-2611.27645)
+- 收录历史: [2026-11-23 (v1, new)](../daily/2026-11-23.zh-CN.md#arxiv-2611.27645)
+
+LS-MBPO 冻结 π0.5，用潜空间短子块 rollout 训练残差策略；分层强制与按进度选择起点的课程分别处理递推误差和长视距问题。LIBERO Long 成功率 71.2%，Dreamer 式残差基线 69.6%，π0.5-SFT 为 52.0%。真机 ALOHA 两项任务都超过这两条基线；每项 20 次评测，另有 400 条离线轨迹及 100 条专家示范。文中的 VLA-MBPO 算力比较使用不同 GPU。
+
+## SOAR: Training-Free Rank-Consistent Rollout Compression for Latent World Model Planning
+
+- [arXiv 2611.27639](https://arxiv.org/abs/2611.27639) · v1 · [最新归档](../daily/2026-11-23.zh-CN.md#arxiv-2611.27639)
+- 收录历史: [2026-11-23 (v1, new)](../daily/2026-11-23.zh-CN.md#arxiv-2611.27639)
+
+每个规划决策探测少量候选，挑能保持排序的最小 rollout token 预算，实观测第一步不压缩。七项冻结模型任务等成功率时快 2.3 倍；2.5 倍时保留 98%。
+
+## Ego4Gen: Generating Geometry-Grounded Motion Tokens as a World-Action Interface
+
+- [arXiv 2611.27513](https://arxiv.org/abs/2611.27513) · v1 · [最新归档](../daily/2026-11-23.zh-CN.md#arxiv-2611.27513)
+- 收录历史: [2026-11-23 (v1, new)](../daily/2026-11-23.zh-CN.md#arxiv-2611.27513)
+
+从第一视角图像和文字联合生成未来 RGB、点图和场景流，运动几何再映射动作。使用伪几何标注；不是完全无监督，预测和控制应分别评估。
+
+## Beyond Future Views: Exploring Future-State World Models for Vision-Language Navigation
+
+- [arXiv 2611.27418](https://arxiv.org/abs/2611.27418) · v1 · [最新归档](../daily/2026-11-23.zh-CN.md#arxiv-2611.27418)
+- 收录历史: [2026-11-23 (v1, new)](../daily/2026-11-23.zh-CN.md#arxiv-2611.27418)
+
+用空间记忆预测未来路径点和走廊，不只想象相机视图，并以两种可视接口服务 VLM 导航。标准 VLN 的报告结果不能直接外推到操作。
+
+## Beyond Linear Decodability: Understanding and Improving Instruction Following in World Action Models
+
+- [arXiv 2611.27401](https://arxiv.org/abs/2611.27401) · v1 · [最新归档](../daily/2026-11-23.zh-CN.md#arxiv-2611.27401)
+- 收录历史: [2026-11-23 (v1, new)](../daily/2026-11-23.zh-CN.md#arxiv-2611.27401)
+
+用线性可解码监督强化 WAM 中语言目标表征，再用干预检验先验与指令信号竞争。
+
+## ReActWAM: Action-Consistent Caching for Efficient World-Action Models
+
+- [arXiv 2611.27372](https://arxiv.org/abs/2611.27372) · v1 · [最新归档](../daily/2026-11-23.zh-CN.md#arxiv-2611.27372)
+- 收录历史: [2026-11-23 (v1, new)](../daily/2026-11-23.zh-CN.md#arxiv-2611.27372)
+
+ReActWAM 用动作、视觉一致性与预测冲突决定是否跳过去噪前缀并重用块内预测，无需训练。
+
+## Learning Interaction Dynamics via Motion-Region Guidance for Robotic Video World Models
+
+- [arXiv 2611.27344](https://arxiv.org/abs/2611.27344) · v1 · [最新归档](../daily/2026-11-23.zh-CN.md#arxiv-2611.27344)
+- 收录历史: [2026-11-23 (v1, new)](../daily/2026-11-23.zh-CN.md#arxiv-2611.27344)
+
+预测动作会改变的图像区域，用相同区域引导动态学习、监督和生成。在 WorldSimProbe 改善交互保真度；没有据此证明闭环成功提升。
+
+## EgoLAM: Learning Latent Actions from Hand and Head Motion
+
+- [arXiv 2611.27290](https://arxiv.org/abs/2611.27290) · v1 · [最新归档](../daily/2026-11-23.zh-CN.md#arxiv-2611.27290)
+- 收录历史: [2026-11-23 (v1, new)](../daily/2026-11-23.zh-CN.md#arxiv-2611.27290)
+
+EgoLAM 以实测腕部动作监督潜动作码，向前向模型独立输入相机运动，推理提码只需两帧 RGB。
+
+## HermiteTwin: Bicubic Hermite Shell Digital Twins for Contact-Rich Deformable Manipulation
+
+- [arXiv 2611.27282](https://arxiv.org/abs/2611.27282) · v1 · [最新归档](../daily/2026-11-23.zh-CN.md#arxiv-2611.27282)
+- 收录历史: [2026-11-23 (v1, new)](../daily/2026-11-23.zh-CN.md#arxiv-2611.27282)
+
+用粗壳网格描述薄软物变形、密集材料点描述抓夹接触，从多视角视频拟合参数。真机布与泡沫数据验证重建、重仿真和预测；不是闭环任务执行证据。
+
+## PACE-WM: Parallel World Modeling with Action History for Visual Planning
+
+- [arXiv 2611.27173](https://arxiv.org/abs/2611.27173) · v1 · [最新归档](../daily/2026-11-23.zh-CN.md#arxiv-2611.27173)
+- 收录历史: [2026-11-23 (v1, new)](../daily/2026-11-23.zh-CN.md#arxiv-2611.27173)
+
+用执行动作的递归记忆消除当前图像的运动歧义，单个窗口并行预测未来；四项视觉规划 98%，匹配 CEM 设置下相对自回归 LeWM 快约 7–9 倍。
+
+## PhysForce: Physics-aware Force Control for Interactive Video World Model
+
+- [arXiv 2611.27164](https://arxiv.org/abs/2611.27164) · v1 · [最新归档](../daily/2026-11-23.zh-CN.md#arxiv-2611.27164)
+- 收录历史: [2026-11-23 (v1, new)](../daily/2026-11-23.zh-CN.md#arxiv-2611.27164)
+
+用潜变量编码外力位置、方向和强度，而不是预先给未来位移；定位受力效果，再加自监督强化学习。
+
+## Where Structure Enters a World Model: From Predictive Fit to Physical Rollout
+
+- [arXiv 2611.27149](https://arxiv.org/abs/2611.27149) · v1 · [最新归档](../daily/2026-11-23.zh-CN.md#arxiv-2611.27149)
+- 收录历史: [2026-11-23 (v1, new)](../daily/2026-11-23.zh-CN.md#arxiv-2611.27149)
+
+对比让物理守恒、对称性和结构动力学进入预测器的不同位置，分别考察局部预测和自主展开。
+
+## A Plan or an Adversarial Example? A Round-Trip Check for Latent World Models
+
+- [arXiv 2611.27124](https://arxiv.org/abs/2611.27124) · v1 · [最新归档](../daily/2026-11-23.zh-CN.md#arxiv-2611.27124)
+- 收录历史: [2026-11-23 (v1, new)](../daily/2026-11-23.zh-CN.md#arxiv-2611.27124)
+
+在冻结世界模型的规划中加入往返一致性惩罚：从相邻预测状态反推每五个动作的总和。在仿真中，不重规划时 DINO-WM/Wall 的 CEM 最终计划成功率从 39% 升到 76%；LeWM/Cube 采用 MPC 时从 70% 升到 81%。模型预测代价更低不代表执行更好。作者报告规划用时增加 0.2–3.1%，没有真机验证。
+
+## BeyondEgo: Learning to Act Beyond Egocentric Perception via Humanoid Ego-Exo Foresight
+
+- [arXiv 2611.27047](https://arxiv.org/abs/2611.27047) · v1 · [最新归档](../daily/2026-11-23.zh-CN.md#arxiv-2611.27047)
+- 收录历史: [2026-11-23 (v1, new)](../daily/2026-11-23.zh-CN.md#arxiv-2611.27047)
+
+同步外部视角与第一视角，辅助训练预测未来特征，部署丢掉预测专家。HELM 分布内 48.0→92.0%，留出场景 23.5→65.0%；部署仍需要两种视角。
+
+## PonderPounce-WM: When Does Predicting the Future Help Context-Dependent Robot Control?
+
+- [arXiv 2611.26996](https://arxiv.org/abs/2611.26996) · v1 · [最新归档](../daily/2026-11-23.zh-CN.md#arxiv-2611.26996)
+- 收录历史: [2026-11-23 (v1, new)](../daily/2026-11-23.zh-CN.md#arxiv-2611.26996)
+
+用未来隐变量监督认知表示，但不必直接把未来 token 交给动作模型。RoboMME 从 60.83% 升至 67.42%，直接传递为 64.00%；四项异步真机 67.44% 对 60.98%。
+
+## ViewDreamer: A Robot World Model beyond Fixed Camera Setups
+
+- [arXiv 2611.26981](https://arxiv.org/abs/2611.26981) · v1 · [最新归档](../daily/2026-11-23.zh-CN.md#arxiv-2611.26981)
+- 收录历史: [2026-11-23 (v1, new)](../daily/2026-11-23.zh-CN.md#arxiv-2611.26981)
+
+在预训练单视角生成路径间用共享槽位交换信息，并用视角数课程及槽位对齐监督支持可变相机组。
+
+## SonoAtlasWorld: Anatomy-Grounded Ultrasound World Models for Wide-Range Scanning
+
+- [arXiv 2611.26867](https://arxiv.org/abs/2611.26867) · v1 · [最新归档](../daily/2026-11-23.zh-CN.md#arxiv-2611.26867)
+- 收录历史: [2026-11-23 (v1, new)](../daily/2026-11-23.zh-CN.md#arxiv-2611.26867)
+
+用持久的解剖资产和探头动作决定的可见性条件，生成因果排序的超声观测，用于仿真策略学习。
+
+## LoCo-WAM: Test-Time Training as Long Context for World-Action Models
+
+- [arXiv 2611.26853](https://arxiv.org/abs/2611.26853) · v1 · [最新归档](../daily/2026-11-23.zh-CN.md#arxiv-2611.26853)
+- 收录历史: [2026-11-23 (v1, new)](../daily/2026-11-23.zh-CN.md#arxiv-2611.26853)
+
+用执行后刚看到的视觉帧更新视频专家 LoRA，单回合内积累、跨回合清零。RoboCasa GR-1 上 4.8 秒历史比训练在 9.6 秒历史的模型高 4.8 个百分点；四基准均为仿真。
+
+## Skill-JEPA: Learning Planner-Aligned Action Spaces for World Models
+
+- [arXiv 2611.26825](https://arxiv.org/abs/2611.26825) · v1 · [最新归档](../daily/2026-11-23.zh-CN.md#arxiv-2611.26825)
+- 收录历史: [2026-11-23 (v1, new)](../daily/2026-11-23.zh-CN.md#arxiv-2611.26825)
+
+状态条件动作序列编码为与规划采样先验一致的技能隐变量，世界模型学习预测这些技能后果。距目标 80 步时平均 42%→62%；是仿真规划成绩。
+
+## Latent Space Planning with Sequential Monte Carlo
+
+- [arXiv 2611.26706](https://arxiv.org/abs/2611.26706) · v1 · [最新归档](../daily/2026-11-23.zh-CN.md#arxiv-2611.26706)
+- 收录历史: [2026-11-23 (v1, new)](../daily/2026-11-23.zh-CN.md#arxiv-2611.26706)
+
+用序贯蒙特卡洛逐步重采样动作轨迹，辅以 PDE 潜空间代价引导。视觉与本体感知任务上优于测试的梯度及采样规划器；结论依赖受测模型和预算。
+
+## La-JEPA: Compact Robot Policies with Latent World Modeling
+
+- [arXiv 2611.08156](https://arxiv.org/abs/2611.08156) · v2 · [最新归档](../daily/2026-11-23.zh-CN.md#arxiv-2611.08156)
+- 收录历史: [2026-11-06 (v1, new)](../daily/2026-11-06.zh-CN.md#arxiv-2611.08156) · [2026-11-23 (v2, revised)](../daily/2026-11-23.zh-CN.md#arxiv-2611.08156)
+
+在冻结的 V-JEPA 特征上联合训练未来潜变量预测和动作生成；推理仅生成动作。
+
+## DIDO: Distilling Interaction-Centric Dynamics into One-Step Denoising for World Action Models
+
+- [arXiv 2609.15570](https://arxiv.org/abs/2609.15570) · v4 · [最新归档](../daily/2026-11-23.zh-CN.md#arxiv-2609.15570)
+- 收录历史: [2026-11-23 (v4, revised)](../daily/2026-11-23.zh-CN.md#arxiv-2609.15570)
+
+将交互相关的未来动态蒸馏进单步世界动作模型，用紧凑交互 token 条件化动作专家。
+
+## Object-Centric World Models for Causality-Aware Reinforcement Learning
+
+- [arXiv 2511.14262](https://arxiv.org/abs/2511.14262) · v4 · [最新归档](../daily/2026-11-23.zh-CN.md#arxiv-2511.14262)
+- 收录历史: [2026-11-23 (v4, revised)](../daily/2026-11-23.zh-CN.md#arxiv-2511.14262)
+
+用槽位世界模型和因果策略／价值模块做物体中心的基于模型强化学习。
+
+## One Prior, Two Dynamics: Repurposing Video Diffusion Transformers for Self-Supervised Latent Action Learning
+
+- [arXiv 2611.26617](https://arxiv.org/abs/2611.26617) · v1 · [最新归档](../daily/2026-11-20.zh-CN.md#arxiv-2611.26617)
+- 收录历史: [2026-11-20 (v1, new)](../daily/2026-11-20.zh-CN.md#arxiv-2611.26617)
+
+同一预训练视频 DiT 分别初始化逆动力学编码器和动作条件前向模型，通过瓶颈从无标动作视频学习隐动作。报告少样本动作探测与跨本体迁移改进；这些评估不等于从视频直接闭环真机。
+
+## ViDecide: Teaching Video Diffusion Models to Reason and Plan Step by Step
+
+- [arXiv 2611.26389](https://arxiv.org/abs/2611.26389) · v1 · [最新归档](../daily/2026-11-20.zh-CN.md#arxiv-2611.26389)
+- 收录历史: [2026-11-20 (v1, new)](../daily/2026-11-20.zh-CN.md#arxiv-2611.26389)
+
+逐步生成可视状态、学习停止，用成功续段做纠正微调。游戏、规划与机器人规划视频的混合任务严格成功率 83.8%，标准微调 23.3%，既有方法最高 67.8%；非真机。
+
+## SpecWM: Turning Verification into Refinement for Streaming World Models
+
+- [arXiv 2611.26211](https://arxiv.org/abs/2611.26211) · v1 · [最新归档](../daily/2026-11-20.zh-CN.md#arxiv-2611.26211)
+- 收录历史: [2026-11-20 (v1, new)](../daily/2026-11-20.zh-CN.md#arxiv-2611.26211)
+
+不训练，用目标模型隐空间速度核验草稿，并接收、细化或重生成。WBench Navigation 较目标模型快 1.63 倍，较草稿 NavScore 75.99→85.63，非实体导航。
+
+## PhysVAM: Physics-oriented Future Value Action Model for Dynamic Object Manipulation
+
+- [arXiv 2611.26105](https://arxiv.org/abs/2611.26105) · v1 · [最新归档](../daily/2026-11-20.zh-CN.md#arxiv-2611.26105)
+- 收录历史: [2026-11-20 (v1, new)](../daily/2026-11-20.zh-CN.md#arxiv-2611.26105)
+
+用成功和失败轨迹训练多视距任务进展值，再由门控注意力引导动作，不重建未来画面。作者报告最强对照上仿真和真机分别高 27.0 和 27.5 个百分点，直接关联动态目标操作。
+
+## UniVEP: Unifying Velocity and Endpoint Prediction for Robot Manipulation
+
+- [arXiv 2611.26103](https://arxiv.org/abs/2611.26103) · v1 · [最新归档](../daily/2026-11-20.zh-CN.md#arxiv-2611.26103)
+- 收录历史: [2026-11-20 (v1, new)](../daily/2026-11-20.zh-CN.md#arxiv-2611.26103)
+
+高噪声阶段预测终点、低噪声阶段预测速度，每步只执行一次网络。在 RoboTwin 中 StarVLA 单次 61.36%，最强单目标配置 16 次为 59.96%；是特定骨干与设定。
+
+## Learning What Actions Change: Action Effect Matching for Dynamics-Faithful World Models
+
+- [arXiv 2611.25980](https://arxiv.org/abs/2611.25980) · v1 · [最新归档](../daily/2026-11-20.zh-CN.md#arxiv-2611.25980)
+- 收录历史: [2026-11-20 (v1, new)](../daily/2026-11-20.zh-CN.md#arxiv-2611.25980)
+
+用带时序相关动作扰动的轨迹监督世界模型响应生成的变化，而不要求同初态重复执行。DROID 上模拟与真机策略成功率相关性 0.47→0.79，选择动作最高改善 8.3%；相关不等于逐回合正确。
+
+## Point Dynamics as Proxy for Robotic World Models
+
+- [arXiv 2611.25946](https://arxiv.org/abs/2611.25946) · v1 · [最新归档](../daily/2026-11-20.zh-CN.md#arxiv-2611.25946)
+- 收录历史: [2026-11-20 (v1, new)](../daily/2026-11-20.zh-CN.md#arxiv-2611.25946)
+
+显式预测 3D 点动态再投影给视频渲染器。DROID 两种渲染器物体运动误差降低 8.6%/6.2%，真机双臂数据降低 8.1%；是预测指标。
+
+## Fast-JEPA: Advancing the Success-Latency Frontier for Latent World Models
+
+- [arXiv 2611.25927](https://arxiv.org/abs/2611.25927) · v1 · [最新归档](../daily/2026-11-20.zh-CN.md#arxiv-2611.25927)
+- 收录历史: [2026-11-20 (v1, new)](../daily/2026-11-20.zh-CN.md#arxiv-2611.25927)
+
+直接预测整条候选动作序列的末端结果，减少规划时递归搜索；另设计动态目标与截止时间评测。四任务平均 96.50%，相对 INTACT 规划快 2.41 倍；仅该设定。
+
+## LATER: Learning Action-Conditioned Temporal Evidence Retrieval for Predictive World Models
+
+- [arXiv 2611.25671](https://arxiv.org/abs/2611.25671) · v1 · [最新归档](../daily/2026-11-20.zh-CN.md#arxiv-2611.25671)
+- 收录历史: [2026-11-20 (v1, new)](../daily/2026-11-20.zh-CN.md#arxiv-2611.25671)
+
+按当前态和候选动作检索真实历史，想象轨迹不回写。带干扰的双阶段 PushT 末态成功率 15.5%→25.0%，对照为重建的 CF-JEPA，限单类仿真操控。
+
+## CauSyncVLA: Causal Latent World Modeling for Asynchronous Robot Control
+
+- [arXiv 2611.25667](https://arxiv.org/abs/2611.25667) · v1 · [最新归档](../daily/2026-11-20.zh-CN.md#arxiv-2611.25667)
+- 收录历史: [2026-11-20 (v1, new)](../daily/2026-11-20.zh-CN.md#arxiv-2611.25667)
+
+以实际执行历史补偿延迟视觉隐状态，单步校正尚未执行的动作块。LIBERO-10 成功率 93.8%，推理吞吐 5.04 倍；吞吐不等于真机端到端延迟。
+
+## Don't Lose the Future: Latent-Aware 4-Bit Quantization of World Action Models
+
+- [arXiv 2611.25614](https://arxiv.org/abs/2611.25614) · v1 · [最新归档](../daily/2026-11-20.zh-CN.md#arxiv-2611.25614)
+- 收录历史: [2026-11-20 (v1, new)](../daily/2026-11-20.zh-CN.md#arxiv-2611.25614)
+
+按未来隐变量对动作的影响和读取频次分配精度，权重/激活/KV 为 4-bit。LIBERO-Plus 在 Fast-WAM/Cosmos-Policy 达 76.4%/83.3%；PiPER 三任务 47.0%，16-bit 为 52.0%。
+
+## LoopedWAM: Looped World Action Models for Elastic Inference
+
+- [arXiv 2611.25595](https://arxiv.org/abs/2611.25595) · v1 · [最新归档](../daily/2026-11-20.zh-CN.md#arxiv-2611.25595)
+- 收录历史: [2026-11-20 (v1, new)](../daily/2026-11-20.zh-CN.md#arxiv-2611.25595)
+
+循环共享视频、动作专家块，弹性蒸馏允许一个检查点调深度与采样步。LIBERO 96.1%；AgileX PiPER 四任务 80 次真机 71.3%；H100 延迟数字不能直接套到真机端到端。
+
+## TwoPass: Draft-Guided Few-Step Video Prediction for Robotic Manipulation
+
+- [arXiv 2611.25553](https://arxiv.org/abs/2611.25553) · v1 · [最新归档](../daily/2026-11-20.zh-CN.md#arxiv-2611.25553)
+- 收录历史: [2026-11-20 (v1, new)](../daily/2026-11-20.zh-CN.md#arxiv-2611.25553)
+
+用模型自己的无梯度草稿和后层适配器细化，训练同时更新骨干。Bridge/Language Table 每段预测最少 4 次调用，对既有 50–59 次；是视频预测，并未测闭环控制。
+
+## Stuck in Place: Stall Diagnosis and Remedies for JEPA Planners
+
+- [arXiv 2611.25415](https://arxiv.org/abs/2611.25415) · v1 · [最新归档](../daily/2026-11-20.zh-CN.md#arxiv-2611.25415)
+- 收录历史: [2026-11-20 (v1, new)](../daily/2026-11-20.zh-CN.md#arxiv-2611.25415)
+
+追踪 JEPA 推物的执行回路，发现多数组合至少 96% 的失败为停滞。残差记忆或重启热启动能在权重冻结时打破循环；前者与部署前在策略采样微调配合，不等于无需训练。
+
+## WAMotor: Accelerating World Action Models via Speculative Inference under Dual Nonuniform Denoising Dynamics
+
+- [arXiv 2611.25413](https://arxiv.org/abs/2611.25413) · v1 · [最新归档](../daily/2026-11-20.zh-CN.md#arxiv-2611.25413)
+- 收录历史: [2026-11-20 (v1, new)](../daily/2026-11-20.zh-CN.md#arxiv-2611.25413)
+
+推测去噪延迟到可靠锚点并按积分步长校验，避免用相同阈值对待所有去噪步。LIBERO、RoboTwin 2.0 与 LIBERO-Plus 报告 2.86–4.28 倍端到端提速，成功率保持。
+
+## Search or Scoring? Diagnosing Why Visual World-Model Planners Fail
+
+- [arXiv 2611.25347](https://arxiv.org/abs/2611.25347) · v1 · [最新归档](../daily/2026-11-20.zh-CN.md#arxiv-2611.25347)
+- 收录历史: [2026-11-20 (v1, new)](../daily/2026-11-20.zh-CN.md#arxiv-2611.25347)
+
+执行候选并比较真实与预测结果的评分；所测 PushT/Wall 主要受搜索限制，MetaWorld 真实评分 AUROC 0.94、预测评分 0.54；均为仿真。
+
+## MoRE: Mixture-of-Experts for Multi-Physics Robotic World Models
+
+- [arXiv 2611.25336](https://arxiv.org/abs/2611.25336) · v1 · [最新归档](../daily/2026-11-20.zh-CN.md#arxiv-2611.25336)
+- 收录历史: [2026-11-20 (v1, new)](../daily/2026-11-20.zh-CN.md#arxiv-2611.25336)
+
+按刚体、可变形和抓取动态配置运动专家，用混合仿真与真机数据训练3D预测，接入 MPC。作者报告各物理模态预测改进并提升部署表现，不能当作只靠仿真迁移。
+
+## WEVO: World Model-Enabled VLA Optimization for Whole-Body Loco-Manipulation
+
+- [arXiv 2611.25251](https://arxiv.org/abs/2611.25251) · v1 · [最新归档](../daily/2026-11-20.zh-CN.md#arxiv-2611.25251)
+- 收录历史: [2026-11-20 (v1, new)](../daily/2026-11-20.zh-CN.md#arxiv-2611.25251)
+
+用仿真 play 和每任务 20 条真机自主轨迹对齐视频世界模型，再对冻结控制后端上的人形 VLA 做 RL。三项真机任务 23.3%→75.0%，真机 RL 对照 48.3%；不等于不使用目标机器人数据。
+
+## Verify2Act: Critic-Guided Latent World Models for Verifying Language-Conditioned Manipulation Plans
+
+- [arXiv 2611.25243](https://arxiv.org/abs/2611.25243) · v1 · [最新归档](../daily/2026-11-20.zh-CN.md#arxiv-2611.25243)
+- 收录历史: [2026-11-20 (v1, new)](../daily/2026-11-20.zh-CN.md#arxiv-2611.25243)
+
+VLM 提案，动作条件潜空间模型想象后果，双头评价器检查一致性与目标。低成本机械臂六任务 83.3%，仅 VLM 为 53.3%；模型与评价器用数字孪生数据训练，剩余失败来自低层抓放。
+
+## GEMS: Generation and Experience Memory for Subgoal-Guided Long-Horizon World Model Planning
+
+- [arXiv 2611.25134](https://arxiv.org/abs/2611.25134) · v1 · [最新归档](../daily/2026-11-20.zh-CN.md#arxiv-2611.25134)
+- 收录历史: [2026-11-20 (v1, new)](../daily/2026-11-20.zh-CN.md#arxiv-2611.25134)
+
+用生成子目标指导检索隐空间经验，再以距离门控选择规划时的目标。Cube 92.8%、Push-T 68.4%、Meta-World 54.1%；有益于冻结世界模型的多步规划，非真机结论。
+
+## MAWAM: A Multi-Agent World-Action Model for Coordinated Manipulation
+
+- [arXiv 2611.25105](https://arxiv.org/abs/2611.25105) · v1 · [最新归档](../daily/2026-11-20.zh-CN.md#arxiv-2611.25105)
+- 收录历史: [2026-11-20 (v1, new)](../daily/2026-11-20.zh-CN.md#arxiv-2611.25105)
+
+MAWAM 联合去噪多台机器人各自的动作块与未来视角；各自观测与控制接口不等于独立计算。真机三任务 67.8%，同示范和相机的 MA-VLA 为 48.9%，去除跨机器人注意力为 52.2%。
+
+## ThinkWAM: Rethinking Latent Futures for Action Refinement
+
+- [arXiv 2611.21258](https://arxiv.org/abs/2611.21258) · v3 · [最新归档](../daily/2026-11-20.zh-CN.md#arxiv-2611.21258)
+- 收录历史: [2026-11-17 (v1, new)](../daily/2026-11-17.zh-CN.md#arxiv-2611.21258) · [2026-11-20 (v3, revised)](../daily/2026-11-20.zh-CN.md#arxiv-2611.21258)
+
+式 (10) 在基础未来隐变量进入动作细化前加 stop-gradient。基础预测仍由 JEPA 监督；残差用示教未来而非执行候选动作得到的反事实结果。
+
+## PILOT: Guiding Long-Horizon World-Model Planning for Robot Manipulation with Imagined Subgoals and Policy Priors
+
+- [arXiv 2610.14335](https://arxiv.org/abs/2610.14335) · v2 · [最新归档](../daily/2026-11-20.zh-CN.md#arxiv-2610.14335)
+- 收录历史: [2026-11-20 (v2, revised)](../daily/2026-11-20.zh-CN.md#arxiv-2610.14335)
+
+为真机四任务合计 80 次的成绩补 95% Wilson 区间，明确 Push-T 每个时长组 30 个留出初态，区分专家 oracle 与学习子目标；非新增成功率。
+
+## $Z$-sight: Unifying Vision-Language-Action and Latent World Modeling
+
+- [arXiv 2611.24940](https://arxiv.org/abs/2611.24940) · v1 · [最新归档](../daily/2026-11-19.zh-CN.md#arxiv-2611.24940)
+- 收录历史: [2026-11-19 (v1, new)](../daily/2026-11-19.zh-CN.md#arxiv-2611.24940)
+
+在 VLM 原生视觉 token 空间联合去噪未来与动作。SIMPLE 81.9%，G1 六任务 73.3%；110ms 是单动作块非控制周期。
+
+## Phoenix: Learning Scene Structure Representations for Generalizable World-Action Models
+
+- [arXiv 2611.24938](https://arxiv.org/abs/2611.24938) · v1 · [最新归档](../daily/2026-11-19.zh-CN.md#arxiv-2611.24938)
+- 收录历史: [2026-11-19 (v1, new)](../daily/2026-11-19.zh-CN.md#arxiv-2611.24938)
+
+几何与时空语义教师蒸馏场景特征，进入联合预测。LIBERO-Plus 94.8%、RoboTwin C2R 72.4%；约 39000小时是表征数据，并非目标任务零训练。
+
+## Render the Robot, Generate the World: One Video World Model Across Embodiments
+
+- [arXiv 2611.24925](https://arxiv.org/abs/2611.24925) · v1 · [最新归档](../daily/2026-11-19.zh-CN.md#arxiv-2611.24925)
+- 收录历史: [2026-11-19 (v1, new)](../daily/2026-11-19.zh-CN.md#arxiv-2611.24925)
+
+以未来本体渲染和动作共同条件化跨本体视频模型。八本体约 600 小时数据；留出/OOD PSNR +1.00/+1.20 dB，是预测而非闭环控制。
+
+## DiWALI: Diffusion Policy Learning in World Models via Latent Action Inference from Human and Robot Play
+
+- [arXiv 2611.24836](https://arxiv.org/abs/2611.24836) · v1 · [最新归档](../daily/2026-11-19.zh-CN.md#arxiv-2611.24836)
+- 收录历史: [2026-11-19 (v1, new)](../daily/2026-11-19.zh-CN.md#arxiv-2611.24836)
+
+视频逆动力学提取潜动作，再用机器人自由交互数据接地动作。CALVIN 和真机验证；人类示教无动作标签，但仍需机器人数据。
+
+## HINT-WAM: Hindsight-Informed Training for World Action Models
+
+- [arXiv 2611.24789](https://arxiv.org/abs/2611.24789) · v1 · [最新归档](../daily/2026-11-19.zh-CN.md#arxiv-2611.24789)
+- 收录历史: [2026-11-19 (v1, new)](../daily/2026-11-19.zh-CN.md#arxiv-2611.24789)
+
+冻结教师在学生到达的去噪状态读取示教未来视频，用能量分数蒸馏动作分布，无须额外奖励或交互。摘要未报定量。
+
+## When to Refine: Selective Search for Frozen Visual World Models
+
+- [arXiv 2611.24470](https://arxiv.org/abs/2611.24470) · v1 · [最新归档](../daily/2026-11-19.zh-CN.md#arxiv-2611.24470)
+- 收录历史: [2026-11-19 (v1, new)](../daily/2026-11-19.zh-CN.md#arxiv-2611.24470)
+
+据已有 CEM 指标在 5 步停或继续到 15。PushT 25/32 对固定 15 步的 28/32，候选少 23.81%；配平预算收益在两种子方向不同。
+
+## ProbeShare: Probing a Few, Sharing Across Many for Fast World-Model Planning
+
+- [arXiv 2611.24229](https://arxiv.org/abs/2611.24229) · v1 · [最新归档](../daily/2026-11-19.zh-CN.md#arxiv-2611.24229)
+- 收录历史: [2026-11-19 (v1, new)](../daily/2026-11-19.zh-CN.md#arxiv-2611.24229)
+
+代表性探针重建邻近候选特征，超覆盖才加探针。RoboCasa 四任务规划阶段较密集 RoboJEPA 快 43.8–128.9×，非整套机器人耗时。
+
+## Target-Consistent Action Guidance via Semi-Unbalanced Optimal Transport for Drifting World Models
+
+- [arXiv 2611.24222](https://arxiv.org/abs/2611.24222) · v1 · [最新归档](../daily/2026-11-19.zh-CN.md#arxiv-2611.24222)
+- 收录历史: [2026-11-19 (v1, new)](../daily/2026-11-19.zh-CN.md#arxiv-2611.24222)
+
+用半松弛最优传输修正单步世界模型中目标偏差。Push-T 等三数据集提升排序与响应，未验证真机闭环。
+
+## JEPA Dots: Dual-Latent World Model for Language-Guided Robot Control
+
+- [arXiv 2611.24062](https://arxiv.org/abs/2611.24062) · v1 · [最新归档](../daily/2026-11-19.zh-CN.md#arxiv-2611.24062)
+- 收录历史: [2026-11-19 (v1, new)](../daily/2026-11-19.zh-CN.md#arxiv-2611.24062)
+
+语言只影响任务潜变量和动作，不改变给定动作时的动力学。40 个训练覆盖的 LIBERO 任务 84.9% 对 task-ID 76.0%。
+
+## WAM-Policy: World Action Models with On-Policy Distillation for Quadrupedal Loco-Manipulation
+
+- [arXiv 2611.24011](https://arxiv.org/abs/2611.24011) · v1 · [最新归档](../daily/2026-11-19.zh-CN.md#arxiv-2611.24011)
+- 收录历史: [2026-11-19 (v1, new)](../daily/2026-11-19.zh-CN.md#arxiv-2611.24011)
+
+跨形态迁移后蒸馏至一视频、两动作步。QLM-Bench 教师 77.0% 对学生 76.7%、采样快 14×；合并 RL 教师达 85%，不是真机成绩。
+
+## LaST1.0: A Unified Latent World-Action Model with Control-Centric SpatioTemporal Reasoning
+
+- [arXiv 2611.23974](https://arxiv.org/abs/2611.23974) · v1 · [最新归档](../daily/2026-11-19.zh-CN.md#arxiv-2611.23974)
+- 收录历史: [2026-11-19 (v1, new)](../daily/2026-11-19.zh-CN.md#arxiv-2611.23974)
+
+预测紧凑腕视几何潜变量而非完整视频，并改用轻量 patch、结构时空注意力。双本体五任务和三仿真基准；同时改变多处设计。
+
+## CoT-WAM: Collaborative Training of Vision-Language Models and World-Action Models via Plan Latents
+
+- [arXiv 2611.23803](https://arxiv.org/abs/2611.23803) · v1 · [最新归档](../daily/2026-11-19.zh-CN.md#arxiv-2611.23803)
+- 收录历史: [2026-11-19 (v1, new)](../daily/2026-11-19.zh-CN.md#arxiv-2611.23803)
+
+两阶段联合训练 VLM 与 WAM，文本和目标图像监督规划隐变量。六基准与真机；整体结果不能单独归因于隐接口。
+
+## ZERITH V2.5: From Predictive Power to Policy Learnability
+
+- [arXiv 2611.23746](https://arxiv.org/abs/2611.23746) · v1 · [最新归档](../daily/2026-11-19.zh-CN.md#arxiv-2611.23746)
+- 收录历史: [2026-11-19 (v1, new)](../daily/2026-11-19.zh-CN.md#arxiv-2611.23746)
+
+先用视觉目标适应生成骨干，再训练读取中间视频特征的动作策略；分开检查视频先训噪声覆盖和动作梯度路由。 表 15：相同任务数据、30k 更新预算下，宽噪声先训在 LIBERO-Plus 为 56.70%，固定推理噪声先训 35.90%，不做 S1 直接训练 37.54%。单次运行，作者也指出两次 S1 可能另有差异。
+
+## Considering Context: When World Models Need Context Encoders
+
+- [arXiv 2610.06651](https://arxiv.org/abs/2610.06651) · v2 · [最新归档](../daily/2026-11-19.zh-CN.md#arxiv-2610.06651)
+- 收录历史: [2026-11-19 (v2, revised)](../daily/2026-11-19.zh-CN.md#arxiv-2610.06651)
+
+增加回合内、跨回合历史的风险与条件互信息分解，以及多步扩展；信息价值不等同控制收益。
+
+## WorldComposer: Generative High-Fidelity Simulation with Digital Cousins for Generalizable Robot Learning and Evaluation
+
+- [arXiv 2604.15805](https://arxiv.org/abs/2604.15805) · v2 · [最新归档](../daily/2026-11-19.zh-CN.md#arxiv-2604.15805)
+- 收录历史: [2026-11-19 (v2, revised)](../daily/2026-11-19.zh-CN.md#arxiv-2604.15805)
+
+改名为 WorldComposer，补部署成本与基线复现说明：每场景约 30 分钟云生成、10 分钟本地后处理，以及 RTX 4090 每轨迹约 0.6 分钟。
+
+## Auditing a Learned Simulator for Legged Robots: The Robotic World Model on ANYmal D
+
+- [arXiv 2611.23118](https://arxiv.org/abs/2611.23118) · v1 · [最新归档](../daily/2026-11-18.zh-CN.md#arxiv-2611.23118)
+- 收录历史: [2026-11-18 (v1, new)](../daily/2026-11-18.zh-CN.md#arxiv-2611.23118)
+
+审计ANYmal D学习型模拟器的校准、长窗滚动和控制训练。
+
+## Residual-Guided Lightweight Reinforcement Learning for Risk-Aware Trajectory Selection with a Frozen World Model
+
+- [arXiv 2611.22998](https://arxiv.org/abs/2611.22998) · v1 · [最新归档](../daily/2026-11-18.zh-CN.md#arxiv-2611.22998)
+- 收录历史: [2026-11-18 (v1, new)](../daily/2026-11-18.zh-CN.md#arxiv-2611.22998)
+
+在冻结驾驶世界模型和固定候选库之上，通过残差探索训练轻量PPO轨迹选择器。
+
+## Making Future-Predictive Representations Actionable
+
+- [arXiv 2611.22994](https://arxiv.org/abs/2611.22994) · v1 · [最新归档](../daily/2026-11-18.zh-CN.md#arxiv-2611.22994)
+- 收录历史: [2026-11-18 (v1, new)](../daily/2026-11-18.zh-CN.md#arxiv-2611.22994)
+
+RelayWAM设置循环状态转移空间，跨层直接传递有助于动作的预测特征，推理不生成未来帧。
+
+## SpikWM: Efficient End-to-End Spiking World Modeling for Visual Planning
+
+- [arXiv 2611.22981](https://arxiv.org/abs/2611.22981) · v1 · [最新归档](../daily/2026-11-18.zh-CN.md#arxiv-2611.22981)
+- 收录历史: [2026-11-18 (v1, new)](../daily/2026-11-18.zh-CN.md#arxiv-2611.22981)
+
+SpikWM 在动作条件 JEPA 中用区域池化、二值双极性动作编码和膜电位历史实现脉冲计算。
+
+## Fly as Instructed: Refining World-Action Policies for UAV Vision-Language Navigation
+
+- [arXiv 2611.22883](https://arxiv.org/abs/2611.22883) · v1 · [最新归档](../daily/2026-11-18.zh-CN.md#arxiv-2611.22883)
+- 收录历史: [2026-11-18 (v1, new)](../daily/2026-11-18.zh-CN.md#arxiv-2611.22883)
+
+用语言条件世界动作控制、指令进度与终止预测、几何安全后训练组合无人机导航。
+
+## Learning Agent-Centric Vision-Language-Action World Models for Autonomous Driving
+
+- [arXiv 2611.22880](https://arxiv.org/abs/2611.22880) · v1 · [最新归档](../daily/2026-11-18.zh-CN.md#arxiv-2611.22880)
+- 收录历史: [2026-11-18 (v1, new)](../daily/2026-11-18.zh-CN.md#arxiv-2611.22880)
+
+AgentWorld 用关联其他交通参与者几何、运动和交互的离散 token 预测并规划，替代稠密未来像素。
+
+## Evolve in Panorama, Render in View: Panoramic World State Evolution for Video World Models
+
+- [arXiv 2611.22733](https://arxiv.org/abs/2611.22733) · v1 · [最新归档](../daily/2026-11-18.zh-CN.md#arxiv-2611.22733)
+- 收录历史: [2026-11-18 (v1, new)](../daily/2026-11-18.zh-CN.md#arxiv-2611.22733)
+
+PanoEvo 在全景潜空间持续更新视野外场景状态，再由独立透视渲染器生成指定视角。
+
+## Distilling World Action Models for Efficient Bimanual Manipulation via Anchored Path Matching
+
+- [arXiv 2611.22592](https://arxiv.org/abs/2611.22592) · v1 · [最新归档](../daily/2026-11-18.zh-CN.md#arxiv-2611.22592)
+- 收录历史: [2026-11-18 (v1, new)](../daily/2026-11-18.zh-CN.md#arxiv-2611.22592)
+
+从学生到达的状态读取教师终点和局部过渡以蒸馏联合视动去噪，使用终点优先梯度处理冲突。
+
+## Plausible Videos Can Lead to Poor Decisions: Diagnosing and CURE-ing World Models for Planning
+
+- [arXiv 2611.22561](https://arxiv.org/abs/2611.22561) · v1 · [最新归档](../daily/2026-11-18.zh-CN.md#arxiv-2611.22561)
+- 收录历史: [2026-11-18 (v1, new)](../daily/2026-11-18.zh-CN.md#arxiv-2611.22561)
+
+CURE 判断世界模型对具体决策是否有足够支持，并据此选择数据加权、增加推理 rollout 或定向补采数据。
+
+## Progress Predicts Policy
+
+- [arXiv 2611.22491](https://arxiv.org/abs/2611.22491) · v1 · [最新归档](../daily/2026-11-18.zh-CN.md#arxiv-2611.22491)
+- 收录历史: [2026-11-18 (v1, new)](../daily/2026-11-18.zh-CN.md#arxiv-2611.22491)
+
+将学习的进度标量与世界模型复合，连续动作读局部梯度，离散动作使用有限差分。
+
+## Escaping Latent Traps by Remembering: Training-Free Episodic Kernel Repulsion for World-Model Planning
+
+- [arXiv 2611.22470](https://arxiv.org/abs/2611.22470) · v1 · [最新归档](../daily/2026-11-18.zh-CN.md#arxiv-2611.22470)
+- 收录历史: [2026-11-18 (v1, new)](../daily/2026-11-18.zh-CN.md#arxiv-2611.22470)
+
+EKR 在冻结潜空间规划器上加无需训练的代价项，通过带新颖性门控的回合内记忆，减少对已访问潜状态的重访。
+
+## FailureGen: Scalable Robot Failure Data Generation with World Models
+
+- [arXiv 2611.22367](https://arxiv.org/abs/2611.22367) · v1 · [最新归档](../daily/2026-11-18.zh-CN.md#arxiv-2611.22367)
+- 收录历史: [2026-11-18 (v1, new)](../daily/2026-11-18.zh-CN.md#arxiv-2611.22367)
+
+用适配的动作条件Cosmos模型把真实失败运动片段移植到兼容的成功上下文，生成并标注视频。
+
+## Inertial Video World Models
+
+- [arXiv 2611.22314](https://arxiv.org/abs/2611.22314) · v1 · [最新归档](../daily/2026-11-18.zh-CN.md#arxiv-2611.22314)
+- 收录历史: [2026-11-18 (v1, new)](../daily/2026-11-18.zh-CN.md#arxiv-2611.22314)
+
+InertialWorld 按动作运输持久局部载体，同时保留场景对齐的密集网格，再通过门控融合至下一视频状态。
+
+## Perception into Imagination: Executable Memory for World Models
+
+- [arXiv 2611.22294](https://arxiv.org/abs/2611.22294) · v1 · [最新归档](../daily/2026-11-18.zh-CN.md#arxiv-2611.22294)
+- 收录历史: [2026-11-18 (v1, new)](../daily/2026-11-18.zh-CN.md#arxiv-2611.22294)
+
+显式感知记忆与隐状态动力学同时滚动，让变化的记忆读出参与奖励预测。
+
+## EgoHandWAM: Probing the Role of Hand Motion in Egocentric World Action Modeling
+
+- [arXiv 2611.22151](https://arxiv.org/abs/2611.22151) · v1 · [最新归档](../daily/2026-11-18.zh-CN.md#arxiv-2611.22151)
+- 收录历史: [2026-11-18 (v1, new)](../daily/2026-11-18.zh-CN.md#arxiv-2611.22151)
+
+EgoHandWAM 用当前图像和近期手部状态预测腕部、指尖三维位置及未来 DINOv2 表征。
+
+## ReLAP: Latent Action Pretraining through Recurrent Video Prediction in JEPA Space
+
+- [arXiv 2611.22077](https://arxiv.org/abs/2611.22077) · v1 · [最新归档](../daily/2026-11-18.zh-CN.md#arxiv-2611.22077)
+- 收录历史: [2026-11-18 (v1, new)](../daily/2026-11-18.zh-CN.md#arxiv-2611.22077)
+
+在冻结JEPA空间循环预测以学习潜动作；部署适配后的VLM时移除未来和潜动作分支。
+
+## DreamFAR: Real-Time and Long-Horizon Interaction with Diverse Objects
+
+- [arXiv 2611.22001](https://arxiv.org/abs/2611.22001) · v1 · [最新归档](../daily/2026-11-18.zh-CN.md#arxiv-2611.22001)
+- 收录历史: [2026-11-18 (v1, new)](../daily/2026-11-18.zh-CN.md#arxiv-2611.22001)
+
+仅用机器人遥操作数据训练动作条件操作模拟器，不依赖网络视频预训练。
+
+## WM-Quant: Rollout-Aware Post-Training Quantization for JEPA-Style World Models
+
+- [arXiv 2611.21882](https://arxiv.org/abs/2611.21882) · v1 · [最新归档](../daily/2026-11-18.zh-CN.md#arxiv-2611.21882)
+- 收录历史: [2026-11-18 (v1, new)](../daily/2026-11-18.zh-CN.md#arxiv-2611.21882)
+
+WM-Quant 保留早期编码及动作路径精度，并以完整自回归规划轨迹标定激活范围。
+
+## SADL: On the Demand-Supply Geometry of Representation Collapse
+
+- [arXiv 2611.21596](https://arxiv.org/abs/2611.21596) · v1 · [最新归档](../daily/2026-11-17.zh-CN.md#arxiv-2611.21596)
+- 收录历史: [2026-11-17 (v1, new)](../daily/2026-11-17.zh-CN.md#arxiv-2611.21596)
+
+当投影潜变量要求的差异超出编码器保留能力时，增加编码器级正则。
+
+## Lazy-MOSAIC: Accelerating Skill-Centric Manipulation Planning with Learned Skill-Effect World Models
+
+- [arXiv 2611.21517](https://arxiv.org/abs/2611.21517) · v1 · [最新归档](../daily/2026-11-17.zh-CN.md#arxiv-2611.21517)
+- 收录历史: [2026-11-17 (v1, new)](../daily/2026-11-17.zh-CN.md#arxiv-2611.21517)
+
+用低成本技能效果世界模型提出候选，只对有希望的候选执行昂贵物理校验。
+
+## LynnReal-Hand: Unlocking World Interaction with Hand Control
+
+- [arXiv 2611.21479](https://arxiv.org/abs/2611.21479) · v1 · [最新归档](../daily/2026-11-17.zh-CN.md#arxiv-2611.21479)
+- 收录历史: [2026-11-17 (v1, new)](../daily/2026-11-17.zh-CN.md#arxiv-2611.21479)
+
+LynnReal-Hand 用交互视频训练手部控制的因果视频生成，以紧凑解码器流式输出视觉响应。
+
+## BoBDeLaN: Bounded-Bandwidth Context Adaptation for Deep Lagrangian Robot Control
+
+- [arXiv 2611.21209](https://arxiv.org/abs/2611.21209) · v1 · [最新归档](../daily/2026-11-17.zh-CN.md#arxiv-2611.21209)
+- 收录历史: [2026-11-17 (v1, new)](../daily/2026-11-17.zh-CN.md#arxiv-2611.21209)
+
+限制在载荷变化和噪声下用于控制的动力学上下文编码器敏感度。
+
+## TRR: A Thermal Interaction Engine for Robot Simulation and RGBT Data Generation
+
+- [arXiv 2611.20792](https://arxiv.org/abs/2611.20792) · v1 · [最新归档](../daily/2026-11-17.zh-CN.md#arxiv-2611.20792)
+- 收录历史: [2026-11-17 (v1, new)](../daily/2026-11-17.zh-CN.md#arxiv-2611.20792)
+
+用有空间热记忆的接触仿真器生成同步RGB与热成像数据。
+
+## ARMFUL: Learning Whole-Arm Grasp Configurations for Single-Arm Pickup of Large Objects
+
+- [arXiv 2611.20692](https://arxiv.org/abs/2611.20692) · v1 · [最新归档](../daily/2026-11-17.zh-CN.md#arxiv-2611.20692)
+- 收录历史: [2026-11-17 (v1, new)](../daily/2026-11-17.zh-CN.md#arxiv-2611.20692)
+
+从仿真验证的接触学习全臂抓取构型，根据点云生成抓取。
+
+## XMimic and XSoma: Learning Humanoid Motion Tracking and Locomotion in Under a Minute
+
+- [arXiv 2611.20452](https://arxiv.org/abs/2611.20452) · v1 · [最新归档](../daily/2026-11-17.zh-CN.md#arxiv-2611.20452)
+- 收录历史: [2026-11-17 (v1, new)](../daily/2026-11-17.zh-CN.md#arxiv-2611.20452)
+
+编译并并行化人形行走的世界模型训练和想象策略更新。
+
+## Making Koopman Control Guarantees Hold on Robots
+
+- [arXiv 2611.20402](https://arxiv.org/abs/2611.20402) · v1 · [最新归档](../daily/2026-11-17.zh-CN.md#arxiv-2611.20402)
+- 收录历史: [2026-11-17 (v1, new)](../daily/2026-11-17.zh-CN.md#arxiv-2611.20402)
+
+约束Koopman预测器在目标附近与非线性闭环动力学一阶匹配。
+
+## Latent World Modeling for Point-Cloud Video Pretraining
+
+- [arXiv 2611.20090](https://arxiv.org/abs/2611.20090) · v1 · [最新归档](../daily/2026-11-17.zh-CN.md#arxiv-2611.20090)
+- 收录历史: [2026-11-17 (v1, new)](../daily/2026-11-17.zh-CN.md#arxiv-2611.20090)
+
+PointWM 使点云视频预训练严格因果，用最后观测坐标查询未来潜变量和几何，而不暴露目标坐标或从未来可见帧插值。
+
+## DiffWAM: Learning World Action Model from Consecutive Visual Difference
+
+- [arXiv 2611.19904](https://arxiv.org/abs/2611.19904) · v1 · [最新归档](../daily/2026-11-17.zh-CN.md#arxiv-2611.19904)
+- 收录历史: [2026-11-17 (v1, new)](../daily/2026-11-17.zh-CN.md#arxiv-2611.19904)
+
+联合预测未来观测、相邻视觉潜变量差分与动作，推理时移除世界和差分专家。
+
+## The Flip Test: Video World Models Fail to Learn the World State
+
+- [arXiv 2611.19822](https://arxiv.org/abs/2611.19822) · v1 · [最新归档](../daily/2026-11-17.zh-CN.md#arxiv-2611.19822)
+- 收录历史: [2026-11-17 (v1, new)](../daily/2026-11-17.zh-CN.md#arxiv-2611.19822)
+
+FlipTest检验预测未来是否在反事实物理阈值处有选择地翻转。
+
+## Pros4D: Modeling Evolving 4D Worlds in Latent Space for Dynamic Spatial Reasoning
+
+- [arXiv 2611.19803](https://arxiv.org/abs/2611.19803) · v1 · [最新归档](../daily/2026-11-17.zh-CN.md#arxiv-2611.19803)
+- 收录历史: [2026-11-17 (v1, new)](../daily/2026-11-17.zh-CN.md#arxiv-2611.19803)
+
+Pros4D 将观测到的4D隐状态滚动到未来，并以语义和几何监督统一回顾与预测空间推理。
+
+## The Sense Paradigm for World Models
+
+- [arXiv 2611.19796](https://arxiv.org/abs/2611.19796) · v1 · [最新归档](../daily/2026-11-17.zh-CN.md#arxiv-2611.19796)
+- 收录历史: [2026-11-17 (v1, new)](../daily/2026-11-17.zh-CN.md#arxiv-2611.19796)
+
+Sense 用交叉熵目标学习有方向的潜距离，再在固定嵌入上回归拟合潜动力学。
+
+## JEPA4R: Embodied JEPA World Models with 4D Point Planning
+
+- [arXiv 2611.19771](https://arxiv.org/abs/2611.19771) · v1 · [最新归档](../daily/2026-11-17.zh-CN.md#arxiv-2611.19771)
+- 收录历史: [2026-11-17 (v1, new)](../daily/2026-11-17.zh-CN.md#arxiv-2611.19771)
+
+以单深度相机点云预测潜在动力学，解码器可视化未来，策略头使用冻结特征。
+
+## Cache or Denoise Less? Residual Reuse in a Flow-Matching World Action Model
+
+- [arXiv 2611.19709](https://arxiv.org/abs/2611.19709) · v1 · [最新归档](../daily/2026-11-17.zh-CN.md#arxiv-2611.19709)
+- 收录历史: [2026-11-17 (v1, new)](../daily/2026-11-17.zh-CN.md#arxiv-2611.19709)
+
+在Fast-WAM中比较跨周期残差缓存与直接减少去噪步数。
+
+## Toward Planning Representations That Separate Task Structure from Visual Content
+
+- [arXiv 2611.19621](https://arxiv.org/abs/2611.19621) · v1 · [最新归档](../daily/2026-11-17.zh-CN.md#arxiv-2611.19621)
+- 收录历史: [2026-11-17 (v1, new)](../daily/2026-11-17.zh-CN.md#arxiv-2611.19621)
+
+在匹配导航几何、起点与目标的情况下，控制仿真ObjectNav的外观变化。
+
+## ResWAM: Learning What Changes, Not What Stays, for World-Action Models
+
+- [arXiv 2611.19559](https://arxiv.org/abs/2611.19559) · v1 · [最新归档](../daily/2026-11-17.zh-CN.md#arxiv-2611.19559)
+- 收录历史: [2026-11-17 (v1, new)](../daily/2026-11-17.zh-CN.md#arxiv-2611.19559)
+
+训练轻量世界动作模型预测冻结DINOv3特征变化，而非完整未来特征。
+
+## Successive Convexification in Learned World Models for Safe Offline Planning
+
+- [arXiv 2611.19466](https://arxiv.org/abs/2611.19466) · v1 · [最新归档](../daily/2026-11-17.zh-CN.md#arxiv-2611.19466)
+- 收录历史: [2026-11-17 (v1, new)](../daily/2026-11-17.zh-CN.md#arxiv-2611.19466)
+
+在学习型潜变量世界模型中，将采样初始化与带约束的序列凸化结合。
+
+## Physics-Informed Causal Reasoning for Nonstationary Robot Dynamics
+
+- [arXiv 2611.19251](https://arxiv.org/abs/2611.19251) · v1 · [最新归档](../daily/2026-11-17.zh-CN.md#arxiv-2611.19251)
+- 收录历史: [2026-11-17 (v1, new)](../daily/2026-11-17.zh-CN.md#arxiv-2611.19251)
+
+从近期状态转移重估载荷上下文，保持物理结构动力学网络冻结。
+
+## Probing Where Surprise Happens: Localized Violation-of-Expectation Evaluation of Video World Models
+
+- [arXiv 2611.18979](https://arxiv.org/abs/2611.18979) · v1 · [最新归档](../daily/2026-11-17.zh-CN.md#arxiv-2611.18979)
+- 收录历史: [2026-11-17 (v1, new)](../daily/2026-11-17.zh-CN.md#arxiv-2611.18979)
+
+局部违反预期评估将物理异常限定在标注时空范围内，不再只对全视频预测误差求平均。
+
+## Frame First, Decode Once: Object-Centric Coordinates and Single-Pass Decoding for System-1 World Models
+
+- [arXiv 2611.18761](https://arxiv.org/abs/2611.18761) · v1 · [最新归档](../daily/2026-11-17.zh-CN.md#arxiv-2611.18761)
+- 收录历史: [2026-11-17 (v1, new)](../daily/2026-11-17.zh-CN.md#arxiv-2611.18761)
+
+评估物体坐标系与世界坐标系，以及单次解码在推物结果排序中的效果。
+
+## SALA: Semantically Aligned Latent Actions Enable Dual-Axis Scaling of Embodied Foundation Models
+
+- [arXiv 2611.17110](https://arxiv.org/abs/2611.17110) · v2 · [最新归档](../daily/2026-11-17.zh-CN.md#arxiv-2611.17110)
+- 收录历史: [2026-11-13 (v1, new)](../daily/2026-11-13.zh-CN.md#arxiv-2611.17110) · [2026-11-17 (v2, revised)](../daily/2026-11-17.zh-CN.md#arxiv-2611.17110)
+
+SALA 根据语言语义对齐人类和机器人视频的潜动作。
+
+## Fast Inference-Time Policy Refinement via Action-Affine World Models
+
+- [arXiv 2611.15011](https://arxiv.org/abs/2611.15011) · v2 · [最新归档](../daily/2026-11-17.zh-CN.md#arxiv-2611.15011)
+- 收录历史: [2026-11-13 (v1, new)](../daily/2026-11-13.zh-CN.md#arxiv-2611.15011) · [2026-11-17 (v2, revised)](../daily/2026-11-17.zh-CN.md#arxiv-2611.15011)
+
+A2WM 将冻结模仿策略的动作修正化为凸二次规划。
+
+## DeXplicit: Making Physical State Explicit in Dexterous Manipulation World Models
+
+- [arXiv 2610.30781](https://arxiv.org/abs/2610.30781) · v2 · [最新归档](../daily/2026-11-17.zh-CN.md#arxiv-2610.30781)
+- 收录历史: [2026-10-23 (v1, new)](../daily/2026-10-23.zh-CN.md#arxiv-2610.30781) · [2026-11-17 (v2, revised)](../daily/2026-11-17.zh-CN.md#arxiv-2610.30781)
+
+DeXplicit 用显式物体和手部的三维运动约束因果视频生成。
+
+## World-Model Gradient Refinement in CEM: An Empirical Study
+
+- [arXiv 2610.00921](https://arxiv.org/abs/2610.00921) · v2 · [最新归档](../daily/2026-11-17.zh-CN.md#arxiv-2610.00921)
+- 收录历史: [2026-11-17 (v2, revised)](../daily/2026-11-17.zh-CN.md#arxiv-2610.00921)
+
+研究在世界模型 CEM 搜索中对候选进行梯度微调。
+
+## LEON: Operator-Structured Latent Evolution for World Modeling
+
+- [arXiv 2608.27259](https://arxiv.org/abs/2608.27259) · v2 · [最新归档](../daily/2026-11-17.zh-CN.md#arxiv-2608.27259)
+- 收录历史: [2026-11-17 (v2, revised)](../daily/2026-11-17.zh-CN.md#arxiv-2608.27259)
+
+LEON 将结构化算子加入潜变量动力学。
+
+## ContactGuard: Pre-Contact Execution Monitoring with Action-Conditioned Latent World Models
+
+- [arXiv 2608.13438](https://arxiv.org/abs/2608.13438) · v2 · [最新归档](../daily/2026-11-17.zh-CN.md#arxiv-2608.13438)
+- 收录历史: [2026-11-17 (v2, revised)](../daily/2026-11-17.zh-CN.md#arxiv-2608.13438)
+
+ContactGuard 在接触前用动作条件潜世界模型预测失败并中止。
+
+## Simulation-Informed Diffusion for Decentralized Multi-robot Motion Planning
+
+- [arXiv 2605.27697](https://arxiv.org/abs/2605.27697) · v2 · [最新归档](../daily/2026-11-17.zh-CN.md#arxiv-2605.27697)
+- 收录历史: [2026-11-17 (v2, revised)](../daily/2026-11-17.zh-CN.md#arxiv-2605.27697)
+
+SID 用扩散模型预测周围机器人的轨迹，并据此规划本地动作。
+
+## OA-WAM: Object-Addressable World Action Model for Robust Robot Manipulation
+
+- [arXiv 2605.06481](https://arxiv.org/abs/2605.06481) · v2 · [最新归档](../daily/2026-11-17.zh-CN.md#arxiv-2605.06481)
+- 收录历史: [2026-11-17 (v2, revised)](../daily/2026-11-17.zh-CN.md#arxiv-2605.06481)
+
+OA-WAM 用回合内固定物体标识连接当前状态、预测和动作选择。
+
+## Learning Latent Volumetric Dynamics for Multimodal Goal-Conditioned Robot Manipulation of Hair
+
+- [arXiv 2510.06199](https://arxiv.org/abs/2510.06199) · v3 · [最新归档](../daily/2026-11-17.zh-CN.md#arxiv-2510.06199)
+- 收录历史: [2026-11-17 (v3, revised)](../daily/2026-11-17.zh-CN.md#arxiv-2510.06199)
+
+DYMO-Hair 在体素潜空间中学习梳理造成的变形。
 
 ## Objectives as Policies: Vision-Language Model Cost Programs for Contact-Rich Manipulation
 
@@ -136,13 +2131,6 @@ BAMOS 在主动找物的贝叶斯模型中分离目标信念、占据状态与�
 - 收录历史: [2026-11-13 (v1, new)](../daily/2026-11-13.zh-CN.md#arxiv-2611.15048)
 
 主张用动作敏感度审计世界模型，而非仅看重建或任务分数。
-
-## Fast Inference-Time Policy Refinement via Action-Affine World Models
-
-- [arXiv 2611.15011](https://arxiv.org/abs/2611.15011) · v1 · [最新归档](../daily/2026-11-13.zh-CN.md#arxiv-2611.15011)
-- 收录历史: [2026-11-13 (v1, new)](../daily/2026-11-13.zh-CN.md#arxiv-2611.15011)
-
-离线动作仿射世界模型预测局部动作修正效应，使每步只需一次模型求值与凸QP。
 
 ## Goodhart in the Planner: Sampling-Based Control Exploits Rewards Learned from Human Preferences
 
@@ -556,13 +2544,6 @@ VisionSIM模拟传统及新型传感器的原始测量过程与特定失效模�
 - 收录历史: [2026-11-06 (v1, new)](../daily/2026-11-06.zh-CN.md#arxiv-2611.08338)
 
 GPWM在三维空间预测粒子与刚体运动，并搜索潜在噪声生成接触密集计划。
-
-## La-JEPA: Compact Robot Policies with Latent World Modeling
-
-- [arXiv 2611.08156](https://arxiv.org/abs/2611.08156) · v1 · [最新归档](../daily/2026-11-06.zh-CN.md#arxiv-2611.08156)
-- 收录历史: [2026-11-06 (v1, new)](../daily/2026-11-06.zh-CN.md#arxiv-2611.08156)
-
-La-JEPA 在预训练V-JEPA2.1特征上从头训练紧凑动作/世界Transformer，推理时省去未来预测。
 
 ## Reinforcing End-to-End Autonomous Driving Safety via Negative-Aware Planning in a Unified World-Action Model
 
@@ -1026,13 +3007,6 @@ Roz用对比与连续场景探查世界模型latent的物理信息，避免依�
 
 WorldSketch让VLM构造并验证最小运动学世界模型，再在其上规划接触与全身运动。
 
-## TacMind: Benchmarking and Modeling Tactile Interaction States for Robotic Manipulation
-
-- [arXiv 2611.00455](https://arxiv.org/abs/2611.00455) · v1 · [最新归档](../daily/2026-11-03.zh-CN.md#arxiv-2611.00455)
-- 收录历史: [2026-11-03 (v1, new)](../daily/2026-11-03.zh-CN.md#arxiv-2611.00455)
-
-TacMind学习动作条件触觉潜在动力学，并用预测触觉状态修正操作动作。
-
 ## Spoofing the Latent State: Imperceptible Goal-Image Attacks Derail Planning in LeWorldModel
 
 - [arXiv 2611.00427](https://arxiv.org/abs/2611.00427) · v1 · [最新归档](../daily/2026-11-03.zh-CN.md#arxiv-2611.00427)
@@ -1102,13 +3076,6 @@ ReWorld训练多维奖励模型，并用基于flow的PPO代理目标后训练具
 - 收录历史: [2026-11-02 (v1, new)](../daily/2026-11-02.zh-CN.md#arxiv-2610.41970)
 
 针对Cosmos Policy在RoboCasa中的候选选择信号、实际加速和仿真完整性进行前提审计。
-
-## When the Simulator Fails, Not the Policy: Auditing Contact Artifacts in Simulated Robot Benchmarks
-
-- [arXiv 2610.41857](https://arxiv.org/abs/2610.41857) · v1 · [最新归档](../daily/2026-11-02.zh-CN.md#arxiv-2610.41857)
-- 收录历史: [2026-11-02 (v1, new)](../daily/2026-11-02.zh-CN.md#arxiv-2610.41857)
-
-检测接触伪影，支持回放与单参数反事实重跑。
 
 ## MolmoSpaces-CommonSense: Evaluating Commonsense in Robotic Manipulation Policies
 
@@ -1565,13 +3532,6 @@ WorldPager将int4世界模型KV分存GPU、锁页DRAM和NVMe；依据预测相�
 
 用时间可预测性目标微调自编码潜变量，并以历史条件解码器保留重建信息、简化世界模型动力学。 主证据是视频预测与策略评估一致性，不是机器人策略成功率提高。研究限于预训练2D空间自编码器微调，更广领域与时空自编码器尚未验证。
 
-## What Does World Modeling Actually Improve in Robot Action Learning?
-
-- [arXiv 2610.34593](https://arxiv.org/abs/2610.34593) · v1 · [最新归档](../daily/2026-10-27.zh-CN.md#arxiv-2610.34593)
-- 收录历史: [2026-10-27 (v1, new)](../daily/2026-10-27.zh-CN.md#arxiv-2610.34593)
-
-在FastWAM和OpenWAM内控制架构、初始化、数据和步数，仅移除未来视频损失；再用训练期轻量预测器扩展到π0.5。 仅仿真；未见任务增益不一致，环境随机化下成功率低且预测损失无稳定优势。单训练种子，轨迹重复不代表训练随机性稳健；Wan扩展同时改变多项因素。
-
 ## AuRA: From Atoms to Bits through Autonomous Robot Interaction
 
 - [arXiv 2610.34452](https://arxiv.org/abs/2610.34452) · v1 · [最新归档](../daily/2026-10-27.zh-CN.md#arxiv-2610.34452)
@@ -1838,20 +3798,6 @@ WorldEcho以视觉筛查与末端轨迹对齐评估非专家动作跟随；World
 
 DRILL 直接优化世界模型生成的想象 rollout 对策略学习的帮助。其低成本加权代理目标与双层元梯度方案，把下游回报作为目标，而非仅追求像素预测精度。
 
-## DeXplicit: Making Physical State Explicit in Dexterous Manipulation World Models
-
-- [arXiv 2610.30781](https://arxiv.org/abs/2610.30781) · v1 · [最新归档](../daily/2026-10-23.zh-CN.md#arxiv-2610.30781)
-- 收录历史: [2026-10-23 (v1, new)](../daily/2026-10-23.zh-CN.md#arxiv-2610.30781)
-
-DeXplicit 先在公制三维空间预测物体运动与形变，再渲染动作条件视频。在相同几何与动作输入下，长时域运动点误差较适配后的 PointWorld 降低 27–40%，显式几何也提高了物体保真度。
-
-## Self-Distilling Future Video Representations for World Action Models
-
-- [arXiv 2610.30320](https://arxiv.org/abs/2610.30320) · v1 · [最新归档](../daily/2026-10-23.zh-CN.md#arxiv-2610.30320)
-- 收录历史: [2026-10-23 (v1, new)](../daily/2026-10-23.zh-CN.md#arxiv-2610.30320)
-
-用观测历史与 EMA 教师自蒸馏，改善单次视频去噪产生的未来表征，再供动作解码器使用。 附录说明成功评分允许部分得分，不能都理解为完整成功率。未加入人类视频时，迁移指令遵循为 0%；跨具身对应是隐式学习。
-
 ## FluxVLA Engine: A One-Stop VLA Engineering Platform for Embodied Intelligence
 
 - [arXiv 2609.17210](https://arxiv.org/abs/2609.17210) · v2 · [最新归档](../daily/2026-10-23.zh-CN.md#arxiv-2609.17210)
@@ -1879,13 +3825,6 @@ FluxVLA 统一策略数据、训练、评估与机器人执行接口。本次大
 - 收录历史: [2026-10-22 (v1, new)](../daily/2026-10-22.zh-CN.md#arxiv-2610.30117)
 
 匹配消融支持接触力历史对力敏感操作的作用，但增益手设且部分接触力更大，不能概括为更安全。
-
-## GeoMem-VLA: Internalizing 3D Scene Understanding into Temporal Memory for Vision-Language-Action Models
-
-- [arXiv 2610.29866](https://arxiv.org/abs/2610.29866) · v1 · [最新归档](../daily/2026-10-22.zh-CN.md#arxiv-2610.29866)
-- 收录历史: [2026-10-22 (v1, new)](../daily/2026-10-22.zh-CN.md#arxiv-2610.29866)
-
-仅训练时使用的几何监督与时序记忆改善了同底座 VLA；各基准专门适配且记忆逐回合清空，限制了泛化与记忆结论。
 
 ## Relational Geometry Forcing for World Action Models
 
