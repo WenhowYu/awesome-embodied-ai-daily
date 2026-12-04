@@ -2,7 +2,84 @@
 
 [English](world-models.md) | [简体中文](world-models.zh-CN.md) | [所有主题](README.zh-CN.md)
 
-570 篇独立论文。以下为导航摘要；完整数值、实验限制与代码状态见每日归档。
+581 篇独立论文。以下为导航摘要；完整数值、实验限制与代码状态见每日归档。
+
+## WAX: Grounding World-Action Representation for Cross-Embodiment Robot Learning
+
+- [arXiv 2612.06185](https://arxiv.org/abs/2612.06185) · v1 · [最新归档](../daily/2026-12-04.zh-CN.md#arxiv-2612.06185)
+- 收录历史: [2026-12-04 (v1, new)](../daily/2026-12-04.zh-CN.md#arxiv-2612.06185)
+
+WAX 先对齐人类和机器人共享的末端运动，再引入本体特定动力学。
+
+## Aligning Imagination to Action: Self-Imagination Post-Training for World Action Models
+
+- [arXiv 2612.06153](https://arxiv.org/abs/2612.06153) · v1 · [最新归档](../daily/2026-12-04.zh-CN.md#arxiv-2612.06153)
+- 收录历史: [2026-12-04 (v1, new)](../daily/2026-12-04.zh-CN.md#arxiv-2612.06153)
+
+自想象后训练把 WAM 监督从匹配录制观测转向其逆动力学专家能执行的未来。
+
+## Beyond Joint Generation: Learning Visual--Action Consistency in World Action Models for Cross-Embodiment Navigation
+
+- [arXiv 2612.05977](https://arxiv.org/abs/2612.05977) · v1 · [最新归档](../daily/2026-12-04.zh-CN.md#arxiv-2612.05977)
+- 收录历史: [2026-12-04 (v1, new)](../daily/2026-12-04.zh-CN.md#arxiv-2612.05977)
+
+NaviX-WAM 显式监督共同生成的未来图像与路径点动作的一致性。
+
+## Next-WAM: Any-to-any World Action Model for Robotic Manipulation
+
+- [arXiv 2612.05971](https://arxiv.org/abs/2612.05971) · v1 · [最新归档](../daily/2026-12-04.zh-CN.md#arxiv-2612.05971)
+- 收录历史: [2026-12-04 (v1, new)](../daily/2026-12-04.zh-CN.md#arxiv-2612.05971)
+
+Next-WAM 在机器人操作中研究任意模态到任意模态的世界动作学习。
+
+## Cosmos as a Few-Shot Robot Learner
+
+- [arXiv 2612.05803](https://arxiv.org/abs/2612.05803) · v1 · [最新归档](../daily/2026-12-04.zh-CN.md#arxiv-2612.05803)
+- 收录历史: [2026-12-04 (v1, new)](../daily/2026-12-04.zh-CN.md#arxiv-2612.05803)
+
+该工作评估 Cosmos 用于少样本机器人学习。
+
+## WBench-Long: Benchmarking Interactive World Models from Minute to Hour
+
+- [arXiv 2612.05396](https://arxiv.org/abs/2612.05396) · v1 · [最新归档](../daily/2026-12-04.zh-CN.md#arxiv-2612.05396)
+- 收录历史: [2026-12-04 (v1, new)](../daily/2026-12-04.zh-CN.md#arxiv-2612.05396)
+
+WBench-Long 在统一脚本的导航回合中评估局部运动和可验证重访。
+
+## CrossWAM: Imagine, Execute, Refine for Zero-Shot Cross-Embodiment Manipulation
+
+- [arXiv 2612.05268](https://arxiv.org/abs/2612.05268) · v1 · [最新归档](../daily/2026-12-04.zh-CN.md#arxiv-2612.05268)
+- 收录历史: [2026-12-04 (v1, new)](../daily/2026-12-04.zh-CN.md#arxiv-2612.05268)
+
+CrossWAM 将结果想象、目标本体执行和反馈修正分为三个阶段。
+
+## GRIPWorld: Interaction-Aware Robot World Modeling with Single-Pass Geometric Guidance
+
+- [arXiv 2612.04926](https://arxiv.org/abs/2612.04926) · v1 · [最新归档](../daily/2026-12-04.zh-CN.md#arxiv-2612.04926)
+- 收录历史: [2026-12-04 (v1, new)](../daily/2026-12-04.zh-CN.md#arxiv-2612.04926)
+
+GRIPWorld 用单次未来深度预测和交互区域监督引导 RGB 世界模型去噪。
+
+## SimWorld as Policy: Reconstructed Worlds for Execution-Time Action Evaluation
+
+- [arXiv 2612.04911](https://arxiv.org/abs/2612.04911) · v1 · [最新归档](../daily/2026-12-04.zh-CN.md#arxiv-2612.04911)
+- 收录历史: [2026-12-04 (v1, new)](../daily/2026-12-04.zh-CN.md#arxiv-2612.04911)
+
+SimWorld 重建任务几何，并行评估小范围候选扰动，执行短前缀后刷新观测。
+
+## Continual Imitation Learning in World Action Models: Understanding Forgetting Across Modules
+
+- [arXiv 2612.04886](https://arxiv.org/abs/2612.04886) · v1 · [最新归档](../daily/2026-12-04.zh-CN.md#arxiv-2612.04886)
+- 收录历史: [2026-12-04 (v1, new)](../daily/2026-12-04.zh-CN.md#arxiv-2612.04886)
+
+该工作定位世界动作模型各模块之间的持续学习遗忘，并研究哪些参数应保留或适配。
+
+## RAR: Rate-Adaptive Rollout for Time-Consistent Interactive World Models
+
+- [arXiv 2610.16302](https://arxiv.org/abs/2610.16302) · v2 · [最新归档](../daily/2026-12-04.zh-CN.md#arxiv-2610.16302)
+- 收录历史: [2026-12-04 (v2, revised)](../daily/2026-12-04.zh-CN.md#arxiv-2610.16302)
+
+修订新增绝对速度一致性、LPIPS，以及去除样本过滤或回归校准的检查。
 
 ## SomaWAM: Learning How the Body Meets the World
 

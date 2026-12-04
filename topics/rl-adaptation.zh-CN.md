@@ -2,7 +2,49 @@
 
 [English](rl-adaptation.md) | [简体中文](rl-adaptation.zh-CN.md) | [所有主题](README.zh-CN.md)
 
-451 篇独立论文。以下为导航摘要；完整数值、实验限制与代码状态见每日归档。
+457 篇独立论文。以下为导航摘要；完整数值、实验限制与代码状态见每日归档。
+
+## Agentic Data Curation: Coding Agents Can Train Policies to Privileged-Code Success Rates
+
+- [arXiv 2612.06252](https://arxiv.org/abs/2612.06252) · v1 · [最新归档](../daily/2026-12-04.zh-CN.md#arxiv-2612.06252)
+- 收录历史: [2026-12-04 (v1, new)](../daily/2026-12-04.zh-CN.md#arxiv-2612.06252)
+
+Agentic Data Curation 迭代修改仿真示教代码、训练学生并分析失败。
+
+## LoopEngine: Recursive Self-Improvement of Generalist Robot Policies from Deployment Rollouts
+
+- [arXiv 2612.06147](https://arxiv.org/abs/2612.06147) · v1 · [最新归档](../daily/2026-12-04.zh-CN.md#arxiv-2612.06147)
+- 收录历史: [2026-12-04 (v1, new)](../daily/2026-12-04.zh-CN.md#arxiv-2612.06147)
+
+LoopEngine 使用部署中的成功和失败轨迹，以二元结局做迭代后训练。
+
+## Agentic Hill Climbing: Test-Time Policy Optimization for Robot Learning
+
+- [arXiv 2612.05579](https://arxiv.org/abs/2612.05579) · v1 · [最新归档](../daily/2026-12-04.zh-CN.md#arxiv-2612.05579)
+- 收录历史: [2026-12-04 (v1, new)](../daily/2026-12-04.zh-CN.md#arxiv-2612.05579)
+
+Agentic Hill Climbing 研究用智能体指导的迭代修改做机器人策略测试时优化。
+
+## Dual-Channel Human Intervention Learning and Variable Residual Authority for Frozen-VLA Residual RL
+
+- [arXiv 2612.05206](https://arxiv.org/abs/2612.05206) · v1 · [最新归档](../daily/2026-12-04.zh-CN.md#arxiv-2612.05206)
+- 收录历史: [2026-12-04 (v1, new)](../daily/2026-12-04.zh-CN.md#arxiv-2612.05206)
+
+DC-HIL 分别监督残差纠正、降低接管前动作价值；VRA 自适应残差修正范围。
+
+## Diagnosis-Guided Recovery from Curriculum Stalls in Agentic Robot Reinforcement Learning
+
+- [arXiv 2612.05022](https://arxiv.org/abs/2612.05022) · v1 · [最新归档](../daily/2026-12-04.zh-CN.md#arxiv-2612.05022)
+- 收录历史: [2026-12-04 (v1, new)](../daily/2026-12-04.zh-CN.md#arxiv-2612.05022)
+
+CADRE 通过可验证的物理里程碑与独立可修改的奖励势函数诊断并修复课程卡点。
+
+## RoboDrop: Curating VLA Post-Training Data via Local Gradient Compatibility
+
+- [arXiv 2609.10021](https://arxiv.org/abs/2609.10021) · v2 · [最新归档](../daily/2026-12-04.zh-CN.md#arxiv-2609.10021)
+- 收录历史: [2026-12-04 (v2, revised)](../daily/2026-12-04.zh-CN.md#arxiv-2609.10021)
+
+修订新增参考动作模式敏感性、干净数据上的 BIC 选择与梯度打分消融。
 
 ## Reward-Tilted Noise for Generative Robot Policies
 

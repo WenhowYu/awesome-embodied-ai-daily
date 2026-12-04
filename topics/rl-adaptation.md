@@ -2,7 +2,49 @@
 
 [English](rl-adaptation.md) | [简体中文](rl-adaptation.zh-CN.md) | [All topics](README.md)
 
-451 unique papers. These are navigation summaries; consult the daily entries for full metrics, caveats, and code status.
+457 unique papers. These are navigation summaries; consult the daily entries for full metrics, caveats, and code status.
+
+## Agentic Data Curation: Coding Agents Can Train Policies to Privileged-Code Success Rates
+
+- [arXiv 2612.06252](https://arxiv.org/abs/2612.06252) · v1 · [Latest entry](../daily/2026-12-04.md#arxiv-2612.06252)
+- Coverage history: [2026-12-04 (v1, new)](../daily/2026-12-04.md#arxiv-2612.06252)
+
+Agentic Data Curation iterates over simulator demonstration code, student training and failure analysis.
+
+## LoopEngine: Recursive Self-Improvement of Generalist Robot Policies from Deployment Rollouts
+
+- [arXiv 2612.06147](https://arxiv.org/abs/2612.06147) · v1 · [Latest entry](../daily/2026-12-04.md#arxiv-2612.06147)
+- Coverage history: [2026-12-04 (v1, new)](../daily/2026-12-04.md#arxiv-2612.06147)
+
+LoopEngine iterates post-training on both deployment successes and failures using binary task outcomes.
+
+## Agentic Hill Climbing: Test-Time Policy Optimization for Robot Learning
+
+- [arXiv 2612.05579](https://arxiv.org/abs/2612.05579) · v1 · [Latest entry](../daily/2026-12-04.md#arxiv-2612.05579)
+- Coverage history: [2026-12-04 (v1, new)](../daily/2026-12-04.md#arxiv-2612.05579)
+
+Agentic Hill Climbing studies test-time improvement of a robot policy by iterative agent-guided changes.
+
+## Dual-Channel Human Intervention Learning and Variable Residual Authority for Frozen-VLA Residual RL
+
+- [arXiv 2612.05206](https://arxiv.org/abs/2612.05206) · v1 · [Latest entry](../daily/2026-12-04.md#arxiv-2612.05206)
+- Coverage history: [2026-12-04 (v1, new)](../daily/2026-12-04.md#arxiv-2612.05206)
+
+DC-HIL separately supervises residual corrections and penalizes actions before takeover, while VRA learns the correction bound.
+
+## Diagnosis-Guided Recovery from Curriculum Stalls in Agentic Robot Reinforcement Learning
+
+- [arXiv 2612.05022](https://arxiv.org/abs/2612.05022) · v1 · [Latest entry](../daily/2026-12-04.md#arxiv-2612.05022)
+- Coverage history: [2026-12-04 (v1, new)](../daily/2026-12-04.md#arxiv-2612.05022)
+
+CADRE uses verifiable physical milestones and separate editable reward potentials to identify and repair stalled curriculum transitions.
+
+## RoboDrop: Curating VLA Post-Training Data via Local Gradient Compatibility
+
+- [arXiv 2609.10021](https://arxiv.org/abs/2609.10021) · v2 · [Latest entry](../daily/2026-12-04.md#arxiv-2609.10021)
+- Coverage history: [2026-12-04 (v2, revised)](../daily/2026-12-04.md#arxiv-2609.10021)
+
+The revision adds sensitivity to reference action modes, clean-data BIC behavior and gradient-scoring ablations.
 
 ## Reward-Tilted Noise for Generative Robot Policies
 

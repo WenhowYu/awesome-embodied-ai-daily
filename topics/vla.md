@@ -2,7 +2,84 @@
 
 [English](vla.md) | [简体中文](vla.zh-CN.md) | [All topics](README.md)
 
-476 unique papers. These are navigation summaries; consult the daily entries for full metrics, caveats, and code status.
+487 unique papers. These are navigation summaries; consult the daily entries for full metrics, caveats, and code status.
+
+## SageVLA-A2: Zero-Shot Instruction Following with Unified Autoregressive Reasoning
+
+- [arXiv 2612.06090](https://arxiv.org/abs/2612.06090) · v1 · [Latest entry](../daily/2026-12-04.md#arxiv-2612.06090)
+- Coverage history: [2026-12-04 (v1, new)](../daily/2026-12-04.md#arxiv-2612.06090)
+
+SageVLA-A2 shares an autoregressive backbone for visual history, reasoning and discrete actions, with a flow-matching decoder for continuous motion.
+
+## Fast-RUA: Post-Training a Real-Time Robot-Use Agent
+
+- [arXiv 2612.06021](https://arxiv.org/abs/2612.06021) · v1 · [Latest entry](../daily/2026-12-04.md#arxiv-2612.06021)
+- Coverage history: [2026-12-04 (v1, new)](../daily/2026-12-04.md#arxiv-2612.06021)
+
+Fast-RUA post-trains Qwen3.8-27B with dedicated 3D tools, concise expert-trace SFT, VQA co-training and online LIBERO RL.
+
+## Learning Task Completion: Unified Training for VLA and Egocentric Video
+
+- [arXiv 2612.05789](https://arxiv.org/abs/2612.05789) · v1 · [Latest entry](../daily/2026-12-04.md#arxiv-2612.05789)
+- Coverage history: [2026-12-04 (v1, new)](../daily/2026-12-04.md#arxiv-2612.05789)
+
+CREST supervises progress and explicit stopping in VLA and egocentric video learning.
+
+## Think Less, Act Better: Adaptive Reasoning for Vision-Language-Action Models
+
+- [arXiv 2612.05733](https://arxiv.org/abs/2612.05733) · v1 · [Latest entry](../daily/2026-12-04.md#arxiv-2612.05733)
+- Coverage history: [2026-12-04 (v1, new)](../daily/2026-12-04.md#arxiv-2612.05733)
+
+The work adapts reasoning effort within a VLA rather than applying the same reasoning budget to every decision.
+
+## CLOSURE-VLA: Narrow Visual States for Efficient Robot Policies
+
+- [arXiv 2612.05230](https://arxiv.org/abs/2612.05230) · v1 · [Latest entry](../daily/2026-12-04.md#arxiv-2612.05230)
+- Coverage history: [2026-12-04 (v1, new)](../daily/2026-12-04.md#arxiv-2612.05230)
+
+CLOSURE-VLA uses a compact visual state interface for efficient policy control.
+
+## From Visual Questions to Execution: Learning Embodied Agents via Evidence-Grounded Agentic Post-Training
+
+- [arXiv 2612.05163](https://arxiv.org/abs/2612.05163) · v1 · [Latest entry](../daily/2026-12-04.md#arxiv-2612.05163)
+- Coverage history: [2026-12-04 (v1, new)](../daily/2026-12-04.md#arxiv-2612.05163)
+
+The study connects evidence-grounded visual questions with embodied execution through agentic post-training.
+
+## HuGEM: A Humanoid Manipulation Dataset with Paired Goal- and Execution-Level Instructions
+
+- [arXiv 2612.05026](https://arxiv.org/abs/2612.05026) · v1 · [Latest entry](../daily/2026-12-04.md#arxiv-2612.05026)
+- Coverage history: [2026-12-04 (v1, new)](../daily/2026-12-04.md#arxiv-2612.05026)
+
+HuGEM pairs the same humanoid demonstrations with goal-level and execution-level descriptions.
+
+## Lower Cost, Better Actions: ManipISA for Open-Weight Robot Agents
+
+- [arXiv 2612.05002](https://arxiv.org/abs/2612.05002) · v1 · [Latest entry](../daily/2026-12-04.md#arxiv-2612.05002)
+- Coverage history: [2026-12-04 (v1, new)](../daily/2026-12-04.md#arxiv-2612.05002)
+
+ManipISA inserts an interaction and action-semantics layer between an open-weight planner and robot execution.
+
+## Repair2Skill: A Vision-Language-Action Framework for Robotic Furniture Repair
+
+- [arXiv 2612.04796](https://arxiv.org/abs/2612.04796) · v1 · [Latest entry](../daily/2026-12-04.md#arxiv-2612.04796)
+- Coverage history: [2026-12-04 (v1, new)](../daily/2026-12-04.md#arxiv-2612.04796)
+
+Repair2Skill combines damage detection, dependency reasoning and constrained repair planning.
+
+## LangSteer: Inference-Time Steering of Generative Policies with Language-Derived Value Maps
+
+- [arXiv 2612.04646](https://arxiv.org/abs/2612.04646) · v1 · [Latest entry](../daily/2026-12-04.md#arxiv-2612.04646)
+- Coverage history: [2026-12-04 (v1, new)](../daily/2026-12-04.md#arxiv-2612.04646)
+
+LangSteer separates language-to-scene value maps from a generative motion policy, steering samples at inference.
+
+## InSync: Aligning System 1 and System 2 in Agentic Robotics via Reinforcement Learning
+
+- [arXiv 2612.04415](https://arxiv.org/abs/2612.04415) · v1 · [Latest entry](../daily/2026-12-04.md#arxiv-2612.04415)
+- Coverage history: [2026-12-04 (v1, new)](../daily/2026-12-04.md#arxiv-2612.04415)
+
+InSync applies turn-level RL to a VLM planner using pre-action expected-state and post-action outcome rewards from a training-only verifier.
 
 ## AnyH: One Action-Chunking Policy for Any Execution Horizon
 

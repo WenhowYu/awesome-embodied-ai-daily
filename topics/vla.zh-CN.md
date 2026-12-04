@@ -2,7 +2,84 @@
 
 [English](vla.md) | [简体中文](vla.zh-CN.md) | [所有主题](README.zh-CN.md)
 
-476 篇独立论文。以下为导航摘要；完整数值、实验限制与代码状态见每日归档。
+487 篇独立论文。以下为导航摘要；完整数值、实验限制与代码状态见每日归档。
+
+## SageVLA-A2: Zero-Shot Instruction Following with Unified Autoregressive Reasoning
+
+- [arXiv 2612.06090](https://arxiv.org/abs/2612.06090) · v1 · [最新归档](../daily/2026-12-04.zh-CN.md#arxiv-2612.06090)
+- 收录历史: [2026-12-04 (v1, new)](../daily/2026-12-04.zh-CN.md#arxiv-2612.06090)
+
+SageVLA-A2 用共享自回归骨干处理视觉历史、推理和离散动作，再用流匹配解码连续控制。
+
+## Fast-RUA: Post-Training a Real-Time Robot-Use Agent
+
+- [arXiv 2612.06021](https://arxiv.org/abs/2612.06021) · v1 · [最新归档](../daily/2026-12-04.zh-CN.md#arxiv-2612.06021)
+- 收录历史: [2026-12-04 (v1, new)](../daily/2026-12-04.zh-CN.md#arxiv-2612.06021)
+
+Fast-RUA 为 Qwen3.8-27B 配三维感知工具，做精简专家轨迹 SFT 与 VQA 混合训练，再用 LIBERO 在线 RL。
+
+## Learning Task Completion: Unified Training for VLA and Egocentric Video
+
+- [arXiv 2612.05789](https://arxiv.org/abs/2612.05789) · v1 · [最新归档](../daily/2026-12-04.zh-CN.md#arxiv-2612.05789)
+- 收录历史: [2026-12-04 (v1, new)](../daily/2026-12-04.zh-CN.md#arxiv-2612.05789)
+
+CREST 在 VLA 与第一视角视频学习中监督进度与明确停止条件。
+
+## Think Less, Act Better: Adaptive Reasoning for Vision-Language-Action Models
+
+- [arXiv 2612.05733](https://arxiv.org/abs/2612.05733) · v1 · [最新归档](../daily/2026-12-04.zh-CN.md#arxiv-2612.05733)
+- 收录历史: [2026-12-04 (v1, new)](../daily/2026-12-04.zh-CN.md#arxiv-2612.05733)
+
+该工作在 VLA 内自适应分配推理量，而非对每一步采用同样的推理预算。
+
+## CLOSURE-VLA: Narrow Visual States for Efficient Robot Policies
+
+- [arXiv 2612.05230](https://arxiv.org/abs/2612.05230) · v1 · [最新归档](../daily/2026-12-04.zh-CN.md#arxiv-2612.05230)
+- 收录历史: [2026-12-04 (v1, new)](../daily/2026-12-04.zh-CN.md#arxiv-2612.05230)
+
+CLOSURE-VLA 通过紧凑视觉状态接口提高策略控制效率。
+
+## From Visual Questions to Execution: Learning Embodied Agents via Evidence-Grounded Agentic Post-Training
+
+- [arXiv 2612.05163](https://arxiv.org/abs/2612.05163) · v1 · [最新归档](../daily/2026-12-04.zh-CN.md#arxiv-2612.05163)
+- 收录历史: [2026-12-04 (v1, new)](../daily/2026-12-04.zh-CN.md#arxiv-2612.05163)
+
+该工作通过智能体后训练连接有证据依据的视觉问答与具身执行。
+
+## HuGEM: A Humanoid Manipulation Dataset with Paired Goal- and Execution-Level Instructions
+
+- [arXiv 2612.05026](https://arxiv.org/abs/2612.05026) · v1 · [最新归档](../daily/2026-12-04.zh-CN.md#arxiv-2612.05026)
+- 收录历史: [2026-12-04 (v1, new)](../daily/2026-12-04.zh-CN.md#arxiv-2612.05026)
+
+HuGEM 为同一批人形机器人示教同时标注目标级和执行细节级指令。
+
+## Lower Cost, Better Actions: ManipISA for Open-Weight Robot Agents
+
+- [arXiv 2612.05002](https://arxiv.org/abs/2612.05002) · v1 · [最新归档](../daily/2026-12-04.zh-CN.md#arxiv-2612.05002)
+- 收录历史: [2026-12-04 (v1, new)](../daily/2026-12-04.zh-CN.md#arxiv-2612.05002)
+
+ManipISA 在开放权重规划器与机器人执行之间加入具有动作语义的交互层。
+
+## Repair2Skill: A Vision-Language-Action Framework for Robotic Furniture Repair
+
+- [arXiv 2612.04796](https://arxiv.org/abs/2612.04796) · v1 · [最新归档](../daily/2026-12-04.zh-CN.md#arxiv-2612.04796)
+- 收录历史: [2026-12-04 (v1, new)](../daily/2026-12-04.zh-CN.md#arxiv-2612.04796)
+
+Repair2Skill 结合损伤检测、依赖关系推理和约束维修规划。
+
+## LangSteer: Inference-Time Steering of Generative Policies with Language-Derived Value Maps
+
+- [arXiv 2612.04646](https://arxiv.org/abs/2612.04646) · v1 · [最新归档](../daily/2026-12-04.zh-CN.md#arxiv-2612.04646)
+- 收录历史: [2026-12-04 (v1, new)](../daily/2026-12-04.zh-CN.md#arxiv-2612.04646)
+
+LangSteer 将语言到场景价值图与生成式动作策略解耦，在推理时引导采样。
+
+## InSync: Aligning System 1 and System 2 in Agentic Robotics via Reinforcement Learning
+
+- [arXiv 2612.04415](https://arxiv.org/abs/2612.04415) · v1 · [最新归档](../daily/2026-12-04.zh-CN.md#arxiv-2612.04415)
+- 收录历史: [2026-12-04 (v1, new)](../daily/2026-12-04.zh-CN.md#arxiv-2612.04415)
+
+InSync 用仅训练时可见的状态验证器提供执行前预期与执行后结果奖励，对 VLM 规划器做逐轮强化学习。
 
 ## AnyH: One Action-Chunking Policy for Any Execution Horizon
 

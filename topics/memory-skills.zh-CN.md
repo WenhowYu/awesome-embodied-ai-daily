@@ -2,7 +2,84 @@
 
 [English](memory-skills.md) | [简体中文](memory-skills.zh-CN.md) | [所有主题](README.zh-CN.md)
 
-596 篇独立论文。以下为导航摘要；完整数值、实验限制与代码状态见每日归档。
+607 篇独立论文。以下为导航摘要；完整数值、实验限制与代码状态见每日归档。
+
+## Act with Sight, Verify by Touch: Adapting VLAs to Object Insertion via Tactile Memory Retrieval
+
+- [arXiv 2612.05625](https://arxiv.org/abs/2612.05625) · v1 · [最新归档](../daily/2026-12-04.zh-CN.md#arxiv-2612.05625)
+- 收录历史: [2026-12-04 (v1, new)](../daily/2026-12-04.zh-CN.md#arxiv-2612.05625)
+
+TACMI 用历史力触觉原语的近邻检索重排 VLA 候选动作，不把触觉输入 VLA。
+
+## Pass-Critic: A Phase-Semantic Critic with Online-to-Offline Memory for Deployed Vision-Language-Action Policies
+
+- [arXiv 2612.05317](https://arxiv.org/abs/2612.05317) · v1 · [最新归档](../daily/2026-12-04.zh-CN.md#arxiv-2612.05317)
+- 收录历史: [2026-12-04 (v1, new)](../daily/2026-12-04.zh-CN.md#arxiv-2612.05317)
+
+Pass-Critic 将动作块分为推进中、过早、重复或不可行，据此更新证据或有限重采样；阶段对齐记忆复用历史判断。
+
+## Robots Should Not Start Over
+
+- [arXiv 2612.05284](https://arxiv.org/abs/2612.05284) · v1 · [最新归档](../daily/2026-12-04.zh-CN.md#arxiv-2612.05284)
+- 收录历史: [2026-12-04 (v1, new)](../daily/2026-12-04.zh-CN.md#arxiv-2612.05284)
+
+SnowBall 把执行记录提炼为带适用条件和证据的案例，由冻结 VLM 在后续任务中复用。
+
+## What Should an Embodied Policy Model Remember? Learning Policy-Sufficient Memory for Non-Markovian Robotic Control
+
+- [arXiv 2612.05151](https://arxiv.org/abs/2612.05151) · v1 · [最新归档](../daily/2026-12-04.zh-CN.md#arxiv-2612.05151)
+- 收录历史: [2026-12-04 (v1, new)](../daily/2026-12-04.zh-CN.md#arxiv-2612.05151)
+
+PSM 直接用策略目标学习固定容量记忆槽，由保留、写入、累积和遗忘操作更新。
+
+## RoboIntervene: A Dataset for Learning When to Step In and How to Recover Robot Policy Execution
+
+- [arXiv 2612.05133](https://arxiv.org/abs/2612.05133) · v1 · [最新归档](../daily/2026-12-04.zh-CN.md#arxiv-2612.05133)
+- 收录历史: [2026-12-04 (v1, new)](../daily/2026-12-04.zh-CN.md#arxiv-2612.05133)
+
+RoboIntervene 将策略自然发生的错误连到干预标签与从恢复的仿真状态执行成功的工具调用纠正。
+
+## HandoffSelect: External Skill Retrieval and World-Model-Guided Selection for Robotic Manipulation
+
+- [arXiv 2612.05107](https://arxiv.org/abs/2612.05107) · v1 · [最新归档](../daily/2026-12-04.zh-CN.md#arxiv-2612.05107)
+- 收录历史: [2026-12-04 (v1, new)](../daily/2026-12-04.zh-CN.md#arxiv-2612.05107)
+
+HandoffSelect 在发现能力缺口后检索并测试外部技能，再用世界模型在相似技能间选择。
+
+## Learning Reusable Actions from Demonstrations via Sparse Coding
+
+- [arXiv 2612.05023](https://arxiv.org/abs/2612.05023) · v1 · [最新归档](../daily/2026-12-04.zh-CN.md#arxiv-2612.05023)
+- 收录历史: [2026-12-04 (v1, new)](../daily/2026-12-04.zh-CN.md#arxiv-2612.05023)
+
+用稀疏 LoRA 适配器组合形成学习得到的动作组件字典，并训练路由器。
+
+## ToolCraft: Learning State-Changing Manipulation Skills For Robotic Tool Use
+
+- [arXiv 2612.04995](https://arxiv.org/abs/2612.04995) · v1 · [最新归档](../daily/2026-12-04.zh-CN.md#arxiv-2612.04995)
+- 收录历史: [2026-12-04 (v1, new)](../daily/2026-12-04.zh-CN.md#arxiv-2612.04995)
+
+ToolCraft 将工具操作原语拆为作用位置与交互方式，从示教中提取可复用技能模式。
+
+## PAT: A Local Physical Agent That Teaches Its Own VLA
+
+- [arXiv 2612.04896](https://arxiv.org/abs/2612.04896) · v1 · [最新归档](../daily/2026-12-04.zh-CN.md#arxiv-2612.04896)
+- 收录历史: [2026-12-04 (v1, new)](../daily/2026-12-04.zh-CN.md#arxiv-2612.04896)
+
+PAT 让 VLA 学习执行上层规划器的子目标，再蒸馏本地规划器。
+
+## ReTrace: Cross-Stage Failure Attribution for Self-Improving Robotic Manipulation
+
+- [arXiv 2610.15814](https://arxiv.org/abs/2610.15814) · v2 · [最新归档](../daily/2026-12-04.zh-CN.md#arxiv-2610.15814)
+- 收录历史: [2026-12-04 (v2, revised)](../daily/2026-12-04.zh-CN.md#arxiv-2610.15814)
+
+修订扩展 ReTrace 真机评估，分开消融失败归因和渐进改进。
+
+## PICA: Make $π_{0.5}$ Learn to Call Astra for Reliable and Efficient Robot Manipulation
+
+- [arXiv 2610.14117](https://arxiv.org/abs/2610.14117) · v2 · [最新归档](../daily/2026-12-04.zh-CN.md#arxiv-2610.14117)
+- 收录历史: [2026-12-04 (v2, revised)](../daily/2026-12-04.zh-CN.md#arxiv-2610.14117)
+
+修订扩充 PICA 的求援策略、首次告警分析和经验引导恢复。
 
 ## Fast and Adaptive Visual Memory for Video and World Models
 

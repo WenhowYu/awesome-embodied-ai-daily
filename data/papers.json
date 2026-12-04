@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "latest_covered_announcement": "2026-12-03",
+  "latest_covered_announcement": "2026-12-04",
   "results_note": "All numerical results are author-reported; summaries are not independent reproductions.",
   "editions": {
     "2026-10-19": {
@@ -155,6 +155,11 @@
     },
     "2026-12-03": {
       "new": 66,
+      "revised": 7,
+      "supplemental": 0
+    },
+    "2026-12-04": {
+      "new": 54,
       "revised": 7,
       "supplemental": 0
     }
@@ -38176,6 +38181,1111 @@
         }
       ],
       "latest_covered": "2026-12-03"
+    },
+    {
+      "id": "2612.04935",
+      "title": "PingParty: Real-Time Coordination of Embodied Agent Teams",
+      "topics": [
+        "evaluation"
+      ],
+      "summary_en": "PingParty makes a shared simulated world continue while embodied agents deliberate and communicate.",
+      "summary_zh": "PingParty 在多个具身智能体推理与交流时让共享仿真世界继续运行。",
+      "history": [
+        {
+          "date": "2026-12-04",
+          "version": "v1",
+          "status": "new",
+          "announcement_date": "2026-12-04"
+        }
+      ],
+      "latest_covered": "2026-12-04"
+    },
+    {
+      "id": "2612.05396",
+      "title": "WBench-Long: Benchmarking Interactive World Models from Minute to Hour",
+      "topics": [
+        "world-models"
+      ],
+      "summary_en": "WBench-Long scores local motion and verified revisits in shared scripted navigation sessions.",
+      "summary_zh": "WBench-Long 在统一脚本的导航回合中评估局部运动和可验证重访。",
+      "history": [
+        {
+          "date": "2026-12-04",
+          "version": "v1",
+          "status": "new",
+          "announcement_date": "2026-12-04"
+        }
+      ],
+      "latest_covered": "2026-12-04"
+    },
+    {
+      "id": "2605.20774",
+      "title": "VLA-REPLICA: A Low-Cost, Reproducible Benchmark for Real-World Evaluation of Vision-Language-Action Models",
+      "topics": [
+        "evaluation"
+      ],
+      "summary_en": "The revision substantially expands the real-robot protocol, specifying held-out object placements and separate OOD task variants.",
+      "summary_zh": "修订大幅扩充真机评估协议，明确留出物体位置与独立 OOD 任务变体。",
+      "history": [
+        {
+          "date": "2026-12-04",
+          "version": "v2",
+          "status": "revised",
+          "announcement_date": "2026-12-04",
+          "previous_version": "v1"
+        }
+      ],
+      "latest_covered": "2026-12-04"
+    },
+    {
+      "id": "2609.10021",
+      "title": "RoboDrop: Curating VLA Post-Training Data via Local Gradient Compatibility",
+      "topics": [
+        "rl-adaptation"
+      ],
+      "summary_en": "The revision adds sensitivity to reference action modes, clean-data BIC behavior and gradient-scoring ablations.",
+      "summary_zh": "修订新增参考动作模式敏感性、干净数据上的 BIC 选择与梯度打分消融。",
+      "history": [
+        {
+          "date": "2026-12-04",
+          "version": "v2",
+          "status": "revised",
+          "announcement_date": "2026-12-04",
+          "previous_version": "v1"
+        }
+      ],
+      "latest_covered": "2026-12-04"
+    },
+    {
+      "id": "2609.38401",
+      "title": "Memorize, Adapt, Ignore: Diagnosing Robot Learning Mechanisms under Training Data Variation",
+      "topics": [
+        "evaluation"
+      ],
+      "summary_en": "The revision adds an extended Stage 1 control and tracks scene and language alignment separately after adding the third task.",
+      "summary_zh": "修订新增延长第一阶段的对照，并分别追踪加入第三个任务后场景与语言表征的对齐。",
+      "history": [
+        {
+          "date": "2026-12-04",
+          "version": "v2",
+          "status": "revised",
+          "announcement_date": "2026-12-04",
+          "previous_version": "v1"
+        }
+      ],
+      "latest_covered": "2026-12-04"
+    },
+    {
+      "id": "2610.12457",
+      "title": "SpatialHarness: Augmenting Spatial Observability for Precise Robotic Manipulation",
+      "topics": [
+        "manipulation-transfer"
+      ],
+      "summary_en": "The revision expands structured geometry queries, physical task criteria and ablations of spatial inspection and scene synchronization.",
+      "summary_zh": "修订补充结构化几何查询、真机成功标准，以及空间检查与场景同步的消融。",
+      "history": [
+        {
+          "date": "2026-12-04",
+          "version": "v2",
+          "status": "revised",
+          "announcement_date": "2026-12-04",
+          "previous_version": "v1"
+        }
+      ],
+      "latest_covered": "2026-12-04"
+    },
+    {
+      "id": "2610.14117",
+      "title": "PICA: Make $π_{0.5}$ Learn to Call Astra for Reliable and Efficient Robot Manipulation",
+      "topics": [
+        "memory-skills"
+      ],
+      "summary_en": "The revision expands PICA's assistance-request policy, first-alarm analyses and experience-guided recovery.",
+      "summary_zh": "修订扩充 PICA 的求援策略、首次告警分析和经验引导恢复。",
+      "history": [
+        {
+          "date": "2026-12-04",
+          "version": "v2",
+          "status": "revised",
+          "announcement_date": "2026-12-04",
+          "previous_version": "v1"
+        }
+      ],
+      "latest_covered": "2026-12-04"
+    },
+    {
+      "id": "2610.15814",
+      "title": "ReTrace: Cross-Stage Failure Attribution for Self-Improving Robotic Manipulation",
+      "topics": [
+        "memory-skills"
+      ],
+      "summary_en": "The revision expands ReTrace's physical evaluation and separately ablates attribution and progressive improvement.",
+      "summary_zh": "修订扩展 ReTrace 真机评估，分开消融失败归因和渐进改进。",
+      "history": [
+        {
+          "date": "2026-12-04",
+          "version": "v2",
+          "status": "revised",
+          "announcement_date": "2026-12-04",
+          "previous_version": "v1"
+        }
+      ],
+      "latest_covered": "2026-12-04"
+    },
+    {
+      "id": "2610.16302",
+      "title": "RAR: Rate-Adaptive Rollout for Time-Consistent Interactive World Models",
+      "topics": [
+        "world-models"
+      ],
+      "summary_en": "The revision adds absolute speed agreement, LPIPS and checks without case filtering or regression calibration.",
+      "summary_zh": "修订新增绝对速度一致性、LPIPS，以及去除样本过滤或回归校准的检查。",
+      "history": [
+        {
+          "date": "2026-12-04",
+          "version": "v2",
+          "status": "revised",
+          "announcement_date": "2026-12-04",
+          "previous_version": "v1"
+        }
+      ],
+      "latest_covered": "2026-12-04"
+    },
+    {
+      "id": "2612.04415",
+      "title": "InSync: Aligning System 1 and System 2 in Agentic Robotics via Reinforcement Learning",
+      "topics": [
+        "vla"
+      ],
+      "summary_en": "InSync applies turn-level RL to a VLM planner using pre-action expected-state and post-action outcome rewards from a training-only verifier.",
+      "summary_zh": "InSync 用仅训练时可见的状态验证器提供执行前预期与执行后结果奖励，对 VLM 规划器做逐轮强化学习。",
+      "history": [
+        {
+          "date": "2026-12-04",
+          "version": "v1",
+          "status": "new",
+          "announcement_date": "2026-12-04"
+        }
+      ],
+      "latest_covered": "2026-12-04"
+    },
+    {
+      "id": "2612.04466",
+      "title": "CASC: Cross-Attention Safety Critic for Failure Prediction and Mitigation",
+      "topics": [
+        "evaluation"
+      ],
+      "summary_en": "CASC probes a driving VLA's cached representations to predict downstream failure categories and score alternative trajectories.",
+      "summary_zh": "CASC 从驾驶 VLA 的缓存表征预测下游失败类别，并给候选轨迹排序。",
+      "history": [
+        {
+          "date": "2026-12-04",
+          "version": "v1",
+          "status": "new",
+          "announcement_date": "2026-12-04"
+        }
+      ],
+      "latest_covered": "2026-12-04"
+    },
+    {
+      "id": "2612.04597",
+      "title": "An Integrated Framework for Robotic Assembly Sequence Discovery with Gripper-Aware Feasibility and Force-Guided Execution",
+      "topics": [
+        "manipulation-transfer"
+      ],
+      "summary_en": "Stable subassemblies form a search graph; gripper-aware feasibility checks, pushing, and force-guided assembly connect planning to execution.",
+      "summary_zh": "用稳定子组件构造搜索图，用夹爪可行性检查、推拨和力引导连接规划与执行。",
+      "history": [
+        {
+          "date": "2026-12-04",
+          "version": "v1",
+          "status": "new",
+          "announcement_date": "2026-12-04"
+        }
+      ],
+      "latest_covered": "2026-12-04"
+    },
+    {
+      "id": "2612.04646",
+      "title": "LangSteer: Inference-Time Steering of Generative Policies with Language-Derived Value Maps",
+      "topics": [
+        "vla"
+      ],
+      "summary_en": "LangSteer separates language-to-scene value maps from a generative motion policy, steering samples at inference.",
+      "summary_zh": "LangSteer 将语言到场景价值图与生成式动作策略解耦，在推理时引导采样。",
+      "history": [
+        {
+          "date": "2026-12-04",
+          "version": "v1",
+          "status": "new",
+          "announcement_date": "2026-12-04"
+        }
+      ],
+      "latest_covered": "2026-12-04"
+    },
+    {
+      "id": "2612.04702",
+      "title": "Teaching Robots to Grasp Unknown Objects using Foundation Models and Quality-Diversity Algorithms",
+      "topics": [
+        "manipulation-transfer"
+      ],
+      "summary_en": "An object mesh and pose from foundation models feed quality-diversity grasp search.",
+      "summary_zh": "基础模型提供物体网格和位姿，再用品质多样性算法搜索抓取。",
+      "history": [
+        {
+          "date": "2026-12-04",
+          "version": "v1",
+          "status": "new",
+          "announcement_date": "2026-12-04"
+        }
+      ],
+      "latest_covered": "2026-12-04"
+    },
+    {
+      "id": "2612.04728",
+      "title": "EgoArt: Learning 3D Articulation Affordances from Egocentric Human Interaction Videos",
+      "topics": [
+        "manipulation-transfer"
+      ],
+      "summary_en": "EgoArt maps a single RGB view and instruction to a part mask and 3D motion parameters, using egocentric hand trajectories as partial supervision.",
+      "summary_zh": "EgoArt 从单张 RGB 与指令预测部件掩码和三维运动参数，用第一视角手轨迹提供部分监督。",
+      "history": [
+        {
+          "date": "2026-12-04",
+          "version": "v1",
+          "status": "new",
+          "announcement_date": "2026-12-04"
+        }
+      ],
+      "latest_covered": "2026-12-04"
+    },
+    {
+      "id": "2612.04796",
+      "title": "Repair2Skill: A Vision-Language-Action Framework for Robotic Furniture Repair",
+      "topics": [
+        "vla"
+      ],
+      "summary_en": "Repair2Skill combines damage detection, dependency reasoning and constrained repair planning.",
+      "summary_zh": "Repair2Skill 结合损伤检测、依赖关系推理和约束维修规划。",
+      "history": [
+        {
+          "date": "2026-12-04",
+          "version": "v1",
+          "status": "new",
+          "announcement_date": "2026-12-04"
+        }
+      ],
+      "latest_covered": "2026-12-04"
+    },
+    {
+      "id": "2612.04817",
+      "title": "Wand3D: Arm-as-Wand Calibration and Canonical 3D Lifting for Camera-Transferable Robot Manipulation",
+      "topics": [
+        "manipulation-transfer"
+      ],
+      "summary_en": "Wand3D uses a task-independent arm sweep to recover external camera pose and align observations in a robot-frame grid.",
+      "summary_zh": "Wand3D 用与任务无关的机械臂扫描恢复外部相机位姿，并在机器人坐标系的网格中对齐观测。",
+      "history": [
+        {
+          "date": "2026-12-04",
+          "version": "v1",
+          "status": "new",
+          "announcement_date": "2026-12-04"
+        }
+      ],
+      "latest_covered": "2026-12-04"
+    },
+    {
+      "id": "2612.04832",
+      "title": "Flow Once, Act Many: Towards Zero-Step Flow Policies for Robot Manipulation",
+      "topics": [
+        "manipulation-transfer"
+      ],
+      "summary_en": "0-Flow reuses a previously estimated flow displacement over successive action chunks instead of querying the model at every chunk.",
+      "summary_zh": "0-Flow 跨多个动作块复用先前估计的流位移，不在每个块都调用模型。",
+      "history": [
+        {
+          "date": "2026-12-04",
+          "version": "v1",
+          "status": "new",
+          "announcement_date": "2026-12-04"
+        }
+      ],
+      "latest_covered": "2026-12-04"
+    },
+    {
+      "id": "2612.04886",
+      "title": "Continual Imitation Learning in World Action Models: Understanding Forgetting Across Modules",
+      "topics": [
+        "world-models"
+      ],
+      "summary_en": "The study localizes continual-learning forgetting to interacting WAM modules and investigates where to preserve or adapt parameters.",
+      "summary_zh": "该工作定位世界动作模型各模块之间的持续学习遗忘，并研究哪些参数应保留或适配。",
+      "history": [
+        {
+          "date": "2026-12-04",
+          "version": "v1",
+          "status": "new",
+          "announcement_date": "2026-12-04"
+        }
+      ],
+      "latest_covered": "2026-12-04"
+    },
+    {
+      "id": "2612.04896",
+      "title": "PAT: A Local Physical Agent That Teaches Its Own VLA",
+      "topics": [
+        "memory-skills"
+      ],
+      "summary_en": "PAT trains its VLA to execute hierarchical planner subgoals, then distills an on-device planner.",
+      "summary_zh": "PAT 让 VLA 学习执行上层规划器的子目标，再蒸馏本地规划器。",
+      "history": [
+        {
+          "date": "2026-12-04",
+          "version": "v1",
+          "status": "new",
+          "announcement_date": "2026-12-04"
+        }
+      ],
+      "latest_covered": "2026-12-04"
+    },
+    {
+      "id": "2612.04911",
+      "title": "SimWorld as Policy: Reconstructed Worlds for Execution-Time Action Evaluation",
+      "topics": [
+        "world-models"
+      ],
+      "summary_en": "SimWorld reconstructs task geometry, evaluates bounded candidate perturbations in parallel, and executes a short prefix before refreshing observations.",
+      "summary_zh": "SimWorld 重建任务几何，并行评估小范围候选扰动，执行短前缀后刷新观测。",
+      "history": [
+        {
+          "date": "2026-12-04",
+          "version": "v1",
+          "status": "new",
+          "announcement_date": "2026-12-04"
+        }
+      ],
+      "latest_covered": "2026-12-04"
+    },
+    {
+      "id": "2612.04919",
+      "title": "Post-Grasp Retrieval in Cluttered Scenes via Zero-Shot VLM-guided Spatial Reasoning and Active Perception",
+      "topics": [
+        "manipulation-transfer"
+      ],
+      "summary_en": "The method chooses a contact-aware extraction direction after grasping using voxel-based active perception and aggregated VLM judgments.",
+      "summary_zh": "该方法用体素主动感知和 VLM 判断聚合，在抓住物体后选择考虑接触关系的取出方向。",
+      "history": [
+        {
+          "date": "2026-12-04",
+          "version": "v1",
+          "status": "new",
+          "announcement_date": "2026-12-04"
+        }
+      ],
+      "latest_covered": "2026-12-04"
+    },
+    {
+      "id": "2612.04926",
+      "title": "GRIPWorld: Interaction-Aware Robot World Modeling with Single-Pass Geometric Guidance",
+      "topics": [
+        "world-models"
+      ],
+      "summary_en": "GRIPWorld guides RGB world-model denoising with a single-pass future-depth branch and interaction-region supervision.",
+      "summary_zh": "GRIPWorld 用单次未来深度预测和交互区域监督引导 RGB 世界模型去噪。",
+      "history": [
+        {
+          "date": "2026-12-04",
+          "version": "v1",
+          "status": "new",
+          "announcement_date": "2026-12-04"
+        }
+      ],
+      "latest_covered": "2026-12-04"
+    },
+    {
+      "id": "2612.04960",
+      "title": "FINEST: A Benchmark for Submillimeter Robotic Insertion with Exploratory Demonstrations and Force Feedback",
+      "topics": [
+        "evaluation"
+      ],
+      "summary_en": "FINEST varies clearances and exploratory demonstrations while exposing a common force-torque interface.",
+      "summary_zh": "FINEST 控制插入间隙和探索示教，并提供统一力矩与力反馈接口。",
+      "history": [
+        {
+          "date": "2026-12-04",
+          "version": "v1",
+          "status": "new",
+          "announcement_date": "2026-12-04"
+        }
+      ],
+      "latest_covered": "2026-12-04"
+    },
+    {
+      "id": "2612.04995",
+      "title": "ToolCraft: Learning State-Changing Manipulation Skills For Robotic Tool Use",
+      "topics": [
+        "memory-skills"
+      ],
+      "summary_en": "ToolCraft factorizes tool-use primitives into where to act and how to interact and learns reusable skill modes from demonstrations.",
+      "summary_zh": "ToolCraft 将工具操作原语拆为作用位置与交互方式，从示教中提取可复用技能模式。",
+      "history": [
+        {
+          "date": "2026-12-04",
+          "version": "v1",
+          "status": "new",
+          "announcement_date": "2026-12-04"
+        }
+      ],
+      "latest_covered": "2026-12-04"
+    },
+    {
+      "id": "2612.05002",
+      "title": "Lower Cost, Better Actions: ManipISA for Open-Weight Robot Agents",
+      "topics": [
+        "vla"
+      ],
+      "summary_en": "ManipISA inserts an interaction and action-semantics layer between an open-weight planner and robot execution.",
+      "summary_zh": "ManipISA 在开放权重规划器与机器人执行之间加入具有动作语义的交互层。",
+      "history": [
+        {
+          "date": "2026-12-04",
+          "version": "v1",
+          "status": "new",
+          "announcement_date": "2026-12-04"
+        }
+      ],
+      "latest_covered": "2026-12-04"
+    },
+    {
+      "id": "2612.05022",
+      "title": "Diagnosis-Guided Recovery from Curriculum Stalls in Agentic Robot Reinforcement Learning",
+      "topics": [
+        "rl-adaptation"
+      ],
+      "summary_en": "CADRE uses verifiable physical milestones and separate editable reward potentials to identify and repair stalled curriculum transitions.",
+      "summary_zh": "CADRE 通过可验证的物理里程碑与独立可修改的奖励势函数诊断并修复课程卡点。",
+      "history": [
+        {
+          "date": "2026-12-04",
+          "version": "v1",
+          "status": "new",
+          "announcement_date": "2026-12-04"
+        }
+      ],
+      "latest_covered": "2026-12-04"
+    },
+    {
+      "id": "2612.05023",
+      "title": "Learning Reusable Actions from Demonstrations via Sparse Coding",
+      "topics": [
+        "memory-skills"
+      ],
+      "summary_en": "Sparse combinations of LoRA adapters form a learned action-component dictionary with a learned router.",
+      "summary_zh": "用稀疏 LoRA 适配器组合形成学习得到的动作组件字典，并训练路由器。",
+      "history": [
+        {
+          "date": "2026-12-04",
+          "version": "v1",
+          "status": "new",
+          "announcement_date": "2026-12-04"
+        }
+      ],
+      "latest_covered": "2026-12-04"
+    },
+    {
+      "id": "2612.05026",
+      "title": "HuGEM: A Humanoid Manipulation Dataset with Paired Goal- and Execution-Level Instructions",
+      "topics": [
+        "vla"
+      ],
+      "summary_en": "HuGEM pairs the same humanoid demonstrations with goal-level and execution-level descriptions.",
+      "summary_zh": "HuGEM 为同一批人形机器人示教同时标注目标级和执行细节级指令。",
+      "history": [
+        {
+          "date": "2026-12-04",
+          "version": "v1",
+          "status": "new",
+          "announcement_date": "2026-12-04"
+        }
+      ],
+      "latest_covered": "2026-12-04"
+    },
+    {
+      "id": "2612.05027",
+      "title": "PEACH: Grasping Fast, Accelerating Objects with a VLA and High-Speed Vision",
+      "topics": [
+        "manipulation-transfer"
+      ],
+      "summary_en": "PEACH augments VLA action generation with explicit target motion estimates and high-rate observations.",
+      "summary_zh": "PEACH 把显式目标运动估计与高频观测接入 VLA 动作生成。",
+      "history": [
+        {
+          "date": "2026-12-04",
+          "version": "v1",
+          "status": "new",
+          "announcement_date": "2026-12-04"
+        }
+      ],
+      "latest_covered": "2026-12-04"
+    },
+    {
+      "id": "2612.05107",
+      "title": "HandoffSelect: External Skill Retrieval and World-Model-Guided Selection for Robotic Manipulation",
+      "topics": [
+        "memory-skills"
+      ],
+      "summary_en": "HandoffSelect retrieves and tests skills for a recognized capability gap, then uses world-model predictions to choose among overlapping skills.",
+      "summary_zh": "HandoffSelect 在发现能力缺口后检索并测试外部技能，再用世界模型在相似技能间选择。",
+      "history": [
+        {
+          "date": "2026-12-04",
+          "version": "v1",
+          "status": "new",
+          "announcement_date": "2026-12-04"
+        }
+      ],
+      "latest_covered": "2026-12-04"
+    },
+    {
+      "id": "2612.05133",
+      "title": "RoboIntervene: A Dataset for Learning When to Step In and How to Recover Robot Policy Execution",
+      "topics": [
+        "memory-skills"
+      ],
+      "summary_en": "RoboIntervene links naturally occurring policy errors to intervention labels and successful tool-call corrections from restored simulator states.",
+      "summary_zh": "RoboIntervene 将策略自然发生的错误连到干预标签与从恢复的仿真状态执行成功的工具调用纠正。",
+      "history": [
+        {
+          "date": "2026-12-04",
+          "version": "v1",
+          "status": "new",
+          "announcement_date": "2026-12-04"
+        }
+      ],
+      "latest_covered": "2026-12-04"
+    },
+    {
+      "id": "2612.05151",
+      "title": "What Should an Embodied Policy Model Remember? Learning Policy-Sufficient Memory for Non-Markovian Robotic Control",
+      "topics": [
+        "memory-skills"
+      ],
+      "summary_en": "PSM learns fixed-capacity slots updated by keep, write, accumulate and forget operators under the policy objective.",
+      "summary_zh": "PSM 直接用策略目标学习固定容量记忆槽，由保留、写入、累积和遗忘操作更新。",
+      "history": [
+        {
+          "date": "2026-12-04",
+          "version": "v1",
+          "status": "new",
+          "announcement_date": "2026-12-04"
+        }
+      ],
+      "latest_covered": "2026-12-04"
+    },
+    {
+      "id": "2612.05163",
+      "title": "From Visual Questions to Execution: Learning Embodied Agents via Evidence-Grounded Agentic Post-Training",
+      "topics": [
+        "vla"
+      ],
+      "summary_en": "The study connects evidence-grounded visual questions with embodied execution through agentic post-training.",
+      "summary_zh": "该工作通过智能体后训练连接有证据依据的视觉问答与具身执行。",
+      "history": [
+        {
+          "date": "2026-12-04",
+          "version": "v1",
+          "status": "new",
+          "announcement_date": "2026-12-04"
+        }
+      ],
+      "latest_covered": "2026-12-04"
+    },
+    {
+      "id": "2612.05206",
+      "title": "Dual-Channel Human Intervention Learning and Variable Residual Authority for Frozen-VLA Residual RL",
+      "topics": [
+        "rl-adaptation"
+      ],
+      "summary_en": "DC-HIL separately supervises residual corrections and penalizes actions before takeover, while VRA learns the correction bound.",
+      "summary_zh": "DC-HIL 分别监督残差纠正、降低接管前动作价值；VRA 自适应残差修正范围。",
+      "history": [
+        {
+          "date": "2026-12-04",
+          "version": "v1",
+          "status": "new",
+          "announcement_date": "2026-12-04"
+        }
+      ],
+      "latest_covered": "2026-12-04"
+    },
+    {
+      "id": "2612.05230",
+      "title": "CLOSURE-VLA: Narrow Visual States for Efficient Robot Policies",
+      "topics": [
+        "vla"
+      ],
+      "summary_en": "CLOSURE-VLA uses a compact visual state interface for efficient policy control.",
+      "summary_zh": "CLOSURE-VLA 通过紧凑视觉状态接口提高策略控制效率。",
+      "history": [
+        {
+          "date": "2026-12-04",
+          "version": "v1",
+          "status": "new",
+          "announcement_date": "2026-12-04"
+        }
+      ],
+      "latest_covered": "2026-12-04"
+    },
+    {
+      "id": "2612.05268",
+      "title": "CrossWAM: Imagine, Execute, Refine for Zero-Shot Cross-Embodiment Manipulation",
+      "topics": [
+        "world-models"
+      ],
+      "summary_en": "CrossWAM separates imagining an action outcome, executing it on the target embodiment, and refining after feedback.",
+      "summary_zh": "CrossWAM 将结果想象、目标本体执行和反馈修正分为三个阶段。",
+      "history": [
+        {
+          "date": "2026-12-04",
+          "version": "v1",
+          "status": "new",
+          "announcement_date": "2026-12-04"
+        }
+      ],
+      "latest_covered": "2026-12-04"
+    },
+    {
+      "id": "2612.05284",
+      "title": "Robots Should Not Start Over",
+      "topics": [
+        "memory-skills"
+      ],
+      "summary_en": "SnowBall distills execution into conditional cases with applicability evidence and reuses them through a frozen VLM.",
+      "summary_zh": "SnowBall 把执行记录提炼为带适用条件和证据的案例，由冻结 VLM 在后续任务中复用。",
+      "history": [
+        {
+          "date": "2026-12-04",
+          "version": "v1",
+          "status": "new",
+          "announcement_date": "2026-12-04"
+        }
+      ],
+      "latest_covered": "2026-12-04"
+    },
+    {
+      "id": "2612.05579",
+      "title": "Agentic Hill Climbing: Test-Time Policy Optimization for Robot Learning",
+      "topics": [
+        "rl-adaptation"
+      ],
+      "summary_en": "Agentic Hill Climbing studies test-time improvement of a robot policy by iterative agent-guided changes.",
+      "summary_zh": "Agentic Hill Climbing 研究用智能体指导的迭代修改做机器人策略测试时优化。",
+      "history": [
+        {
+          "date": "2026-12-04",
+          "version": "v1",
+          "status": "new",
+          "announcement_date": "2026-12-04"
+        }
+      ],
+      "latest_covered": "2026-12-04"
+    },
+    {
+      "id": "2612.05625",
+      "title": "Act with Sight, Verify by Touch: Adapting VLAs to Object Insertion via Tactile Memory Retrieval",
+      "topics": [
+        "memory-skills"
+      ],
+      "summary_en": "TACMI re-ranks VLA action candidates with nearest-neighbor retrieval of stored force-tactile primitives, without feeding touch into the VLA.",
+      "summary_zh": "TACMI 用历史力触觉原语的近邻检索重排 VLA 候选动作，不把触觉输入 VLA。",
+      "history": [
+        {
+          "date": "2026-12-04",
+          "version": "v1",
+          "status": "new",
+          "announcement_date": "2026-12-04"
+        }
+      ],
+      "latest_covered": "2026-12-04"
+    },
+    {
+      "id": "2612.05635",
+      "title": "Imitation Policies Fail Between Contacts: From Target Capability to Data Requirements",
+      "topics": [
+        "evaluation"
+      ],
+      "summary_en": "The paper studies whether imitation failures concentrate between contacts and links the observation to demonstration coverage.",
+      "summary_zh": "该工作分析模仿策略是否容易在接触事件之间失败，并将其与示教覆盖联系起来。",
+      "history": [
+        {
+          "date": "2026-12-04",
+          "version": "v1",
+          "status": "new",
+          "announcement_date": "2026-12-04"
+        }
+      ],
+      "latest_covered": "2026-12-04"
+    },
+    {
+      "id": "2612.05648",
+      "title": "Evidence-Grounded Trajectory Diagnosis for Robot Harness Improvement",
+      "topics": [
+        "evaluation"
+      ],
+      "summary_en": "A four-stage diagnosis workflow separates observed physical events, candidate causes and claims about planner knowledge.",
+      "summary_zh": "四阶段轨迹诊断将可见物理事件、候选原因与有关规划器认知的判断分开。",
+      "history": [
+        {
+          "date": "2026-12-04",
+          "version": "v1",
+          "status": "new",
+          "announcement_date": "2026-12-04"
+        }
+      ],
+      "latest_covered": "2026-12-04"
+    },
+    {
+      "id": "2612.05733",
+      "title": "Think Less, Act Better: Adaptive Reasoning for Vision-Language-Action Models",
+      "topics": [
+        "vla"
+      ],
+      "summary_en": "The work adapts reasoning effort within a VLA rather than applying the same reasoning budget to every decision.",
+      "summary_zh": "该工作在 VLA 内自适应分配推理量，而非对每一步采用同样的推理预算。",
+      "history": [
+        {
+          "date": "2026-12-04",
+          "version": "v1",
+          "status": "new",
+          "announcement_date": "2026-12-04"
+        }
+      ],
+      "latest_covered": "2026-12-04"
+    },
+    {
+      "id": "2612.05803",
+      "title": "Cosmos as a Few-Shot Robot Learner",
+      "topics": [
+        "world-models"
+      ],
+      "summary_en": "The paper evaluates Cosmos as a few-shot robot learner.",
+      "summary_zh": "该工作评估 Cosmos 用于少样本机器人学习。",
+      "history": [
+        {
+          "date": "2026-12-04",
+          "version": "v1",
+          "status": "new",
+          "announcement_date": "2026-12-04"
+        }
+      ],
+      "latest_covered": "2026-12-04"
+    },
+    {
+      "id": "2612.05971",
+      "title": "Next-WAM: Any-to-any World Action Model for Robotic Manipulation",
+      "topics": [
+        "world-models"
+      ],
+      "summary_en": "Next-WAM formulates world-action learning around any-to-any mappings for robotic manipulation.",
+      "summary_zh": "Next-WAM 在机器人操作中研究任意模态到任意模态的世界动作学习。",
+      "history": [
+        {
+          "date": "2026-12-04",
+          "version": "v1",
+          "status": "new",
+          "announcement_date": "2026-12-04"
+        }
+      ],
+      "latest_covered": "2026-12-04"
+    },
+    {
+      "id": "2612.06021",
+      "title": "Fast-RUA: Post-Training a Real-Time Robot-Use Agent",
+      "topics": [
+        "vla"
+      ],
+      "summary_en": "Fast-RUA post-trains Qwen3.8-27B with dedicated 3D tools, concise expert-trace SFT, VQA co-training and online LIBERO RL.",
+      "summary_zh": "Fast-RUA 为 Qwen3.8-27B 配三维感知工具，做精简专家轨迹 SFT 与 VQA 混合训练，再用 LIBERO 在线 RL。",
+      "history": [
+        {
+          "date": "2026-12-04",
+          "version": "v1",
+          "status": "new",
+          "announcement_date": "2026-12-04"
+        }
+      ],
+      "latest_covered": "2026-12-04"
+    },
+    {
+      "id": "2612.06043",
+      "title": "DemoPrior: Learning a One-Shot Demo-to-Action Policy for Unseen Robot Tasks",
+      "topics": [
+        "manipulation-transfer"
+      ],
+      "summary_en": "DemoPrior studies learning a policy from one demonstration for an unseen robot task.",
+      "summary_zh": "DemoPrior 研究如何用一条示教为未见机器人任务生成动作策略。",
+      "history": [
+        {
+          "date": "2026-12-04",
+          "version": "v1",
+          "status": "new",
+          "announcement_date": "2026-12-04"
+        }
+      ],
+      "latest_covered": "2026-12-04"
+    },
+    {
+      "id": "2612.06044",
+      "title": "SeeingTouch: Grounding Touch in Vision for Contact-Rich Manipulation",
+      "topics": [
+        "manipulation-transfer"
+      ],
+      "summary_en": "SeeingTouch converts tactile sensor outputs to a common contact representation displayed on the gripper for the vision policy to read.",
+      "summary_zh": "SeeingTouch 将触觉输出转换为统一接触表示，并通过夹爪上的显示器供视觉策略读取。",
+      "history": [
+        {
+          "date": "2026-12-04",
+          "version": "v1",
+          "status": "new",
+          "announcement_date": "2026-12-04"
+        }
+      ],
+      "latest_covered": "2026-12-04"
+    },
+    {
+      "id": "2612.06090",
+      "title": "SageVLA-A2: Zero-Shot Instruction Following with Unified Autoregressive Reasoning",
+      "topics": [
+        "vla"
+      ],
+      "summary_en": "SageVLA-A2 shares an autoregressive backbone for visual history, reasoning and discrete actions, with a flow-matching decoder for continuous motion.",
+      "summary_zh": "SageVLA-A2 用共享自回归骨干处理视觉历史、推理和离散动作，再用流匹配解码连续控制。",
+      "history": [
+        {
+          "date": "2026-12-04",
+          "version": "v1",
+          "status": "new",
+          "announcement_date": "2026-12-04"
+        }
+      ],
+      "latest_covered": "2026-12-04"
+    },
+    {
+      "id": "2612.06147",
+      "title": "LoopEngine: Recursive Self-Improvement of Generalist Robot Policies from Deployment Rollouts",
+      "topics": [
+        "rl-adaptation"
+      ],
+      "summary_en": "LoopEngine iterates post-training on both deployment successes and failures using binary task outcomes.",
+      "summary_zh": "LoopEngine 使用部署中的成功和失败轨迹，以二元结局做迭代后训练。",
+      "history": [
+        {
+          "date": "2026-12-04",
+          "version": "v1",
+          "status": "new",
+          "announcement_date": "2026-12-04"
+        }
+      ],
+      "latest_covered": "2026-12-04"
+    },
+    {
+      "id": "2612.06153",
+      "title": "Aligning Imagination to Action: Self-Imagination Post-Training for World Action Models",
+      "topics": [
+        "world-models"
+      ],
+      "summary_en": "Self-imagination post-training shifts WAM supervision from matching recorded video toward futures its inverse dynamics expert can execute.",
+      "summary_zh": "自想象后训练把 WAM 监督从匹配录制观测转向其逆动力学专家能执行的未来。",
+      "history": [
+        {
+          "date": "2026-12-04",
+          "version": "v1",
+          "status": "new",
+          "announcement_date": "2026-12-04"
+        }
+      ],
+      "latest_covered": "2026-12-04"
+    },
+    {
+      "id": "2612.06185",
+      "title": "WAX: Grounding World-Action Representation for Cross-Embodiment Robot Learning",
+      "topics": [
+        "world-models"
+      ],
+      "summary_en": "WAX first grounds shared end-effector motion across human and robot data, then learns embodiment-specific dynamics.",
+      "summary_zh": "WAX 先对齐人类和机器人共享的末端运动，再引入本体特定动力学。",
+      "history": [
+        {
+          "date": "2026-12-04",
+          "version": "v1",
+          "status": "new",
+          "announcement_date": "2026-12-04"
+        }
+      ],
+      "latest_covered": "2026-12-04"
+    },
+    {
+      "id": "2612.06199",
+      "title": "Toccata: Scaling Dexterous Hand-Object Tracking with Physics Simulation Gradients",
+      "topics": [
+        "manipulation-transfer"
+      ],
+      "summary_en": "Toccata learns a contact-conditioned dynamics model for gradients in dexterous hand-object tracking.",
+      "summary_zh": "Toccata 学习接触条件动力学模型，为灵巧手与物体跟踪提供梯度。",
+      "history": [
+        {
+          "date": "2026-12-04",
+          "version": "v1",
+          "status": "new",
+          "announcement_date": "2026-12-04"
+        }
+      ],
+      "latest_covered": "2026-12-04"
+    },
+    {
+      "id": "2612.06252",
+      "title": "Agentic Data Curation: Coding Agents Can Train Policies to Privileged-Code Success Rates",
+      "topics": [
+        "rl-adaptation"
+      ],
+      "summary_en": "Agentic Data Curation iterates over simulator demonstration code, student training and failure analysis.",
+      "summary_zh": "Agentic Data Curation 迭代修改仿真示教代码、训练学生并分析失败。",
+      "history": [
+        {
+          "date": "2026-12-04",
+          "version": "v1",
+          "status": "new",
+          "announcement_date": "2026-12-04"
+        }
+      ],
+      "latest_covered": "2026-12-04"
+    },
+    {
+      "id": "2612.06308",
+      "title": "Introspective Features for Failure Prediction in Vision-Language-Action Models",
+      "topics": [
+        "evaluation"
+      ],
+      "summary_en": "WAIT learns temporal failure signals from interactions among internal VLA attention, value and hidden-state features.",
+      "summary_zh": "WAIT 从 VLA 内部注意力、值向量和隐藏状态之间的关系学习时序失败信号。",
+      "history": [
+        {
+          "date": "2026-12-04",
+          "version": "v1",
+          "status": "new",
+          "announcement_date": "2026-12-04"
+        }
+      ],
+      "latest_covered": "2026-12-04"
+    },
+    {
+      "id": "2612.04816",
+      "title": "Did It Actually Happen? Benchmarking Hallucinations in Instruction-Guided Procedural Video Understanding",
+      "topics": [
+        "evaluation"
+      ],
+      "summary_en": "EgoProof tests whether procedural-video answers are visually grounded when instructions disagree with what happened.",
+      "summary_zh": "EgoProof 测试在指令与实际行为不符时，流程视频问答是否仍以画面证据为准。",
+      "history": [
+        {
+          "date": "2026-12-04",
+          "version": "v1",
+          "status": "new",
+          "announcement_date": "2026-12-04"
+        }
+      ],
+      "latest_covered": "2026-12-04"
+    },
+    {
+      "id": "2612.05317",
+      "title": "Pass-Critic: A Phase-Semantic Critic with Online-to-Offline Memory for Deployed Vision-Language-Action Policies",
+      "topics": [
+        "memory-skills"
+      ],
+      "summary_en": "Pass-Critic labels action chunks progressing, premature, redundant or infeasible, and routes evidence refresh or bounded candidate resampling; phase-aligned memory reuses prior judgments.",
+      "summary_zh": "Pass-Critic 将动作块分为推进中、过早、重复或不可行，据此更新证据或有限重采样；阶段对齐记忆复用历史判断。",
+      "history": [
+        {
+          "date": "2026-12-04",
+          "version": "v1",
+          "status": "new",
+          "announcement_date": "2026-12-04"
+        }
+      ],
+      "latest_covered": "2026-12-04"
+    },
+    {
+      "id": "2612.05650",
+      "title": "When Does a Small VLA Pay Off? A Controlled Study of SmolVLA and Diffusion Policy on PushT",
+      "topics": [
+        "evaluation"
+      ],
+      "summary_en": "The study compares SmolVLA and scratch Diffusion Policy on matched PushT starts and evaluates sensitivity to training-budget definition.",
+      "summary_zh": "该工作用匹配的 PushT 初始状态比较 SmolVLA 与从头训练的 Diffusion Policy，并检查训练预算定义的影响。",
+      "history": [
+        {
+          "date": "2026-12-04",
+          "version": "v1",
+          "status": "new",
+          "announcement_date": "2026-12-04"
+        }
+      ],
+      "latest_covered": "2026-12-04"
+    },
+    {
+      "id": "2612.05789",
+      "title": "Learning Task Completion: Unified Training for VLA and Egocentric Video",
+      "topics": [
+        "vla"
+      ],
+      "summary_en": "CREST supervises progress and explicit stopping in VLA and egocentric video learning.",
+      "summary_zh": "CREST 在 VLA 与第一视角视频学习中监督进度与明确停止条件。",
+      "history": [
+        {
+          "date": "2026-12-04",
+          "version": "v1",
+          "status": "new",
+          "announcement_date": "2026-12-04"
+        }
+      ],
+      "latest_covered": "2026-12-04"
+    },
+    {
+      "id": "2612.05956",
+      "title": "The Camera Changes the Image, Not the Physics: Learning Robot Policies from View-Independent Consequences",
+      "topics": [
+        "manipulation-transfer"
+      ],
+      "summary_en": "The method judges action proposals under camera shift by their predicted view-independent physical consequences.",
+      "summary_zh": "该方法在相机视角变化时，用预测的视角不变物理结果评估动作提议。",
+      "history": [
+        {
+          "date": "2026-12-04",
+          "version": "v1",
+          "status": "new",
+          "announcement_date": "2026-12-04"
+        }
+      ],
+      "latest_covered": "2026-12-04"
+    },
+    {
+      "id": "2612.05977",
+      "title": "Beyond Joint Generation: Learning Visual--Action Consistency in World Action Models for Cross-Embodiment Navigation",
+      "topics": [
+        "world-models"
+      ],
+      "summary_en": "NaviX-WAM trains explicit consistency between an imagined visual transition and the waypoint actions jointly generated with it.",
+      "summary_zh": "NaviX-WAM 显式监督共同生成的未来图像与路径点动作的一致性。",
+      "history": [
+        {
+          "date": "2026-12-04",
+          "version": "v1",
+          "status": "new",
+          "announcement_date": "2026-12-04"
+        }
+      ],
+      "latest_covered": "2026-12-04"
     }
   ]
 }

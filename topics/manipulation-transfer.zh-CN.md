@@ -2,7 +2,91 @@
 
 [English](manipulation-transfer.md) | [简体中文](manipulation-transfer.zh-CN.md) | [所有主题](README.zh-CN.md)
 
-741 篇独立论文。以下为导航摘要；完整数值、实验限制与代码状态见每日归档。
+753 篇独立论文。以下为导航摘要；完整数值、实验限制与代码状态见每日归档。
+
+## Toccata: Scaling Dexterous Hand-Object Tracking with Physics Simulation Gradients
+
+- [arXiv 2612.06199](https://arxiv.org/abs/2612.06199) · v1 · [最新归档](../daily/2026-12-04.zh-CN.md#arxiv-2612.06199)
+- 收录历史: [2026-12-04 (v1, new)](../daily/2026-12-04.zh-CN.md#arxiv-2612.06199)
+
+Toccata 学习接触条件动力学模型，为灵巧手与物体跟踪提供梯度。
+
+## SeeingTouch: Grounding Touch in Vision for Contact-Rich Manipulation
+
+- [arXiv 2612.06044](https://arxiv.org/abs/2612.06044) · v1 · [最新归档](../daily/2026-12-04.zh-CN.md#arxiv-2612.06044)
+- 收录历史: [2026-12-04 (v1, new)](../daily/2026-12-04.zh-CN.md#arxiv-2612.06044)
+
+SeeingTouch 将触觉输出转换为统一接触表示，并通过夹爪上的显示器供视觉策略读取。
+
+## DemoPrior: Learning a One-Shot Demo-to-Action Policy for Unseen Robot Tasks
+
+- [arXiv 2612.06043](https://arxiv.org/abs/2612.06043) · v1 · [最新归档](../daily/2026-12-04.zh-CN.md#arxiv-2612.06043)
+- 收录历史: [2026-12-04 (v1, new)](../daily/2026-12-04.zh-CN.md#arxiv-2612.06043)
+
+DemoPrior 研究如何用一条示教为未见机器人任务生成动作策略。
+
+## The Camera Changes the Image, Not the Physics: Learning Robot Policies from View-Independent Consequences
+
+- [arXiv 2612.05956](https://arxiv.org/abs/2612.05956) · v1 · [最新归档](../daily/2026-12-04.zh-CN.md#arxiv-2612.05956)
+- 收录历史: [2026-12-04 (v1, new)](../daily/2026-12-04.zh-CN.md#arxiv-2612.05956)
+
+该方法在相机视角变化时，用预测的视角不变物理结果评估动作提议。
+
+## PEACH: Grasping Fast, Accelerating Objects with a VLA and High-Speed Vision
+
+- [arXiv 2612.05027](https://arxiv.org/abs/2612.05027) · v1 · [最新归档](../daily/2026-12-04.zh-CN.md#arxiv-2612.05027)
+- 收录历史: [2026-12-04 (v1, new)](../daily/2026-12-04.zh-CN.md#arxiv-2612.05027)
+
+PEACH 把显式目标运动估计与高频观测接入 VLA 动作生成。
+
+## Post-Grasp Retrieval in Cluttered Scenes via Zero-Shot VLM-guided Spatial Reasoning and Active Perception
+
+- [arXiv 2612.04919](https://arxiv.org/abs/2612.04919) · v1 · [最新归档](../daily/2026-12-04.zh-CN.md#arxiv-2612.04919)
+- 收录历史: [2026-12-04 (v1, new)](../daily/2026-12-04.zh-CN.md#arxiv-2612.04919)
+
+该方法用体素主动感知和 VLM 判断聚合，在抓住物体后选择考虑接触关系的取出方向。
+
+## Flow Once, Act Many: Towards Zero-Step Flow Policies for Robot Manipulation
+
+- [arXiv 2612.04832](https://arxiv.org/abs/2612.04832) · v1 · [最新归档](../daily/2026-12-04.zh-CN.md#arxiv-2612.04832)
+- 收录历史: [2026-12-04 (v1, new)](../daily/2026-12-04.zh-CN.md#arxiv-2612.04832)
+
+0-Flow 跨多个动作块复用先前估计的流位移，不在每个块都调用模型。
+
+## Wand3D: Arm-as-Wand Calibration and Canonical 3D Lifting for Camera-Transferable Robot Manipulation
+
+- [arXiv 2612.04817](https://arxiv.org/abs/2612.04817) · v1 · [最新归档](../daily/2026-12-04.zh-CN.md#arxiv-2612.04817)
+- 收录历史: [2026-12-04 (v1, new)](../daily/2026-12-04.zh-CN.md#arxiv-2612.04817)
+
+Wand3D 用与任务无关的机械臂扫描恢复外部相机位姿，并在机器人坐标系的网格中对齐观测。
+
+## EgoArt: Learning 3D Articulation Affordances from Egocentric Human Interaction Videos
+
+- [arXiv 2612.04728](https://arxiv.org/abs/2612.04728) · v1 · [最新归档](../daily/2026-12-04.zh-CN.md#arxiv-2612.04728)
+- 收录历史: [2026-12-04 (v1, new)](../daily/2026-12-04.zh-CN.md#arxiv-2612.04728)
+
+EgoArt 从单张 RGB 与指令预测部件掩码和三维运动参数，用第一视角手轨迹提供部分监督。
+
+## Teaching Robots to Grasp Unknown Objects using Foundation Models and Quality-Diversity Algorithms
+
+- [arXiv 2612.04702](https://arxiv.org/abs/2612.04702) · v1 · [最新归档](../daily/2026-12-04.zh-CN.md#arxiv-2612.04702)
+- 收录历史: [2026-12-04 (v1, new)](../daily/2026-12-04.zh-CN.md#arxiv-2612.04702)
+
+基础模型提供物体网格和位姿，再用品质多样性算法搜索抓取。
+
+## An Integrated Framework for Robotic Assembly Sequence Discovery with Gripper-Aware Feasibility and Force-Guided Execution
+
+- [arXiv 2612.04597](https://arxiv.org/abs/2612.04597) · v1 · [最新归档](../daily/2026-12-04.zh-CN.md#arxiv-2612.04597)
+- 收录历史: [2026-12-04 (v1, new)](../daily/2026-12-04.zh-CN.md#arxiv-2612.04597)
+
+用稳定子组件构造搜索图，用夹爪可行性检查、推拨和力引导连接规划与执行。
+
+## SpatialHarness: Augmenting Spatial Observability for Precise Robotic Manipulation
+
+- [arXiv 2610.12457](https://arxiv.org/abs/2610.12457) · v2 · [最新归档](../daily/2026-12-04.zh-CN.md#arxiv-2610.12457)
+- 收录历史: [2026-12-04 (v2, revised)](../daily/2026-12-04.zh-CN.md#arxiv-2610.12457)
+
+修订补充结构化几何查询、真机成功标准，以及空间检查与场景同步的消融。
 
 ## EgoCo: From Egocentric Perception to Object-Centric Collaborative Carrying
 

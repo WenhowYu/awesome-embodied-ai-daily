@@ -2,7 +2,84 @@
 
 [English](world-models.md) | [简体中文](world-models.zh-CN.md) | [All topics](README.md)
 
-570 unique papers. These are navigation summaries; consult the daily entries for full metrics, caveats, and code status.
+581 unique papers. These are navigation summaries; consult the daily entries for full metrics, caveats, and code status.
+
+## WAX: Grounding World-Action Representation for Cross-Embodiment Robot Learning
+
+- [arXiv 2612.06185](https://arxiv.org/abs/2612.06185) · v1 · [Latest entry](../daily/2026-12-04.md#arxiv-2612.06185)
+- Coverage history: [2026-12-04 (v1, new)](../daily/2026-12-04.md#arxiv-2612.06185)
+
+WAX first grounds shared end-effector motion across human and robot data, then learns embodiment-specific dynamics.
+
+## Aligning Imagination to Action: Self-Imagination Post-Training for World Action Models
+
+- [arXiv 2612.06153](https://arxiv.org/abs/2612.06153) · v1 · [Latest entry](../daily/2026-12-04.md#arxiv-2612.06153)
+- Coverage history: [2026-12-04 (v1, new)](../daily/2026-12-04.md#arxiv-2612.06153)
+
+Self-imagination post-training shifts WAM supervision from matching recorded video toward futures its inverse dynamics expert can execute.
+
+## Beyond Joint Generation: Learning Visual--Action Consistency in World Action Models for Cross-Embodiment Navigation
+
+- [arXiv 2612.05977](https://arxiv.org/abs/2612.05977) · v1 · [Latest entry](../daily/2026-12-04.md#arxiv-2612.05977)
+- Coverage history: [2026-12-04 (v1, new)](../daily/2026-12-04.md#arxiv-2612.05977)
+
+NaviX-WAM trains explicit consistency between an imagined visual transition and the waypoint actions jointly generated with it.
+
+## Next-WAM: Any-to-any World Action Model for Robotic Manipulation
+
+- [arXiv 2612.05971](https://arxiv.org/abs/2612.05971) · v1 · [Latest entry](../daily/2026-12-04.md#arxiv-2612.05971)
+- Coverage history: [2026-12-04 (v1, new)](../daily/2026-12-04.md#arxiv-2612.05971)
+
+Next-WAM formulates world-action learning around any-to-any mappings for robotic manipulation.
+
+## Cosmos as a Few-Shot Robot Learner
+
+- [arXiv 2612.05803](https://arxiv.org/abs/2612.05803) · v1 · [Latest entry](../daily/2026-12-04.md#arxiv-2612.05803)
+- Coverage history: [2026-12-04 (v1, new)](../daily/2026-12-04.md#arxiv-2612.05803)
+
+The paper evaluates Cosmos as a few-shot robot learner.
+
+## WBench-Long: Benchmarking Interactive World Models from Minute to Hour
+
+- [arXiv 2612.05396](https://arxiv.org/abs/2612.05396) · v1 · [Latest entry](../daily/2026-12-04.md#arxiv-2612.05396)
+- Coverage history: [2026-12-04 (v1, new)](../daily/2026-12-04.md#arxiv-2612.05396)
+
+WBench-Long scores local motion and verified revisits in shared scripted navigation sessions.
+
+## CrossWAM: Imagine, Execute, Refine for Zero-Shot Cross-Embodiment Manipulation
+
+- [arXiv 2612.05268](https://arxiv.org/abs/2612.05268) · v1 · [Latest entry](../daily/2026-12-04.md#arxiv-2612.05268)
+- Coverage history: [2026-12-04 (v1, new)](../daily/2026-12-04.md#arxiv-2612.05268)
+
+CrossWAM separates imagining an action outcome, executing it on the target embodiment, and refining after feedback.
+
+## GRIPWorld: Interaction-Aware Robot World Modeling with Single-Pass Geometric Guidance
+
+- [arXiv 2612.04926](https://arxiv.org/abs/2612.04926) · v1 · [Latest entry](../daily/2026-12-04.md#arxiv-2612.04926)
+- Coverage history: [2026-12-04 (v1, new)](../daily/2026-12-04.md#arxiv-2612.04926)
+
+GRIPWorld guides RGB world-model denoising with a single-pass future-depth branch and interaction-region supervision.
+
+## SimWorld as Policy: Reconstructed Worlds for Execution-Time Action Evaluation
+
+- [arXiv 2612.04911](https://arxiv.org/abs/2612.04911) · v1 · [Latest entry](../daily/2026-12-04.md#arxiv-2612.04911)
+- Coverage history: [2026-12-04 (v1, new)](../daily/2026-12-04.md#arxiv-2612.04911)
+
+SimWorld reconstructs task geometry, evaluates bounded candidate perturbations in parallel, and executes a short prefix before refreshing observations.
+
+## Continual Imitation Learning in World Action Models: Understanding Forgetting Across Modules
+
+- [arXiv 2612.04886](https://arxiv.org/abs/2612.04886) · v1 · [Latest entry](../daily/2026-12-04.md#arxiv-2612.04886)
+- Coverage history: [2026-12-04 (v1, new)](../daily/2026-12-04.md#arxiv-2612.04886)
+
+The study localizes continual-learning forgetting to interacting WAM modules and investigates where to preserve or adapt parameters.
+
+## RAR: Rate-Adaptive Rollout for Time-Consistent Interactive World Models
+
+- [arXiv 2610.16302](https://arxiv.org/abs/2610.16302) · v2 · [Latest entry](../daily/2026-12-04.md#arxiv-2610.16302)
+- Coverage history: [2026-12-04 (v2, revised)](../daily/2026-12-04.md#arxiv-2610.16302)
+
+The revision adds absolute speed agreement, LPIPS and checks without case filtering or regression calibration.
 
 ## SomaWAM: Learning How the Body Meets the World
 

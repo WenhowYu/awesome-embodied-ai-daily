@@ -2,7 +2,77 @@
 
 [English](evaluation.md) | [简体中文](evaluation.zh-CN.md) | [所有主题](README.zh-CN.md)
 
-775 篇独立论文。以下为导航摘要；完整数值、实验限制与代码状态见每日归档。
+785 篇独立论文。以下为导航摘要；完整数值、实验限制与代码状态见每日归档。
+
+## Introspective Features for Failure Prediction in Vision-Language-Action Models
+
+- [arXiv 2612.06308](https://arxiv.org/abs/2612.06308) · v1 · [最新归档](../daily/2026-12-04.zh-CN.md#arxiv-2612.06308)
+- 收录历史: [2026-12-04 (v1, new)](../daily/2026-12-04.zh-CN.md#arxiv-2612.06308)
+
+WAIT 从 VLA 内部注意力、值向量和隐藏状态之间的关系学习时序失败信号。
+
+## When Does a Small VLA Pay Off? A Controlled Study of SmolVLA and Diffusion Policy on PushT
+
+- [arXiv 2612.05650](https://arxiv.org/abs/2612.05650) · v1 · [最新归档](../daily/2026-12-04.zh-CN.md#arxiv-2612.05650)
+- 收录历史: [2026-12-04 (v1, new)](../daily/2026-12-04.zh-CN.md#arxiv-2612.05650)
+
+该工作用匹配的 PushT 初始状态比较 SmolVLA 与从头训练的 Diffusion Policy，并检查训练预算定义的影响。
+
+## Evidence-Grounded Trajectory Diagnosis for Robot Harness Improvement
+
+- [arXiv 2612.05648](https://arxiv.org/abs/2612.05648) · v1 · [最新归档](../daily/2026-12-04.zh-CN.md#arxiv-2612.05648)
+- 收录历史: [2026-12-04 (v1, new)](../daily/2026-12-04.zh-CN.md#arxiv-2612.05648)
+
+四阶段轨迹诊断将可见物理事件、候选原因与有关规划器认知的判断分开。
+
+## Imitation Policies Fail Between Contacts: From Target Capability to Data Requirements
+
+- [arXiv 2612.05635](https://arxiv.org/abs/2612.05635) · v1 · [最新归档](../daily/2026-12-04.zh-CN.md#arxiv-2612.05635)
+- 收录历史: [2026-12-04 (v1, new)](../daily/2026-12-04.zh-CN.md#arxiv-2612.05635)
+
+该工作分析模仿策略是否容易在接触事件之间失败，并将其与示教覆盖联系起来。
+
+## FINEST: A Benchmark for Submillimeter Robotic Insertion with Exploratory Demonstrations and Force Feedback
+
+- [arXiv 2612.04960](https://arxiv.org/abs/2612.04960) · v1 · [最新归档](../daily/2026-12-04.zh-CN.md#arxiv-2612.04960)
+- 收录历史: [2026-12-04 (v1, new)](../daily/2026-12-04.zh-CN.md#arxiv-2612.04960)
+
+FINEST 控制插入间隙和探索示教，并提供统一力矩与力反馈接口。
+
+## PingParty: Real-Time Coordination of Embodied Agent Teams
+
+- [arXiv 2612.04935](https://arxiv.org/abs/2612.04935) · v1 · [最新归档](../daily/2026-12-04.zh-CN.md#arxiv-2612.04935)
+- 收录历史: [2026-12-04 (v1, new)](../daily/2026-12-04.zh-CN.md#arxiv-2612.04935)
+
+PingParty 在多个具身智能体推理与交流时让共享仿真世界继续运行。
+
+## Did It Actually Happen? Benchmarking Hallucinations in Instruction-Guided Procedural Video Understanding
+
+- [arXiv 2612.04816](https://arxiv.org/abs/2612.04816) · v1 · [最新归档](../daily/2026-12-04.zh-CN.md#arxiv-2612.04816)
+- 收录历史: [2026-12-04 (v1, new)](../daily/2026-12-04.zh-CN.md#arxiv-2612.04816)
+
+EgoProof 测试在指令与实际行为不符时，流程视频问答是否仍以画面证据为准。
+
+## CASC: Cross-Attention Safety Critic for Failure Prediction and Mitigation
+
+- [arXiv 2612.04466](https://arxiv.org/abs/2612.04466) · v1 · [最新归档](../daily/2026-12-04.zh-CN.md#arxiv-2612.04466)
+- 收录历史: [2026-12-04 (v1, new)](../daily/2026-12-04.zh-CN.md#arxiv-2612.04466)
+
+CASC 从驾驶 VLA 的缓存表征预测下游失败类别，并给候选轨迹排序。
+
+## Memorize, Adapt, Ignore: Diagnosing Robot Learning Mechanisms under Training Data Variation
+
+- [arXiv 2609.38401](https://arxiv.org/abs/2609.38401) · v2 · [最新归档](../daily/2026-12-04.zh-CN.md#arxiv-2609.38401)
+- 收录历史: [2026-12-04 (v2, revised)](../daily/2026-12-04.zh-CN.md#arxiv-2609.38401)
+
+修订新增延长第一阶段的对照，并分别追踪加入第三个任务后场景与语言表征的对齐。
+
+## VLA-REPLICA: A Low-Cost, Reproducible Benchmark for Real-World Evaluation of Vision-Language-Action Models
+
+- [arXiv 2605.20774](https://arxiv.org/abs/2605.20774) · v2 · [最新归档](../daily/2026-12-04.zh-CN.md#arxiv-2605.20774)
+- 收录历史: [2026-12-04 (v2, revised)](../daily/2026-12-04.zh-CN.md#arxiv-2605.20774)
+
+修订大幅扩充真机评估协议，明确留出物体位置与独立 OOD 任务变体。
 
 ## EmbodiVerse: Benchmarking General Physical Intelligence for Open-World Embodiments
 

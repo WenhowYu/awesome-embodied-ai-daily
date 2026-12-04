@@ -2,7 +2,77 @@
 
 [English](evaluation.md) | [简体中文](evaluation.zh-CN.md) | [All topics](README.md)
 
-775 unique papers. These are navigation summaries; consult the daily entries for full metrics, caveats, and code status.
+785 unique papers. These are navigation summaries; consult the daily entries for full metrics, caveats, and code status.
+
+## Introspective Features for Failure Prediction in Vision-Language-Action Models
+
+- [arXiv 2612.06308](https://arxiv.org/abs/2612.06308) · v1 · [Latest entry](../daily/2026-12-04.md#arxiv-2612.06308)
+- Coverage history: [2026-12-04 (v1, new)](../daily/2026-12-04.md#arxiv-2612.06308)
+
+WAIT learns temporal failure signals from interactions among internal VLA attention, value and hidden-state features.
+
+## When Does a Small VLA Pay Off? A Controlled Study of SmolVLA and Diffusion Policy on PushT
+
+- [arXiv 2612.05650](https://arxiv.org/abs/2612.05650) · v1 · [Latest entry](../daily/2026-12-04.md#arxiv-2612.05650)
+- Coverage history: [2026-12-04 (v1, new)](../daily/2026-12-04.md#arxiv-2612.05650)
+
+The study compares SmolVLA and scratch Diffusion Policy on matched PushT starts and evaluates sensitivity to training-budget definition.
+
+## Evidence-Grounded Trajectory Diagnosis for Robot Harness Improvement
+
+- [arXiv 2612.05648](https://arxiv.org/abs/2612.05648) · v1 · [Latest entry](../daily/2026-12-04.md#arxiv-2612.05648)
+- Coverage history: [2026-12-04 (v1, new)](../daily/2026-12-04.md#arxiv-2612.05648)
+
+A four-stage diagnosis workflow separates observed physical events, candidate causes and claims about planner knowledge.
+
+## Imitation Policies Fail Between Contacts: From Target Capability to Data Requirements
+
+- [arXiv 2612.05635](https://arxiv.org/abs/2612.05635) · v1 · [Latest entry](../daily/2026-12-04.md#arxiv-2612.05635)
+- Coverage history: [2026-12-04 (v1, new)](../daily/2026-12-04.md#arxiv-2612.05635)
+
+The paper studies whether imitation failures concentrate between contacts and links the observation to demonstration coverage.
+
+## FINEST: A Benchmark for Submillimeter Robotic Insertion with Exploratory Demonstrations and Force Feedback
+
+- [arXiv 2612.04960](https://arxiv.org/abs/2612.04960) · v1 · [Latest entry](../daily/2026-12-04.md#arxiv-2612.04960)
+- Coverage history: [2026-12-04 (v1, new)](../daily/2026-12-04.md#arxiv-2612.04960)
+
+FINEST varies clearances and exploratory demonstrations while exposing a common force-torque interface.
+
+## PingParty: Real-Time Coordination of Embodied Agent Teams
+
+- [arXiv 2612.04935](https://arxiv.org/abs/2612.04935) · v1 · [Latest entry](../daily/2026-12-04.md#arxiv-2612.04935)
+- Coverage history: [2026-12-04 (v1, new)](../daily/2026-12-04.md#arxiv-2612.04935)
+
+PingParty makes a shared simulated world continue while embodied agents deliberate and communicate.
+
+## Did It Actually Happen? Benchmarking Hallucinations in Instruction-Guided Procedural Video Understanding
+
+- [arXiv 2612.04816](https://arxiv.org/abs/2612.04816) · v1 · [Latest entry](../daily/2026-12-04.md#arxiv-2612.04816)
+- Coverage history: [2026-12-04 (v1, new)](../daily/2026-12-04.md#arxiv-2612.04816)
+
+EgoProof tests whether procedural-video answers are visually grounded when instructions disagree with what happened.
+
+## CASC: Cross-Attention Safety Critic for Failure Prediction and Mitigation
+
+- [arXiv 2612.04466](https://arxiv.org/abs/2612.04466) · v1 · [Latest entry](../daily/2026-12-04.md#arxiv-2612.04466)
+- Coverage history: [2026-12-04 (v1, new)](../daily/2026-12-04.md#arxiv-2612.04466)
+
+CASC probes a driving VLA's cached representations to predict downstream failure categories and score alternative trajectories.
+
+## Memorize, Adapt, Ignore: Diagnosing Robot Learning Mechanisms under Training Data Variation
+
+- [arXiv 2609.38401](https://arxiv.org/abs/2609.38401) · v2 · [Latest entry](../daily/2026-12-04.md#arxiv-2609.38401)
+- Coverage history: [2026-12-04 (v2, revised)](../daily/2026-12-04.md#arxiv-2609.38401)
+
+The revision adds an extended Stage 1 control and tracks scene and language alignment separately after adding the third task.
+
+## VLA-REPLICA: A Low-Cost, Reproducible Benchmark for Real-World Evaluation of Vision-Language-Action Models
+
+- [arXiv 2605.20774](https://arxiv.org/abs/2605.20774) · v2 · [Latest entry](../daily/2026-12-04.md#arxiv-2605.20774)
+- Coverage history: [2026-12-04 (v2, revised)](../daily/2026-12-04.md#arxiv-2605.20774)
+
+The revision substantially expands the real-robot protocol, specifying held-out object placements and separate OOD task variants.
 
 ## EmbodiVerse: Benchmarking General Physical Intelligence for Open-World Embodiments
 

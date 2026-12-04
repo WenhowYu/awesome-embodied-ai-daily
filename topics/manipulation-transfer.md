@@ -2,7 +2,91 @@
 
 [English](manipulation-transfer.md) | [简体中文](manipulation-transfer.zh-CN.md) | [All topics](README.md)
 
-741 unique papers. These are navigation summaries; consult the daily entries for full metrics, caveats, and code status.
+753 unique papers. These are navigation summaries; consult the daily entries for full metrics, caveats, and code status.
+
+## Toccata: Scaling Dexterous Hand-Object Tracking with Physics Simulation Gradients
+
+- [arXiv 2612.06199](https://arxiv.org/abs/2612.06199) · v1 · [Latest entry](../daily/2026-12-04.md#arxiv-2612.06199)
+- Coverage history: [2026-12-04 (v1, new)](../daily/2026-12-04.md#arxiv-2612.06199)
+
+Toccata learns a contact-conditioned dynamics model for gradients in dexterous hand-object tracking.
+
+## SeeingTouch: Grounding Touch in Vision for Contact-Rich Manipulation
+
+- [arXiv 2612.06044](https://arxiv.org/abs/2612.06044) · v1 · [Latest entry](../daily/2026-12-04.md#arxiv-2612.06044)
+- Coverage history: [2026-12-04 (v1, new)](../daily/2026-12-04.md#arxiv-2612.06044)
+
+SeeingTouch converts tactile sensor outputs to a common contact representation displayed on the gripper for the vision policy to read.
+
+## DemoPrior: Learning a One-Shot Demo-to-Action Policy for Unseen Robot Tasks
+
+- [arXiv 2612.06043](https://arxiv.org/abs/2612.06043) · v1 · [Latest entry](../daily/2026-12-04.md#arxiv-2612.06043)
+- Coverage history: [2026-12-04 (v1, new)](../daily/2026-12-04.md#arxiv-2612.06043)
+
+DemoPrior studies learning a policy from one demonstration for an unseen robot task.
+
+## The Camera Changes the Image, Not the Physics: Learning Robot Policies from View-Independent Consequences
+
+- [arXiv 2612.05956](https://arxiv.org/abs/2612.05956) · v1 · [Latest entry](../daily/2026-12-04.md#arxiv-2612.05956)
+- Coverage history: [2026-12-04 (v1, new)](../daily/2026-12-04.md#arxiv-2612.05956)
+
+The method judges action proposals under camera shift by their predicted view-independent physical consequences.
+
+## PEACH: Grasping Fast, Accelerating Objects with a VLA and High-Speed Vision
+
+- [arXiv 2612.05027](https://arxiv.org/abs/2612.05027) · v1 · [Latest entry](../daily/2026-12-04.md#arxiv-2612.05027)
+- Coverage history: [2026-12-04 (v1, new)](../daily/2026-12-04.md#arxiv-2612.05027)
+
+PEACH augments VLA action generation with explicit target motion estimates and high-rate observations.
+
+## Post-Grasp Retrieval in Cluttered Scenes via Zero-Shot VLM-guided Spatial Reasoning and Active Perception
+
+- [arXiv 2612.04919](https://arxiv.org/abs/2612.04919) · v1 · [Latest entry](../daily/2026-12-04.md#arxiv-2612.04919)
+- Coverage history: [2026-12-04 (v1, new)](../daily/2026-12-04.md#arxiv-2612.04919)
+
+The method chooses a contact-aware extraction direction after grasping using voxel-based active perception and aggregated VLM judgments.
+
+## Flow Once, Act Many: Towards Zero-Step Flow Policies for Robot Manipulation
+
+- [arXiv 2612.04832](https://arxiv.org/abs/2612.04832) · v1 · [Latest entry](../daily/2026-12-04.md#arxiv-2612.04832)
+- Coverage history: [2026-12-04 (v1, new)](../daily/2026-12-04.md#arxiv-2612.04832)
+
+0-Flow reuses a previously estimated flow displacement over successive action chunks instead of querying the model at every chunk.
+
+## Wand3D: Arm-as-Wand Calibration and Canonical 3D Lifting for Camera-Transferable Robot Manipulation
+
+- [arXiv 2612.04817](https://arxiv.org/abs/2612.04817) · v1 · [Latest entry](../daily/2026-12-04.md#arxiv-2612.04817)
+- Coverage history: [2026-12-04 (v1, new)](../daily/2026-12-04.md#arxiv-2612.04817)
+
+Wand3D uses a task-independent arm sweep to recover external camera pose and align observations in a robot-frame grid.
+
+## EgoArt: Learning 3D Articulation Affordances from Egocentric Human Interaction Videos
+
+- [arXiv 2612.04728](https://arxiv.org/abs/2612.04728) · v1 · [Latest entry](../daily/2026-12-04.md#arxiv-2612.04728)
+- Coverage history: [2026-12-04 (v1, new)](../daily/2026-12-04.md#arxiv-2612.04728)
+
+EgoArt maps a single RGB view and instruction to a part mask and 3D motion parameters, using egocentric hand trajectories as partial supervision.
+
+## Teaching Robots to Grasp Unknown Objects using Foundation Models and Quality-Diversity Algorithms
+
+- [arXiv 2612.04702](https://arxiv.org/abs/2612.04702) · v1 · [Latest entry](../daily/2026-12-04.md#arxiv-2612.04702)
+- Coverage history: [2026-12-04 (v1, new)](../daily/2026-12-04.md#arxiv-2612.04702)
+
+An object mesh and pose from foundation models feed quality-diversity grasp search.
+
+## An Integrated Framework for Robotic Assembly Sequence Discovery with Gripper-Aware Feasibility and Force-Guided Execution
+
+- [arXiv 2612.04597](https://arxiv.org/abs/2612.04597) · v1 · [Latest entry](../daily/2026-12-04.md#arxiv-2612.04597)
+- Coverage history: [2026-12-04 (v1, new)](../daily/2026-12-04.md#arxiv-2612.04597)
+
+Stable subassemblies form a search graph; gripper-aware feasibility checks, pushing, and force-guided assembly connect planning to execution.
+
+## SpatialHarness: Augmenting Spatial Observability for Precise Robotic Manipulation
+
+- [arXiv 2610.12457](https://arxiv.org/abs/2610.12457) · v2 · [Latest entry](../daily/2026-12-04.md#arxiv-2610.12457)
+- Coverage history: [2026-12-04 (v2, revised)](../daily/2026-12-04.md#arxiv-2610.12457)
+
+The revision expands structured geometry queries, physical task criteria and ablations of spatial inspection and scene synchronization.
 
 ## EgoCo: From Egocentric Perception to Object-Centric Collaborative Carrying
 

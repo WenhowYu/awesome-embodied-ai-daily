@@ -2,7 +2,84 @@
 
 [English](memory-skills.md) | [简体中文](memory-skills.zh-CN.md) | [All topics](README.md)
 
-596 unique papers. These are navigation summaries; consult the daily entries for full metrics, caveats, and code status.
+607 unique papers. These are navigation summaries; consult the daily entries for full metrics, caveats, and code status.
+
+## Act with Sight, Verify by Touch: Adapting VLAs to Object Insertion via Tactile Memory Retrieval
+
+- [arXiv 2612.05625](https://arxiv.org/abs/2612.05625) · v1 · [Latest entry](../daily/2026-12-04.md#arxiv-2612.05625)
+- Coverage history: [2026-12-04 (v1, new)](../daily/2026-12-04.md#arxiv-2612.05625)
+
+TACMI re-ranks VLA action candidates with nearest-neighbor retrieval of stored force-tactile primitives, without feeding touch into the VLA.
+
+## Pass-Critic: A Phase-Semantic Critic with Online-to-Offline Memory for Deployed Vision-Language-Action Policies
+
+- [arXiv 2612.05317](https://arxiv.org/abs/2612.05317) · v1 · [Latest entry](../daily/2026-12-04.md#arxiv-2612.05317)
+- Coverage history: [2026-12-04 (v1, new)](../daily/2026-12-04.md#arxiv-2612.05317)
+
+Pass-Critic labels action chunks progressing, premature, redundant or infeasible, and routes evidence refresh or bounded candidate resampling; phase-aligned memory reuses prior judgments.
+
+## Robots Should Not Start Over
+
+- [arXiv 2612.05284](https://arxiv.org/abs/2612.05284) · v1 · [Latest entry](../daily/2026-12-04.md#arxiv-2612.05284)
+- Coverage history: [2026-12-04 (v1, new)](../daily/2026-12-04.md#arxiv-2612.05284)
+
+SnowBall distills execution into conditional cases with applicability evidence and reuses them through a frozen VLM.
+
+## What Should an Embodied Policy Model Remember? Learning Policy-Sufficient Memory for Non-Markovian Robotic Control
+
+- [arXiv 2612.05151](https://arxiv.org/abs/2612.05151) · v1 · [Latest entry](../daily/2026-12-04.md#arxiv-2612.05151)
+- Coverage history: [2026-12-04 (v1, new)](../daily/2026-12-04.md#arxiv-2612.05151)
+
+PSM learns fixed-capacity slots updated by keep, write, accumulate and forget operators under the policy objective.
+
+## RoboIntervene: A Dataset for Learning When to Step In and How to Recover Robot Policy Execution
+
+- [arXiv 2612.05133](https://arxiv.org/abs/2612.05133) · v1 · [Latest entry](../daily/2026-12-04.md#arxiv-2612.05133)
+- Coverage history: [2026-12-04 (v1, new)](../daily/2026-12-04.md#arxiv-2612.05133)
+
+RoboIntervene links naturally occurring policy errors to intervention labels and successful tool-call corrections from restored simulator states.
+
+## HandoffSelect: External Skill Retrieval and World-Model-Guided Selection for Robotic Manipulation
+
+- [arXiv 2612.05107](https://arxiv.org/abs/2612.05107) · v1 · [Latest entry](../daily/2026-12-04.md#arxiv-2612.05107)
+- Coverage history: [2026-12-04 (v1, new)](../daily/2026-12-04.md#arxiv-2612.05107)
+
+HandoffSelect retrieves and tests skills for a recognized capability gap, then uses world-model predictions to choose among overlapping skills.
+
+## Learning Reusable Actions from Demonstrations via Sparse Coding
+
+- [arXiv 2612.05023](https://arxiv.org/abs/2612.05023) · v1 · [Latest entry](../daily/2026-12-04.md#arxiv-2612.05023)
+- Coverage history: [2026-12-04 (v1, new)](../daily/2026-12-04.md#arxiv-2612.05023)
+
+Sparse combinations of LoRA adapters form a learned action-component dictionary with a learned router.
+
+## ToolCraft: Learning State-Changing Manipulation Skills For Robotic Tool Use
+
+- [arXiv 2612.04995](https://arxiv.org/abs/2612.04995) · v1 · [Latest entry](../daily/2026-12-04.md#arxiv-2612.04995)
+- Coverage history: [2026-12-04 (v1, new)](../daily/2026-12-04.md#arxiv-2612.04995)
+
+ToolCraft factorizes tool-use primitives into where to act and how to interact and learns reusable skill modes from demonstrations.
+
+## PAT: A Local Physical Agent That Teaches Its Own VLA
+
+- [arXiv 2612.04896](https://arxiv.org/abs/2612.04896) · v1 · [Latest entry](../daily/2026-12-04.md#arxiv-2612.04896)
+- Coverage history: [2026-12-04 (v1, new)](../daily/2026-12-04.md#arxiv-2612.04896)
+
+PAT trains its VLA to execute hierarchical planner subgoals, then distills an on-device planner.
+
+## ReTrace: Cross-Stage Failure Attribution for Self-Improving Robotic Manipulation
+
+- [arXiv 2610.15814](https://arxiv.org/abs/2610.15814) · v2 · [Latest entry](../daily/2026-12-04.md#arxiv-2610.15814)
+- Coverage history: [2026-12-04 (v2, revised)](../daily/2026-12-04.md#arxiv-2610.15814)
+
+The revision expands ReTrace's physical evaluation and separately ablates attribution and progressive improvement.
+
+## PICA: Make $π_{0.5}$ Learn to Call Astra for Reliable and Efficient Robot Manipulation
+
+- [arXiv 2610.14117](https://arxiv.org/abs/2610.14117) · v2 · [Latest entry](../daily/2026-12-04.md#arxiv-2610.14117)
+- Coverage history: [2026-12-04 (v2, revised)](../daily/2026-12-04.md#arxiv-2610.14117)
+
+The revision expands PICA's assistance-request policy, first-alarm analyses and experience-guided recovery.
 
 ## Fast and Adaptive Visual Memory for Video and World Models
 
