@@ -2,7 +2,84 @@
 
 [English](manipulation-transfer.md) | [简体中文](manipulation-transfer.zh-CN.md) | [All topics](README.md)
 
-753 unique papers. These are navigation summaries; consult the daily entries for full metrics, caveats, and code status.
+764 unique papers. These are navigation summaries; consult the daily entries for full metrics, caveats, and code status.
+
+## StereoViT: Stereo Vision Transformer for Robust Robot Manipulation
+
+- [arXiv 2612.07985](https://arxiv.org/abs/2612.07985) · v1 · [Latest entry](../daily/2026-12-07.md#arxiv-2612.07985)
+- Coverage history: [2026-12-07 (v1, new)](../daily/2026-12-07.md#arxiv-2612.07985)
+
+StereoViT encodes both stereo views and relates them with a transformer decoder, providing disparity and reusable features.
+
+## TempoLAM: Stable Event Content and Adaptive Temporal Alignment for Long-Horizon Manipulation
+
+- [arXiv 2612.07906](https://arxiv.org/abs/2612.07906) · v1 · [Latest entry](../daily/2026-12-07.md#arxiv-2612.07906)
+- Coverage history: [2026-12-07 (v1, new)](../daily/2026-12-07.md#arxiv-2612.07906)
+
+TempoLAM maintains a persistent event code while conditioning a pretrained VLA on changing timing using timestamped observations and prior commands.
+
+## MorphMPC: Morphology-Aware Dexterity Transfer Across Embodiments via Differentiable Contact Model Predictive Control
+
+- [arXiv 2612.07741](https://arxiv.org/abs/2612.07741) · v1 · [Latest entry](../daily/2026-12-07.md#arxiv-2612.07741)
+- Coverage history: [2026-12-07 (v1, new)](../daily/2026-12-07.md#arxiv-2612.07741)
+
+MorphMPC jointly selects human-to-robot contacts and optimizes contact-aware controls, rather than fixing finger correspondences.
+
+## Robot morphology bridges task intent and robot-native action for embodied intelligence
+
+- [arXiv 2612.07456](https://arxiv.org/abs/2612.07456) · v1 · [Latest entry](../daily/2026-12-07.md#arxiv-2612.07456)
+- Coverage history: [2026-12-07 (v1, new)](../daily/2026-12-07.md#arxiv-2612.07456)
+
+EmbodiX encodes standardized robot descriptions and uses morphology to translate shared intent into native arm-and-gripper actions.
+
+## AgentHOI: A Promptable Agentic Framework for Robust Humanoid-Object Interaction
+
+- [arXiv 2612.07435](https://arxiv.org/abs/2612.07435) · v1 · [Latest entry](../daily/2026-12-07.md#arxiv-2612.07435)
+- Coverage history: [2026-12-07 (v1, new)](../daily/2026-12-07.md#arxiv-2612.07435)
+
+AgentHOI builds feedback programs from prompted low-level behaviors, refines them from outcomes, and saves skills that pass completion criteria.
+
+## TouchHub: Tactile Retargeting from Human Gloves to Dexterous Hands without Retraining
+
+- [arXiv 2612.07347](https://arxiv.org/abs/2612.07347) · v1 · [Latest entry](../daily/2026-12-07.md#arxiv-2612.07347)
+- Coverage history: [2026-12-07 (v1, new)](../daily/2026-12-07.md#arxiv-2612.07347)
+
+TouchHub maps touch from human gloves to native robot-hand taxels using a shared surface, a contact refiner, and monotonic scale calibration.
+
+## STIER: Stereo-Anchored, Identity-Aware Metric 4D Hand Egocentric Reconstruction for Robot Learning
+
+- [arXiv 2612.07222](https://arxiv.org/abs/2612.07222) · v1 · [Latest entry](../daily/2026-12-07.md#arxiv-2612.07222)
+- Coverage history: [2026-12-07 (v1, new)](../daily/2026-12-07.md#arxiv-2612.07222)
+
+STIER tracks wearer-hand identity and uses calibrated stereo estimates to anchor the scale and position of temporal reconstructions.
+
+## Same Look, Different Physics: Active Online Physical Identification for Precise Manipulation
+
+- [arXiv 2612.07122](https://arxiv.org/abs/2612.07122) · v1 · [Latest entry](../daily/2026-12-07.md#arxiv-2612.07122)
+- Coverage history: [2026-12-07 (v1, new)](../daily/2026-12-07.md#arxiv-2612.07122)
+
+AP-SysID estimates friction and planar center of mass from probing history, then gives explicit physical state to downstream planners.
+
+## Imitation Policies Fail Between Contacts: From Target Capability to Data Requirements
+
+- [arXiv 2612.05635](https://arxiv.org/abs/2612.05635) · v2 · [Latest entry](../daily/2026-12-07.md#arxiv-2612.05635)
+- Coverage history: [2026-12-04 (v1, new)](../daily/2026-12-04.md#arxiv-2612.05635) · [2026-12-07 (v2, revised)](../daily/2026-12-07.md#arxiv-2612.05635)
+
+v2 adds a matched shortened-training recipe to the replay comparison of demonstration budgets and clarifies failure categories.
+
+## FIRMGrasp: A Friction-Informed Risk Margin for Robust Grasp Synthesis
+
+- [arXiv 2607.25049](https://arxiv.org/abs/2607.25049) · v3 · [Latest entry](../daily/2026-12-07.md#arxiv-2607.25049)
+- Coverage history: [2026-12-07 (v3, revised)](../daily/2026-12-07.md#arxiv-2607.25049)
+
+v3 adds physical lift tests on a RealHand A7-L6 and updates friction-sensitive grasp synthesis analysis.
+
+## MotionBits: Video Segmentation through Motion-Level Analysis of Rigid Bodies
+
+- [arXiv 2603.06846](https://arxiv.org/abs/2603.06846) · v2 · [Latest entry](../daily/2026-12-07.md#arxiv-2603.06846)
+- Coverage history: [2026-12-07 (v2, revised)](../daily/2026-12-07.md#arxiv-2603.06846)
+
+v2 adds a track-identity evaluation against backward-propagated masks and sensitivity sweeps of the motion-grouping parameters.
 
 ## Toccata: Scaling Dexterous Hand-Object Tracking with Physics Simulation Gradients
 

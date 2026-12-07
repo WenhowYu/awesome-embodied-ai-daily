@@ -2,7 +2,28 @@
 
 [English](rl-adaptation.md) | [简体中文](rl-adaptation.zh-CN.md) | [All topics](README.md)
 
-457 unique papers. These are navigation summaries; consult the daily entries for full metrics, caveats, and code status.
+460 unique papers. These are navigation summaries; consult the daily entries for full metrics, caveats, and code status.
+
+## AOPSI: Assisted On-Policy Self-Improvement for World Action Models
+
+- [arXiv 2612.07980](https://arxiv.org/abs/2612.07980) · v1 · [Latest entry](../daily/2026-12-07.md#arxiv-2612.07980)
+- Coverage history: [2026-12-07 (v1, new)](../daily/2026-12-07.md#arxiv-2612.07980)
+
+AOPSI uses simulator-informed scene-graph diagnosis to guide data-collection retries and improve a world action model on its own rollouts, with no assistance during evaluation.
+
+## AutoStageRL: From Human Video to Long-Horizon Loco-Manipulation Across Embodiments
+
+- [arXiv 2612.06980](https://arxiv.org/abs/2612.06980) · v1 · [Latest entry](../daily/2026-12-07.md#arxiv-2612.06980)
+- Coverage history: [2026-12-07 (v1, new)](../daily/2026-12-07.md#arxiv-2612.06980)
+
+AutoStageRL decomposes a task from a human video, writes stage rewards with a VLM, and trains a policy over a pretrained whole-body controller.
+
+## CURRY: A Vision-Conditioned Residual Learning Framework for Agile Whole-Body Loco-Manipulation
+
+- [arXiv 2612.06923](https://arxiv.org/abs/2612.06923) · v1 · [Latest entry](../daily/2026-12-07.md#arxiv-2612.06923)
+- Coverage history: [2026-12-07 (v1, new)](../daily/2026-12-07.md#arxiv-2612.06923)
+
+CURRY adds a vision-conditioned residual to a proprioceptive humanoid base policy to time whole-body interaction without relearning all motion from pixels.
 
 ## Agentic Data Curation: Coding Agents Can Train Policies to Privileged-Code Success Rates
 

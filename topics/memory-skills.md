@@ -2,7 +2,56 @@
 
 [English](memory-skills.md) | [简体中文](memory-skills.zh-CN.md) | [All topics](README.md)
 
-607 unique papers. These are navigation summaries; consult the daily entries for full metrics, caveats, and code status.
+614 unique papers. These are navigation summaries; consult the daily entries for full metrics, caveats, and code status.
+
+## Genie Master-Harness: An Embodied Continual Harness for Persistent Multi-Robot Work
+
+- [arXiv 2612.06958](https://arxiv.org/abs/2612.06958) · v1 · [Latest entry](../daily/2026-12-07.md#arxiv-2612.06958)
+- Coverage history: [2026-12-07 (v1, new)](../daily/2026-12-07.md#arxiv-2612.06958)
+
+Genie Master-Harness uses a bidirectional execution protocol, retained task state, and asynchronous reflection to support multi-robot recovery and continuity.
+
+## Thinking Faster: Direct Control vs Code as Policy vs PPO in Fast Dynamics
+
+- [arXiv 2612.06920](https://arxiv.org/abs/2612.06920) · v1 · [Latest entry](../daily/2026-12-07.md#arxiv-2612.06920)
+- Coverage history: [2026-12-07 (v1, new)](../daily/2026-12-07.md#arxiv-2612.06920)
+
+A simulated humanoid cycling study compares direct LLM motor commands, frozen controllers written by coding agents, and PPO under several timing and dynamics conditions.
+
+## DrillMem: Progressive Retrieval over Hierarchical Memory for Long-Horizon Robotic Manipulation
+
+- [arXiv 2612.06747](https://arxiv.org/abs/2612.06747) · v1 · [Latest entry](../daily/2026-12-07.md#arxiv-2612.06747)
+- Coverage history: [2026-12-07 (v1, new)](../daily/2026-12-07.md#arxiv-2612.06747)
+
+DrillMem retrieves progressively from event summaries through object/action keyframes to full event clips, independently of the high-level planner.
+
+## Context-Aware Failure Recovery for Long-Horizon Agentic Robot Task Execution
+
+- [arXiv 2612.06597](https://arxiv.org/abs/2612.06597) · v1 · [Latest entry](../daily/2026-12-07.md#arxiv-2612.06597)
+- Coverage history: [2026-12-07 (v1, new)](../daily/2026-12-07.md#arxiv-2612.06597)
+
+A shared structured context lets one model classify recovery strategies, select corrective actions, and ground parameters for both plan and execution failures.
+
+## MemCWM: Memory for Revisits in Code World Models
+
+- [arXiv 2612.06486](https://arxiv.org/abs/2612.06486) · v1 · [Latest entry](../daily/2026-12-07.md#arxiv-2612.06486)
+- Coverage history: [2026-12-07 (v1, new)](../daily/2026-12-07.md#arxiv-2612.06486)
+
+MemCWM projects generated keyframe colors into new views using proxy depth and passes them through the renderer's existing reference channel.
+
+## DejaVenu: Metric-Free Dynamic Spatial Memory for Mobile Robots in Changing Environments
+
+- [arXiv 2612.06469](https://arxiv.org/abs/2612.06469) · v1 · [Latest entry](../daily/2026-12-07.md#arxiv-2612.06469)
+- Coverage history: [2026-12-07 (v1, new)](../daily/2026-12-07.md#arxiv-2612.06469)
+
+DejaVenu consolidates RGB observations into revisable semantic place cells instead of maintaining a globally metrically accurate 3D map.
+
+## FIVE-VLA: Fast and EffectIVE Autonomous Driving with Recurrent Action Memory
+
+- [arXiv 2609.18623](https://arxiv.org/abs/2609.18623) · v2 · [Latest entry](../daily/2026-12-07.md#arxiv-2609.18623)
+- Coverage history: [2026-12-07 (v2, revised)](../daily/2026-12-07.md#arxiv-2609.18623)
+
+v2 expands controlled comparisons of recurrent action memory and distinguishes module timing from total recurrence overhead.
 
 ## Act with Sight, Verify by Touch: Adapting VLAs to Object Insertion via Tactile Memory Retrieval
 

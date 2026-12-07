@@ -2,7 +2,49 @@
 
 [English](evaluation.md) | [简体中文](evaluation.zh-CN.md) | [所有主题](README.zh-CN.md)
 
-785 篇独立论文。以下为导航摘要；完整数值、实验限制与代码状态见每日归档。
+790 篇独立论文。以下为导航摘要；完整数值、实验限制与代码状态见每日归档。
+
+## Harnessing MLLMs through Stateful Active Perception for 3D Fine-Grained Embodied Reasoning
+
+- [arXiv 2612.07823](https://arxiv.org/abs/2612.07823) · v1 · [最新归档](../daily/2026-12-07.zh-CN.md#arxiv-2612.07823)
+- 收录历史: [2026-12-07 (v1, new)](../daily/2026-12-07.zh-CN.md#arxiv-2612.07823)
+
+AffordHarness 用冻结多模态模型选择歧义部位的新视角，再以获取的证据更新工作信念。
+
+## MT-HOI: An Egocentric Motion-Tactile Benchmark for Hand-Object Interaction
+
+- [arXiv 2612.07365](https://arxiv.org/abs/2612.07365) · v1 · [最新归档](../daily/2026-12-07.zh-CN.md#arxiv-2612.07365)
+- 收录历史: [2026-12-07 (v1, new)](../daily/2026-12-07.zh-CN.md#arxiv-2612.07365)
+
+MT-HOI 同步第一视角视觉、双手触觉和光学动作捕捉，并标注手与物体的接触。
+
+## Which Errors Change the Stop? Exact Stopping Diagnostics for Vision-and-Language Navigation
+
+- [arXiv 2612.07064](https://arxiv.org/abs/2612.07064) · v1 · [最新归档](../daily/2026-12-07.zh-CN.md#arxiv-2612.07064)
+- 收录历史: [2026-12-07 (v1, new)](../daily/2026-12-07.zh-CN.md#arxiv-2612.07064)
+
+在固定轨迹上分解三类停止错误：没有进入目标区、进过但停在区外、停在区内但绕路过多。
+
+## Perspective-Aware Visual Harm Anticipation with Pain Memory for Humanoid Safety
+
+- [arXiv 2612.06981](https://arxiv.org/abs/2612.06981) · v1 · [最新归档](../daily/2026-12-07.zh-CN.md#arxiv-2612.06981)
+- 收录历史: [2026-12-07 (v1, new)](../daily/2026-12-07.zh-CN.md#arxiv-2612.06981)
+
+VLM 从多个视角评估潜在碰撞的疼痛和损伤，并记忆性检索熟悉物体。
+
+## TRACE: Tracking Intra- and Inter-Chunk Evolution via Action-to-Action Attention for VLA Failure Detection
+
+- [arXiv 2612.06941](https://arxiv.org/abs/2612.06941) · v1 · [最新归档](../daily/2026-12-07.zh-CN.md#arxiv-2612.06941)
+- 收录历史: [2026-12-07 (v1, new)](../daily/2026-12-07.zh-CN.md#arxiv-2612.06941)
+
+TRACE 监测 VLA 动作专家在动作块内及块间的注意力变化，同时预测进度和失败，无需重复采样动作。
+
+## Blackout vs. Freeze: Analyzing Physical Failure Modes of VLAs under Camera Faults
+
+- [arXiv 2609.39145](https://arxiv.org/abs/2609.39145) · v2 · [最新归档](../daily/2026-12-07.zh-CN.md#arxiv-2609.39145)
+- 收录历史: [2026-12-07 (v2, revised)](../daily/2026-12-07.zh-CN.md#arxiv-2609.39145)
+
+v2 增加了模型模块移植、注意力重加权及按阶段替换故障相机特征的隔离实验。
 
 ## Introspective Features for Failure Prediction in Vision-Language-Action Models
 
@@ -24,13 +66,6 @@ WAIT 从 VLA 内部注意力、值向量和隐藏状态之间的关系学习时�
 - 收录历史: [2026-12-04 (v1, new)](../daily/2026-12-04.zh-CN.md#arxiv-2612.05648)
 
 四阶段轨迹诊断将可见物理事件、候选原因与有关规划器认知的判断分开。
-
-## Imitation Policies Fail Between Contacts: From Target Capability to Data Requirements
-
-- [arXiv 2612.05635](https://arxiv.org/abs/2612.05635) · v1 · [最新归档](../daily/2026-12-04.zh-CN.md#arxiv-2612.05635)
-- 收录历史: [2026-12-04 (v1, new)](../daily/2026-12-04.zh-CN.md#arxiv-2612.05635)
-
-该工作分析模仿策略是否容易在接触事件之间失败，并将其与示教覆盖联系起来。
 
 ## FINEST: A Benchmark for Submillimeter Robotic Insertion with Exploratory Demonstrations and Force Feedback
 

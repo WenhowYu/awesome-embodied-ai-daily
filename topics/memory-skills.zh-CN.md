@@ -2,7 +2,56 @@
 
 [English](memory-skills.md) | [简体中文](memory-skills.zh-CN.md) | [所有主题](README.zh-CN.md)
 
-607 篇独立论文。以下为导航摘要；完整数值、实验限制与代码状态见每日归档。
+614 篇独立论文。以下为导航摘要；完整数值、实验限制与代码状态见每日归档。
+
+## Genie Master-Harness: An Embodied Continual Harness for Persistent Multi-Robot Work
+
+- [arXiv 2612.06958](https://arxiv.org/abs/2612.06958) · v1 · [最新归档](../daily/2026-12-07.zh-CN.md#arxiv-2612.06958)
+- 收录历史: [2026-12-07 (v1, new)](../daily/2026-12-07.zh-CN.md#arxiv-2612.06958)
+
+Genie Master-Harness 用双向执行协议、持久任务状态与异步反思来支持多机器人恢复和连续作业。
+
+## Thinking Faster: Direct Control vs Code as Policy vs PPO in Fast Dynamics
+
+- [arXiv 2612.06920](https://arxiv.org/abs/2612.06920) · v1 · [最新归档](../daily/2026-12-07.zh-CN.md#arxiv-2612.06920)
+- 收录历史: [2026-12-07 (v1, new)](../daily/2026-12-07.zh-CN.md#arxiv-2612.06920)
+
+利用人形骑行仿真，在不同控制时钟和动力学条件下比较 LLM 直控、代码代理编写后冻结的控制器与 PPO。
+
+## DrillMem: Progressive Retrieval over Hierarchical Memory for Long-Horizon Robotic Manipulation
+
+- [arXiv 2612.06747](https://arxiv.org/abs/2612.06747) · v1 · [最新归档](../daily/2026-12-07.zh-CN.md#arxiv-2612.06747)
+- 收录历史: [2026-12-07 (v1, new)](../daily/2026-12-07.zh-CN.md#arxiv-2612.06747)
+
+DrillMem 将检索从高层规划解耦，按事件摘要、物体与动作关键帧、完整事件视频逐级细查。
+
+## Context-Aware Failure Recovery for Long-Horizon Agentic Robot Task Execution
+
+- [arXiv 2612.06597](https://arxiv.org/abs/2612.06597) · v1 · [最新归档](../daily/2026-12-07.zh-CN.md#arxiv-2612.06597)
+- 收录历史: [2026-12-07 (v1, new)](../daily/2026-12-07.zh-CN.md#arxiv-2612.06597)
+
+通过共享结构化上下文，用同一模型处理规划和执行失败，预测恢复策略、修正动作及其参数。
+
+## MemCWM: Memory for Revisits in Code World Models
+
+- [arXiv 2612.06486](https://arxiv.org/abs/2612.06486) · v1 · [最新归档](../daily/2026-12-07.zh-CN.md#arxiv-2612.06486)
+- 收录历史: [2026-12-07 (v1, new)](../daily/2026-12-07.zh-CN.md#arxiv-2612.06486)
+
+MemCWM 用代理深度把已生成关键帧的颜色投影到新视角，并走渲染器已有的参考图通道。
+
+## DejaVenu: Metric-Free Dynamic Spatial Memory for Mobile Robots in Changing Environments
+
+- [arXiv 2612.06469](https://arxiv.org/abs/2612.06469) · v1 · [最新归档](../daily/2026-12-07.zh-CN.md#arxiv-2612.06469)
+- 收录历史: [2026-12-07 (v1, new)](../daily/2026-12-07.zh-CN.md#arxiv-2612.06469)
+
+DejaVenu 将 RGB 经历整理成可更新的语义地点单元，不要求全局精确的 3D 度量地图。
+
+## FIVE-VLA: Fast and EffectIVE Autonomous Driving with Recurrent Action Memory
+
+- [arXiv 2609.18623](https://arxiv.org/abs/2609.18623) · v2 · [最新归档](../daily/2026-12-07.zh-CN.md#arxiv-2609.18623)
+- 收录历史: [2026-12-07 (v2, revised)](../daily/2026-12-07.zh-CN.md#arxiv-2609.18623)
+
+v2 扩充循环动作记忆的受控比较，并区分记忆模块耗时与完整循环开销。
 
 ## Act with Sight, Verify by Touch: Adapting VLAs to Object Insertion via Tactile Memory Retrieval
 

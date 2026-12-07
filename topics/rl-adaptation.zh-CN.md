@@ -2,7 +2,28 @@
 
 [English](rl-adaptation.md) | [简体中文](rl-adaptation.zh-CN.md) | [所有主题](README.zh-CN.md)
 
-457 篇独立论文。以下为导航摘要；完整数值、实验限制与代码状态见每日归档。
+460 篇独立论文。以下为导航摘要；完整数值、实验限制与代码状态见每日归档。
+
+## AOPSI: Assisted On-Policy Self-Improvement for World Action Models
+
+- [arXiv 2612.07980](https://arxiv.org/abs/2612.07980) · v1 · [最新归档](../daily/2026-12-07.zh-CN.md#arxiv-2612.07980)
+- 收录历史: [2026-12-07 (v1, new)](../daily/2026-12-07.zh-CN.md#arxiv-2612.07980)
+
+AOPSI 用依赖仿真器的场景图诊断指导采集阶段重试，再用策略自己的轨迹改进世界动作模型；评估时不提供辅助。
+
+## AutoStageRL: From Human Video to Long-Horizon Loco-Manipulation Across Embodiments
+
+- [arXiv 2612.06980](https://arxiv.org/abs/2612.06980) · v1 · [最新归档](../daily/2026-12-07.zh-CN.md#arxiv-2612.06980)
+- 收录历史: [2026-12-07 (v1, new)](../daily/2026-12-07.zh-CN.md#arxiv-2612.06980)
+
+AutoStageRL 从一段人类视频拆分任务，由 VLM 编写分阶段奖励，并在预训练全身控制器上学习策略。
+
+## CURRY: A Vision-Conditioned Residual Learning Framework for Agile Whole-Body Loco-Manipulation
+
+- [arXiv 2612.06923](https://arxiv.org/abs/2612.06923) · v1 · [最新归档](../daily/2026-12-07.zh-CN.md#arxiv-2612.06923)
+- 收录历史: [2026-12-07 (v1, new)](../daily/2026-12-07.zh-CN.md#arxiv-2612.06923)
+
+CURRY 在本体感知的基础策略上加视觉残差，用于确定全身交互时机，无需从像素重新学习全部动作。
 
 ## Agentic Data Curation: Coding Agents Can Train Policies to Privileged-Code Success Rates
 

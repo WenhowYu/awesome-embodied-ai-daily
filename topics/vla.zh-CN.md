@@ -2,7 +2,56 @@
 
 [English](vla.md) | [简体中文](vla.zh-CN.md) | [所有主题](README.zh-CN.md)
 
-487 篇独立论文。以下为导航摘要；完整数值、实验限制与代码状态见每日归档。
+494 篇独立论文。以下为导航摘要；完整数值、实验限制与代码状态见每日归档。
+
+## LiteVA: A Compact Task-Conditioned Vision-Action Policy for Real-Time Industrial Manipulation
+
+- [arXiv 2612.07734](https://arxiv.org/abs/2612.07734) · v1 · [最新归档](../daily/2026-12-07.zh-CN.md#arxiv-2612.07734)
+- 收录历史: [2026-12-07 (v1, new)](../daily/2026-12-07.zh-CN.md#arxiv-2612.07734)
+
+LiteVA 用任务 ID 代替开放语言，针对已知工位任务用紧凑的视觉和本体感知策略做控制。
+
+## AM-TEC: Action-Relevant Multimodal Token Routing via Expert Choice in Vision-Language-Action Models
+
+- [arXiv 2612.07450](https://arxiv.org/abs/2612.07450) · v1 · [最新归档](../daily/2026-12-07.zh-CN.md#arxiv-2612.07450)
+- 收录历史: [2026-12-07 (v1, new)](../daily/2026-12-07.zh-CN.md#arxiv-2612.07450)
+
+AM-TEC 让共享专家处理全部多模态 token，再按时序运动显著性将部分 token 分配给额外专家。
+
+## Sight-RLT: Control-Oriented RL Tokens from Vision-Language-Action Models
+
+- [arXiv 2612.07033](https://arxiv.org/abs/2612.07033) · v1 · [最新归档](../daily/2026-12-07.zh-CN.md#arxiv-2612.07033)
+- 收录历史: [2026-12-07 (v1, new)](../daily/2026-12-07.zh-CN.md#arxiv-2612.07033)
+
+Sight-RLT 通过简单特征池化和动作监督的局部注意力读取冻结 VLA，再依据上下文做后期融合。
+
+## CoRGI: Collision-Aware VLA Replanning via Adaptive Guidance and Tail-to-Latent Initialization
+
+- [arXiv 2612.06850](https://arxiv.org/abs/2612.06850) · v1 · [最新归档](../daily/2026-12-07.zh-CN.md#arxiv-2612.06850)
+- 收录历史: [2026-12-07 (v1, new)](../daily/2026-12-07.zh-CN.md#arxiv-2612.06850)
+
+CoRGI 在流采样中做碰撞感知引导，并将上一次未执行的动作尾段用于下次重规划的潜在初始化。
+
+## GRACE-VLA: Geometry-Guided Rapid and Adaptive Contact-Aware Execution for Flow-Matching Vision-Language-Action Models
+
+- [arXiv 2612.06802](https://arxiv.org/abs/2612.06802) · v1 · [最新归档](../daily/2026-12-07.zh-CN.md#arxiv-2612.06802)
+- 收录历史: [2026-12-07 (v1, new)](../daily/2026-12-07.zh-CN.md#arxiv-2612.06802)
+
+GRACE-VLA 将同一个正向运动学锚点用于接触引导、少步动作生成与自适应执行视距。
+
+## Beyond Visual Saliency: Physical Consistency-Guided Token Compression for Robust Vision-Language-Action Models
+
+- [arXiv 2612.06518](https://arxiv.org/abs/2612.06518) · v1 · [最新归档](../daily/2026-12-07.zh-CN.md#arxiv-2612.06518)
+- 收录历史: [2026-12-07 (v1, new)](../daily/2026-12-07.zh-CN.md#arxiv-2612.06518)
+
+PCP 用动作条件协方差筛选视觉 token，无需另训模型或显式动力学。
+
+## $Ψ_{0.1}$: A Steerable Humanoid VLA Model for Long-Horizon Loco-Manipulation
+
+- [arXiv 2612.06431](https://arxiv.org/abs/2612.06431) · v1 · [最新归档](../daily/2026-12-07.zh-CN.md#arxiv-2612.06431)
+- 收录历史: [2026-12-07 (v1, new)](../daily/2026-12-07.zh-CN.md#arxiv-2612.06431)
+
+用带时间条件的图像预测器提供未来视觉路标，再由人形 VLA 生成全身动作块。
 
 ## SageVLA-A2: Zero-Shot Instruction Following with Unified Autoregressive Reasoning
 

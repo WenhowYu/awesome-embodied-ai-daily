@@ -2,7 +2,161 @@
 
 [English](world-models.md) | [简体中文](world-models.zh-CN.md) | [所有主题](README.zh-CN.md)
 
-581 篇独立论文。以下为导航摘要；完整数值、实验限制与代码状态见每日归档。
+603 篇独立论文。以下为导航摘要；完整数值、实验限制与代码状态见每日归档。
+
+## Re-Aim: Correcting Trajectory Drift in Frozen Video World Models
+
+- [arXiv 2612.07976](https://arxiv.org/abs/2612.07976) · v1 · [最新归档](../daily/2026-12-07.zh-CN.md#arxiv-2612.07976)
+- 收录历史: [2026-12-07 (v1, new)](../daily/2026-12-07.zh-CN.md#arxiv-2612.07976)
+
+Re-Aim 按生成块估计实际相机运动，再修正后续命令以抑制漂移，不重训视频模型。
+
+## A Simple World Action Model
+
+- [arXiv 2612.07966](https://arxiv.org/abs/2612.07966) · v1 · [最新归档](../daily/2026-12-07.zh-CN.md#arxiv-2612.07966)
+- 收录历史: [2026-12-07 (v1, new)](../daily/2026-12-07.zh-CN.md#arxiv-2612.07966)
+
+FAR 用冻结视觉骨干与单次前向的动作块回归，策略训练和推理均不预测未来图像或潜变量。
+
+## Denoising Predictive Coding: End-to-End Generative World Models
+
+- [arXiv 2612.07941](https://arxiv.org/abs/2612.07941) · v1 · [最新归档](../daily/2026-12-07.zh-CN.md#arxiv-2612.07941)
+- 收录历史: [2026-12-07 (v1, new)](../daily/2026-12-07.zh-CN.md#arxiv-2612.07941)
+
+DPC 用预测去噪、端到端联合学习随机未来潜变量及其表示，并将其用于世界动作模型。
+
+## Beyond Pixels: Grounding Video World Models with State-Centric Information
+
+- [arXiv 2612.07837](https://arxiv.org/abs/2612.07837) · v1 · [最新归档](../daily/2026-12-07.zh-CN.md#arxiv-2612.07837)
+- 收录历史: [2026-12-07 (v1, new)](../daily/2026-12-07.zh-CN.md#arxiv-2612.07837)
+
+双流世界模型联合学习视频和显式状态，对两流分别加噪以训练配对片段及纯视频片段。
+
+## Invariance Is Not Enough: Action-Grounding for Distractor-Robust Planning with JEPA World Models
+
+- [arXiv 2612.07779](https://arxiv.org/abs/2612.07779) · v1 · [最新归档](../daily/2026-12-07.zh-CN.md#arxiv-2612.07779)
+- 收录历史: [2026-12-07 (v1, new)](../daily/2026-12-07.zh-CN.md#arxiv-2612.07779)
+
+CALI 将干扰不变性与潜变量变化的逆动力学结合，并检验候选计划是否被正确排序。
+
+## MaskWM: Object-Centric World Modeling via Mask-Derived Geometry
+
+- [arXiv 2612.07627](https://arxiv.org/abs/2612.07627) · v1 · [最新归档](../daily/2026-12-07.zh-CN.md#arxiv-2612.07627)
+- 收录历史: [2026-12-07 (v1, new)](../daily/2026-12-07.zh-CN.md#arxiv-2612.07627)
+
+MaskWM 用掩码显式几何与池化外观表示因果跟踪的物体，不做图像重建地预测变化。
+
+## Detection Is Free, Diagnosis Is Not:Externally Validated Failure Characterization for Latent World Models
+
+- [arXiv 2612.07580](https://arxiv.org/abs/2612.07580) · v1 · [最新归档](../daily/2026-12-07.zh-CN.md#arxiv-2612.07580)
+- 收录历史: [2026-12-07 (v1, new)](../daily/2026-12-07.zh-CN.md#arxiv-2612.07580)
+
+对同一组已执行计划比较编码与预测潜变量的排序，并先做干预，再按模块适应验证归因。
+
+## ExAbs-JEPA: Learning Execution-Aware Abstractions for Hierarchical World Models
+
+- [arXiv 2612.07358](https://arxiv.org/abs/2612.07358) · v1 · [最新归档](../daily/2026-12-07.zh-CN.md#arxiv-2612.07358)
+- 收录历史: [2026-12-07 (v1, new)](../daily/2026-12-07.zh-CN.md#arxiv-2612.07358)
+
+ExAbs 用实际执行器的闭环结果学习路标可达性，用于选时间子目标并对候选路标评分。
+
+## FieldProbe: Evidence-Grounded Composition of Hidden Force Fields in World Models
+
+- [arXiv 2612.07343](https://arxiv.org/abs/2612.07343) · v1 · [最新归档](../daily/2026-12-07.zh-CN.md#arxiv-2612.07343)
+- 收录历史: [2026-12-07 (v1, new)](../daily/2026-12-07.zh-CN.md#arxiv-2612.07343)
+
+FieldProbe 从短探针视频中读出加速度场，再用已知耦合法则组合，作为世界模型的条件。
+
+## Compositional Embodied World Models via Implicit Coupling
+
+- [arXiv 2612.07233](https://arxiv.org/abs/2612.07233) · v1 · [最新归档](../daily/2026-12-07.zh-CN.md#arxiv-2612.07233)
+- 收录历史: [2026-12-07 (v1, new)](../daily/2026-12-07.zh-CN.md#arxiv-2612.07233)
+
+用隐式耦合的六维力与力矩接口连接分别训练的机器人和负载世界模型。
+
+## MaD-WAM: Unified Masked Discrete World-Action Modeling
+
+- [arXiv 2612.07090](https://arxiv.org/abs/2612.07090) · v1 · [最新归档](../daily/2026-12-07.zh-CN.md#arxiv-2612.07090)
+- 收录历史: [2026-12-07 (v1, new)](../daily/2026-12-07.zh-CN.md#arxiv-2612.07090)
+
+MaD-WAM 对离散视频和动作 token 做掩码补全，异步重规划时保持已承诺的动作 token 不变。
+
+## Beyond Generative Modeling: Harnessing Visual Latent Dynamics for Action Learning
+
+- [arXiv 2612.07087](https://arxiv.org/abs/2612.07087) · v1 · [最新归档](../daily/2026-12-07.zh-CN.md#arxiv-2612.07087)
+- 收录历史: [2026-12-07 (v1, new)](../daily/2026-12-07.zh-CN.md#arxiv-2612.07087)
+
+VLD-WAM 在前馈分支直接预测冻结视觉特征的变化，替代未来图像去噪。
+
+## PAIRS: Causal Adaptation of World Model Agents through Test-time Paired Action Attribution
+
+- [arXiv 2612.06903](https://arxiv.org/abs/2612.06903) · v1 · [最新归档](../daily/2026-12-07.zh-CN.md#arxiv-2612.06903)
+- 收录历史: [2026-12-07 (v1, new)](../daily/2026-12-07.zh-CN.md#arxiv-2612.06903)
+
+PAIRS 恢复同一决策上下文后执行替代动作，用配对结果训练适配器，冻结世界模型和基础控制器。
+
+## Learning Persistent-State World Models from Video
+
+- [arXiv 2612.06840](https://arxiv.org/abs/2612.06840) · v1 · [最新归档](../daily/2026-12-07.zh-CN.md#arxiv-2612.06840)
+- 收录历史: [2026-12-07 (v1, new)](../daily/2026-12-07.zh-CN.md#arxiv-2612.06840)
+
+PAST-WM 学习历史条件状态和动作条件动力学，保留不再直接可见的动作后果。
+
+## $Φ$-WAM: A Latent World Action Model Conditioned on Control-Relevant Transitions for Vision-Language Manipulation
+
+- [arXiv 2612.06836](https://arxiv.org/abs/2612.06836) · v1 · [最新归档](../daily/2026-12-07.zh-CN.md#arxiv-2612.06836)
+- 收录历史: [2026-12-07 (v1, new)](../daily/2026-12-07.zh-CN.md#arxiv-2612.06836)
+
+Phi-WAM 预测控制相关的潜在转移，并依据观测证据调节预测对动作生成的影响。
+
+## World Model Predictive Safety Filtering
+
+- [arXiv 2612.06735](https://arxiv.org/abs/2612.06735) · v1 · [最新归档](../daily/2026-12-07.zh-CN.md#arxiv-2612.06735)
+- 收录历史: [2026-12-07 (v1, new)](../daily/2026-12-07.zh-CN.md#arxiv-2612.06735)
+
+WMPSF 用动作条件世界模型想象候选动作及后续回退行为的结果，再判断是否需要干预。
+
+## GazeWAM: Intent-Aware Egocentric World Action Models
+
+- [arXiv 2612.06653](https://arxiv.org/abs/2612.06653) · v1 · [最新归档](../daily/2026-12-07.zh-CN.md#arxiv-2612.06653)
+- 收录历史: [2026-12-07 (v1, new)](../daily/2026-12-07.zh-CN.md#arxiv-2612.06653)
+
+GazeWAM 将自然视线作为意图线索，与头手运动和近期视频一同预测未来两秒。
+
+## Efficient Latent Planning with Pretrained Encoders
+
+- [arXiv 2612.06637](https://arxiv.org/abs/2612.06637) · v1 · [最新归档](../daily/2026-12-07.zh-CN.md#arxiv-2612.06637)
+- 收录历史: [2026-12-07 (v1, new)](../daily/2026-12-07.zh-CN.md#arxiv-2612.06637)
+
+Frozen Eyes 把冻结视觉特征压缩成 192 维状态，再训练适配器和动作条件预测器做规划。
+
+## TrajPhysBench: Simulation-Grounded, Trajectory-Level Evaluation of Physical Realism in Video Generation
+
+- [arXiv 2612.06538](https://arxiv.org/abs/2612.06538) · v1 · [最新归档](../daily/2026-12-07.zh-CN.md#arxiv-2612.06538)
+- 收录历史: [2026-12-07 (v1, new)](../daily/2026-12-07.zh-CN.md#arxiv-2612.06538)
+
+TrajPhysBench 从仿真轨迹构造提示，用轨迹度量检验物理一致性，不允许靠结果重定时掩盖误差。
+
+## DOLA: Latent Action Representation Learning from Delta Observations
+
+- [arXiv 2612.06391](https://arxiv.org/abs/2612.06391) · v1 · [最新归档](../daily/2026-12-07.zh-CN.md#arxiv-2612.06391)
+- 收录历史: [2026-12-07 (v1, new)](../daily/2026-12-07.zh-CN.md#arxiv-2612.06391)
+
+DOLA 将连续视觉嵌入的差分定义为潜在动作，并用前向预测和真实动作监督约束。
+
+## Why Reconstruction Hurts Driving: Minimal Sufficient World-Action Models via Action-Sensitive Bisimulation Flow Matching
+
+- [arXiv 2612.05187](https://arxiv.org/abs/2612.05187) · v2 · [最新归档](../daily/2026-12-07.zh-CN.md#arxiv-2612.05187)
+- 收录历史: [2026-12-07 (v2, revised)](../daily/2026-12-07.zh-CN.md#arxiv-2612.05187)
+
+v2 将 MetaDrive 闭环评估从 1,800 增到五个种子的 3,000 回合，统一残差融合并加配对检验。
+
+## WorldVLN: Autoregressive World Action Model for Aerial Vision-Language Navigation
+
+- [arXiv 2605.15964](https://arxiv.org/abs/2605.15964) · v2 · [最新归档](../daily/2026-12-07.zh-CN.md#arxiv-2605.15964)
+- 收录历史: [2026-12-07 (v2, revised)](../daily/2026-12-07.zh-CN.md#arxiv-2605.15964)
+
+v2 增补细分类别分析，说明总体导航收益在哪些类别不成立。
 
 ## WAX: Grounding World-Action Representation for Cross-Embodiment Robot Learning
 

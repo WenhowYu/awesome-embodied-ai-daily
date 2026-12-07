@@ -2,7 +2,56 @@
 
 [English](vla.md) | [简体中文](vla.zh-CN.md) | [All topics](README.md)
 
-487 unique papers. These are navigation summaries; consult the daily entries for full metrics, caveats, and code status.
+494 unique papers. These are navigation summaries; consult the daily entries for full metrics, caveats, and code status.
+
+## LiteVA: A Compact Task-Conditioned Vision-Action Policy for Real-Time Industrial Manipulation
+
+- [arXiv 2612.07734](https://arxiv.org/abs/2612.07734) · v1 · [Latest entry](../daily/2026-12-07.md#arxiv-2612.07734)
+- Coverage history: [2026-12-07 (v1, new)](../daily/2026-12-07.md#arxiv-2612.07734)
+
+LiteVA replaces free-form language with task IDs and uses a compact visual and proprioceptive policy for known workcell jobs.
+
+## AM-TEC: Action-Relevant Multimodal Token Routing via Expert Choice in Vision-Language-Action Models
+
+- [arXiv 2612.07450](https://arxiv.org/abs/2612.07450) · v1 · [Latest entry](../daily/2026-12-07.md#arxiv-2612.07450)
+- Coverage history: [2026-12-07 (v1, new)](../daily/2026-12-07.md#arxiv-2612.07450)
+
+AM-TEC applies a shared expert to all multimodal tokens and extra experts selectively, with routing guided by temporal motion saliency.
+
+## Sight-RLT: Control-Oriented RL Tokens from Vision-Language-Action Models
+
+- [arXiv 2612.07033](https://arxiv.org/abs/2612.07033) · v1 · [Latest entry](../daily/2026-12-07.md#arxiv-2612.07033)
+- Coverage history: [2026-12-07 (v1, new)](../daily/2026-12-07.md#arxiv-2612.07033)
+
+Sight-RLT reads frozen VLA features through simple pooling and action-supervised local attention with context-conditioned late fusion.
+
+## CoRGI: Collision-Aware VLA Replanning via Adaptive Guidance and Tail-to-Latent Initialization
+
+- [arXiv 2612.06850](https://arxiv.org/abs/2612.06850) · v1 · [Latest entry](../daily/2026-12-07.md#arxiv-2612.06850)
+- Coverage history: [2026-12-07 (v1, new)](../daily/2026-12-07.md#arxiv-2612.06850)
+
+CoRGI couples collision-aware guidance within flow sampling with reuse of the unexecuted action tail as the next replan's latent initialization.
+
+## GRACE-VLA: Geometry-Guided Rapid and Adaptive Contact-Aware Execution for Flow-Matching Vision-Language-Action Models
+
+- [arXiv 2612.06802](https://arxiv.org/abs/2612.06802) · v1 · [Latest entry](../daily/2026-12-07.md#arxiv-2612.06802)
+- Coverage history: [2026-12-07 (v1, new)](../daily/2026-12-07.md#arxiv-2612.06802)
+
+GRACE-VLA reuses a forward-kinematics anchor for contact guidance, few-step generation, and adaptive execution horizon selection.
+
+## Beyond Visual Saliency: Physical Consistency-Guided Token Compression for Robust Vision-Language-Action Models
+
+- [arXiv 2612.06518](https://arxiv.org/abs/2612.06518) · v1 · [Latest entry](../daily/2026-12-07.md#arxiv-2612.06518)
+- Coverage history: [2026-12-07 (v1, new)](../daily/2026-12-07.md#arxiv-2612.06518)
+
+PCP estimates action-conditioned covariances to prune visual tokens without training a new model or requiring explicit dynamics.
+
+## $Ψ_{0.1}$: A Steerable Humanoid VLA Model for Long-Horizon Loco-Manipulation
+
+- [arXiv 2612.06431](https://arxiv.org/abs/2612.06431) · v1 · [Latest entry](../daily/2026-12-07.md#arxiv-2612.06431)
+- Coverage history: [2026-12-07 (v1, new)](../daily/2026-12-07.md#arxiv-2612.06431)
+
+A time-conditioned image predictor supplies future visual waypoints to a humanoid VLA that produces whole-body action chunks.
 
 ## SageVLA-A2: Zero-Shot Instruction Following with Unified Autoregressive Reasoning
 

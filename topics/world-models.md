@@ -2,7 +2,161 @@
 
 [English](world-models.md) | [简体中文](world-models.zh-CN.md) | [All topics](README.md)
 
-581 unique papers. These are navigation summaries; consult the daily entries for full metrics, caveats, and code status.
+603 unique papers. These are navigation summaries; consult the daily entries for full metrics, caveats, and code status.
+
+## Re-Aim: Correcting Trajectory Drift in Frozen Video World Models
+
+- [arXiv 2612.07976](https://arxiv.org/abs/2612.07976) · v1 · [Latest entry](../daily/2026-12-07.md#arxiv-2612.07976)
+- Coverage history: [2026-12-07 (v1, new)](../daily/2026-12-07.md#arxiv-2612.07976)
+
+Re-Aim estimates realized camera motion from generated chunks and updates subsequent commands to correct drift without retraining the video model.
+
+## A Simple World Action Model
+
+- [arXiv 2612.07966](https://arxiv.org/abs/2612.07966) · v1 · [Latest entry](../daily/2026-12-07.md#arxiv-2612.07966)
+- Coverage history: [2026-12-07 (v1, new)](../daily/2026-12-07.md#arxiv-2612.07966)
+
+FAR couples a frozen visual backbone to one-pass action-chunk regression without predicting future images or latents during policy training or inference.
+
+## Denoising Predictive Coding: End-to-End Generative World Models
+
+- [arXiv 2612.07941](https://arxiv.org/abs/2612.07941) · v1 · [Latest entry](../daily/2026-12-07.md#arxiv-2612.07941)
+- Coverage history: [2026-12-07 (v1, new)](../daily/2026-12-07.md#arxiv-2612.07941)
+
+DPC learns stochastic future latents and their representation jointly through predictive denoising, and applies this to a world-action model.
+
+## Beyond Pixels: Grounding Video World Models with State-Centric Information
+
+- [arXiv 2612.07837](https://arxiv.org/abs/2612.07837) · v1 · [Latest entry](../daily/2026-12-07.md#arxiv-2612.07837)
+- Coverage history: [2026-12-07 (v1, new)](../daily/2026-12-07.md#arxiv-2612.07837)
+
+A dual-stream world model learns from video and explicit state, handling paired and video-only clips by noising the streams separately.
+
+## Invariance Is Not Enough: Action-Grounding for Distractor-Robust Planning with JEPA World Models
+
+- [arXiv 2612.07779](https://arxiv.org/abs/2612.07779) · v1 · [Latest entry](../daily/2026-12-07.md#arxiv-2612.07779)
+- Coverage history: [2026-12-07 (v1, new)](../daily/2026-12-07.md#arxiv-2612.07779)
+
+CALI combines distractor invariance with inverse dynamics on latent changes and evaluates whether candidate plans are ranked correctly.
+
+## MaskWM: Object-Centric World Modeling via Mask-Derived Geometry
+
+- [arXiv 2612.07627](https://arxiv.org/abs/2612.07627) · v1 · [Latest entry](../daily/2026-12-07.md#arxiv-2612.07627)
+- Coverage history: [2026-12-07 (v1, new)](../daily/2026-12-07.md#arxiv-2612.07627)
+
+MaskWM uses explicit mask geometry and pooled appearance for causally tracked objects and predicts changes without reconstruction.
+
+## Detection Is Free, Diagnosis Is Not:Externally Validated Failure Characterization for Latent World Models
+
+- [arXiv 2612.07580](https://arxiv.org/abs/2612.07580) · v1 · [Latest entry](../daily/2026-12-07.md#arxiv-2612.07580)
+- Coverage history: [2026-12-07 (v1, new)](../daily/2026-12-07.md#arxiv-2612.07580)
+
+This diagnostic compares encoded and predicted latents on the same executed candidate plans and intervenes before optionally adapting one module at a time.
+
+## ExAbs-JEPA: Learning Execution-Aware Abstractions for Hierarchical World Models
+
+- [arXiv 2612.07358](https://arxiv.org/abs/2612.07358) · v1 · [Latest entry](../daily/2026-12-07.md#arxiv-2612.07358)
+- Coverage history: [2026-12-07 (v1, new)](../daily/2026-12-07.md#arxiv-2612.07358)
+
+ExAbs learns waypoint achievability from the actual controller to select temporal subgoals and judge candidate waypoints.
+
+## FieldProbe: Evidence-Grounded Composition of Hidden Force Fields in World Models
+
+- [arXiv 2612.07343](https://arxiv.org/abs/2612.07343) · v1 · [Latest entry](../daily/2026-12-07.md#arxiv-2612.07343)
+- Coverage history: [2026-12-07 (v1, new)](../daily/2026-12-07.md#arxiv-2612.07343)
+
+FieldProbe extracts acceleration maps from short probe videos and composes them with known coupling laws to condition world models.
+
+## Compositional Embodied World Models via Implicit Coupling
+
+- [arXiv 2612.07233](https://arxiv.org/abs/2612.07233) · v1 · [Latest entry](../daily/2026-12-07.md#arxiv-2612.07233)
+- Coverage history: [2026-12-07 (v1, new)](../daily/2026-12-07.md#arxiv-2612.07233)
+
+Separately trained robot and payload world models are joined by an implicitly coupled six-axis wrench interface.
+
+## MaD-WAM: Unified Masked Discrete World-Action Modeling
+
+- [arXiv 2612.07090](https://arxiv.org/abs/2612.07090) · v1 · [Latest entry](../daily/2026-12-07.md#arxiv-2612.07090)
+- Coverage history: [2026-12-07 (v1, new)](../daily/2026-12-07.md#arxiv-2612.07090)
+
+MaD-WAM performs masked completion of discrete video and action tokens, leaving already committed action tokens fixed during asynchronous replanning.
+
+## Beyond Generative Modeling: Harnessing Visual Latent Dynamics for Action Learning
+
+- [arXiv 2612.07087](https://arxiv.org/abs/2612.07087) · v1 · [Latest entry](../daily/2026-12-07.md#arxiv-2612.07087)
+- Coverage history: [2026-12-07 (v1, new)](../daily/2026-12-07.md#arxiv-2612.07087)
+
+VLD-WAM predicts changes in frozen visual features directly in a feedforward stream instead of denoising future images.
+
+## PAIRS: Causal Adaptation of World Model Agents through Test-time Paired Action Attribution
+
+- [arXiv 2612.06903](https://arxiv.org/abs/2612.06903) · v1 · [Latest entry](../daily/2026-12-07.md#arxiv-2612.06903)
+- Coverage history: [2026-12-07 (v1, new)](../daily/2026-12-07.md#arxiv-2612.06903)
+
+PAIRS observes paired outcomes of alternative actions from the same restored context and trains an adapter while keeping the base world model and controller frozen.
+
+## Learning Persistent-State World Models from Video
+
+- [arXiv 2612.06840](https://arxiv.org/abs/2612.06840) · v1 · [Latest entry](../daily/2026-12-07.md#arxiv-2612.06840)
+- Coverage history: [2026-12-07 (v1, new)](../daily/2026-12-07.md#arxiv-2612.06840)
+
+PAST-WM learns history-conditioned state and action-conditioned dynamics that retain consequences no longer directly visible.
+
+## $Φ$-WAM: A Latent World Action Model Conditioned on Control-Relevant Transitions for Vision-Language Manipulation
+
+- [arXiv 2612.06836](https://arxiv.org/abs/2612.06836) · v1 · [Latest entry](../daily/2026-12-07.md#arxiv-2612.06836)
+- Coverage history: [2026-12-07 (v1, new)](../daily/2026-12-07.md#arxiv-2612.06836)
+
+Phi-WAM predicts control-relevant latent transitions and calibrates their influence on action generation with observed evidence.
+
+## World Model Predictive Safety Filtering
+
+- [arXiv 2612.06735](https://arxiv.org/abs/2612.06735) · v1 · [Latest entry](../daily/2026-12-07.md#arxiv-2612.06735)
+- Coverage history: [2026-12-07 (v1, new)](../daily/2026-12-07.md#arxiv-2612.06735)
+
+WMPSF uses an action-conditioned world model to predict trajectories following a candidate action and fallback behaviors, then checks whether intervention is needed.
+
+## GazeWAM: Intent-Aware Egocentric World Action Models
+
+- [arXiv 2612.06653](https://arxiv.org/abs/2612.06653) · v1 · [Latest entry](../daily/2026-12-07.md#arxiv-2612.06653)
+- Coverage history: [2026-12-07 (v1, new)](../daily/2026-12-07.md#arxiv-2612.06653)
+
+GazeWAM uses natural gaze as an intent cue alongside head and wrist motion and recent video to forecast the next two seconds.
+
+## Efficient Latent Planning with Pretrained Encoders
+
+- [arXiv 2612.06637](https://arxiv.org/abs/2612.06637) · v1 · [Latest entry](../daily/2026-12-07.md#arxiv-2612.06637)
+- Coverage history: [2026-12-07 (v1, new)](../daily/2026-12-07.md#arxiv-2612.06637)
+
+Frozen Eyes compresses frozen visual features to a 192-dimensional state and trains a small adapter and action-conditioned predictor for planning.
+
+## TrajPhysBench: Simulation-Grounded, Trajectory-Level Evaluation of Physical Realism in Video Generation
+
+- [arXiv 2612.06538](https://arxiv.org/abs/2612.06538) · v1 · [Latest entry](../daily/2026-12-07.md#arxiv-2612.06538)
+- Coverage history: [2026-12-07 (v1, new)](../daily/2026-12-07.md#arxiv-2612.06538)
+
+TrajPhysBench constructs prompts from simulator trajectories and scores recovered motion without allowing temporal retiming to hide physics errors.
+
+## DOLA: Latent Action Representation Learning from Delta Observations
+
+- [arXiv 2612.06391](https://arxiv.org/abs/2612.06391) · v1 · [Latest entry](../daily/2026-12-07.md#arxiv-2612.06391)
+- Coverage history: [2026-12-07 (v1, new)](../daily/2026-12-07.md#arxiv-2612.06391)
+
+DOLA encodes latent actions as differences between consecutive learned visual embeddings, regularized by forward prediction and grounded by action supervision.
+
+## Why Reconstruction Hurts Driving: Minimal Sufficient World-Action Models via Action-Sensitive Bisimulation Flow Matching
+
+- [arXiv 2612.05187](https://arxiv.org/abs/2612.05187) · v2 · [Latest entry](../daily/2026-12-07.md#arxiv-2612.05187)
+- Coverage history: [2026-12-07 (v2, revised)](../daily/2026-12-07.md#arxiv-2612.05187)
+
+v2 expands MetaDrive from 1,800 to 3,000 closed-loop evaluations over five seeds, controls residual fusion, and includes paired tests.
+
+## WorldVLN: Autoregressive World Action Model for Aerial Vision-Language Navigation
+
+- [arXiv 2605.15964](https://arxiv.org/abs/2605.15964) · v2 · [Latest entry](../daily/2026-12-07.md#arxiv-2605.15964)
+- Coverage history: [2026-12-07 (v2, revised)](../daily/2026-12-07.md#arxiv-2605.15964)
+
+v2 adds a per-category breakdown explaining where the aggregate aerial navigation gains do not hold.
 
 ## WAX: Grounding World-Action Representation for Cross-Embodiment Robot Learning
 

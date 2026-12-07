@@ -2,7 +2,49 @@
 
 [English](evaluation.md) | [简体中文](evaluation.zh-CN.md) | [All topics](README.md)
 
-785 unique papers. These are navigation summaries; consult the daily entries for full metrics, caveats, and code status.
+790 unique papers. These are navigation summaries; consult the daily entries for full metrics, caveats, and code status.
+
+## Harnessing MLLMs through Stateful Active Perception for 3D Fine-Grained Embodied Reasoning
+
+- [arXiv 2612.07823](https://arxiv.org/abs/2612.07823) · v1 · [Latest entry](../daily/2026-12-07.md#arxiv-2612.07823)
+- Coverage history: [2026-12-07 (v1, new)](../daily/2026-12-07.md#arxiv-2612.07823)
+
+AffordHarness uses a frozen MLLM to choose follow-up views of ambiguous affordances and updates a working belief with acquired evidence.
+
+## MT-HOI: An Egocentric Motion-Tactile Benchmark for Hand-Object Interaction
+
+- [arXiv 2612.07365](https://arxiv.org/abs/2612.07365) · v1 · [Latest entry](../daily/2026-12-07.md#arxiv-2612.07365)
+- Coverage history: [2026-12-07 (v1, new)](../daily/2026-12-07.md#arxiv-2612.07365)
+
+MT-HOI synchronizes egocentric cameras, bimanual tactile sensing, and optical motion capture with hand–object contact annotations.
+
+## Which Errors Change the Stop? Exact Stopping Diagnostics for Vision-and-Language Navigation
+
+- [arXiv 2612.07064](https://arxiv.org/abs/2612.07064) · v1 · [Latest entry](../daily/2026-12-07.md#arxiv-2612.07064)
+- Coverage history: [2026-12-07 (v1, new)](../daily/2026-12-07.md#arxiv-2612.07064)
+
+A fixed-trajectory ledger separates failing to reach the goal region, stopping outside it, and stopping inside after excessive travel.
+
+## Perspective-Aware Visual Harm Anticipation with Pain Memory for Humanoid Safety
+
+- [arXiv 2612.06981](https://arxiv.org/abs/2612.06981) · v1 · [Latest entry](../daily/2026-12-07.md#arxiv-2612.06981)
+- Coverage history: [2026-12-07 (v1, new)](../daily/2026-12-07.md#arxiv-2612.06981)
+
+A VLM scores possible collision pain and damage from several perspectives, with visual retrieval for familiar objects.
+
+## TRACE: Tracking Intra- and Inter-Chunk Evolution via Action-to-Action Attention for VLA Failure Detection
+
+- [arXiv 2612.06941](https://arxiv.org/abs/2612.06941) · v1 · [Latest entry](../daily/2026-12-07.md#arxiv-2612.06941)
+- Coverage history: [2026-12-07 (v1, new)](../daily/2026-12-07.md#arxiv-2612.06941)
+
+TRACE monitors changes in action-expert attention within and across VLA chunks and predicts task progress and failure without repeated action sampling.
+
+## Blackout vs. Freeze: Analyzing Physical Failure Modes of VLAs under Camera Faults
+
+- [arXiv 2609.39145](https://arxiv.org/abs/2609.39145) · v2 · [Latest entry](../daily/2026-12-07.md#arxiv-2609.39145)
+- Coverage history: [2026-12-07 (v2, revised)](../daily/2026-12-07.md#arxiv-2609.39145)
+
+v2 adds experiments isolating contributions from model modules, attention reweighting, and phase-conditioned camera replacements under faults.
 
 ## Introspective Features for Failure Prediction in Vision-Language-Action Models
 
@@ -24,13 +66,6 @@ The study compares SmolVLA and scratch Diffusion Policy on matched PushT starts 
 - Coverage history: [2026-12-04 (v1, new)](../daily/2026-12-04.md#arxiv-2612.05648)
 
 A four-stage diagnosis workflow separates observed physical events, candidate causes and claims about planner knowledge.
-
-## Imitation Policies Fail Between Contacts: From Target Capability to Data Requirements
-
-- [arXiv 2612.05635](https://arxiv.org/abs/2612.05635) · v1 · [Latest entry](../daily/2026-12-04.md#arxiv-2612.05635)
-- Coverage history: [2026-12-04 (v1, new)](../daily/2026-12-04.md#arxiv-2612.05635)
-
-The paper studies whether imitation failures concentrate between contacts and links the observation to demonstration coverage.
 
 ## FINEST: A Benchmark for Submillimeter Robotic Insertion with Exploratory Demonstrations and Force Feedback
 

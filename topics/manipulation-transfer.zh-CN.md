@@ -2,7 +2,84 @@
 
 [English](manipulation-transfer.md) | [简体中文](manipulation-transfer.zh-CN.md) | [所有主题](README.zh-CN.md)
 
-753 篇独立论文。以下为导航摘要；完整数值、实验限制与代码状态见每日归档。
+764 篇独立论文。以下为导航摘要；完整数值、实验限制与代码状态见每日归档。
+
+## StereoViT: Stereo Vision Transformer for Robust Robot Manipulation
+
+- [arXiv 2612.07985](https://arxiv.org/abs/2612.07985) · v1 · [最新归档](../daily/2026-12-07.zh-CN.md#arxiv-2612.07985)
+- 收录历史: [2026-12-07 (v1, new)](../daily/2026-12-07.zh-CN.md#arxiv-2612.07985)
+
+StereoViT 编码左右双目图像，并用 Transformer 解码器匹配，输出视差与可复用特征。
+
+## TempoLAM: Stable Event Content and Adaptive Temporal Alignment for Long-Horizon Manipulation
+
+- [arXiv 2612.07906](https://arxiv.org/abs/2612.07906) · v1 · [最新归档](../daily/2026-12-07.zh-CN.md#arxiv-2612.07906)
+- 收录历史: [2026-12-07 (v1, new)](../daily/2026-12-07.zh-CN.md#arxiv-2612.07906)
+
+TempoLAM 维持稳定的事件编码，再用带时间戳的观测和历史命令描述节奏变化，对预训练 VLA 进行条件引导。
+
+## MorphMPC: Morphology-Aware Dexterity Transfer Across Embodiments via Differentiable Contact Model Predictive Control
+
+- [arXiv 2612.07741](https://arxiv.org/abs/2612.07741) · v1 · [最新归档](../daily/2026-12-07.zh-CN.md#arxiv-2612.07741)
+- 收录历史: [2026-12-07 (v1, new)](../daily/2026-12-07.zh-CN.md#arxiv-2612.07741)
+
+MorphMPC 联合选择人手到机器人手的接触对应并优化接触控制，不固定手指对应关系。
+
+## Robot morphology bridges task intent and robot-native action for embodied intelligence
+
+- [arXiv 2612.07456](https://arxiv.org/abs/2612.07456) · v1 · [最新归档](../daily/2026-12-07.zh-CN.md#arxiv-2612.07456)
+- 收录历史: [2026-12-07 (v1, new)](../daily/2026-12-07.zh-CN.md#arxiv-2612.07456)
+
+EmbodiX 编码标准机器人描述，并依据结构将共享任务意图转换成机械臂和夹爪的原生动作。
+
+## AgentHOI: A Promptable Agentic Framework for Robust Humanoid-Object Interaction
+
+- [arXiv 2612.07435](https://arxiv.org/abs/2612.07435) · v1 · [最新归档](../daily/2026-12-07.zh-CN.md#arxiv-2612.07435)
+- 收录历史: [2026-12-07 (v1, new)](../daily/2026-12-07.zh-CN.md#arxiv-2612.07435)
+
+AgentHOI 用可提示的底层行为组成反馈程序，根据试验结果改写，通过完成判据的程序进入技能库。
+
+## TouchHub: Tactile Retargeting from Human Gloves to Dexterous Hands without Retraining
+
+- [arXiv 2612.07347](https://arxiv.org/abs/2612.07347) · v1 · [最新归档](../daily/2026-12-07.zh-CN.md#arxiv-2612.07347)
+- 收录历史: [2026-12-07 (v1, new)](../daily/2026-12-07.zh-CN.md#arxiv-2612.07347)
+
+TouchHub 用共享手部表面、接触细化模块和单调量程标定，把人手手套触觉映射到机器人手原生触觉单元。
+
+## STIER: Stereo-Anchored, Identity-Aware Metric 4D Hand Egocentric Reconstruction for Robot Learning
+
+- [arXiv 2612.07222](https://arxiv.org/abs/2612.07222) · v1 · [最新归档](../daily/2026-12-07.zh-CN.md#arxiv-2612.07222)
+- 收录历史: [2026-12-07 (v1, new)](../daily/2026-12-07.zh-CN.md#arxiv-2612.07222)
+
+STIER 跟踪佩戴者的手部身份，并用标定双目约束时序重建的尺度和位置。
+
+## Same Look, Different Physics: Active Online Physical Identification for Precise Manipulation
+
+- [arXiv 2612.07122](https://arxiv.org/abs/2612.07122) · v1 · [最新归档](../daily/2026-12-07.zh-CN.md#arxiv-2612.07122)
+- 收录历史: [2026-12-07 (v1, new)](../daily/2026-12-07.zh-CN.md#arxiv-2612.07122)
+
+AP-SysID 从主动探测历史估计摩擦和二维质心，再将显式物理状态提供给下游规划器。
+
+## Imitation Policies Fail Between Contacts: From Target Capability to Data Requirements
+
+- [arXiv 2612.05635](https://arxiv.org/abs/2612.05635) · v2 · [最新归档](../daily/2026-12-07.zh-CN.md#arxiv-2612.05635)
+- 收录历史: [2026-12-04 (v1, new)](../daily/2026-12-04.zh-CN.md#arxiv-2612.05635) · [2026-12-07 (v2, revised)](../daily/2026-12-07.zh-CN.md#arxiv-2612.05635)
+
+v2 在示教预算的回放式比较中补充匹配的缩短训练方案，并明确失败分类。
+
+## FIRMGrasp: A Friction-Informed Risk Margin for Robust Grasp Synthesis
+
+- [arXiv 2607.25049](https://arxiv.org/abs/2607.25049) · v3 · [最新归档](../daily/2026-12-07.zh-CN.md#arxiv-2607.25049)
+- 收录历史: [2026-12-07 (v3, revised)](../daily/2026-12-07.zh-CN.md#arxiv-2607.25049)
+
+v3 新增 RealHand A7-L6 真机抓举试验，并更新摩擦敏感的抓取合成分析。
+
+## MotionBits: Video Segmentation through Motion-Level Analysis of Rigid Bodies
+
+- [arXiv 2603.06846](https://arxiv.org/abs/2603.06846) · v2 · [最新归档](../daily/2026-12-07.zh-CN.md#arxiv-2603.06846)
+- 收录历史: [2026-12-07 (v2, revised)](../daily/2026-12-07.zh-CN.md#arxiv-2603.06846)
+
+v2 新增与反向传播掩码相比的实例身份一致性评估，以及运动分组参数敏感性分析。
 
 ## Toccata: Scaling Dexterous Hand-Object Tracking with Physics Simulation Gradients
 
