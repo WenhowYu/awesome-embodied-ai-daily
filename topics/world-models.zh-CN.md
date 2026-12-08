@@ -2,7 +2,112 @@
 
 [English](world-models.md) | [简体中文](world-models.zh-CN.md) | [所有主题](README.zh-CN.md)
 
-603 篇独立论文。以下为导航摘要；完整数值、实验限制与代码状态见每日归档。
+618 篇独立论文。以下为导航摘要；完整数值、实验限制与代码状态见每日归档。
+
+## UniWAVE: Unifying World as Video for Embodied Intelligence
+
+- [arXiv 2612.11656](https://arxiv.org/abs/2612.11656) · v1 · [最新归档](../daily/2026-12-08.zh-CN.md#arxiv-2612.11656)
+- 收录历史: [2026-12-08 (v1, new)](../daily/2026-12-08.zh-CN.md#arxiv-2612.11656)
+
+UniWAVE 将机器人动作表示为紧凑的机器人中心视频，而非用独立逆动力学网络从相机视频解码动作。
+
+## Short Hops, Long Plans: Training-Free Long-Horizon Planning with JEPA World Models
+
+- [arXiv 2612.11606](https://arxiv.org/abs/2612.11606) · v1 · [最新归档](../daily/2026-12-08.zh-CN.md#arxiv-2612.11606)
+- 收录历史: [2026-12-08 (v1, new)](../daily/2026-12-08.zh-CN.md#arxiv-2612.11606)
+
+利用离线轨迹图挑选远端路标，由冻结 JEPA 仅规划局部短程。
+
+## AnyWM: One World Model Reads Any VLA's Trajectory to Anticipate Hidden Motion
+
+- [arXiv 2612.11135](https://arxiv.org/abs/2612.11135) · v1 · [最新归档](../daily/2026-12-08.zh-CN.md#arxiv-2612.11135)
+- 收录历史: [2026-12-08 (v1, new)](../daily/2026-12-08.zh-CN.md#arxiv-2612.11135)
+
+AnyWM 将候选轨迹拆成运动片段，再根据预测场景变化修正动作。
+
+## RoboWorld100: Learning and Evaluating Robot World Models from Diverse Play
+
+- [arXiv 2612.11069](https://arxiv.org/abs/2612.11069) · v1 · [最新归档](../daily/2026-12-08.zh-CN.md#arxiv-2612.11069)
+- 收录历史: [2026-12-08 (v1, new)](../daily/2026-12-08.zh-CN.md#arxiv-2612.11069)
+
+RoboWorld100 用多样的人类探索交互训练和评测机器人世界模型，检查动作与进度一致性。
+
+## LinearEWM: Linear-Time Action-Conditioned Embodied World Model as Robot Simulator
+
+- [arXiv 2612.10559](https://arxiv.org/abs/2612.10559) · v1 · [最新归档](../daily/2026-12-08.zh-CN.md#arxiv-2612.10559)
+- 收录历史: [2026-12-08 (v1, new)](../daily/2026-12-08.zh-CN.md#arxiv-2612.10559)
+
+LinearEWM 用机器人动作约束视频扩散模型，再用生成序列为下游策略提供数据。
+
+## Bridge-WAM: Bridging Predictive World Modeling and One-Step Vision-Language-Action Control
+
+- [arXiv 2612.10340](https://arxiv.org/abs/2612.10340) · v1 · [最新归档](../daily/2026-12-08.zh-CN.md#arxiv-2612.10340)
+- 收录历史: [2026-12-08 (v1, new)](../daily/2026-12-08.zh-CN.md#arxiv-2612.10340)
+
+Bridge-WAM 在训练时预测未来视觉潜变量，运行时仅用一步动作分支。
+
+## DexWAM: Learning General Dexterous World Action Model from Egocentric Human Data
+
+- [arXiv 2612.09718](https://arxiv.org/abs/2612.09718) · v1 · [最新归档](../daily/2026-12-08.zh-CN.md#arxiv-2612.09718)
+- 收录历史: [2026-12-08 (v1, new)](../daily/2026-12-08.zh-CN.md#arxiv-2612.09718)
+
+DexWAM 利用第一视角人类交互数据预训练灵巧世界动作模型。
+
+## Zero-Shot Control from Latent World Models via Compiled Transition Memory
+
+- [arXiv 2612.09657](https://arxiv.org/abs/2612.09657) · v1 · [最新归档](../daily/2026-12-08.zh-CN.md#arxiv-2612.09657)
+- 收录历史: [2026-12-08 (v1, new)](../daily/2026-12-08.zh-CN.md#arxiv-2612.09657)
+
+JEPA-CTS 将仅观测到的转移编译成潜变量图，用冻结预测器做单步落地而非自由展开。
+
+## TouchWAM: Unification Unlocks Scale for Tactile Dexterous World Action Models
+
+- [arXiv 2612.09653](https://arxiv.org/abs/2612.09653) · v1 · [最新归档](../daily/2026-12-08.zh-CN.md#arxiv-2612.09653)
+- 收录历史: [2026-12-08 (v1, new)](../daily/2026-12-08.zh-CN.md#arxiv-2612.09653)
+
+TouchWAM 研究统一的视觉触觉灵巧世界动作模型，用接触信息补充相机观测。
+
+## Learning First-Order Symbolic Visual World Models for Multi-Skill Robot Manipulation
+
+- [arXiv 2612.09464](https://arxiv.org/abs/2612.09464) · v1 · [最新归档](../daily/2026-12-08.zh-CN.md#arxiv-2612.09464)
+- 收录历史: [2026-12-08 (v1, new)](../daily/2026-12-08.zh-CN.md#arxiv-2612.09464)
+
+方法从 RGB-D 状态转移与未解释的技能 ID 学习一阶谓词和技能参数。
+
+## RAPID-WAM: Rethinking the World-Action Interface for Compact Action Decoding
+
+- [arXiv 2612.08628](https://arxiv.org/abs/2612.08628) · v1 · [最新归档](../daily/2026-12-08.zh-CN.md#arxiv-2612.08628)
+- 收录历史: [2026-12-08 (v1, new)](../daily/2026-12-08.zh-CN.md#arxiv-2612.08628)
+
+RAPID-WAM 用任务查询压缩世界模型多层的动作相关信息。
+
+## What-If Weights: Adapting a Frozen World Model to Physical Faults with a Few Dials
+
+- [arXiv 2612.08607](https://arxiv.org/abs/2612.08607) · v1 · [最新归档](../daily/2026-12-08.zh-CN.md#arxiv-2612.08607)
+- 收录历史: [2026-12-08 (v1, new)](../daily/2026-12-08.zh-CN.md#arxiv-2612.08607)
+
+在仿真中取得不同故障的参数差分，部署时依据预测误差调整各差分的权重。
+
+## EdgeWAM: An Efficient One-Step World Action Model for Low-Cost Edge Device Manipulation
+
+- [arXiv 2612.08581](https://arxiv.org/abs/2612.08581) · v1 · [最新归档](../daily/2026-12-08.zh-CN.md#arxiv-2612.08581)
+- 收录历史: [2026-12-08 (v1, new)](../daily/2026-12-08.zh-CN.md#arxiv-2612.08581)
+
+EdgeWAM 用分组融合读取浅层视频骨干，以一次前向代替迭代动作解码。
+
+## A Twin Knows What Pixels Don't: Video Generators as Physically Grounded Robot World Models
+
+- [arXiv 2612.08422](https://arxiv.org/abs/2612.08422) · v1 · [最新归档](../daily/2026-12-08.zh-CN.md#arxiv-2612.08422)
+- 收录历史: [2026-12-08 (v1, new)](../daily/2026-12-08.zh-CN.md#arxiv-2612.08422)
+
+TwinWM 学习多视角动作条件视频模型，并用标定数字孪生轨迹提供接触偏好监督。
+
+## Action-Efficient Planning with Memory-Augmented Latent World Models
+
+- [arXiv 2612.08301](https://arxiv.org/abs/2612.08301) · v1 · [最新归档](../daily/2026-12-08.zh-CN.md#arxiv-2612.08301)
+- 收录历史: [2026-12-08 (v1, new)](../daily/2026-12-08.zh-CN.md#arxiv-2612.08301)
+
+回合内记忆存储预测误差，重规划时让候选动作决定如何调用修正。
 
 ## Re-Aim: Correcting Trajectory Drift in Frozen Video World Models
 

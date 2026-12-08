@@ -2,7 +2,112 @@
 
 [English](world-models.md) | [简体中文](world-models.zh-CN.md) | [All topics](README.md)
 
-603 unique papers. These are navigation summaries; consult the daily entries for full metrics, caveats, and code status.
+618 unique papers. These are navigation summaries; consult the daily entries for full metrics, caveats, and code status.
+
+## UniWAVE: Unifying World as Video for Embodied Intelligence
+
+- [arXiv 2612.11656](https://arxiv.org/abs/2612.11656) · v1 · [Latest entry](../daily/2026-12-08.md#arxiv-2612.11656)
+- Coverage history: [2026-12-08 (v1, new)](../daily/2026-12-08.md#arxiv-2612.11656)
+
+UniWAVE encodes robot actions as a compact robot-centric video rather than using a separate inverse dynamics network to decode camera videos.
+
+## Short Hops, Long Plans: Training-Free Long-Horizon Planning with JEPA World Models
+
+- [arXiv 2612.11606](https://arxiv.org/abs/2612.11606) · v1 · [Latest entry](../daily/2026-12-08.md#arxiv-2612.11606)
+- Coverage history: [2026-12-08 (v1, new)](../daily/2026-12-08.md#arxiv-2612.11606)
+
+A graph over offline trajectories selects distant waypoints, leaving a frozen JEPA model to plan short hops.
+
+## AnyWM: One World Model Reads Any VLA's Trajectory to Anticipate Hidden Motion
+
+- [arXiv 2612.11135](https://arxiv.org/abs/2612.11135) · v1 · [Latest entry](../daily/2026-12-08.md#arxiv-2612.11135)
+- Coverage history: [2026-12-08 (v1, new)](../daily/2026-12-08.md#arxiv-2612.11135)
+
+AnyWM decomposes a proposal trajectory into motion segments and refines its actions based on predicted scene evolution.
+
+## RoboWorld100: Learning and Evaluating Robot World Models from Diverse Play
+
+- [arXiv 2612.11069](https://arxiv.org/abs/2612.11069) · v1 · [Latest entry](../daily/2026-12-08.md#arxiv-2612.11069)
+- Coverage history: [2026-12-08 (v1, new)](../daily/2026-12-08.md#arxiv-2612.11069)
+
+RoboWorld100 trains and measures robot world models across diverse human play and evaluates consistency of actions and progress.
+
+## LinearEWM: Linear-Time Action-Conditioned Embodied World Model as Robot Simulator
+
+- [arXiv 2612.10559](https://arxiv.org/abs/2612.10559) · v1 · [Latest entry](../daily/2026-12-08.md#arxiv-2612.10559)
+- Coverage history: [2026-12-08 (v1, new)](../daily/2026-12-08.md#arxiv-2612.10559)
+
+LinearEWM conditions a video diffusion model on robot actions and uses generated sequences for downstream policy data.
+
+## Bridge-WAM: Bridging Predictive World Modeling and One-Step Vision-Language-Action Control
+
+- [arXiv 2612.10340](https://arxiv.org/abs/2612.10340) · v1 · [Latest entry](../daily/2026-12-08.md#arxiv-2612.10340)
+- Coverage history: [2026-12-08 (v1, new)](../daily/2026-12-08.md#arxiv-2612.10340)
+
+Bridge-WAM predicts future visual latents during training but restricts execution to a one-step action branch.
+
+## DexWAM: Learning General Dexterous World Action Model from Egocentric Human Data
+
+- [arXiv 2612.09718](https://arxiv.org/abs/2612.09718) · v1 · [Latest entry](../daily/2026-12-08.md#arxiv-2612.09718)
+- Coverage history: [2026-12-08 (v1, new)](../daily/2026-12-08.md#arxiv-2612.09718)
+
+DexWAM uses egocentric human interactions as pretraining data for dexterous world-action modeling.
+
+## Zero-Shot Control from Latent World Models via Compiled Transition Memory
+
+- [arXiv 2612.09657](https://arxiv.org/abs/2612.09657) · v1 · [Latest entry](../daily/2026-12-08.md#arxiv-2612.09657)
+- Coverage history: [2026-12-08 (v1, new)](../daily/2026-12-08.md#arxiv-2612.09657)
+
+JEPA-CTS compiles only observed transitions into a latent graph and uses the frozen predictor for one-step grounding rather than free rollout.
+
+## TouchWAM: Unification Unlocks Scale for Tactile Dexterous World Action Models
+
+- [arXiv 2612.09653](https://arxiv.org/abs/2612.09653) · v1 · [Latest entry](../daily/2026-12-08.md#arxiv-2612.09653)
+- Coverage history: [2026-12-08 (v1, new)](../daily/2026-12-08.md#arxiv-2612.09653)
+
+TouchWAM studies a shared world-action model for visuotactile dexterity, using contact information to complement cameras.
+
+## Learning First-Order Symbolic Visual World Models for Multi-Skill Robot Manipulation
+
+- [arXiv 2612.09464](https://arxiv.org/abs/2612.09464) · v1 · [Latest entry](../daily/2026-12-08.md#arxiv-2612.09464)
+- Coverage history: [2026-12-08 (v1, new)](../daily/2026-12-08.md#arxiv-2612.09464)
+
+The method learns first-order predicates and skill arguments from RGB-D transitions and opaque skill IDs.
+
+## RAPID-WAM: Rethinking the World-Action Interface for Compact Action Decoding
+
+- [arXiv 2612.08628](https://arxiv.org/abs/2612.08628) · v1 · [Latest entry](../daily/2026-12-08.md#arxiv-2612.08628)
+- Coverage history: [2026-12-08 (v1, new)](../daily/2026-12-08.md#arxiv-2612.08628)
+
+RAPID-WAM uses task-conditioned queries to compress action-relevant information from different world-model depths.
+
+## What-If Weights: Adapting a Frozen World Model to Physical Faults with a Few Dials
+
+- [arXiv 2612.08607](https://arxiv.org/abs/2612.08607) · v1 · [Latest entry](../daily/2026-12-08.md#arxiv-2612.08607)
+- Coverage history: [2026-12-08 (v1, new)](../daily/2026-12-08.md#arxiv-2612.08607)
+
+Fault-specific parameter differences from simulation are scaled by weights inferred from online prediction errors.
+
+## EdgeWAM: An Efficient One-Step World Action Model for Low-Cost Edge Device Manipulation
+
+- [arXiv 2612.08581](https://arxiv.org/abs/2612.08581) · v1 · [Latest entry](../daily/2026-12-08.md#arxiv-2612.08581)
+- Coverage history: [2026-12-08 (v1, new)](../daily/2026-12-08.md#arxiv-2612.08581)
+
+EdgeWAM reads shallow video backbone layers with grouped mixing and replaces iterative action decoding with one forward pass.
+
+## A Twin Knows What Pixels Don't: Video Generators as Physically Grounded Robot World Models
+
+- [arXiv 2612.08422](https://arxiv.org/abs/2612.08422) · v1 · [Latest entry](../daily/2026-12-08.md#arxiv-2612.08422)
+- Coverage history: [2026-12-08 (v1, new)](../daily/2026-12-08.md#arxiv-2612.08422)
+
+TwinWM learns a multi-view action-conditioned video model and uses calibrated twin rollouts to supervise contact-aware preferences.
+
+## Action-Efficient Planning with Memory-Augmented Latent World Models
+
+- [arXiv 2612.08301](https://arxiv.org/abs/2612.08301) · v1 · [Latest entry](../daily/2026-12-08.md#arxiv-2612.08301)
+- Coverage history: [2026-12-08 (v1, new)](../daily/2026-12-08.md#arxiv-2612.08301)
+
+An episode-local memory stores prediction errors and uses candidate actions to gate the correction applied at replanning.
 
 ## Re-Aim: Correcting Trajectory Drift in Frozen Video World Models
 

@@ -2,7 +2,70 @@
 
 [English](vla.md) | [简体中文](vla.zh-CN.md) | [所有主题](README.zh-CN.md)
 
-494 篇独立论文。以下为导航摘要；完整数值、实验限制与代码状态见每日归档。
+503 篇独立论文。以下为导航摘要；完整数值、实验限制与代码状态见每日归档。
+
+## SpaVLA: From Explicit 3D Spatial Understanding to Robotic Manipulation
+
+- [arXiv 2612.11628](https://arxiv.org/abs/2612.11628) · v1 · [最新归档](../daily/2026-12-08.zh-CN.md#arxiv-2612.11628)
+- 收录历史: [2026-12-08 (v1, new)](../daily/2026-12-08.zh-CN.md#arxiv-2612.11628)
+
+SpaVLA 结合几何与语言显式解析目标物或目的地，再作为动作专家的条件。
+
+## From Hesitation to Decision: Guiding Robotic Actions through Introspective Attention Dynamics
+
+- [arXiv 2612.11385](https://arxiv.org/abs/2612.11385) · v1 · [最新归档](../daily/2026-12-08.zh-CN.md#arxiv-2612.11385)
+- 收录历史: [2026-12-08 (v1, new)](../daily/2026-12-08.zh-CN.md#arxiv-2612.11385)
+
+IAG 复用预训练 VLA 的注意力不确定性来引导动作修正，无需重新训练策略。
+
+## Between Policy and Controller: Post-Training Position Correction for a Frozen VLA
+
+- [arXiv 2612.09961](https://arxiv.org/abs/2612.09961) · v1 · [最新归档](../daily/2026-12-08.zh-CN.md#arxiv-2612.09961)
+- 收录历史: [2026-12-08 (v1, new)](../daily/2026-12-08.zh-CN.md#arxiv-2612.09961)
+
+后训练的位置修正层放在冻结 VLA 与低级控制器之间。
+
+## One Look Is All You Need: Robot Manipulation Without Memorization, 93.8% on LIBERO-PRO
+
+- [arXiv 2612.08663](https://arxiv.org/abs/2612.08663) · v1 · [最新归档](../daily/2026-12-08.zh-CN.md#arxiv-2612.08663)
+- 收录历史: [2026-12-08 (v1, new)](../daily/2026-12-08.zh-CN.md#arxiv-2612.08663)
+
+K9D-v2 每个任务只生成一次计划，每个回合重定位所指物体，再以有结果检查的几何技能执行。
+
+## System 0.5: Learning to Restore Nominal VLA Execution Under Unknown Low-Level Changes
+
+- [arXiv 2612.08624](https://arxiv.org/abs/2612.08624) · v1 · [最新归档](../daily/2026-12-08.zh-CN.md#arxiv-2612.08624)
+- 收录历史: [2026-12-08 (v1, new)](../daily/2026-12-08.zh-CN.md#arxiv-2612.08624)
+
+System 0.5 根据近期命令和实测运动修正冻结 VLA 的动作，使之接近名义实际运动而非命令本身。
+
+## RoVLA: Hierarchical Ground-and-Align Post-Training for Video-Pretrained VLAs
+
+- [arXiv 2612.08606](https://arxiv.org/abs/2612.08606) · v1 · [最新归档](../daily/2026-12-08.zh-CN.md#arxiv-2612.08606)
+- 收录历史: [2026-12-08 (v1, new)](../daily/2026-12-08.zh-CN.md#arxiv-2612.08606)
+
+RoVLA 先将视频预训练表征落地到目标机器人的动作空间，再做动作流偏好对齐。
+
+## From a Few Demos to the Whole Table: Active Noise Maps for Spatial Generalization of VLA Policies
+
+- [arXiv 2612.08215](https://arxiv.org/abs/2612.08215) · v1 · [最新归档](../daily/2026-12-08.zh-CN.md#arxiv-2612.08215)
+- 收录历史: [2026-12-08 (v1, new)](../daily/2026-12-08.zh-CN.md#arxiv-2612.08215)
+
+AIMS-VLA 按位置建立干预方案地图，仅在现有选项均失败时请求新示教。
+
+## Reading the Flow: Likelihood-Guided Action Sampling for Vision-Language-Action Models
+
+- [arXiv 2612.08129](https://arxiv.org/abs/2612.08129) · v1 · [最新归档](../daily/2026-12-08.zh-CN.md#arxiv-2612.08129)
+- 收录历史: [2026-12-08 (v1, new)](../daily/2026-12-08.zh-CN.md#arxiv-2612.08129)
+
+方法用流似然或正常与屏蔽视觉两种打分的对比，排序候选 VLA 动作。
+
+## HiMoE-VLA: Hierarchical Mixture-of-Experts for Generalist Vision-Language-Action Policies
+
+- [arXiv 2512.05693](https://arxiv.org/abs/2512.05693) · v3 · [最新归档](../daily/2026-12-08.zh-CN.md#arxiv-2512.05693)
+- 收录历史: [2026-12-08 (v3, revised)](../daily/2026-12-08.zh-CN.md#arxiv-2512.05693)
+
+v3 补充目标单源与混合数据训练对照，既测不同动作参数化，也测共享末端控制接口。
 
 ## LiteVA: A Compact Task-Conditioned Vision-Action Policy for Real-Time Industrial Manipulation
 

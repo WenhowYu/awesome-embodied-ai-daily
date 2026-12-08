@@ -2,7 +2,119 @@
 
 [English](memory-skills.md) | [简体中文](memory-skills.zh-CN.md) | [All topics](README.md)
 
-614 unique papers. These are navigation summaries; consult the daily entries for full metrics, caveats, and code status.
+630 unique papers. These are navigation summaries; consult the daily entries for full metrics, caveats, and code status.
+
+## ContactForge: Amortizing Dexterous Skill Learning via a Shared Contact-Centric World Model
+
+- [arXiv 2612.11705](https://arxiv.org/abs/2612.11705) · v1 · [Latest entry](../daily/2026-12-08.md#arxiv-2612.11705)
+- Coverage history: [2026-12-08 (v1, new)](../daily/2026-12-08.md#arxiv-2612.11705)
+
+ContactForge trains one differentiable contact-centric model across different demonstration-specific policies and optimizes each policy through imagined trajectories.
+
+## R$^2$SI: Recursive Robot Self-Improvement for Generalizable Embodied Agents
+
+- [arXiv 2612.11024](https://arxiv.org/abs/2612.11024) · v1 · [Latest entry](../daily/2026-12-08.md#arxiv-2612.11024)
+- Coverage history: [2026-12-08 (v1, new)](../daily/2026-12-08.md#arxiv-2612.11024)
+
+R²SI keeps model weights fixed while a recursion agent revises shared instructions, tools, and execution settings based on episode records.
+
+## W-MoE: Predictive World-Model-Grounded Routing for Residual Flow Skill Experts
+
+- [arXiv 2612.11015](https://arxiv.org/abs/2612.11015) · v1 · [Latest entry](../daily/2026-12-08.md#arxiv-2612.11015)
+- Coverage history: [2026-12-08 (v1, new)](../daily/2026-12-08.md#arxiv-2612.11015)
+
+W-MoE routes residual skill experts using predicted futures and commits a risk-conditioned action prefix.
+
+## NavRelay: Knowing When to Switch Skills in Compositional Navigation
+
+- [arXiv 2612.10984](https://arxiv.org/abs/2612.10984) · v1 · [Latest entry](../daily/2026-12-08.md#arxiv-2612.10984)
+- Coverage history: [2026-12-08 (v1, new)](../daily/2026-12-08.md#arxiv-2612.10984)
+
+NavRelay shares execution history across navigation skills and checks whether cited completion evidence matches execution records.
+
+## AgentDexSpan: Spanning Dexterous Manipulation via Agent-Explored Skill Bases
+
+- [arXiv 2612.10606](https://arxiv.org/abs/2612.10606) · v1 · [Latest entry](../daily/2026-12-08.md#arxiv-2612.10606)
+- Coverage history: [2026-12-08 (v1, new)](../daily/2026-12-08.md#arxiv-2612.10606)
+
+AgentDexSpan compiles recurring physical transitions into a library of explicit reusable skills using object-centric contact structure.
+
+## CARIO: Coding Agents for Long-Horizon Mobile Manipulation
+
+- [arXiv 2612.10357](https://arxiv.org/abs/2612.10357) · v1 · [Latest entry](../daily/2026-12-08.md#arxiv-2612.10357)
+- Coverage history: [2026-12-08 (v1, new)](../daily/2026-12-08.md#arxiv-2612.10357)
+
+CARIO uses coding agents to produce programs for long-horizon mobile manipulation rather than consulting a model at every low-level action.
+
+## Sisyphus Never Stops: Task-Agnostic Object Reset Toward Unattended Real-Robot Manipulation
+
+- [arXiv 2612.10240](https://arxiv.org/abs/2612.10240) · v1 · [Latest entry](../daily/2026-12-08.md#arxiv-2612.10240)
+- Coverage history: [2026-12-08 (v1, new)](../daily/2026-12-08.md#arxiv-2612.10240)
+
+Sisyphus studies object reset as a separate capability for repeated, unattended real-robot practice.
+
+## NeuRobot: Self-Discovery-Driven Policy Evolution for Robot Manipulation with a Fully Autonomous Practice Loop
+
+- [arXiv 2612.10197](https://arxiv.org/abs/2612.10197) · v1 · [Latest entry](../daily/2026-12-08.md#arxiv-2612.10197)
+- Coverage history: [2026-12-08 (v1, new)](../daily/2026-12-08.md#arxiv-2612.10197)
+
+NeuRobot uses a VLM to propose tasks and verify completed rollouts before updating the manipulation policy.
+
+## LoopVLN: A Dual-Brain Harness Coupling Reasoning and VLA Execution Loops for Agentic Vision-and-Language Navigation
+
+- [arXiv 2612.08956](https://arxiv.org/abs/2612.08956) · v1 · [Latest entry](../daily/2026-12-08.md#arxiv-2612.08956)
+- Coverage history: [2026-12-08 (v1, new)](../daily/2026-12-08.md#arxiv-2612.08956)
+
+LoopVLN delegates local goals from a reasoner to a closed-loop VLA and returns reports on completion, interruption, or budget exhaustion.
+
+## RoboEden: Learning Reusable Robot Skills from Scene Observations through Self-Tasked Practice
+
+- [arXiv 2612.08837](https://arxiv.org/abs/2612.08837) · v1 · [Latest entry](../daily/2026-12-08.md#arxiv-2612.08837)
+- Coverage history: [2026-12-08 (v1, new)](../daily/2026-12-08.md#arxiv-2612.08837)
+
+RoboEden reconstructs an interactive scene from video and schedules self-generated practice to compile reusable skills.
+
+## ESM-VLA: Event-Linked Spatial Memory for Hierarchical Robot Manipulation in Simulation
+
+- [arXiv 2612.08651](https://arxiv.org/abs/2612.08651) · v1 · [Latest entry](../daily/2026-12-08.md#arxiv-2612.08651)
+- Coverage history: [2026-12-08 (v1, new)](../daily/2026-12-08.md#arxiv-2612.08651)
+
+ESM-VLA binds historical object-state versions to a subtask so later events do not silently change the selected goal.
+
+## Mixed-Initiative Hierarchical Robot Control with Procedural Memory
+
+- [arXiv 2612.08595](https://arxiv.org/abs/2612.08595) · v1 · [Latest entry](../daily/2026-12-08.md#arxiv-2612.08595)
+- Coverage history: [2026-12-08 (v1, new)](../daily/2026-12-08.md#arxiv-2612.08595)
+
+MIRA combines a fast manipulation policy, a deliberative planning loop, and reusable video-derived procedures.
+
+## Remember Where It Was: Language-Indexed Spatial Memory for Embodied Instruction Following
+
+- [arXiv 2612.08462](https://arxiv.org/abs/2612.08462) · v1 · [Latest entry](../daily/2026-12-08.md#arxiv-2612.08462)
+- Coverage history: [2026-12-08 (v1, new)](../daily/2026-12-08.md#arxiv-2612.08462)
+
+LISM links language to historical object identities and locations, then verifies the grounded action against the current view.
+
+## What Carries Forward After Failure? Budgeted Recursive Self-Improvement in Embodied Agents
+
+- [arXiv 2612.08379](https://arxiv.org/abs/2612.08379) · v1 · [Latest entry](../daily/2026-12-08.md#arxiv-2612.08379)
+- Coverage history: [2026-12-08 (v1, new)](../daily/2026-12-08.md#arxiv-2612.08379)
+
+EmbRSI-Bench compares current-task repair, executor edits, and persistent changes under a fixed acquisition gate and budget.
+
+## DIME: A Dynamically Grounded Interactive-Environment Memory System for Embodied Agents
+
+- [arXiv 2608.04933](https://arxiv.org/abs/2608.04933) · v2 · [Latest entry](../daily/2026-12-08.md#arxiv-2608.04933)
+- Coverage history: [2026-12-08 (v2, revised)](../daily/2026-12-08.md#arxiv-2608.04933)
+
+v2 specifies a multi-channel recall and separates main benchmark averages from matched Base and Long-horizon subset comparisons.
+
+## Rethinking Progression of Memory State in Robotic Manipulation: An Object-Centric Perspective
+
+- [arXiv 2511.11478](https://arxiv.org/abs/2511.11478) · v4 · [Latest entry](../daily/2026-12-08.md#arxiv-2511.11478)
+- Coverage history: [2026-12-08 (v4, revised)](../daily/2026-12-08.md#arxiv-2511.11478)
+
+v4 expands the memory-policy comparison to three slot-conditioning variants and adds stricter scoring beyond tiered progress.
 
 ## Genie Master-Harness: An Embodied Continual Harness for Persistent Multi-Robot Work
 

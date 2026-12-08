@@ -2,7 +2,49 @@
 
 [English](evaluation.md) | [简体中文](evaluation.zh-CN.md) | [All topics](README.md)
 
-790 unique papers. These are navigation summaries; consult the daily entries for full metrics, caveats, and code status.
+796 unique papers. These are navigation summaries; consult the daily entries for full metrics, caveats, and code status.
+
+## Humanoid World: A Comprehensive Benchmark for Humanoid Loco-Manipulation from Simulation to the Real World
+
+- [arXiv 2612.11498](https://arxiv.org/abs/2612.11498) · v1 · [Latest entry](../daily/2026-12-08.md#arxiv-2612.11498)
+- Coverage history: [2026-12-08 (v1, new)](../daily/2026-12-08.md#arxiv-2612.11498)
+
+Humanoid World reconstructs 50 scenes and uses physically validated assets and skill stages to benchmark humanoid manipulation.
+
+## Clarification instructions and route-dependent access in simulated household manipulation
+
+- [arXiv 2612.10251](https://arxiv.org/abs/2612.10251) · v1 · [Latest entry](../daily/2026-12-08.md#arxiv-2612.10251)
+- Coverage history: [2026-12-08 (v1, new)](../daily/2026-12-08.md#arxiv-2612.10251)
+
+A simulation study contrasts ordinary prompts, explicit clarification permission, and a rule for when to ask before selecting manipulation routes.
+
+## RoboShadow: Benchmarking Bimanual Manipulation Policies in the Simulated Shadow of a Real Workbench
+
+- [arXiv 2612.09980](https://arxiv.org/abs/2612.09980) · v1 · [Latest entry](../daily/2026-12-08.md#arxiv-2612.09980)
+- Coverage history: [2026-12-08 (v1, new)](../daily/2026-12-08.md#arxiv-2612.09980)
+
+RoboShadow benchmarks bimanual policies in a simulated replica of a physical workbench.
+
+## RoboMetriX: Benchmarking Metric-Constrained Manipulation for Vision-Language Models
+
+- [arXiv 2612.08560](https://arxiv.org/abs/2612.08560) · v1 · [Latest entry](../daily/2026-12-08.md#arxiv-2612.08560)
+- Coverage history: [2026-12-08 (v1, new)](../daily/2026-12-08.md#arxiv-2612.08560)
+
+RoboMetriX pairs metric question answering with physical execution from matched scenes under numerical goals.
+
+## Beyond Success Rate: Phase-Conditioned Diagnosis of Behavior Cloning Policies for Robotic Manipulation
+
+- [arXiv 2612.08042](https://arxiv.org/abs/2612.08042) · v1 · [Latest entry](../daily/2026-12-08.md#arxiv-2612.08042)
+- Coverage history: [2026-12-08 (v1, new)](../daily/2026-12-08.md#arxiv-2612.08042)
+
+PhaseDiag scores behavior cloning separately at meaningful task phases.
+
+## CheckVLA: Execution-Time Verification with Action-Conditioned World Model for Long-Horizon Mobile Manipulation
+
+- [arXiv 2607.26789](https://arxiv.org/abs/2607.26789) · v2 · [Latest entry](../daily/2026-12-08.md#arxiv-2607.26789)
+- Coverage history: [2026-12-08 (v2, revised)](../daily/2026-12-08.md#arxiv-2607.26789)
+
+v2 adds end-to-end asynchronous RTC and REMAC comparisons and a label-free CUSUM control for the detector.
 
 ## Harnessing MLLMs through Stateful Active Perception for 3D Fine-Grained Embodied Reasoning
 

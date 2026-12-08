@@ -2,7 +2,49 @@
 
 [English](evaluation.md) | [简体中文](evaluation.zh-CN.md) | [所有主题](README.zh-CN.md)
 
-790 篇独立论文。以下为导航摘要；完整数值、实验限制与代码状态见每日归档。
+796 篇独立论文。以下为导航摘要；完整数值、实验限制与代码状态见每日归档。
+
+## Humanoid World: A Comprehensive Benchmark for Humanoid Loco-Manipulation from Simulation to the Real World
+
+- [arXiv 2612.11498](https://arxiv.org/abs/2612.11498) · v1 · [最新归档](../daily/2026-12-08.zh-CN.md#arxiv-2612.11498)
+- 收录历史: [2026-12-08 (v1, new)](../daily/2026-12-08.zh-CN.md#arxiv-2612.11498)
+
+Humanoid World 重建 50 个场景，以物理验证的资产与技能阶段评测人形操作。
+
+## Clarification instructions and route-dependent access in simulated household manipulation
+
+- [arXiv 2612.10251](https://arxiv.org/abs/2612.10251) · v1 · [最新归档](../daily/2026-12-08.zh-CN.md#arxiv-2612.10251)
+- 收录历史: [2026-12-08 (v1, new)](../daily/2026-12-08.zh-CN.md#arxiv-2612.10251)
+
+仿真研究比较普通提示、允许澄清提示和决定何时提问的规则，再选操作路线。
+
+## RoboShadow: Benchmarking Bimanual Manipulation Policies in the Simulated Shadow of a Real Workbench
+
+- [arXiv 2612.09980](https://arxiv.org/abs/2612.09980) · v1 · [最新归档](../daily/2026-12-08.zh-CN.md#arxiv-2612.09980)
+- 收录历史: [2026-12-08 (v1, new)](../daily/2026-12-08.zh-CN.md#arxiv-2612.09980)
+
+RoboShadow 在真实工位的仿真副本中评测双臂策略。
+
+## RoboMetriX: Benchmarking Metric-Constrained Manipulation for Vision-Language Models
+
+- [arXiv 2612.08560](https://arxiv.org/abs/2612.08560) · v1 · [最新归档](../daily/2026-12-08.zh-CN.md#arxiv-2612.08560)
+- 收录历史: [2026-12-08 (v1, new)](../daily/2026-12-08.zh-CN.md#arxiv-2612.08560)
+
+RoboMetriX 使用相同初始场景配对度量问答与数值约束下的操作执行。
+
+## Beyond Success Rate: Phase-Conditioned Diagnosis of Behavior Cloning Policies for Robotic Manipulation
+
+- [arXiv 2612.08042](https://arxiv.org/abs/2612.08042) · v1 · [最新归档](../daily/2026-12-08.zh-CN.md#arxiv-2612.08042)
+- 收录历史: [2026-12-08 (v1, new)](../daily/2026-12-08.zh-CN.md#arxiv-2612.08042)
+
+PhaseDiag 在关键任务阶段分别评价行为克隆。
+
+## CheckVLA: Execution-Time Verification with Action-Conditioned World Model for Long-Horizon Mobile Manipulation
+
+- [arXiv 2607.26789](https://arxiv.org/abs/2607.26789) · v2 · [最新归档](../daily/2026-12-08.zh-CN.md#arxiv-2607.26789)
+- 收录历史: [2026-12-08 (v2, revised)](../daily/2026-12-08.zh-CN.md#arxiv-2607.26789)
+
+v2 补充端到端异步 RTC、REMAC 对比，以及检测器的无标签 CUSUM 对照。
 
 ## Harnessing MLLMs through Stateful Active Perception for 3D Fine-Grained Embodied Reasoning
 

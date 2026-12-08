@@ -2,7 +2,119 @@
 
 [English](memory-skills.md) | [简体中文](memory-skills.zh-CN.md) | [所有主题](README.zh-CN.md)
 
-614 篇独立论文。以下为导航摘要；完整数值、实验限制与代码状态见每日归档。
+630 篇独立论文。以下为导航摘要；完整数值、实验限制与代码状态见每日归档。
+
+## ContactForge: Amortizing Dexterous Skill Learning via a Shared Contact-Centric World Model
+
+- [arXiv 2612.11705](https://arxiv.org/abs/2612.11705) · v1 · [最新归档](../daily/2026-12-08.zh-CN.md#arxiv-2612.11705)
+- 收录历史: [2026-12-08 (v1, new)](../daily/2026-12-08.zh-CN.md#arxiv-2612.11705)
+
+ContactForge 为多个示教特定策略训练共享可微接触世界模型，再用想象轨迹优化各策略。
+
+## R$^2$SI: Recursive Robot Self-Improvement for Generalizable Embodied Agents
+
+- [arXiv 2612.11024](https://arxiv.org/abs/2612.11024) · v1 · [最新归档](../daily/2026-12-08.zh-CN.md#arxiv-2612.11024)
+- 收录历史: [2026-12-08 (v1, new)](../daily/2026-12-08.zh-CN.md#arxiv-2612.11024)
+
+R²SI 冻结模型权重，用递归智能体依据回合记录修改共享指令、工具和执行设置。
+
+## W-MoE: Predictive World-Model-Grounded Routing for Residual Flow Skill Experts
+
+- [arXiv 2612.11015](https://arxiv.org/abs/2612.11015) · v1 · [最新归档](../daily/2026-12-08.zh-CN.md#arxiv-2612.11015)
+- 收录历史: [2026-12-08 (v1, new)](../daily/2026-12-08.zh-CN.md#arxiv-2612.11015)
+
+W-MoE 以预测未来路由残差技能专家，并按风险选取要执行的动作前缀。
+
+## NavRelay: Knowing When to Switch Skills in Compositional Navigation
+
+- [arXiv 2612.10984](https://arxiv.org/abs/2612.10984) · v1 · [最新归档](../daily/2026-12-08.zh-CN.md#arxiv-2612.10984)
+- 收录历史: [2026-12-08 (v1, new)](../daily/2026-12-08.zh-CN.md#arxiv-2612.10984)
+
+NavRelay 在导航技能间共享执行历史，并检查引用的完成证据是否与执行记录一致。
+
+## AgentDexSpan: Spanning Dexterous Manipulation via Agent-Explored Skill Bases
+
+- [arXiv 2612.10606](https://arxiv.org/abs/2612.10606) · v1 · [最新归档](../daily/2026-12-08.zh-CN.md#arxiv-2612.10606)
+- 收录历史: [2026-12-08 (v1, new)](../daily/2026-12-08.zh-CN.md#arxiv-2612.10606)
+
+AgentDexSpan 用物体中心的接触结构，将反复出现的物理转移编译为显式可复用技能。
+
+## CARIO: Coding Agents for Long-Horizon Mobile Manipulation
+
+- [arXiv 2612.10357](https://arxiv.org/abs/2612.10357) · v1 · [最新归档](../daily/2026-12-08.zh-CN.md#arxiv-2612.10357)
+- 收录历史: [2026-12-08 (v1, new)](../daily/2026-12-08.zh-CN.md#arxiv-2612.10357)
+
+CARIO 用代码智能体生成长程移动操作程序，而非每个低级动作都调用模型。
+
+## Sisyphus Never Stops: Task-Agnostic Object Reset Toward Unattended Real-Robot Manipulation
+
+- [arXiv 2612.10240](https://arxiv.org/abs/2612.10240) · v1 · [最新归档](../daily/2026-12-08.zh-CN.md#arxiv-2612.10240)
+- 收录历史: [2026-12-08 (v1, new)](../daily/2026-12-08.zh-CN.md#arxiv-2612.10240)
+
+Sisyphus 把物体复位作为真机重复、无人值守练习的独立能力。
+
+## NeuRobot: Self-Discovery-Driven Policy Evolution for Robot Manipulation with a Fully Autonomous Practice Loop
+
+- [arXiv 2612.10197](https://arxiv.org/abs/2612.10197) · v1 · [最新归档](../daily/2026-12-08.zh-CN.md#arxiv-2612.10197)
+- 收录历史: [2026-12-08 (v1, new)](../daily/2026-12-08.zh-CN.md#arxiv-2612.10197)
+
+NeuRobot 用 VLM 提议任务、验证完成轨迹，再据此更新操作策略。
+
+## LoopVLN: A Dual-Brain Harness Coupling Reasoning and VLA Execution Loops for Agentic Vision-and-Language Navigation
+
+- [arXiv 2612.08956](https://arxiv.org/abs/2612.08956) · v1 · [最新归档](../daily/2026-12-08.zh-CN.md#arxiv-2612.08956)
+- 收录历史: [2026-12-08 (v1, new)](../daily/2026-12-08.zh-CN.md#arxiv-2612.08956)
+
+LoopVLN 让高层推理器委派局部目标给闭环 VLA，完成、中断或超预算时回传结果。
+
+## RoboEden: Learning Reusable Robot Skills from Scene Observations through Self-Tasked Practice
+
+- [arXiv 2612.08837](https://arxiv.org/abs/2612.08837) · v1 · [最新归档](../daily/2026-12-08.zh-CN.md#arxiv-2612.08837)
+- 收录历史: [2026-12-08 (v1, new)](../daily/2026-12-08.zh-CN.md#arxiv-2612.08837)
+
+RoboEden 从视频重建交互场景，通过自主生成和调度练习编译可复用技能。
+
+## ESM-VLA: Event-Linked Spatial Memory for Hierarchical Robot Manipulation in Simulation
+
+- [arXiv 2612.08651](https://arxiv.org/abs/2612.08651) · v1 · [最新归档](../daily/2026-12-08.zh-CN.md#arxiv-2612.08651)
+- 收录历史: [2026-12-08 (v1, new)](../daily/2026-12-08.zh-CN.md#arxiv-2612.08651)
+
+ESM-VLA 将历史对象状态版本绑定到子任务，防止新事件悄悄改变已选目标。
+
+## Mixed-Initiative Hierarchical Robot Control with Procedural Memory
+
+- [arXiv 2612.08595](https://arxiv.org/abs/2612.08595) · v1 · [最新归档](../daily/2026-12-08.zh-CN.md#arxiv-2612.08595)
+- 收录历史: [2026-12-08 (v1, new)](../daily/2026-12-08.zh-CN.md#arxiv-2612.08595)
+
+MIRA 结合快速操作策略、慢速规划环与从视频提取的可复用流程。
+
+## Remember Where It Was: Language-Indexed Spatial Memory for Embodied Instruction Following
+
+- [arXiv 2612.08462](https://arxiv.org/abs/2612.08462) · v1 · [最新归档](../daily/2026-12-08.zh-CN.md#arxiv-2612.08462)
+- 收录历史: [2026-12-08 (v1, new)](../daily/2026-12-08.zh-CN.md#arxiv-2612.08462)
+
+LISM 用语言索引历史对象和地点，并用当前视图验证落地后的动作。
+
+## What Carries Forward After Failure? Budgeted Recursive Self-Improvement in Embodied Agents
+
+- [arXiv 2612.08379](https://arxiv.org/abs/2612.08379) · v1 · [最新归档](../daily/2026-12-08.zh-CN.md#arxiv-2612.08379)
+- 收录历史: [2026-12-08 (v1, new)](../daily/2026-12-08.zh-CN.md#arxiv-2612.08379)
+
+EmbRSI-Bench 在固定获取条件与预算下比较当前任务修复、执行器编辑和持续更新。
+
+## DIME: A Dynamically Grounded Interactive-Environment Memory System for Embodied Agents
+
+- [arXiv 2608.04933](https://arxiv.org/abs/2608.04933) · v2 · [最新归档](../daily/2026-12-08.zh-CN.md#arxiv-2608.04933)
+- 收录历史: [2026-12-08 (v2, revised)](../daily/2026-12-08.zh-CN.md#arxiv-2608.04933)
+
+v2 明确多通道召回，并区分主基准平均与匹配的 Base、Long-horizon 子集比较。
+
+## Rethinking Progression of Memory State in Robotic Manipulation: An Object-Centric Perspective
+
+- [arXiv 2511.11478](https://arxiv.org/abs/2511.11478) · v4 · [最新归档](../daily/2026-12-08.zh-CN.md#arxiv-2511.11478)
+- 收录历史: [2026-12-08 (v4, revised)](../daily/2026-12-08.zh-CN.md#arxiv-2511.11478)
+
+v4 将槽记忆策略对比扩展为三种条件输入方式，并增加比阶段进度更严格的得分。
 
 ## Genie Master-Harness: An Embodied Continual Harness for Persistent Multi-Robot Work
 

@@ -2,7 +2,49 @@
 
 [English](manipulation-transfer.md) | [简体中文](manipulation-transfer.zh-CN.md) | [所有主题](README.zh-CN.md)
 
-764 篇独立论文。以下为导航摘要；完整数值、实验限制与代码状态见每日归档。
+770 篇独立论文。以下为导航摘要；完整数值、实验限制与代码状态见每日归档。
+
+## R-HDLO: Routing Hoses and Tubing Using Learned Predictive Dynamics for Hollow Deformable Linear Objects
+
+- [arXiv 2612.11634](https://arxiv.org/abs/2612.11634) · v1 · [最新归档](../daily/2026-12-08.zh-CN.md#arxiv-2612.11634)
+- 收录历史: [2026-12-08 (v1, new)](../daily/2026-12-08.zh-CN.md#arxiv-2612.11634)
+
+R-HDLO 在多种仿真器上学习软管动力学，根据交互调整力学潜变量，用于闭环布线。
+
+## ToaSt: Touch as a State for Agentic Robot Manipulation
+
+- [arXiv 2612.10533](https://arxiv.org/abs/2612.10533) · v1 · [最新归档](../daily/2026-12-08.zh-CN.md#arxiv-2612.10533)
+- 收录历史: [2026-12-08 (v1, new)](../daily/2026-12-08.zh-CN.md#arxiv-2612.10533)
+
+ToaSt 将触觉读数表示为任务相关状态，供直接动作与 Code-as-Policies 智能体使用。
+
+## MXI-PhysICL: Adapting Robotic Manipulation to Unseen Physics from Routine Interactions
+
+- [arXiv 2612.10457](https://arxiv.org/abs/2612.10457) · v1 · [最新归档](../daily/2026-12-08.zh-CN.md#arxiv-2612.10457)
+- 收录历史: [2026-12-08 (v1, new)](../daily/2026-12-08.zh-CN.md#arxiv-2612.10457)
+
+MXI-PhysICL 用常规交互中的证据适应未知物理特性。
+
+## SG2Dex: Transferring Gripper VLAs to Dexterous Hands via Selective Adaptation
+
+- [arXiv 2612.08689](https://arxiv.org/abs/2612.08689) · v1 · [最新归档](../daily/2026-12-08.zh-CN.md#arxiv-2612.08689)
+- 收录历史: [2026-12-08 (v1, new)](../daily/2026-12-08.zh-CN.md#arxiv-2612.08689)
+
+SG2Dex 将可复用手臂控制与灵巧手动作及感知适配分开，以迁移夹爪 VLA。
+
+## DexMani: Human-Derived Manipulability Guidance for Dexterous Rotation
+
+- [arXiv 2608.00554](https://arxiv.org/abs/2608.00554) · v2 · [最新归档](../daily/2026-12-08.zh-CN.md#arxiv-2608.00554)
+- 收录历史: [2026-12-08 (v2, revised)](../daily/2026-12-08.zh-CN.md#arxiv-2608.00554)
+
+v2 补充同一 LEAP Hand 设置下与独立基线 DexMV 和 AnyRotate 的比较。
+
+## Scale Up Strategically: Learning Compositional Generalization via Bias-Aware Evaluation and Data Collection for Robotic Manipulation
+
+- [arXiv 2607.21582](https://arxiv.org/abs/2607.21582) · v2 · [最新归档](../daily/2026-12-08.zh-CN.md#arxiv-2607.21582)
+- 收录历史: [2026-12-08 (v2, revised)](../daily/2026-12-08.zh-CN.md#arxiv-2607.21582)
+
+v2 新增等密度采样消融：将相同采样形状放到优势指令要素，而非落地薄弱的要素。
 
 ## StereoViT: Stereo Vision Transformer for Robust Robot Manipulation
 

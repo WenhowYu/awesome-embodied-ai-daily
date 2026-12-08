@@ -2,7 +2,70 @@
 
 [English](vla.md) | [简体中文](vla.zh-CN.md) | [All topics](README.md)
 
-494 unique papers. These are navigation summaries; consult the daily entries for full metrics, caveats, and code status.
+503 unique papers. These are navigation summaries; consult the daily entries for full metrics, caveats, and code status.
+
+## SpaVLA: From Explicit 3D Spatial Understanding to Robotic Manipulation
+
+- [arXiv 2612.11628](https://arxiv.org/abs/2612.11628) · v1 · [Latest entry](../daily/2026-12-08.md#arxiv-2612.11628)
+- Coverage history: [2026-12-08 (v1, new)](../daily/2026-12-08.md#arxiv-2612.11628)
+
+SpaVLA explicitly resolves spatial targets or destinations from geometry and language before conditioning its action expert.
+
+## From Hesitation to Decision: Guiding Robotic Actions through Introspective Attention Dynamics
+
+- [arXiv 2612.11385](https://arxiv.org/abs/2612.11385) · v1 · [Latest entry](../daily/2026-12-08.md#arxiv-2612.11385)
+- Coverage history: [2026-12-08 (v1, new)](../daily/2026-12-08.md#arxiv-2612.11385)
+
+IAG reuses attention uncertainty from a pretrained VLA to guide action refinement without training another policy.
+
+## Between Policy and Controller: Post-Training Position Correction for a Frozen VLA
+
+- [arXiv 2612.09961](https://arxiv.org/abs/2612.09961) · v1 · [Latest entry](../daily/2026-12-08.md#arxiv-2612.09961)
+- Coverage history: [2026-12-08 (v1, new)](../daily/2026-12-08.md#arxiv-2612.09961)
+
+A post-training position correction layer sits between a frozen VLA and its low-level controller.
+
+## One Look Is All You Need: Robot Manipulation Without Memorization, 93.8% on LIBERO-PRO
+
+- [arXiv 2612.08663](https://arxiv.org/abs/2612.08663) · v1 · [Latest entry](../daily/2026-12-08.md#arxiv-2612.08663)
+- Coverage history: [2026-12-08 (v1, new)](../daily/2026-12-08.md#arxiv-2612.08663)
+
+K9D-v2 writes a plan once per task, localizes named objects per episode, and executes general geometric skills with checks.
+
+## System 0.5: Learning to Restore Nominal VLA Execution Under Unknown Low-Level Changes
+
+- [arXiv 2612.08624](https://arxiv.org/abs/2612.08624) · v1 · [Latest entry](../daily/2026-12-08.md#arxiv-2612.08624)
+- Coverage history: [2026-12-08 (v1, new)](../daily/2026-12-08.md#arxiv-2612.08624)
+
+System 0.5 uses recent command and measured motion to correct a frozen VLA toward nominal physical execution instead of commanded poses.
+
+## RoVLA: Hierarchical Ground-and-Align Post-Training for Video-Pretrained VLAs
+
+- [arXiv 2612.08606](https://arxiv.org/abs/2612.08606) · v1 · [Latest entry](../daily/2026-12-08.md#arxiv-2612.08606)
+- Coverage history: [2026-12-08 (v1, new)](../daily/2026-12-08.md#arxiv-2612.08606)
+
+RoVLA grounds video-pretrained features in the target robot's action space before aligning action flow against preference data.
+
+## From a Few Demos to the Whole Table: Active Noise Maps for Spatial Generalization of VLA Policies
+
+- [arXiv 2612.08215](https://arxiv.org/abs/2612.08215) · v1 · [Latest entry](../daily/2026-12-08.md#arxiv-2612.08215)
+- Coverage history: [2026-12-08 (v1, new)](../daily/2026-12-08.md#arxiv-2612.08215)
+
+AIMS-VLA maps location-dependent intervention options and requests new demonstrations only when available options fail.
+
+## Reading the Flow: Likelihood-Guided Action Sampling for Vision-Language-Action Models
+
+- [arXiv 2612.08129](https://arxiv.org/abs/2612.08129) · v1 · [Latest entry](../daily/2026-12-08.md#arxiv-2612.08129)
+- Coverage history: [2026-12-08 (v1, new)](../daily/2026-12-08.md#arxiv-2612.08129)
+
+The method ranks candidate VLA actions by flow likelihood or the contrast between normal and visually blocked scores.
+
+## HiMoE-VLA: Hierarchical Mixture-of-Experts for Generalist Vision-Language-Action Policies
+
+- [arXiv 2512.05693](https://arxiv.org/abs/2512.05693) · v3 · [Latest entry](../daily/2026-12-08.md#arxiv-2512.05693)
+- Coverage history: [2026-12-08 (v3, revised)](../daily/2026-12-08.md#arxiv-2512.05693)
+
+v3 carries out target-only and mixed-data comparisons for action routing with both different parameterizations and shared end-effector controls.
 
 ## LiteVA: A Compact Task-Conditioned Vision-Action Policy for Real-Time Industrial Manipulation
 

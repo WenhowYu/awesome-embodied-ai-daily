@@ -2,7 +2,49 @@
 
 [English](manipulation-transfer.md) | [简体中文](manipulation-transfer.zh-CN.md) | [All topics](README.md)
 
-764 unique papers. These are navigation summaries; consult the daily entries for full metrics, caveats, and code status.
+770 unique papers. These are navigation summaries; consult the daily entries for full metrics, caveats, and code status.
+
+## R-HDLO: Routing Hoses and Tubing Using Learned Predictive Dynamics for Hollow Deformable Linear Objects
+
+- [arXiv 2612.11634](https://arxiv.org/abs/2612.11634) · v1 · [Latest entry](../daily/2026-12-08.md#arxiv-2612.11634)
+- Coverage history: [2026-12-08 (v1, new)](../daily/2026-12-08.md#arxiv-2612.11634)
+
+R-HDLO learns hose dynamics across multiple simulators and adapts a mechanics latent from interactions for closed-loop routing.
+
+## ToaSt: Touch as a State for Agentic Robot Manipulation
+
+- [arXiv 2612.10533](https://arxiv.org/abs/2612.10533) · v1 · [Latest entry](../daily/2026-12-08.md#arxiv-2612.10533)
+- Coverage history: [2026-12-08 (v1, new)](../daily/2026-12-08.md#arxiv-2612.10533)
+
+ToaSt represents tactile readings as task-relevant state for direct action and Code-as-Policies agents.
+
+## MXI-PhysICL: Adapting Robotic Manipulation to Unseen Physics from Routine Interactions
+
+- [arXiv 2612.10457](https://arxiv.org/abs/2612.10457) · v1 · [Latest entry](../daily/2026-12-08.md#arxiv-2612.10457)
+- Coverage history: [2026-12-08 (v1, new)](../daily/2026-12-08.md#arxiv-2612.10457)
+
+MXI-PhysICL adapts to unfamiliar physical dynamics using evidence from routine robot interaction.
+
+## SG2Dex: Transferring Gripper VLAs to Dexterous Hands via Selective Adaptation
+
+- [arXiv 2612.08689](https://arxiv.org/abs/2612.08689) · v1 · [Latest entry](../daily/2026-12-08.md#arxiv-2612.08689)
+- Coverage history: [2026-12-08 (v1, new)](../daily/2026-12-08.md#arxiv-2612.08689)
+
+SG2Dex transfers a gripper VLA by separating reusable arm control from hand-specific actions and perceptual adaptation.
+
+## DexMani: Human-Derived Manipulability Guidance for Dexterous Rotation
+
+- [arXiv 2608.00554](https://arxiv.org/abs/2608.00554) · v2 · [Latest entry](../daily/2026-12-08.md#arxiv-2608.00554)
+- Coverage history: [2026-12-08 (v2, revised)](../daily/2026-12-08.md#arxiv-2608.00554)
+
+v2 adds independent DexMV and AnyRotate comparisons under the same LEAP Hand setup.
+
+## Scale Up Strategically: Learning Compositional Generalization via Bias-Aware Evaluation and Data Collection for Robotic Manipulation
+
+- [arXiv 2607.21582](https://arxiv.org/abs/2607.21582) · v2 · [Latest entry](../daily/2026-12-08.md#arxiv-2607.21582)
+- Coverage history: [2026-12-08 (v2, revised)](../daily/2026-12-08.md#arxiv-2607.21582)
+
+v2 adds a density-matched ablation placing the same sampling pattern on a dominant rather than under-grounded instruction factor.
 
 ## StereoViT: Stereo Vision Transformer for Robust Robot Manipulation
 
