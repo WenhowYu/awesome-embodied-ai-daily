@@ -2,7 +2,49 @@
 
 [English](rl-adaptation.md) | [简体中文](rl-adaptation.zh-CN.md) | [All topics](README.md)
 
-460 unique papers. These are navigation summaries; consult the daily entries for full metrics, caveats, and code status.
+466 unique papers. These are navigation summaries; consult the daily entries for full metrics, caveats, and code status.
+
+## Adaptive Behavioral Foundation Models: Continual Training from Reward-Free Experience
+
+- [arXiv 2612.13513](https://arxiv.org/abs/2612.13513) · v1 · [Latest entry](../daily/2026-12-09.md#arxiv-2612.13513)
+- Coverage history: [2026-12-09 (v1, new)](../daily/2026-12-09.md#arxiv-2612.13513)
+
+AdaBFM uses memory-dependent policies and continues learning from reward-free interactions under shifted dynamics.
+
+## Knowing Where It Matters: Branching Off Demonstrations for On-Policy and Corrective Preferences in VLA Post-Training
+
+- [arXiv 2612.13296](https://arxiv.org/abs/2612.13296) · v1 · [Latest entry](../daily/2026-12-09.md#arxiv-2612.13296)
+- Coverage history: [2026-12-09 (v1, new)](../daily/2026-12-09.md#arxiv-2612.13296)
+
+ADAPT branches from demonstration and deviation states, testing alternative and corrective actions through continuations from matching states.
+
+## PIVOT: Policy Improvement via Trust-Region Optimization from Deployment Experience
+
+- [arXiv 2612.13002](https://arxiv.org/abs/2612.13002) · v1 · [Latest entry](../daily/2026-12-09.md#arxiv-2612.13002)
+- Coverage history: [2026-12-09 (v1, new)](../daily/2026-12-09.md#arxiv-2612.13002)
+
+PIVOT applies trust-region flow-matching updates to signed transition advantages collected during real robot deployment.
+
+## Never Stop Learning: Test-Time Reinforcement Learning for Vision-Language-Action Models
+
+- [arXiv 2612.12304](https://arxiv.org/abs/2612.12304) · v1 · [Latest entry](../daily/2026-12-09.md#arxiv-2612.12304)
+- Coverage history: [2026-12-09 (v1, new)](../daily/2026-12-09.md#arxiv-2612.12304)
+
+EXPLORE broadens VLA action-chunk proposals during test-time reinforcement learning and derives process rewards from physical interaction feedback.
+
+## Safety-Aware Diffusion Policies via Denoising-Time CBF Filtering for Robotic Manipulation
+
+- [arXiv 2612.12245](https://arxiv.org/abs/2612.12245) · v1 · [Latest entry](../daily/2026-12-09.md#arxiv-2612.12245)
+- Coverage history: [2026-12-09 (v1, new)](../daily/2026-12-09.md#arxiv-2612.12245)
+
+This method applies a control barrier function during denoising to redirect diffusion-policy actions rather than only suppressing unsafe outputs.
+
+## RL$^2$-VLA: Adaptive RL Latent Compositional Steering with Test-Time Scaling for Vision-Language-Action Models
+
+- [arXiv 2607.26991](https://arxiv.org/abs/2607.26991) · v3 · [Latest entry](../daily/2026-12-09.md#arxiv-2607.26991)
+- Coverage history: [2026-12-09 (v3, revised)](../daily/2026-12-09.md#arxiv-2607.26991)
+
+RL²-VLA expands the in-domain SIMPLER task set and adds an intervention-trigger evaluation for SAFE.
 
 ## AOPSI: Assisted On-Policy Self-Improvement for World Action Models
 

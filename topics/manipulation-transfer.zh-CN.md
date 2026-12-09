@@ -2,7 +2,63 @@
 
 [English](manipulation-transfer.md) | [简体中文](manipulation-transfer.zh-CN.md) | [所有主题](README.zh-CN.md)
 
-770 篇独立论文。以下为导航摘要；完整数值、实验限制与代码状态见每日归档。
+778 篇独立论文。以下为导航摘要；完整数值、实验限制与代码状态见每日归档。
+
+## SimNet++: From Real Captures to Physically Interactive Worlds
+
+- [arXiv 2612.13621](https://arxiv.org/abs/2612.13621) · v1 · [最新归档](../daily/2026-12-09.zh-CN.md#arxiv-2612.13621)
+- 收录历史: [2026-12-09 (v1, new)](../daily/2026-12-09.zh-CN.md#arxiv-2612.13621)
+
+SimNet++ 从真实采集恢复可交互数字孪生，加入实例几何、关节状态和物理一致性检查。
+
+## Contact-Informed Visuomotor Interface: Learning Force-Vision Fusion in Image Space for Contact-Rich Manipulation
+
+- [arXiv 2612.13510](https://arxiv.org/abs/2612.13510) · v1 · [最新归档](../daily/2026-12-09.zh-CN.md#arxiv-2612.13510)
+- 收录历史: [2026-12-09 (v1, new)](../daily/2026-12-09.zh-CN.md#arxiv-2612.13510)
+
+CIVI 从多模态接触教师蒸馏，把力和力矩信息编码到 RGB 输入中。
+
+## PhysGuide: Steering Robotic Actions through Active Physical Perception
+
+- [arXiv 2612.13239](https://arxiv.org/abs/2612.13239) · v1 · [最新归档](../daily/2026-12-09.zh-CN.md#arxiv-2612.13239)
+- 收录历史: [2026-12-09 (v1, new)](../daily/2026-12-09.zh-CN.md#arxiv-2612.13239)
+
+PhysGuide 让机器人主动探测不确定的物理属性，再用视触觉估计结果选择动作。
+
+## ViTacDex: Visuo-Tactile Policy Learning for Dexterous In-hand Object Reorientation
+
+- [arXiv 2612.12760](https://arxiv.org/abs/2612.12760) · v1 · [最新归档](../daily/2026-12-09.zh-CN.md#arxiv-2612.12760)
+- 收录历史: [2026-12-09 (v1, new)](../daily/2026-12-09.zh-CN.md#arxiv-2612.12760)
+
+ViTacDex 将仿真教师蒸馏为结合视觉、触觉和本体感知的手内重定向策略。
+
+## RoboRAS: A Unified Calibration and Domain Randomization System for Zero-Shot Sim-to-Real
+
+- [arXiv 2612.12589](https://arxiv.org/abs/2612.12589) · v1 · [最新归档](../daily/2026-12-09.zh-CN.md#arxiv-2612.12589)
+- 收录历史: [2026-12-09 (v1, new)](../daily/2026-12-09.zh-CN.md#arxiv-2612.12589)
+
+RoboRAS 通过机载标定估计参数联合不确定性，再投影为仿真器可调整的域随机化分布。
+
+## SuperDynamics: Learning Implicit Policies as Continuous-Time Action Functions
+
+- [arXiv 2612.12251](https://arxiv.org/abs/2612.12251) · v1 · [最新归档](../daily/2026-12-09.zh-CN.md#arxiv-2612.12251)
+- 收录历史: [2026-12-09 (v1, new)](../daily/2026-12-09.zh-CN.md#arxiv-2612.12251)
+
+SuperDynamics 每次重规划生成一个以时间为条件的隐式控制器，快路径可接入新相机帧。
+
+## ThermoWeaver: Thermal Data Policies for Task-Valid Manipulation Data
+
+- [arXiv 2612.11780](https://arxiv.org/abs/2612.11780) · v1 · [最新归档](../daily/2026-12-09.zh-CN.md#arxiv-2612.11780)
+- 收录历史: [2026-12-09 (v1, new)](../daily/2026-12-09.zh-CN.md#arxiv-2612.11780)
+
+ThermoWeaver 核验生成示教的接触与温度历史，并修正未满足热约束的候选。
+
+## PhDHOI: Physics-Driven Executable Hand-Object Interaction via Physics-in-the-Loop Optimization
+
+- [arXiv 2601.18121](https://arxiv.org/abs/2601.18121) · v2 · [最新归档](../daily/2026-12-09.zh-CN.md#arxiv-2601.18121)
+- 收录历史: [2026-12-09 (v2, revised)](../daily/2026-12-09.zh-CN.md#arxiv-2601.18121)
+
+PhDHOI 新增较长的 GRAB、OakInk2 序列评估和基于 GRAB 标注的接触比较。
 
 ## R-HDLO: Routing Hoses and Tubing Using Learned Predictive Dynamics for Hollow Deformable Linear Objects
 

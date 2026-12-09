@@ -2,7 +2,126 @@
 
 [English](world-models.md) | [简体中文](world-models.zh-CN.md) | [所有主题](README.zh-CN.md)
 
-618 篇独立论文。以下为导航摘要；完整数值、实验限制与代码状态见每日归档。
+634 篇独立论文。以下为导航摘要；完整数值、实验限制与代码状态见每日归档。
+
+## Touch in the Loop: Hierarchical Visuo-Tactile World Action Models for Contact-Rich Manipulation
+
+- [arXiv 2612.13532](https://arxiv.org/abs/2612.13532) · v1 · [最新归档](../daily/2026-12-09.zh-CN.md#arxiv-2612.13532)
+- 收录历史: [2026-12-09 (v1, new)](../daily/2026-12-09.zh-CN.md#arxiv-2612.13532)
+
+TouchCompass 结合分层视触觉世界动作模型与 TouchAtlas，轨迹涵盖成功、恢复和失败。
+
+## LeapBot-CE: Learning Cloud-Edge Interfaces for Asynchronous World Action Models
+
+- [arXiv 2612.13438](https://arxiv.org/abs/2612.13438) · v1 · [最新归档](../daily/2026-12-09.zh-CN.md#arxiv-2612.13438)
+- 收录历史: [2026-12-09 (v1, new)](../daily/2026-12-09.zh-CN.md#arxiv-2612.13438)
+
+LeapBot-CE 压缩云端视频计划表征，并训练本地动作专家适应延迟计划。
+
+## What Do Continual World Action Models Actually Forget?
+
+- [arXiv 2612.13298](https://arxiv.org/abs/2612.13298) · v1 · [最新归档](../daily/2026-12-09.zh-CN.md#arxiv-2612.13298)
+- 收录历史: [2026-12-09 (v1, new)](../daily/2026-12-09.zh-CN.md#arxiv-2612.13298)
+
+SPARK 研究 WAM 持续学习中的遗忘，用固定的解码主干或冻结骨干上的注意力前缀稳定知识读取。
+
+## ActRefiner: Spatially Grounded Action Conditioning for Precise Action Following in World Models
+
+- [arXiv 2612.13170](https://arxiv.org/abs/2612.13170) · v1 · [最新归档](../daily/2026-12-09.zh-CN.md#arxiv-2612.13170)
+- 收录历史: [2026-12-09 (v1, new)](../daily/2026-12-09.zh-CN.md#arxiv-2612.13170)
+
+ActRefiner 用空间定位加强对动作的条件化，目标是让机器人视频世界模型预测正确后果，而不只是画面合理。
+
+## MoBridge: Learning Transferable Latent Actions for Cross-Embodiment World Modeling
+
+- [arXiv 2612.13011](https://arxiv.org/abs/2612.13011) · v1 · [最新归档](../daily/2026-12-09.zh-CN.md#arxiv-2612.13011)
+- 收录历史: [2026-12-09 (v1, new)](../daily/2026-12-09.zh-CN.md#arxiv-2612.13011)
+
+MoBridge 用无需配对采集的动作目标，在人手和机械臂外观间迁移潜在交互动作。
+
+## Integrating Symbolic and World Model Planning via Learned Abstraction and Concretization
+
+- [arXiv 2612.12812](https://arxiv.org/abs/2612.12812) · v1 · [最新归档](../daily/2026-12-09.zh-CN.md#arxiv-2612.12812)
+- 收录历史: [2026-12-09 (v1, new)](../daily/2026-12-09.zh-CN.md#arxiv-2612.12812)
+
+SLING 学习从观测抽象出符号前置条件，再把计划操作转成冻结世界模型的潜在子目标。
+
+## DuoWAM: Dual-Level Predictive Representation Learning for Robot Manipulation
+
+- [arXiv 2612.12636](https://arxiv.org/abs/2612.12636) · v1 · [最新归档](../daily/2026-12-09.zh-CN.md#arxiv-2612.12636)
+- 收录历史: [2026-12-09 (v1, new)](../daily/2026-12-09.zh-CN.md#arxiv-2612.12636)
+
+DuoWAM 在样本内监督稠密时空动态，并用跨样本的行为关系组织表征。
+
+## Exploring Visual Representations for World-Action Models
+
+- [arXiv 2612.12528](https://arxiv.org/abs/2612.12528) · v1 · [最新归档](../daily/2026-12-09.zh-CN.md#arxiv-2612.12528)
+- 收录历史: [2026-12-09 (v1, new)](../daily/2026-12-09.zh-CN.md#arxiv-2612.12528)
+
+VR4WAM 固定世界动作模型架构研究不同视觉状态表征，并用 Feature Forcing 结合互补空间。
+
+## Contact as a Unified World-Model Interface for Humanoid Whole-Body Interaction
+
+- [arXiv 2612.12429](https://arxiv.org/abs/2612.12429) · v1 · [最新归档](../daily/2026-12-09.zh-CN.md#arxiv-2612.12429)
+- 收录历史: [2026-12-09 (v1, new)](../daily/2026-12-09.zh-CN.md#arxiv-2612.12429)
+
+ContactWM 用机器人与环境间的成对接触 token 表征人形全身交互。
+
+## FGA-WAM: Flexible Grounded Acceleration Across Autoregressive and Non-Autoregressive World Action Models through Joint Video-Action Signals
+
+- [arXiv 2612.12151](https://arxiv.org/abs/2612.12151) · v1 · [最新归档](../daily/2026-12-09.zh-CN.md#arxiv-2612.12151)
+- 收录历史: [2026-12-09 (v1, new)](../daily/2026-12-09.zh-CN.md#arxiv-2612.12151)
+
+FGA-WAM 用联合视频和动作信号跳过跨调用中冗余的动作专家计算。
+
+## Watching the Demo, or Ignoring It? Demonstration-Faithful In-Context Imitation for World Action Models
+
+- [arXiv 2612.11911](https://arxiv.org/abs/2612.11911) · v1 · [最新归档](../daily/2026-12-09.zh-CN.md#arxiv-2612.11911)
+- 收录历史: [2026-12-09 (v1, new)](../daily/2026-12-09.zh-CN.md#arxiv-2612.11911)
+
+RoboKata 根据示教做上下文模仿，并用路点评分区分是否沿示教路线与是否完成任务。
+
+## StateWAM: Persistent World State for World Action Models
+
+- [arXiv 2612.11841](https://arxiv.org/abs/2612.11841) · v1 · [最新归档](../daily/2026-12-09.zh-CN.md#arxiv-2612.11841)
+- 收录历史: [2026-12-09 (v1, new)](../daily/2026-12-09.zh-CN.md#arxiv-2612.11841)
+
+StateWAM 在世界动作模型的多次决策间维护持久场景和任务状态，而不是只使用最新观测。
+
+## RoT-WAM: Refinement of Transitions for World-Action Models
+
+- [arXiv 2612.11791](https://arxiv.org/abs/2612.11791) · v1 · [最新归档](../daily/2026-12-09.zh-CN.md#arxiv-2612.11791)
+- 收录历史: [2026-12-09 (v1, new)](../daily/2026-12-09.zh-CN.md#arxiv-2612.11791)
+
+RoT-WAM 在世界动作模型中加入局部转移细化状态，把当前动作块与预测到的场景变化联系起来。
+
+## Scaling Quadruped World Models: A 120-Million-Parameter Predictive Model of the Unitree Go2
+
+- [arXiv 2612.11790](https://arxiv.org/abs/2612.11790) · v1 · [最新归档](../daily/2026-12-09.zh-CN.md#arxiv-2612.11790)
+- 收录历史: [2026-12-09 (v1, new)](../daily/2026-12-09.zh-CN.md#arxiv-2612.11790)
+
+该研究改变 Go2 循环预测器的模型大小和仿真数据预算，用已记录的控制输入评估预测。
+
+## DEWM: Disentangling Physical Dynamics from Sensor Thresholds in Event-Based World Models for Robotic Manipulation
+
+- [arXiv 2612.09639](https://arxiv.org/abs/2612.09639) · v2 · [最新归档](../daily/2026-12-09.zh-CN.md#arxiv-2612.09639)
+- 收录历史: [2026-12-09 (v2, revised)](../daily/2026-12-09.zh-CN.md#arxiv-2612.09639)
+
+DEWM 新增事件计数解码消融，保持观测配对状态对齐和边缘预测不变。
+
+## OpenWAM: An Open Framework for Composable World-Action Models
+
+- [arXiv 2610.07922](https://arxiv.org/abs/2610.07922) · v2 · [最新归档](../daily/2026-12-09.zh-CN.md#arxiv-2610.07922)
+- 收录历史: [2026-12-09 (v2, revised)](../daily/2026-12-09.zh-CN.md#arxiv-2610.07922)
+
+OpenWAM 扩充 LIBERO 反事实控制后续，并基于扩充语料更新逆动力学和正向动力学比较。
+
+## MeshPriorDiT: Hierarchical Modeling for Action-Conditioned Cloth Dynamics
+
+- [arXiv 2608.26766](https://arxiv.org/abs/2608.26766) · v2 · [最新归档](../daily/2026-12-09.zh-CN.md#arxiv-2608.26766)
+- 收录历史: [2026-12-09 (v2, revised)](../daily/2026-12-09.zh-CN.md#arxiv-2608.26766)
+
+MeshPriorDiT 将推理改为确定性残差预测，并增加匹配抓取条件与更长滚动预测的比较。
 
 ## UniWAVE: Unifying World as Video for Embodied Intelligence
 
@@ -4266,13 +4385,6 @@ v3 揭示长程完成率低、动作块延迟高于 π0.5；原子任务主成�
 - 收录历史: [2026-10-21 (v1, supplemental-previous-batch)](../daily/2026-10-21.zh-CN.md#arxiv-2610.26564)
 
 补核 2026-10-20 公告：解耦 RGB 目标、深度未来与动作；基础版 RoboTwin C2R 为 70.57%，真机使用 RGB-D，15B 结果另有预训练。
-
-## WorldScape Policy 2.0: Empowering Steerable World Action Modeling with Reasoning-Augmented Memory and In-Context Learning
-
-- [arXiv 2607.18840](https://arxiv.org/abs/2607.18840) · v3 · [最新归档](../daily/2026-10-21.zh-CN.md#arxiv-2607.18840)
-- 收录历史: [2026-10-21 (v3, numerical-revision)](../daily/2026-10-21.zh-CN.md#arxiv-2607.18840)
-
-更正后的 C2R 消融将长期记忆边际收益从 3.42 缩至 0.67 个百分点；架构、主表及真机结果未变，修改原因未说明。
 
 ## PICA-WAM: Visual Perturbation Invariance via Cross-Appearance Self-Alignment in World Action Models
 

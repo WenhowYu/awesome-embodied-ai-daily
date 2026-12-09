@@ -2,7 +2,63 @@
 
 [English](vla.md) | [简体中文](vla.zh-CN.md) | [All topics](README.md)
 
-503 unique papers. These are navigation summaries; consult the daily entries for full metrics, caveats, and code status.
+511 unique papers. These are navigation summaries; consult the daily entries for full metrics, caveats, and code status.
+
+## Controlling Robot Behavior at Inference Time: Weights-based SAE Steering in Vision Language Action Models
+
+- [arXiv 2612.13645](https://arxiv.org/abs/2612.13645) · v1 · [Latest entry](../daily/2026-12-09.md#arxiv-2612.13645)
+- Coverage history: [2026-12-09 (v1, new)](../daily/2026-12-09.md#arxiv-2612.13645)
+
+This study intervenes on VLA weights at inference time using sparse-autoencoder feature directions.
+
+## VAGA: Towards Scalable Subtask Supervision for Robot Foundation Models
+
+- [arXiv 2612.13611](https://arxiv.org/abs/2612.13611) · v1 · [Latest entry](../daily/2026-12-09.md#arxiv-2612.13611)
+- Coverage history: [2026-12-09 (v1, new)](../daily/2026-12-09.md#arxiv-2612.13611)
+
+VAGA uses action-event proposals, boundary observations and VLM grouping to label temporally aligned robot subtasks.
+
+## Beyond the Executed Prefix: Risk-Aware Full-Chunk Optimization for Robotic Manipulation
+
+- [arXiv 2612.13380](https://arxiv.org/abs/2612.13380) · v1 · [Latest entry](../daily/2026-12-09.md#arxiv-2612.13380)
+- Coverage history: [2026-12-09 (v1, new)](../daily/2026-12-09.md#arxiv-2612.13380)
+
+This runtime safety layer uses the full predicted action chunk to correct the currently executed prefix, then applies a one-step barrier filter.
+
+## Learning to Act from Unified Visual Experience
+
+- [arXiv 2612.13253](https://arxiv.org/abs/2612.13253) · v1 · [Latest entry](../daily/2026-12-09.md#arxiv-2612.13253)
+- Coverage history: [2026-12-09 (v1, new)](../daily/2026-12-09.md#arxiv-2612.13253)
+
+VET represents demonstrations, current frames and execution history in one causal sequence with streaming key–value caching.
+
+## RoboAct-WorldVLA: Reinforcing Action Generation with a Latent Action-Understanding World Model
+
+- [arXiv 2612.12818](https://arxiv.org/abs/2612.12818) · v1 · [Latest entry](../daily/2026-12-09.md#arxiv-2612.12818)
+- Coverage history: [2026-12-09 (v1, new)](../daily/2026-12-09.md#arxiv-2612.12818)
+
+RoboAct-WorldVLA estimates action consequences in latent space and uses them to reinforce a VLA's action generation.
+
+## Bridging the Near-Field Blind Spot: Phase-Selective Geometric Guidance for Dexterous VLAs
+
+- [arXiv 2612.12606](https://arxiv.org/abs/2612.12606) · v1 · [Latest entry](../daily/2026-12-09.md#arxiv-2612.12606)
+- Coverage history: [2026-12-09 (v1, new)](../daily/2026-12-09.md#arxiv-2612.12606)
+
+A phase-sensitive geometric gate supplies wrist depth to the action expert and weights training-only future depth prediction.
+
+## AgentMimic: Cross-Embodiment Transfer for Humanoid Whole-Body Control with Agentic Weight Editing
+
+- [arXiv 2612.12289](https://arxiv.org/abs/2612.12289) · v1 · [Latest entry](../daily/2026-12-09.md#arxiv-2612.12289)
+- Coverage history: [2026-12-09 (v1, new)](../daily/2026-12-09.md#arxiv-2612.12289)
+
+AgentMimic uses an agent to edit the weights of a source humanoid tracking policy for new embodiments without gradient-based retraining.
+
+## WrenchVLA: Learning Direct Wrench Control from Motion Demonstrations
+
+- [arXiv 2612.12116](https://arxiv.org/abs/2612.12116) · v1 · [Latest entry](../daily/2026-12-09.md#arxiv-2612.12116)
+- Coverage history: [2026-12-09 (v1, new)](../daily/2026-12-09.md#arxiv-2612.12116)
+
+WrenchVLA learns to command end-effector forces and torques using supervision derived from motion demonstrations.
 
 ## SpaVLA: From Explicit 3D Spatial Understanding to Robotic Manipulation
 

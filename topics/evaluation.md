@@ -2,7 +2,77 @@
 
 [English](evaluation.md) | [简体中文](evaluation.zh-CN.md) | [All topics](README.md)
 
-796 unique papers. These are navigation summaries; consult the daily entries for full metrics, caveats, and code status.
+805 unique papers. These are navigation summaries; consult the daily entries for full metrics, caveats, and code status.
+
+## VLA-HIL: Hardware-Aware Closed-Loop Evaluation of VLA Policies on Embedded Platforms
+
+- [arXiv 2612.13613](https://arxiv.org/abs/2612.13613) · v1 · [Latest entry](../daily/2026-12-09.md#arxiv-2612.13613)
+- Coverage history: [2026-12-09 (v1, new)](../daily/2026-12-09.md#arxiv-2612.13613)
+
+VLA-HIL evaluates embedded inference, system configuration and resulting closed-loop VLA behavior together.
+
+## Is the Source Code There, and Does It Run? Availability and Reproducibility in Robotics
+
+- [arXiv 2612.13548](https://arxiv.org/abs/2612.13548) · v1 · [Latest entry](../daily/2026-12-09.md#arxiv-2612.13548)
+- Coverage history: [2026-12-09 (v1, new)](../daily/2026-12-09.md#arxiv-2612.13548)
+
+The audit rebuilds publicly linked robotics software to separate source availability from end-to-end demo executability.
+
+## PrototypeBench: Real-World Robot Evaluation with Reproducible Scenes, Automated Scene Switching, and Process Understanding
+
+- [arXiv 2612.13404](https://arxiv.org/abs/2612.13404) · v1 · [Latest entry](../daily/2026-12-09.md#arxiv-2612.13404)
+- Coverage history: [2026-12-09 (v1, new)](../daily/2026-12-09.md#arxiv-2612.13404)
+
+PrototypeBench standardizes real robot task scenes with modular fixtures, automated tray swapping and independent outcome and process annotation.
+
+## WorldAA: A Unified Framework for World Model Evaluation and Capability Analysis
+
+- [arXiv 2612.13258](https://arxiv.org/abs/2612.13258) · v1 · [Latest entry](../daily/2026-12-09.md#arxiv-2612.13258)
+- Coverage history: [2026-12-09 (v1, new)](../daily/2026-12-09.md#arxiv-2612.13258)
+
+WorldAA puts heterogeneous world models, VLA and WAM policies under a common capability and downstream-task evaluation interface.
+
+## Task-Level Compute Energy of Asynchronous VLA Execution: A Preregistered Real-Robot Study
+
+- [arXiv 2612.12567](https://arxiv.org/abs/2612.12567) · v1 · [Latest entry](../daily/2026-12-09.md#arxiv-2612.12567)
+- Coverage history: [2026-12-09 (v1, new)](../daily/2026-12-09.md#arxiv-2612.12567)
+
+This real-robot study compares asynchronous and synchronous VLA execution using total compute energy per attempt.
+
+## RoboCommons: Open, Evolving Evaluation for Generalist Robot Policies
+
+- [arXiv 2612.12064](https://arxiv.org/abs/2612.12064) · v1 · [Latest entry](../daily/2026-12-09.md#arxiv-2612.12064)
+- Coverage history: [2026-12-09 (v1, new)](../daily/2026-12-09.md#arxiv-2612.12064)
+
+RoboCommons turns natural-language evaluation requests into testable manipulation tasks across existing frameworks and supports difficulty-calibrated policy comparison.
+
+## HumanoidDojo: A Comprehensive Humanoid Loco-Manipulation Benchmark for Whole-Body Coordination and Long-Horizon Tasks
+
+- [arXiv 2612.11989](https://arxiv.org/abs/2612.11989) · v1 · [Latest entry](../daily/2026-12-09.md#arxiv-2612.11989)
+- Coverage history: [2026-12-09 (v1, new)](../daily/2026-12-09.md#arxiv-2612.11989)
+
+HumanoidDojo benchmarks long-horizon loco-manipulation with whole-body coordination, hand dexterity and staged task assessment.
+
+## One Touch, Two Futures: Counterfactual Evaluation and Calibration for Contact World Models
+
+- [arXiv 2612.11970](https://arxiv.org/abs/2612.11970) · v1 · [Latest entry](../daily/2026-12-09.md#arxiv-2612.11970)
+- Coverage history: [2026-12-09 (v1, new)](../daily/2026-12-09.md#arxiv-2612.11970)
+
+SWAP pairs alternate replay outcomes to test whether one touch appropriately updates predictions about another action.
+
+## PhysQuant: A Study of Quantitative Physical Understanding, Control, and Planning in Vision-Language-Action Models
+
+- [arXiv 2612.11964](https://arxiv.org/abs/2612.11964) · v1 · [Latest entry](../daily/2026-12-09.md#arxiv-2612.11964)
+- Coverage history: [2026-12-09 (v1, new)](../daily/2026-12-09.md#arxiv-2612.11964)
+
+PhysQuant evaluates whether VLA models can ground measurable physical properties and follow quantitative manipulation instructions.
+
+## WorldTruth: Benchmarking Failure Fidelity in Robotic World Models
+
+- [arXiv 2612.11851](https://arxiv.org/abs/2612.11851) · v1 · [Latest entry](../daily/2026-12-09.md#arxiv-2612.11851)
+- Coverage history: [2026-12-09 (v1, new)](../daily/2026-12-09.md#arxiv-2612.11851)
+
+WorldTruth builds executable failure templates and evaluates whether a robot world model reproduces a failure when given its triggering action, with video and trajectory references.
 
 ## Humanoid World: A Comprehensive Benchmark for Humanoid Loco-Manipulation from Simulation to the Real World
 
@@ -5498,13 +5568,6 @@ Skill-DAG memory and state-conditioned Skill-GNN selection reuse successful skil
 - Coverage history: [2026-10-21 (v1, supplemental-previous-batch)](../daily/2026-10-21.md#arxiv-2610.26564)
 
 Supplemental review of a 2026-10-20 announcement: RGB goals, depth futures, and actions are decoupled. Base RoboTwin C2R reaches 70.57%; real deployment requires RGB-D, and the 15B result uses additional pretraining.
-
-## WorldScape Policy 2.0: Empowering Steerable World Action Modeling with Reasoning-Augmented Memory and In-Context Learning
-
-- [arXiv 2607.18840](https://arxiv.org/abs/2607.18840) · v3 · [Latest entry](../daily/2026-10-21.md#arxiv-2607.18840)
-- Coverage history: [2026-10-21 (v3, numerical-revision)](../daily/2026-10-21.md#arxiv-2607.18840)
-
-Corrected C2R ablations reduce the marginal long-term-memory gain from 3.42 to 0.67 percentage points. Architecture, main results, and real-robot results are unchanged, and the correction is unexplained.
 
 ## DEFLECT: Temporal Counterfactual Preference Learning for Delay-Robust Asynchronous VLAs
 

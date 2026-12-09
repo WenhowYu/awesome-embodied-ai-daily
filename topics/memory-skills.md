@@ -2,7 +2,105 @@
 
 [English](memory-skills.md) | [简体中文](memory-skills.zh-CN.md) | [All topics](README.md)
 
-630 unique papers. These are navigation summaries; consult the daily entries for full metrics, caveats, and code status.
+643 unique papers. These are navigation summaries; consult the daily entries for full metrics, caveats, and code status.
+
+## FlashRUA: Fast and Safe Robot-Use Agents via Action--Stop Decoupling
+
+- [arXiv 2612.13580](https://arxiv.org/abs/2612.13580) · v1 · [Latest entry](../daily/2026-12-09.md#arxiv-2612.13580)
+- Coverage history: [2026-12-09 (v1, new)](../daily/2026-12-09.md#arxiv-2612.13580)
+
+FlashRUA separates a persistent coding planner, reusable motion functions and an action-scoped binary visual Spotter that can end motion for completion or deviation.
+
+## CoEvoDAgger: A Self-Improving Agentic DAgger Framework for Robot Manipulation
+
+- [arXiv 2612.13474](https://arxiv.org/abs/2612.13474) · v1 · [Latest entry](../daily/2026-12-09.md#arxiv-2612.13474)
+- Coverage history: [2026-12-09 (v1, new)](../daily/2026-12-09.md#arxiv-2612.13474)
+
+CoEvoDAgger develops a recovery teacher alongside a VLA student and collects feedback in simulation digital twins.
+
+## Robota-RSI: Toward Unified Harness Pre-Training, Consolidation, and Post-Training for Robot-Use Agents
+
+- [arXiv 2612.13193](https://arxiv.org/abs/2612.13193) · v1 · [Latest entry](../daily/2026-12-09.md#arxiv-2612.13193)
+- Coverage history: [2026-12-09 (v1, new)](../daily/2026-12-09.md#arxiv-2612.13193)
+
+Robota-RSI consolidates accepted strategies and reusable native tools across tasks, then adapts separate copies for individual target tasks.
+
+## GraphGit: A Robotic Manipulation System with Scene-Graph Memory and Checkable World Modeling
+
+- [arXiv 2612.13192](https://arxiv.org/abs/2612.13192) · v1 · [Latest entry](../daily/2026-12-09.md#arxiv-2612.13192)
+- Coverage history: [2026-12-09 (v1, new)](../daily/2026-12-09.md#arxiv-2612.13192)
+
+GraphGit stores changes in a scene graph, predicts an expected next change and uses observed changes to verify progress before proceeding.
+
+## Structured Experience Distillation for VLA Self-Improvement
+
+- [arXiv 2612.12927](https://arxiv.org/abs/2612.12927) · v1 · [Latest entry](../daily/2026-12-09.md#arxiv-2612.12927)
+- Coverage history: [2026-12-09 (v1, new)](../daily/2026-12-09.md#arxiv-2612.12927)
+
+StED distills multiple successful search branches and their outcome-derived values to iteratively improve a VLA policy.
+
+## PreFlight: Agent Review and Inference-Time Guidance for Frozen Vision-Language-Action Policies
+
+- [arXiv 2612.12919](https://arxiv.org/abs/2612.12919) · v1 · [Latest entry](../daily/2026-12-09.md#arxiv-2612.12919)
+- Coverage history: [2026-12-09 (v1, new)](../daily/2026-12-09.md#arxiv-2612.12919)
+
+PreFlight grounds selected image regions in 3D and uses a bounded reference to guide action sampling in a frozen VLA; invalid guidance falls back to the native action.
+
+## Embodied Veto for Vision-Language-Action Policies: Training-Free Runtime Subtask Selection via Low-Level Trajectory Previews
+
+- [arXiv 2612.12911](https://arxiv.org/abs/2612.12911) · v1 · [Latest entry](../daily/2026-12-09.md#arxiv-2612.12911)
+- Coverage history: [2026-12-09 (v1, new)](../daily/2026-12-09.md#arxiv-2612.12911)
+
+Embodied Veto previews end-effector paths from a frozen VLA and uses obstacle geometry to reassess candidate subtasks before dispatch.
+
+## Forget-Me-Not: Long-horizon Visual Memory for Humanoid Control with Large-Scale Reinforcement Learning
+
+- [arXiv 2612.12774](https://arxiv.org/abs/2612.12774) · v1 · [Latest entry](../daily/2026-12-09.md#arxiv-2612.12774)
+- Coverage history: [2026-12-09 (v1, new)](../daily/2026-12-09.md#arxiv-2612.12774)
+
+Forget-Me-Not uses pose-tagged and attention-selected visual memory for humanoid locomotion and loco-manipulation.
+
+## RAEM: Retrieval-Aware Episodic Memory with Hindsight Credit Assignment for Long-Horizon Robotic Manipulation
+
+- [arXiv 2612.12668](https://arxiv.org/abs/2612.12668) · v1 · [Latest entry](../daily/2026-12-09.md#arxiv-2612.12668)
+- Coverage history: [2026-12-09 (v1, new)](../daily/2026-12-09.md#arxiv-2612.12668)
+
+RAEM uses semantic retrieval over stored visual keyframes and trains which frames to keep using hindsight credit for later successful retrieval.
+
+## Observation-Guided Coordination of Geometry and Local VLA Policies for Long-Horizon Manipulation
+
+- [arXiv 2612.12633](https://arxiv.org/abs/2612.12633) · v1 · [Latest entry](../daily/2026-12-09.md#arxiv-2612.12633)
+- Coverage history: [2026-12-09 (v1, new)](../daily/2026-12-09.md#arxiv-2612.12633)
+
+A hybrid agent coordinates geometric actions and local VLA execution, checking extraction and placement readiness and explicitly inspecting support after release.
+
+## Kinex: One Self-Improving Agent for Every Robot
+
+- [arXiv 2612.12448](https://arxiv.org/abs/2612.12448) · v1 · [Latest entry](../daily/2026-12-09.md#arxiv-2612.12448)
+- Coverage history: [2026-12-09 (v1, new)](../daily/2026-12-09.md#arxiv-2612.12448)
+
+Kinex gives coding agents a robotics harness for simulated and physical tool use and distills reusable code policies from simulation experience.
+
+## Efficient Online Anomaly Recovery from Memory for Robotic Systems
+
+- [arXiv 2612.12156](https://arxiv.org/abs/2612.12156) · v1 · [Latest entry](../daily/2026-12-09.md#arxiv-2612.12156)
+- Coverage history: [2026-12-09 (v1, new)](../daily/2026-12-09.md#arxiv-2612.12156)
+
+A memory of controller adaptations helps MPC select an appropriate response to previously experienced anomalies.
+
+## Rehearse, Then Act: Safe, Constrained Long-Horizon Manipulation with a Digital Twin
+
+- [arXiv 2612.12095](https://arxiv.org/abs/2612.12095) · v1 · [Latest entry](../daily/2026-12-09.md#arxiv-2612.12095)
+- Coverage history: [2026-12-09 (v1, new)](../daily/2026-12-09.md#arxiv-2612.12095)
+
+The system rehearses a long-horizon program in a digital twin, repairs constraint violations and declines plans that still cannot be verified.
+
+## WorldScape Policy 2.0: Empowering Steerable World Action Modeling with Reasoning-Augmented Memory and In-Context Learning
+
+- [arXiv 2607.18840](https://arxiv.org/abs/2607.18840) · v4 · [Latest entry](../daily/2026-12-09.md#arxiv-2607.18840)
+- Coverage history: [2026-10-21 (v3, numerical-revision)](../daily/2026-10-21.md#arxiv-2607.18840) · [2026-12-09 (v4, revised)](../daily/2026-12-09.md#arxiv-2607.18840)
+
+WorldScape Policy 2.0 adds a controlled Shell Game comparison of short-term and long-term memory, latent reasoning and a gist-only alternative.
 
 ## ContactForge: Amortizing Dexterous Skill Learning via a Shared Contact-Centric World Model
 
@@ -4322,13 +4420,6 @@ Rebuilding and discarding task abstractions can reduce error reproduction while 
 - Coverage history: [2026-10-21 (v1, new)](../daily/2026-10-21.md#arxiv-2610.26995)
 
 Skill-DAG memory and state-conditioned Skill-GNN selection reuse successful skill compositions. ALFWorld reaches 87.1%, but the work does not establish new motor-skill acquisition or real-robot transfer.
-
-## WorldScape Policy 2.0: Empowering Steerable World Action Modeling with Reasoning-Augmented Memory and In-Context Learning
-
-- [arXiv 2607.18840](https://arxiv.org/abs/2607.18840) · v3 · [Latest entry](../daily/2026-10-21.md#arxiv-2607.18840)
-- Coverage history: [2026-10-21 (v3, numerical-revision)](../daily/2026-10-21.md#arxiv-2607.18840)
-
-Corrected C2R ablations reduce the marginal long-term-memory gain from 3.42 to 0.67 percentage points. Architecture, main results, and real-robot results are unchanged, and the correction is unexplained.
 
 ## Where is Physical RSI capability from? An Observational Scaling Law of LLM-as-policy
 

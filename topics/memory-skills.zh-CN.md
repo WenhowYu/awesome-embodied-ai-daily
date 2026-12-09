@@ -2,7 +2,105 @@
 
 [English](memory-skills.md) | [简体中文](memory-skills.zh-CN.md) | [所有主题](README.zh-CN.md)
 
-630 篇独立论文。以下为导航摘要；完整数值、实验限制与代码状态见每日归档。
+643 篇独立论文。以下为导航摘要；完整数值、实验限制与代码状态见每日归档。
+
+## FlashRUA: Fast and Safe Robot-Use Agents via Action--Stop Decoupling
+
+- [arXiv 2612.13580](https://arxiv.org/abs/2612.13580) · v1 · [最新归档](../daily/2026-12-09.zh-CN.md#arxiv-2612.13580)
+- 收录历史: [2026-12-09 (v1, new)](../daily/2026-12-09.zh-CN.md#arxiv-2612.13580)
+
+FlashRUA 分离持续运行的代码规划器、可复用动作函数与绑定当前动作的二值视觉 Spotter，可在正常完成或发生偏离时结束动作。
+
+## CoEvoDAgger: A Self-Improving Agentic DAgger Framework for Robot Manipulation
+
+- [arXiv 2612.13474](https://arxiv.org/abs/2612.13474) · v1 · [最新归档](../daily/2026-12-09.zh-CN.md#arxiv-2612.13474)
+- 收录历史: [2026-12-09 (v1, new)](../daily/2026-12-09.zh-CN.md#arxiv-2612.13474)
+
+CoEvoDAgger 在数字孪生仿真中共同改进恢复教师和 VLA 学生、收集交互反馈。
+
+## Robota-RSI: Toward Unified Harness Pre-Training, Consolidation, and Post-Training for Robot-Use Agents
+
+- [arXiv 2612.13193](https://arxiv.org/abs/2612.13193) · v1 · [最新归档](../daily/2026-12-09.zh-CN.md#arxiv-2612.13193)
+- 收录历史: [2026-12-09 (v1, new)](../daily/2026-12-09.zh-CN.md#arxiv-2612.13193)
+
+Robota-RSI 跨任务汇总有效策略和可复用的原生工具，再为每个目标任务单独适配副本。
+
+## GraphGit: A Robotic Manipulation System with Scene-Graph Memory and Checkable World Modeling
+
+- [arXiv 2612.13192](https://arxiv.org/abs/2612.13192) · v1 · [最新归档](../daily/2026-12-09.zh-CN.md#arxiv-2612.13192)
+- 收录历史: [2026-12-09 (v1, new)](../daily/2026-12-09.zh-CN.md#arxiv-2612.13192)
+
+GraphGit 把场景图变化写成记忆，预测下一步应出现的变化，并用执行后观察到的变化来核验进度。
+
+## Structured Experience Distillation for VLA Self-Improvement
+
+- [arXiv 2612.12927](https://arxiv.org/abs/2612.12927) · v1 · [最新归档](../daily/2026-12-09.zh-CN.md#arxiv-2612.12927)
+- 收录历史: [2026-12-09 (v1, new)](../daily/2026-12-09.zh-CN.md#arxiv-2612.12927)
+
+StED 蒸馏搜索中多条成功分支及由结果估出的价值，循环更新 VLA 策略。
+
+## PreFlight: Agent Review and Inference-Time Guidance for Frozen Vision-Language-Action Policies
+
+- [arXiv 2612.12919](https://arxiv.org/abs/2612.12919) · v1 · [最新归档](../daily/2026-12-09.zh-CN.md#arxiv-2612.12919)
+- 收录历史: [2026-12-09 (v1, new)](../daily/2026-12-09.zh-CN.md#arxiv-2612.12919)
+
+PreFlight 将选中的图像区域定位到 3D，用有作用范围的空间参考引导冻结 VLA 采样，无效引导则回到原策略。
+
+## Embodied Veto for Vision-Language-Action Policies: Training-Free Runtime Subtask Selection via Low-Level Trajectory Previews
+
+- [arXiv 2612.12911](https://arxiv.org/abs/2612.12911) · v1 · [最新归档](../daily/2026-12-09.zh-CN.md#arxiv-2612.12911)
+- 收录历史: [2026-12-09 (v1, new)](../daily/2026-12-09.zh-CN.md#arxiv-2612.12911)
+
+Embodied Veto 预览冻结 VLA 生成的末端路径，依据障碍几何在执行前重新选择子任务。
+
+## Forget-Me-Not: Long-horizon Visual Memory for Humanoid Control with Large-Scale Reinforcement Learning
+
+- [arXiv 2612.12774](https://arxiv.org/abs/2612.12774) · v1 · [最新归档](../daily/2026-12-09.zh-CN.md#arxiv-2612.12774)
+- 收录历史: [2026-12-09 (v1, new)](../daily/2026-12-09.zh-CN.md#arxiv-2612.12774)
+
+Forget-Me-Not 以位姿标记和注意力筛选视觉记忆，用于人形行走及移动操作。
+
+## RAEM: Retrieval-Aware Episodic Memory with Hindsight Credit Assignment for Long-Horizon Robotic Manipulation
+
+- [arXiv 2612.12668](https://arxiv.org/abs/2612.12668) · v1 · [最新归档](../daily/2026-12-09.zh-CN.md#arxiv-2612.12668)
+- 收录历史: [2026-12-09 (v1, new)](../daily/2026-12-09.zh-CN.md#arxiv-2612.12668)
+
+RAEM 对视觉关键帧建语义索引，并依据后续检索帮助成功的事后证据学习写入和淘汰。
+
+## Observation-Guided Coordination of Geometry and Local VLA Policies for Long-Horizon Manipulation
+
+- [arXiv 2612.12633](https://arxiv.org/abs/2612.12633) · v1 · [最新归档](../daily/2026-12-09.zh-CN.md#arxiv-2612.12633)
+- 收录历史: [2026-12-09 (v1, new)](../daily/2026-12-09.zh-CN.md#arxiv-2612.12633)
+
+混合代理协调几何动作与局部 VLA，核验抽取和放置条件，并在释放后明确检查物体支撑状态。
+
+## Kinex: One Self-Improving Agent for Every Robot
+
+- [arXiv 2612.12448](https://arxiv.org/abs/2612.12448) · v1 · [最新归档](../daily/2026-12-09.zh-CN.md#arxiv-2612.12448)
+- 收录历史: [2026-12-09 (v1, new)](../daily/2026-12-09.zh-CN.md#arxiv-2612.12448)
+
+Kinex 为代码代理提供仿真和真机工具框架，并把仿真经验提炼成可重用的代码策略。
+
+## Efficient Online Anomaly Recovery from Memory for Robotic Systems
+
+- [arXiv 2612.12156](https://arxiv.org/abs/2612.12156) · v1 · [最新归档](../daily/2026-12-09.zh-CN.md#arxiv-2612.12156)
+- 收录历史: [2026-12-09 (v1, new)](../daily/2026-12-09.zh-CN.md#arxiv-2612.12156)
+
+控制器适配记忆为 MPC 提供针对以往异常的响应选择。
+
+## Rehearse, Then Act: Safe, Constrained Long-Horizon Manipulation with a Digital Twin
+
+- [arXiv 2612.12095](https://arxiv.org/abs/2612.12095) · v1 · [最新归档](../daily/2026-12-09.zh-CN.md#arxiv-2612.12095)
+- 收录历史: [2026-12-09 (v1, new)](../daily/2026-12-09.zh-CN.md#arxiv-2612.12095)
+
+该系统在数字孪生中预演长程程序，修复违反约束的方案，仍不能验证时在执行前拒绝。
+
+## WorldScape Policy 2.0: Empowering Steerable World Action Modeling with Reasoning-Augmented Memory and In-Context Learning
+
+- [arXiv 2607.18840](https://arxiv.org/abs/2607.18840) · v4 · [最新归档](../daily/2026-12-09.zh-CN.md#arxiv-2607.18840)
+- 收录历史: [2026-10-21 (v3, numerical-revision)](../daily/2026-10-21.zh-CN.md#arxiv-2607.18840) · [2026-12-09 (v4, revised)](../daily/2026-12-09.zh-CN.md#arxiv-2607.18840)
+
+WorldScape Policy 2.0 新增 Shell Game 记忆消融，比较短期记忆、长期记忆、潜在推理和仅 gist token 的替代方案。
 
 ## ContactForge: Amortizing Dexterous Skill Learning via a Shared Contact-Centric World Model
 
@@ -4322,13 +4420,6 @@ critic 加权残差学习被 ACT 吸收：关闭残差后的成功率从 16% 提
 - 收录历史: [2026-10-21 (v1, new)](../daily/2026-10-21.zh-CN.md#arxiv-2610.26995)
 
 Skill-DAG 记忆与按状态选择的 Skill-GNN 复用成功技能组合；ALFWorld 达 87.1%，未验证新运动技能获取或真机迁移。
-
-## WorldScape Policy 2.0: Empowering Steerable World Action Modeling with Reasoning-Augmented Memory and In-Context Learning
-
-- [arXiv 2607.18840](https://arxiv.org/abs/2607.18840) · v3 · [最新归档](../daily/2026-10-21.zh-CN.md#arxiv-2607.18840)
-- 收录历史: [2026-10-21 (v3, numerical-revision)](../daily/2026-10-21.zh-CN.md#arxiv-2607.18840)
-
-更正后的 C2R 消融将长期记忆边际收益从 3.42 缩至 0.67 个百分点；架构、主表及真机结果未变，修改原因未说明。
 
 ## Where is Physical RSI capability from? An Observational Scaling Law of LLM-as-policy
 

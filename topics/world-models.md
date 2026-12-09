@@ -2,7 +2,126 @@
 
 [English](world-models.md) | [简体中文](world-models.zh-CN.md) | [All topics](README.md)
 
-618 unique papers. These are navigation summaries; consult the daily entries for full metrics, caveats, and code status.
+634 unique papers. These are navigation summaries; consult the daily entries for full metrics, caveats, and code status.
+
+## Touch in the Loop: Hierarchical Visuo-Tactile World Action Models for Contact-Rich Manipulation
+
+- [arXiv 2612.13532](https://arxiv.org/abs/2612.13532) · v1 · [Latest entry](../daily/2026-12-09.md#arxiv-2612.13532)
+- Coverage history: [2026-12-09 (v1, new)](../daily/2026-12-09.md#arxiv-2612.13532)
+
+TouchCompass combines a hierarchical visuo-tactile world-action model with TouchAtlas trajectories spanning successes, recoveries and failures.
+
+## LeapBot-CE: Learning Cloud-Edge Interfaces for Asynchronous World Action Models
+
+- [arXiv 2612.13438](https://arxiv.org/abs/2612.13438) · v1 · [Latest entry](../daily/2026-12-09.md#arxiv-2612.13438)
+- Coverage history: [2026-12-09 (v1, new)](../daily/2026-12-09.md#arxiv-2612.13438)
+
+LeapBot-CE compresses remote video-plan representations and trains local action generation to adapt to delayed plans.
+
+## What Do Continual World Action Models Actually Forget?
+
+- [arXiv 2612.13298](https://arxiv.org/abs/2612.13298) · v1 · [Latest entry](../daily/2026-12-09.md#arxiv-2612.13298)
+- Coverage history: [2026-12-09 (v1, new)](../daily/2026-12-09.md#arxiv-2612.13298)
+
+SPARK studies continual WAM forgetting and stabilizes access via a fixed decoder trunk or learned attention prefixes on a frozen backbone.
+
+## ActRefiner: Spatially Grounded Action Conditioning for Precise Action Following in World Models
+
+- [arXiv 2612.13170](https://arxiv.org/abs/2612.13170) · v1 · [Latest entry](../daily/2026-12-09.md#arxiv-2612.13170)
+- Coverage history: [2026-12-09 (v1, new)](../daily/2026-12-09.md#arxiv-2612.13170)
+
+ActRefiner spatially grounds action conditioning to improve which outcomes a robotic video world model predicts, rather than only visual plausibility.
+
+## MoBridge: Learning Transferable Latent Actions for Cross-Embodiment World Modeling
+
+- [arXiv 2612.13011](https://arxiv.org/abs/2612.13011) · v1 · [Latest entry](../daily/2026-12-09.md#arxiv-2612.13011)
+- Coverage history: [2026-12-09 (v1, new)](../daily/2026-12-09.md#arxiv-2612.13011)
+
+MoBridge transfers latent object interaction motion between human and robot appearances using action targets derived without paired cross-embodiment captures.
+
+## Integrating Symbolic and World Model Planning via Learned Abstraction and Concretization
+
+- [arXiv 2612.12812](https://arxiv.org/abs/2612.12812) · v1 · [Latest entry](../daily/2026-12-09.md#arxiv-2612.12812)
+- Coverage history: [2026-12-09 (v1, new)](../daily/2026-12-09.md#arxiv-2612.12812)
+
+SLING learns to map observations to symbolic preconditions and translate planned operations back into latent targets for a frozen world model.
+
+## DuoWAM: Dual-Level Predictive Representation Learning for Robot Manipulation
+
+- [arXiv 2612.12636](https://arxiv.org/abs/2612.12636) · v1 · [Latest entry](../daily/2026-12-09.md#arxiv-2612.12636)
+- Coverage history: [2026-12-09 (v1, new)](../daily/2026-12-09.md#arxiv-2612.12636)
+
+DuoWAM supervises dense spatiotemporal dynamics within examples and structures the representation using behavioral relationships across examples.
+
+## Exploring Visual Representations for World-Action Models
+
+- [arXiv 2612.12528](https://arxiv.org/abs/2612.12528) · v1 · [Latest entry](../daily/2026-12-09.md#arxiv-2612.12528)
+- Coverage history: [2026-12-09 (v1, new)](../daily/2026-12-09.md#arxiv-2612.12528)
+
+VR4WAM varies visual state representations while holding the world-action architecture fixed and combines complementary spaces through Feature Forcing.
+
+## Contact as a Unified World-Model Interface for Humanoid Whole-Body Interaction
+
+- [arXiv 2612.12429](https://arxiv.org/abs/2612.12429) · v1 · [Latest entry](../daily/2026-12-09.md#arxiv-2612.12429)
+- Coverage history: [2026-12-09 (v1, new)](../daily/2026-12-09.md#arxiv-2612.12429)
+
+ContactWM encodes robot–environment contacts as tokens for a humanoid interaction world model.
+
+## FGA-WAM: Flexible Grounded Acceleration Across Autoregressive and Non-Autoregressive World Action Models through Joint Video-Action Signals
+
+- [arXiv 2612.12151](https://arxiv.org/abs/2612.12151) · v1 · [Latest entry](../daily/2026-12-09.md#arxiv-2612.12151)
+- Coverage history: [2026-12-09 (v1, new)](../daily/2026-12-09.md#arxiv-2612.12151)
+
+FGA-WAM uses joint video and action signals to bypass redundant action-expert computation across calls.
+
+## Watching the Demo, or Ignoring It? Demonstration-Faithful In-Context Imitation for World Action Models
+
+- [arXiv 2612.11911](https://arxiv.org/abs/2612.11911) · v1 · [Latest entry](../daily/2026-12-09.md#arxiv-2612.11911)
+- Coverage history: [2026-12-09 (v1, new)](../daily/2026-12-09.md#arxiv-2612.11911)
+
+RoboKata conditions in-context imitation on a demonstration and uses waypoint-based scoring to separate route following from task completion.
+
+## StateWAM: Persistent World State for World Action Models
+
+- [arXiv 2612.11841](https://arxiv.org/abs/2612.11841) · v1 · [Latest entry](../daily/2026-12-09.md#arxiv-2612.11841)
+- Coverage history: [2026-12-09 (v1, new)](../daily/2026-12-09.md#arxiv-2612.11841)
+
+StateWAM carries a persistent scene and task state across world-action model decisions rather than starting from the latest observation alone.
+
+## RoT-WAM: Refinement of Transitions for World-Action Models
+
+- [arXiv 2612.11791](https://arxiv.org/abs/2612.11791) · v1 · [Latest entry](../daily/2026-12-09.md#arxiv-2612.11791)
+- Coverage history: [2026-12-09 (v1, new)](../daily/2026-12-09.md#arxiv-2612.11791)
+
+RoT-WAM adds a local transition-refinement state linking the current action chunk to predicted scene change in a world-action model.
+
+## Scaling Quadruped World Models: A 120-Million-Parameter Predictive Model of the Unitree Go2
+
+- [arXiv 2612.11790](https://arxiv.org/abs/2612.11790) · v1 · [Latest entry](../daily/2026-12-09.md#arxiv-2612.11790)
+- Coverage history: [2026-12-09 (v1, new)](../daily/2026-12-09.md#arxiv-2612.11790)
+
+The study scales recurrent Go2 predictors across model and simulation-data budgets and tests prediction from recorded control inputs.
+
+## DEWM: Disentangling Physical Dynamics from Sensor Thresholds in Event-Based World Models for Robotic Manipulation
+
+- [arXiv 2612.09639](https://arxiv.org/abs/2612.09639) · v2 · [Latest entry](../daily/2026-12-09.md#arxiv-2612.09639)
+- Coverage history: [2026-12-09 (v2, revised)](../daily/2026-12-09.md#arxiv-2612.09639)
+
+DEWM adds a count-decoding ablation that holds paired state alignment and edge prediction fixed.
+
+## OpenWAM: An Open Framework for Composable World-Action Models
+
+- [arXiv 2610.07922](https://arxiv.org/abs/2610.07922) · v2 · [Latest entry](../daily/2026-12-09.md#arxiv-2610.07922)
+- Coverage history: [2026-12-09 (v2, revised)](../daily/2026-12-09.md#arxiv-2610.07922)
+
+OpenWAM expands counterfactual LIBERO continuations and revises the inverse- and forward-dynamics comparisons using the expanded corpus.
+
+## MeshPriorDiT: Hierarchical Modeling for Action-Conditioned Cloth Dynamics
+
+- [arXiv 2608.26766](https://arxiv.org/abs/2608.26766) · v2 · [Latest entry](../daily/2026-12-09.md#arxiv-2608.26766)
+- Coverage history: [2026-12-09 (v2, revised)](../daily/2026-12-09.md#arxiv-2608.26766)
+
+MeshPriorDiT revises inference to deterministic residual prediction and expands comparisons with aligned grasp conditions and longer rollouts.
 
 ## UniWAVE: Unifying World as Video for Embodied Intelligence
 
@@ -4266,13 +4385,6 @@ Action-influence objectives guide active data collection for controllable world 
 - Coverage history: [2026-10-21 (v1, supplemental-previous-batch)](../daily/2026-10-21.md#arxiv-2610.26564)
 
 Supplemental review of a 2026-10-20 announcement: RGB goals, depth futures, and actions are decoupled. Base RoboTwin C2R reaches 70.57%; real deployment requires RGB-D, and the 15B result uses additional pretraining.
-
-## WorldScape Policy 2.0: Empowering Steerable World Action Modeling with Reasoning-Augmented Memory and In-Context Learning
-
-- [arXiv 2607.18840](https://arxiv.org/abs/2607.18840) · v3 · [Latest entry](../daily/2026-10-21.md#arxiv-2607.18840)
-- Coverage history: [2026-10-21 (v3, numerical-revision)](../daily/2026-10-21.md#arxiv-2607.18840)
-
-Corrected C2R ablations reduce the marginal long-term-memory gain from 3.42 to 0.67 percentage points. Architecture, main results, and real-robot results are unchanged, and the correction is unexplained.
 
 ## PICA-WAM: Visual Perturbation Invariance via Cross-Appearance Self-Alignment in World Action Models
 

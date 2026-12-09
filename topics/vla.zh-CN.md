@@ -2,7 +2,63 @@
 
 [English](vla.md) | [简体中文](vla.zh-CN.md) | [所有主题](README.zh-CN.md)
 
-503 篇独立论文。以下为导航摘要；完整数值、实验限制与代码状态见每日归档。
+511 篇独立论文。以下为导航摘要；完整数值、实验限制与代码状态见每日归档。
+
+## Controlling Robot Behavior at Inference Time: Weights-based SAE Steering in Vision Language Action Models
+
+- [arXiv 2612.13645](https://arxiv.org/abs/2612.13645) · v1 · [最新归档](../daily/2026-12-09.zh-CN.md#arxiv-2612.13645)
+- 收录历史: [2026-12-09 (v1, new)](../daily/2026-12-09.zh-CN.md#arxiv-2612.13645)
+
+该研究利用稀疏自编码器的特征方向对 VLA 权重做推理时干预。
+
+## VAGA: Towards Scalable Subtask Supervision for Robot Foundation Models
+
+- [arXiv 2612.13611](https://arxiv.org/abs/2612.13611) · v1 · [最新归档](../daily/2026-12-09.zh-CN.md#arxiv-2612.13611)
+- 收录历史: [2026-12-09 (v1, new)](../daily/2026-12-09.zh-CN.md#arxiv-2612.13611)
+
+VAGA 结合动作事件候选、边界帧和视觉语言模型分组，生成时间对齐的机器人子任务标注。
+
+## Beyond the Executed Prefix: Risk-Aware Full-Chunk Optimization for Robotic Manipulation
+
+- [arXiv 2612.13380](https://arxiv.org/abs/2612.13380) · v1 · [最新归档](../daily/2026-12-09.zh-CN.md#arxiv-2612.13380)
+- 收录历史: [2026-12-09 (v1, new)](../daily/2026-12-09.zh-CN.md#arxiv-2612.13380)
+
+该运行时安全层利用完整动作块预测给当前执行前缀做纠正，随后再用单步屏障过滤。
+
+## Learning to Act from Unified Visual Experience
+
+- [arXiv 2612.13253](https://arxiv.org/abs/2612.13253) · v1 · [最新归档](../daily/2026-12-09.zh-CN.md#arxiv-2612.13253)
+- 收录历史: [2026-12-09 (v1, new)](../daily/2026-12-09.zh-CN.md#arxiv-2612.13253)
+
+VET 将示教、当前画面和执行历史统一为因果视觉序列，并使用流式键值缓存。
+
+## RoboAct-WorldVLA: Reinforcing Action Generation with a Latent Action-Understanding World Model
+
+- [arXiv 2612.12818](https://arxiv.org/abs/2612.12818) · v1 · [最新归档](../daily/2026-12-09.zh-CN.md#arxiv-2612.12818)
+- 收录历史: [2026-12-09 (v1, new)](../daily/2026-12-09.zh-CN.md#arxiv-2612.12818)
+
+RoboAct-WorldVLA 在潜在空间估计动作后果，用其强化 VLA 的动作生成。
+
+## Bridging the Near-Field Blind Spot: Phase-Selective Geometric Guidance for Dexterous VLAs
+
+- [arXiv 2612.12606](https://arxiv.org/abs/2612.12606) · v1 · [最新归档](../daily/2026-12-09.zh-CN.md#arxiv-2612.12606)
+- 收录历史: [2026-12-09 (v1, new)](../daily/2026-12-09.zh-CN.md#arxiv-2612.12606)
+
+按阶段变化的几何门控把腕部深度提供给动作专家，并为仅训练时使用的未来深度预测加权。
+
+## AgentMimic: Cross-Embodiment Transfer for Humanoid Whole-Body Control with Agentic Weight Editing
+
+- [arXiv 2612.12289](https://arxiv.org/abs/2612.12289) · v1 · [最新归档](../daily/2026-12-09.zh-CN.md#arxiv-2612.12289)
+- 收录历史: [2026-12-09 (v1, new)](../daily/2026-12-09.zh-CN.md#arxiv-2612.12289)
+
+AgentMimic 让代理直接编辑源人形跟踪策略的权重以迁移到新本体，不做基于梯度的重训。
+
+## WrenchVLA: Learning Direct Wrench Control from Motion Demonstrations
+
+- [arXiv 2612.12116](https://arxiv.org/abs/2612.12116) · v1 · [最新归档](../daily/2026-12-09.zh-CN.md#arxiv-2612.12116)
+- 收录历史: [2026-12-09 (v1, new)](../daily/2026-12-09.zh-CN.md#arxiv-2612.12116)
+
+WrenchVLA 从运动示教构造监督，使策略直接输出末端力与力矩。
 
 ## SpaVLA: From Explicit 3D Spatial Understanding to Robotic Manipulation
 

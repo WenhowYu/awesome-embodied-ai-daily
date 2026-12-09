@@ -2,7 +2,49 @@
 
 [English](rl-adaptation.md) | [简体中文](rl-adaptation.zh-CN.md) | [所有主题](README.zh-CN.md)
 
-460 篇独立论文。以下为导航摘要；完整数值、实验限制与代码状态见每日归档。
+466 篇独立论文。以下为导航摘要；完整数值、实验限制与代码状态见每日归档。
+
+## Adaptive Behavioral Foundation Models: Continual Training from Reward-Free Experience
+
+- [arXiv 2612.13513](https://arxiv.org/abs/2612.13513) · v1 · [最新归档](../daily/2026-12-09.zh-CN.md#arxiv-2612.13513)
+- 收录历史: [2026-12-09 (v1, new)](../daily/2026-12-09.zh-CN.md#arxiv-2612.13513)
+
+AdaBFM 在动力学发生变化时，使用以记忆为条件的策略，并从无奖励交互中继续学习。
+
+## Knowing Where It Matters: Branching Off Demonstrations for On-Policy and Corrective Preferences in VLA Post-Training
+
+- [arXiv 2612.13296](https://arxiv.org/abs/2612.13296) · v1 · [最新归档](../daily/2026-12-09.zh-CN.md#arxiv-2612.13296)
+- 收录历史: [2026-12-09 (v1, new)](../daily/2026-12-09.zh-CN.md#arxiv-2612.13296)
+
+ADAPT 从示教状态和偏离状态分支，从同一状态继续执行，比较替代动作与纠正动作。
+
+## PIVOT: Policy Improvement via Trust-Region Optimization from Deployment Experience
+
+- [arXiv 2612.13002](https://arxiv.org/abs/2612.13002) · v1 · [最新归档](../daily/2026-12-09.zh-CN.md#arxiv-2612.13002)
+- 收录历史: [2026-12-09 (v1, new)](../daily/2026-12-09.zh-CN.md#arxiv-2612.13002)
+
+PIVOT 利用真机部署经验中的带符号转移优势，以信赖域约束更新流匹配策略。
+
+## Never Stop Learning: Test-Time Reinforcement Learning for Vision-Language-Action Models
+
+- [arXiv 2612.12304](https://arxiv.org/abs/2612.12304) · v1 · [最新归档](../daily/2026-12-09.zh-CN.md#arxiv-2612.12304)
+- 收录历史: [2026-12-09 (v1, new)](../daily/2026-12-09.zh-CN.md#arxiv-2612.12304)
+
+EXPLORE 在测试时强化学习中拓宽 VLA 动作块候选，依据物理交互反馈构造过程奖励。
+
+## Safety-Aware Diffusion Policies via Denoising-Time CBF Filtering for Robotic Manipulation
+
+- [arXiv 2612.12245](https://arxiv.org/abs/2612.12245) · v1 · [最新归档](../daily/2026-12-09.zh-CN.md#arxiv-2612.12245)
+- 收录历史: [2026-12-09 (v1, new)](../daily/2026-12-09.zh-CN.md#arxiv-2612.12245)
+
+该方法在去噪过程中应用控制障碍函数，使扩散策略能改道，而不只是拦截不安全输出。
+
+## RL$^2$-VLA: Adaptive RL Latent Compositional Steering with Test-Time Scaling for Vision-Language-Action Models
+
+- [arXiv 2607.26991](https://arxiv.org/abs/2607.26991) · v3 · [最新归档](../daily/2026-12-09.zh-CN.md#arxiv-2607.26991)
+- 收录历史: [2026-12-09 (v3, revised)](../daily/2026-12-09.zh-CN.md#arxiv-2607.26991)
+
+RL²-VLA 扩大 SIMPLER 域内任务集，并增加 SAFE 干预触发评估。
 
 ## AOPSI: Assisted On-Policy Self-Improvement for World Action Models
 

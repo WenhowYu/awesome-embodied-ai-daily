@@ -2,7 +2,63 @@
 
 [English](manipulation-transfer.md) | [简体中文](manipulation-transfer.zh-CN.md) | [All topics](README.md)
 
-770 unique papers. These are navigation summaries; consult the daily entries for full metrics, caveats, and code status.
+778 unique papers. These are navigation summaries; consult the daily entries for full metrics, caveats, and code status.
+
+## SimNet++: From Real Captures to Physically Interactive Worlds
+
+- [arXiv 2612.13621](https://arxiv.org/abs/2612.13621) · v1 · [Latest entry](../daily/2026-12-09.md#arxiv-2612.13621)
+- Coverage history: [2026-12-09 (v1, new)](../daily/2026-12-09.md#arxiv-2612.13621)
+
+SimNet++ reconstructs captured scenes into interactive digital twins with instance geometry, joints and physical consistency checks.
+
+## Contact-Informed Visuomotor Interface: Learning Force-Vision Fusion in Image Space for Contact-Rich Manipulation
+
+- [arXiv 2612.13510](https://arxiv.org/abs/2612.13510) · v1 · [Latest entry](../daily/2026-12-09.md#arxiv-2612.13510)
+- Coverage history: [2026-12-09 (v1, new)](../daily/2026-12-09.md#arxiv-2612.13510)
+
+CIVI learns to place force and torque information into RGB observations through distillation from a multimodal contact teacher.
+
+## PhysGuide: Steering Robotic Actions through Active Physical Perception
+
+- [arXiv 2612.13239](https://arxiv.org/abs/2612.13239) · v1 · [Latest entry](../daily/2026-12-09.md#arxiv-2612.13239)
+- Coverage history: [2026-12-09 (v1, new)](../daily/2026-12-09.md#arxiv-2612.13239)
+
+PhysGuide lets a robot actively probe uncertain physical properties and feeds the resulting visual-tactile estimates into the agent's action selection.
+
+## ViTacDex: Visuo-Tactile Policy Learning for Dexterous In-hand Object Reorientation
+
+- [arXiv 2612.12760](https://arxiv.org/abs/2612.12760) · v1 · [Latest entry](../daily/2026-12-09.md#arxiv-2612.12760)
+- Coverage history: [2026-12-09 (v1, new)](../daily/2026-12-09.md#arxiv-2612.12760)
+
+ViTacDex distills a simulation teacher into a student driven by vision, touch and proprioception for in-hand reorientation.
+
+## RoboRAS: A Unified Calibration and Domain Randomization System for Zero-Shot Sim-to-Real
+
+- [arXiv 2612.12589](https://arxiv.org/abs/2612.12589) · v1 · [Latest entry](../daily/2026-12-09.md#arxiv-2612.12589)
+- Coverage history: [2026-12-09 (v1, new)](../daily/2026-12-09.md#arxiv-2612.12589)
+
+RoboRAS uses onboard calibration to estimate joint parameter uncertainty and projects it onto simulator-accessible domain randomization settings.
+
+## SuperDynamics: Learning Implicit Policies as Continuous-Time Action Functions
+
+- [arXiv 2612.12251](https://arxiv.org/abs/2612.12251) · v1 · [Latest entry](../daily/2026-12-09.md#arxiv-2612.12251)
+- Coverage history: [2026-12-09 (v1, new)](../daily/2026-12-09.md#arxiv-2612.12251)
+
+SuperDynamics emits a time-conditioned implicit controller at each replan and can update the fast path with new camera frames.
+
+## ThermoWeaver: Thermal Data Policies for Task-Valid Manipulation Data
+
+- [arXiv 2612.11780](https://arxiv.org/abs/2612.11780) · v1 · [Latest entry](../daily/2026-12-09.md#arxiv-2612.11780)
+- Coverage history: [2026-12-09 (v1, new)](../daily/2026-12-09.md#arxiv-2612.11780)
+
+ThermoWeaver verifies the contact and thermal history of generated manipulation demonstrations and revises failed candidates.
+
+## PhDHOI: Physics-Driven Executable Hand-Object Interaction via Physics-in-the-Loop Optimization
+
+- [arXiv 2601.18121](https://arxiv.org/abs/2601.18121) · v2 · [Latest entry](../daily/2026-12-09.md#arxiv-2601.18121)
+- Coverage history: [2026-12-09 (v2, revised)](../daily/2026-12-09.md#arxiv-2601.18121)
+
+PhDHOI adds evaluations on longer GRAB and OakInk2 sequences and a contact comparison against GRAB annotations.
 
 ## R-HDLO: Routing Hoses and Tubing Using Learned Predictive Dynamics for Hollow Deformable Linear Objects
 
