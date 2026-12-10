@@ -2,14 +2,98 @@
 
 [English](memory-skills.md) | [简体中文](memory-skills.zh-CN.md) | [All topics](README.md)
 
-643 unique papers. These are navigation summaries; consult the daily entries for full metrics, caveats, and code status.
+654 unique papers. These are navigation summaries; consult the daily entries for full metrics, caveats, and code status.
+
+## Phycoder: Physical Coding Model via Efficient Reinforcement Learning for Generalizable and Native Robot-Use
+
+- [arXiv 2612.15470](https://arxiv.org/abs/2612.15470) · v1 · [Latest entry](../daily/2026-12-10.md#arxiv-2612.15470)
+- Coverage history: [2026-12-10 (v1, new)](../daily/2026-12-10.md#arxiv-2612.15470)
+
+Phycoder trains a vision-language robot-use agent with online reinforcement learning and manages interaction context during rollout.
+
+## SpecRUA: Speculative Robot-Use Agents
+
+- [arXiv 2612.14929](https://arxiv.org/abs/2612.14929) · v1 · [Latest entry](../daily/2026-12-10.md#arxiv-2612.14929)
+- Coverage history: [2026-12-10 (v1, new)](../daily/2026-12-10.md#arxiv-2612.14929)
+
+SpecRUA overlaps read-only tools with reasoning and prepares later tool calls during motion, grounding them again when the new observation becomes available.
+
+## Loss Goes Down, the Robot Picks the Wrong Bowl: Embodied Priors Make Coding Agents Lifelong Robot Learners
+
+- [arXiv 2612.14682](https://arxiv.org/abs/2612.14682) · v1 · [Latest entry](../daily/2026-12-10.md#arxiv-2612.14682)
+- Coverage history: [2026-12-10 (v1, new)](../daily/2026-12-10.md#arxiv-2612.14682)
+
+PACE gives a coding agent phase structure, counterfactual tests and paired verification to decide what to preserve in continual robot learning.
+
+## Hybrid Episodic-Recurrent Memory-Augmented Vision-Language-Action Models for Long-Horizon Manipulation
+
+- [arXiv 2612.14495](https://arxiv.org/abs/2612.14495) · v1 · [Latest entry](../daily/2026-12-10.md#arxiv-2612.14495)
+- Coverage history: [2026-12-10 (v1, new)](../daily/2026-12-10.md#arxiv-2612.14495)
+
+HERM-VLA combines recurrent state with selective episodic retrieval for long-horizon manipulation.
+
+## RoboMemo: Semantic-Guided Online Memory for Long-Horizon Vision-Language-Action Policies
+
+- [arXiv 2612.14388](https://arxiv.org/abs/2612.14388) · v1 · [Latest entry](../daily/2026-12-10.md#arxiv-2612.14388)
+- Coverage history: [2026-12-10 (v1, new)](../daily/2026-12-10.md#arxiv-2612.14388)
+
+RoboMemo stores semantically important events online and retrieves them for later VLA decisions.
+
+## Dataset as Policy: Generalizing Dexterity through Agentic Composition
+
+- [arXiv 2612.14378](https://arxiv.org/abs/2612.14378) · v1 · [Latest entry](../daily/2026-12-10.md#arxiv-2612.14378)
+- Coverage history: [2026-12-10 (v1, new)](../daily/2026-12-10.md#arxiv-2612.14378)
+
+Dataset as Policy lets a coding agent retrieve and compose contact snippets instead of first training a policy for the new dexterous task.
+
+## MobileRUA: An Agent Framework for Household Mobile Manipulation
+
+- [arXiv 2612.14377](https://arxiv.org/abs/2612.14377) · v1 · [Latest entry](../daily/2026-12-10.md#arxiv-2612.14377)
+- Coverage history: [2026-12-10 (v1, new)](../daily/2026-12-10.md#arxiv-2612.14377)
+
+MobileRUA combines reachability-aware scene representations, semantic routing and low-level primitives for household mobile manipulation.
+
+## Bind-and-Reconstruct Post-Training for VLA In-Context Learning
+
+- [arXiv 2612.14355](https://arxiv.org/abs/2612.14355) · v1 · [Latest entry](../daily/2026-12-10.md#arxiv-2612.14355)
+- Coverage history: [2026-12-10 (v1, new)](../daily/2026-12-10.md#arxiv-2612.14355)
+
+BRIDGE post-trains a VLA to bind demonstrations to queries and reconstruct demonstration actions so the conditioning is used.
+
+## When and What to Query in Robot Task Planning under Partial Observability
+
+- [arXiv 2612.14322](https://arxiv.org/abs/2612.14322) · v1 · [Latest entry](../daily/2026-12-10.md#arxiv-2612.14322)
+- Coverage history: [2026-12-10 (v1, new)](../daily/2026-12-10.md#arxiv-2612.14322)
+
+The planner maintains uncertainty over possible states to decide when to query an external source and selects the expected most informative question.
+
+## GPS-VLA: Grounded Perceptual and Symbolic Memory for Vision-Language-Action Models
+
+- [arXiv 2612.14078](https://arxiv.org/abs/2612.14078) · v1 · [Latest entry](../daily/2026-12-10.md#arxiv-2612.14078)
+- Coverage history: [2026-12-10 (v1, new)](../daily/2026-12-10.md#arxiv-2612.14078)
+
+GPS-VLA combines spatially grounded perceptual memory with symbolic records of earlier subtask progress.
+
+## Hy-Embodied-Apexio-1.0: Always-On Perceptual Embodied X-agent for Interactive Operations
+
+- [arXiv 2612.13810](https://arxiv.org/abs/2612.13810) · v1 · [Latest entry](../daily/2026-12-10.md#arxiv-2612.13810)
+- Coverage history: [2026-12-10 (v1, new)](../daily/2026-12-10.md#arxiv-2612.13810)
+
+Apexio runs a continuous perception-action loop and wakes a separate reasoning model on scene events, discrepancies or subgoal completion.
 
 ## FlashRUA: Fast and Safe Robot-Use Agents via Action--Stop Decoupling
 
-- [arXiv 2612.13580](https://arxiv.org/abs/2612.13580) · v1 · [Latest entry](../daily/2026-12-09.md#arxiv-2612.13580)
-- Coverage history: [2026-12-09 (v1, new)](../daily/2026-12-09.md#arxiv-2612.13580)
+- [arXiv 2612.13580](https://arxiv.org/abs/2612.13580) · v2 · [Latest entry](../daily/2026-12-10.md#arxiv-2612.13580)
+- Coverage history: [2026-12-09 (v1, new)](../daily/2026-12-09.md#arxiv-2612.13580) · [2026-12-10 (v2, revised)](../daily/2026-12-10.md#arxiv-2612.13580)
 
-FlashRUA separates a persistent coding planner, reusable motion functions and an action-scoped binary visual Spotter that can end motion for completion or deviation.
+FlashRUA adds multi-step action queues, ternary visual stopping, and separate proprioceptive reflexes on top of the earlier single-action mode.
+
+## PyRUA-Dex: Learning Programmatic Policies for Dexterous Bimanual Manipulation with Coding Agents
+
+- [arXiv 2611.33144](https://arxiv.org/abs/2611.33144) · v2 · [Latest entry](../daily/2026-12-10.md#arxiv-2611.33144)
+- Coverage history: [2026-11-25 (v1, new)](../daily/2026-11-25.md#arxiv-2611.33144) · [2026-12-10 (v2, revised)](../daily/2026-12-10.md#arxiv-2611.33144)
+
+PyRUA-Dex adds an exploration ablation comparing parallel agents, shared working memory and reset-based phase exploration.
 
 ## CoEvoDAgger: A Self-Improving Agentic DAgger Framework for Robot Manipulation
 
@@ -864,13 +948,6 @@ Discretizes behaviors by their effects and trains a continuous controller to exe
 - Coverage history: [2026-10-22 (v1, new)](../daily/2026-10-22.md#arxiv-2610.29560) · [2026-11-26 (v2, revised)](../daily/2026-11-26.md#arxiv-2610.29560)
 
 Expands reporting of candidate diagnosis, revision and independent evaluation around a frozen VLA executor.
-
-## PyRUA-Dex: Learning Programmatic Policies for Dexterous Bimanual Manipulation with Coding Agents
-
-- [arXiv 2611.33144](https://arxiv.org/abs/2611.33144) · v1 · [Latest entry](../daily/2026-11-25.md#arxiv-2611.33144)
-- Coverage history: [2026-11-25 (v1, new)](../daily/2026-11-25.md#arxiv-2611.33144)
-
-Coding agents explore and refine bimanual dexterous programs in simulation, then iterate using physical feedback and human input.
 
 ## Atomic Policy: Composing Atomic Manipulation Skills with Agentic Reasoning
 

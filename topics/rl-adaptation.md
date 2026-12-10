@@ -2,7 +2,63 @@
 
 [English](rl-adaptation.md) | [简体中文](rl-adaptation.zh-CN.md) | [All topics](README.md)
 
-466 unique papers. These are navigation summaries; consult the daily entries for full metrics, caveats, and code status.
+474 unique papers. These are navigation summaries; consult the daily entries for full metrics, caveats, and code status.
+
+## Efficient Real-World RL Post-Training in OOD Environments
+
+- [arXiv 2612.15351](https://arxiv.org/abs/2612.15351) · v1 · [Latest entry](../daily/2026-12-10.md#arxiv-2612.15351)
+- Coverage history: [2026-12-10 (v1, new)](../daily/2026-12-10.md#arxiv-2612.15351)
+
+DEPO adapts flow policies through real-world reinforcement learning on changed contact-rich setups.
+
+## Expert-Inversion Priors: Where Frozen Flow-Matching Policies Should Begin
+
+- [arXiv 2612.14764](https://arxiv.org/abs/2612.14764) · v1 · [Latest entry](../daily/2026-12-10.md#arxiv-2612.14764)
+- Coverage history: [2026-12-10 (v1, new)](../daily/2026-12-10.md#arxiv-2612.14764)
+
+Expert-Inversion Priors use demonstrations to choose better starting points for inference in a frozen flow policy.
+
+## Dynamics-Supervised Continuous Action Learning
+
+- [arXiv 2612.14443](https://arxiv.org/abs/2612.14443) · v1 · [Latest entry](../daily/2026-12-10.md#arxiv-2612.14443)
+- Coverage history: [2026-12-10 (v1, new)](../daily/2026-12-10.md#arxiv-2612.14443)
+
+DSAL learns continuous action dynamics under imitation supervision instead of only fitting discrete action commands.
+
+## Principal Policy Refinement
+
+- [arXiv 2612.14365](https://arxiv.org/abs/2612.14365) · v1 · [Latest entry](../daily/2026-12-10.md#arxiv-2612.14365)
+- Coverage history: [2026-12-10 (v1, new)](../daily/2026-12-10.md#arxiv-2612.14365)
+
+Principal Policy Refinement targets a chosen behavioral quality while constraining change to the nominal policy's other behavior.
+
+## TACT: Tactile Adaptive Control by Tuning Generative Noise for Dexterous Hands
+
+- [arXiv 2612.14276](https://arxiv.org/abs/2612.14276) · v1 · [Latest entry](../daily/2026-12-10.md#arxiv-2612.14276)
+- Coverage history: [2026-12-10 (v1, new)](../daily/2026-12-10.md#arxiv-2612.14276)
+
+TACT changes the noise input of a flow policy in response to touch to adapt grasps for unknown physical properties.
+
+## Asking Only When Necessary: Selective Human Intervention for Lab-Protocol-Aware VLA Adaptation
+
+- [arXiv 2612.14004](https://arxiv.org/abs/2612.14004) · v1 · [Latest entry](../daily/2026-12-10.md#arxiv-2612.14004)
+- Coverage history: [2026-12-10 (v1, new)](../daily/2026-12-10.md#arxiv-2612.14004)
+
+This method learns when an adapted VLA should ask a person rather than execute under site-specific protocols.
+
+## Dynamism of a Trajectory: Encoding Coarse Intent into the Source of Flow-Matching Policies
+
+- [arXiv 2612.13884](https://arxiv.org/abs/2612.13884) · v1 · [Latest entry](../daily/2026-12-10.md#arxiv-2612.13884)
+- Coverage history: [2026-12-10 (v1, new)](../daily/2026-12-10.md#arxiv-2612.13884)
+
+This method uses a coarse trajectory sketch as a starting condition for flow matching to steer learned manipulation behavior.
+
+## SEES: A Self-Evolving Embodied System via Failure-Guided VLA Policy Adaptation
+
+- [arXiv 2609.32698](https://arxiv.org/abs/2609.32698) · v2 · [Latest entry](../daily/2026-12-10.md#arxiv-2609.32698)
+- Coverage history: [2026-12-10 (v2, revised)](../daily/2026-12-10.md#arxiv-2609.32698)
+
+SEES expands the audit of termination and bottleneck selection, distinguishing shared controlled trajectories from end-to-end adaptation decisions.
 
 ## Adaptive Behavioral Foundation Models: Continual Training from Reward-Free Experience
 

@@ -2,7 +2,77 @@
 
 [English](world-models.md) | [简体中文](world-models.zh-CN.md) | [所有主题](README.zh-CN.md)
 
-634 篇独立论文。以下为导航摘要；完整数值、实验限制与代码状态见每日归档。
+644 篇独立论文。以下为导航摘要；完整数值、实验限制与代码状态见每日归档。
+
+## Steer-S1: Scaling World-Action Models via Steerability Pretraining
+
+- [arXiv 2612.15277](https://arxiv.org/abs/2612.15277) · v1 · [最新归档](../daily/2026-12-10.zh-CN.md#arxiv-2612.15277)
+- 收录历史: [2026-12-10 (v1, new)](../daily/2026-12-10.zh-CN.md#arxiv-2612.15277)
+
+Steer-S1 预训练 WAM 接收高层 VLM 引导，同时保留直接精细控制模式。
+
+## Genius-Holo: Unified Robot Learning with Semantic World Prediction
+
+- [arXiv 2612.15208](https://arxiv.org/abs/2612.15208) · v1 · [最新归档](../daily/2026-12-10.zh-CN.md#arxiv-2612.15208)
+- 收录历史: [2026-12-10 (v1, new)](../daily/2026-12-10.zh-CN.md#arxiv-2612.15208)
+
+Genius-Holo 在动作建模之外用独立生成塔预测未来场景语义。
+
+## DejaWorld: Scaling Action-Conditioned World Models through In-Context Dynamics Grounding
+
+- [arXiv 2612.15199](https://arxiv.org/abs/2612.15199) · v1 · [最新归档](../daily/2026-12-10.zh-CN.md#arxiv-2612.15199)
+- 收录历史: [2026-12-10 (v1, new)](../daily/2026-12-10.zh-CN.md#arxiv-2612.15199)
+
+DejaWorld 用上下文中的交互样本跨本体定位动作语义，并让规划器预览候选动作后果。
+
+## Atom-0.5: Continual Pretraining of World Action Models from Human Egocentric and Robot Data
+
+- [arXiv 2612.15177](https://arxiv.org/abs/2612.15177) · v1 · [最新归档](../daily/2026-12-10.zh-CN.md#arxiv-2612.15177)
+- 收录历史: [2026-12-10 (v1, new)](../daily/2026-12-10.zh-CN.md#arxiv-2612.15177)
+
+Atom-0.5 混合人类与机器人数据持续预训练 WAM，并把关键观测与子任务进展写入记忆。
+
+## Lend Me Your Hands: Exploring Egocentric-Only Pretraining of World Action Models
+
+- [arXiv 2612.15069](https://arxiv.org/abs/2612.15069) · v1 · [最新归档](../daily/2026-12-10.zh-CN.md#arxiv-2612.15069)
+- 收录历史: [2026-12-10 (v1, new)](../daily/2026-12-10.zh-CN.md#arxiv-2612.15069)
+
+该研究比较仅用第一视角人类视频预训练 WAM 与机器人数据预训练。
+
+## AMODE: Action-Grounded Motion Decomposition for Efficient Visual World Models
+
+- [arXiv 2612.15008](https://arxiv.org/abs/2612.15008) · v1 · [最新归档](../daily/2026-12-10.zh-CN.md#arxiv-2612.15008)
+- 收录历史: [2026-12-10 (v1, new)](../daily/2026-12-10.zh-CN.md#arxiv-2612.15008)
+
+AMODE 把动作相关运动和静态内容分离，以降低视觉世界模型滚动预测预算。
+
+## DAGR-WAM: Delayed Action-Gradient Release for World Action Models
+
+- [arXiv 2612.14879](https://arxiv.org/abs/2612.14879) · v1 · [最新归档](../daily/2026-12-10.zh-CN.md#arxiv-2612.14879)
+- 收录历史: [2026-12-10 (v1, new)](../daily/2026-12-10.zh-CN.md#arxiv-2612.14879)
+
+DAGR-WAM 延迟将动作梯度传回视觉骨干，以减轻世界动作模型联合训练中的冲突。
+
+## PAD-WAM: Predict As Needed in World Action Model
+
+- [arXiv 2612.14844](https://arxiv.org/abs/2612.14844) · v1 · [最新归档](../daily/2026-12-10.zh-CN.md#arxiv-2612.14844)
+- 收录历史: [2026-12-10 (v1, new)](../daily/2026-12-10.zh-CN.md#arxiv-2612.14844)
+
+PAD-WAM 选择性地为动作块生成未来视频，而不是每次决策都预测。
+
+## Back to Structure: Refining Object State Predictions in World Models with Latent Graph Representations
+
+- [arXiv 2612.14321](https://arxiv.org/abs/2612.14321) · v1 · [最新归档](../daily/2026-12-10.zh-CN.md#arxiv-2612.14321)
+- 收录历史: [2026-12-10 (v1, new)](../daily/2026-12-10.zh-CN.md#arxiv-2612.14321)
+
+RelWorld 使用物体关系图细化预训练世界模型的预测，并保留初始预测作参照。
+
+## EgoExoWM: Agent-Environment Factorization for World Models
+
+- [arXiv 2612.13857](https://arxiv.org/abs/2612.13857) · v1 · [最新归档](../daily/2026-12-10.zh-CN.md#arxiv-2612.13857)
+- 收录历史: [2026-12-10 (v1, new)](../daily/2026-12-10.zh-CN.md#arxiv-2612.13857)
+
+EgoExoWM 在学习的世界模型中分离机器人本体与环境动力学。
 
 ## Touch in the Loop: Hierarchical Visuo-Tactile World Action Models for Contact-Rich Manipulation
 

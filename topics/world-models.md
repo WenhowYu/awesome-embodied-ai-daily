@@ -2,7 +2,77 @@
 
 [English](world-models.md) | [简体中文](world-models.zh-CN.md) | [All topics](README.md)
 
-634 unique papers. These are navigation summaries; consult the daily entries for full metrics, caveats, and code status.
+644 unique papers. These are navigation summaries; consult the daily entries for full metrics, caveats, and code status.
+
+## Steer-S1: Scaling World-Action Models via Steerability Pretraining
+
+- [arXiv 2612.15277](https://arxiv.org/abs/2612.15277) · v1 · [Latest entry](../daily/2026-12-10.md#arxiv-2612.15277)
+- Coverage history: [2026-12-10 (v1, new)](../daily/2026-12-10.md#arxiv-2612.15277)
+
+Steer-S1 pretrains a world-action model to follow high-level VLM guidance while retaining a direct fine-grained control mode.
+
+## Genius-Holo: Unified Robot Learning with Semantic World Prediction
+
+- [arXiv 2612.15208](https://arxiv.org/abs/2612.15208) · v1 · [Latest entry](../daily/2026-12-10.md#arxiv-2612.15208)
+- Coverage history: [2026-12-10 (v1, new)](../daily/2026-12-10.md#arxiv-2612.15208)
+
+Genius-Holo predicts future scene semantics with a separate generation tower alongside action modeling.
+
+## DejaWorld: Scaling Action-Conditioned World Models through In-Context Dynamics Grounding
+
+- [arXiv 2612.15199](https://arxiv.org/abs/2612.15199) · v1 · [Latest entry](../daily/2026-12-10.md#arxiv-2612.15199)
+- Coverage history: [2026-12-10 (v1, new)](../daily/2026-12-10.md#arxiv-2612.15199)
+
+DejaWorld uses interaction context to ground action semantics across robot embodiments and allows a planner to preview candidate outcomes.
+
+## Atom-0.5: Continual Pretraining of World Action Models from Human Egocentric and Robot Data
+
+- [arXiv 2612.15177](https://arxiv.org/abs/2612.15177) · v1 · [Latest entry](../daily/2026-12-10.md#arxiv-2612.15177)
+- Coverage history: [2026-12-10 (v1, new)](../daily/2026-12-10.md#arxiv-2612.15177)
+
+Atom-0.5 continually pretrains a WAM on human and robot data and keeps key observations plus subtask progress in memory.
+
+## Lend Me Your Hands: Exploring Egocentric-Only Pretraining of World Action Models
+
+- [arXiv 2612.15069](https://arxiv.org/abs/2612.15069) · v1 · [Latest entry](../daily/2026-12-10.md#arxiv-2612.15069)
+- Coverage history: [2026-12-10 (v1, new)](../daily/2026-12-10.md#arxiv-2612.15069)
+
+This study compares egocentric-only video pretraining with robot-data pretraining for world-action models.
+
+## AMODE: Action-Grounded Motion Decomposition for Efficient Visual World Models
+
+- [arXiv 2612.15008](https://arxiv.org/abs/2612.15008) · v1 · [Latest entry](../daily/2026-12-10.md#arxiv-2612.15008)
+- Coverage history: [2026-12-10 (v1, new)](../daily/2026-12-10.md#arxiv-2612.15008)
+
+AMODE separates action-relevant motion from static content so visual world-model rollouts use a smaller budget.
+
+## DAGR-WAM: Delayed Action-Gradient Release for World Action Models
+
+- [arXiv 2612.14879](https://arxiv.org/abs/2612.14879) · v1 · [Latest entry](../daily/2026-12-10.md#arxiv-2612.14879)
+- Coverage history: [2026-12-10 (v1, new)](../daily/2026-12-10.md#arxiv-2612.14879)
+
+DAGR-WAM delays release of action gradients into the visual backbone to reduce conflict during world-action training.
+
+## PAD-WAM: Predict As Needed in World Action Model
+
+- [arXiv 2612.14844](https://arxiv.org/abs/2612.14844) · v1 · [Latest entry](../daily/2026-12-10.md#arxiv-2612.14844)
+- Coverage history: [2026-12-10 (v1, new)](../daily/2026-12-10.md#arxiv-2612.14844)
+
+PAD-WAM generates predicted video for action chunks selectively rather than on every decision.
+
+## Back to Structure: Refining Object State Predictions in World Models with Latent Graph Representations
+
+- [arXiv 2612.14321](https://arxiv.org/abs/2612.14321) · v1 · [Latest entry](../daily/2026-12-10.md#arxiv-2612.14321)
+- Coverage history: [2026-12-10 (v1, new)](../daily/2026-12-10.md#arxiv-2612.14321)
+
+RelWorld refines pretrained world-model predictions through an object-relationship graph while retaining the original prediction as a reference.
+
+## EgoExoWM: Agent-Environment Factorization for World Models
+
+- [arXiv 2612.13857](https://arxiv.org/abs/2612.13857) · v1 · [Latest entry](../daily/2026-12-10.md#arxiv-2612.13857)
+- Coverage history: [2026-12-10 (v1, new)](../daily/2026-12-10.md#arxiv-2612.13857)
+
+EgoExoWM separates the controllable robot's dynamics from the surrounding environment in a learned world model.
 
 ## Touch in the Loop: Hierarchical Visuo-Tactile World Action Models for Contact-Rich Manipulation
 

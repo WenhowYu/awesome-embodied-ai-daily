@@ -2,7 +2,42 @@
 
 [English](manipulation-transfer.md) | [简体中文](manipulation-transfer.zh-CN.md) | [All topics](README.md)
 
-778 unique papers. These are navigation summaries; consult the daily entries for full metrics, caveats, and code status.
+783 unique papers. These are navigation summaries; consult the daily entries for full metrics, caveats, and code status.
+
+## PRESAGE: Predictive RErouting for Safe Action GEneration
+
+- [arXiv 2612.14886](https://arxiv.org/abs/2612.14886) · v1 · [Latest entry](../daily/2026-12-10.md#arxiv-2612.14886)
+- Coverage history: [2026-12-10 (v1, new)](../daily/2026-12-10.md#arxiv-2612.14886)
+
+PRESAGE routes a frozen generative policy's whole-arm motion around modeled obstacles using generation guidance and/or execution filtering.
+
+## Unified Grasp Planning: Feasibility-Aware Refinement for Dexterous Grasping
+
+- [arXiv 2612.14616](https://arxiv.org/abs/2612.14616) · v1 · [Latest entry](../daily/2026-12-10.md#arxiv-2612.14616)
+- Coverage history: [2026-12-10 (v1, new)](../daily/2026-12-10.md#arxiv-2612.14616)
+
+Unified Grasp Planning checks the feasibility of dexterous grasp candidates before comparing simulated lifts and conditional physical transfer.
+
+## ESIMoF: Embodied Safety-Informed Motion Filtering for Robot Manipulators
+
+- [arXiv 2612.14562](https://arxiv.org/abs/2612.14562) · v1 · [Latest entry](../daily/2026-12-10.md#arxiv-2612.14562)
+- Coverage history: [2026-12-10 (v1, new)](../daily/2026-12-10.md#arxiv-2612.14562)
+
+ESIMoF locally corrects candidate full-body trajectories to satisfy modeled collision, joint and Cartesian constraints offline.
+
+## The Missing Data for Human-Interactive Physical Intelligence: Wearable-Free Human Real2Sim2Real
+
+- [arXiv 2612.14294](https://arxiv.org/abs/2612.14294) · v1 · [Latest entry](../daily/2026-12-10.md#arxiv-2612.14294)
+- Coverage history: [2026-12-10 (v1, new)](../daily/2026-12-10.md#arxiv-2612.14294)
+
+The study reconstructs natural human behavior in a digital twin without wearable recording and tests transfer to a humanoid.
+
+## RobotDLSS: Sim-to-Real Rendering from Reference Images
+
+- [arXiv 2612.14021](https://arxiv.org/abs/2612.14021) · v1 · [Latest entry](../daily/2026-12-10.md#arxiv-2612.14021)
+- Coverage history: [2026-12-10 (v1, new)](../daily/2026-12-10.md#arxiv-2612.14021)
+
+RobotDLSS uses reference images to reduce the visual gap between physically simulated scenes and a recorded real environment.
 
 ## SimNet++: From Real Captures to Physically Interactive Worlds
 

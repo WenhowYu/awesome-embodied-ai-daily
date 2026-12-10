@@ -2,7 +2,70 @@
 
 [English](evaluation.md) | [简体中文](evaluation.zh-CN.md) | [所有主题](README.zh-CN.md)
 
-805 篇独立论文。以下为导航摘要；完整数值、实验限制与代码状态见每日归档。
+814 篇独立论文。以下为导航摘要；完整数值、实验限制与代码状态见每日归档。
+
+## RobotArena$\infty$ 360: Open-World Robot Evaluation with Simulation-Native Agentic Scoring
+
+- [arXiv 2612.15479](https://arxiv.org/abs/2612.15479) · v1 · [最新归档](../daily/2026-12-10.zh-CN.md#arxiv-2612.15479)
+- 收录历史: [2026-12-10 (v1, new)](../daily/2026-12-10.zh-CN.md#arxiv-2612.15479)
+
+RobotArena∞ 360 重建可交互数字孪生，在模拟器状态上生成确定性评测程序。
+
+## Robot Daily Exam: Benchmarking Self-Improving Robot-Use Agents in Daily Work
+
+- [arXiv 2612.15352](https://arxiv.org/abs/2612.15352) · v1 · [最新归档](../daily/2026-12-10.zh-CN.md#arxiv-2612.15352)
+- 收录历史: [2026-12-10 (v1, new)](../daily/2026-12-10.zh-CN.md#arxiv-2612.15352)
+
+Robot Daily Exam 在连续仿真工作日中保留环境状态，评测机器人代理能否积累并重用笔记或代码。
+
+## RoboExam: A Shared-Task Benchmark for Robotic Components and Systems
+
+- [arXiv 2612.15228](https://arxiv.org/abs/2612.15228) · v1 · [最新归档](../daily/2026-12-10.zh-CN.md#arxiv-2612.15228)
+- 收录历史: [2026-12-10 (v1, new)](../daily/2026-12-10.zh-CN.md#arxiv-2612.15228)
+
+RoboExam 用同一批操作任务评测视觉语言代理、动作条件预测和机器人策略，并分别量化各组件。
+
+## FairACT: Evaluating Demographic Fairness in Vision-Language-Action Models
+
+- [arXiv 2612.14847](https://arxiv.org/abs/2612.14847) · v1 · [最新归档](../daily/2026-12-10.zh-CN.md#arxiv-2612.14847)
+- 收录历史: [2026-12-10 (v1, new)](../daily/2026-12-10.zh-CN.md#arxiv-2612.14847)
+
+FairACT 分开测量 VLA 执行动作和其视觉语言骨干文本回答中的人口属性关联。
+
+## RoboEscape: A Physical Escape-Room Benchmark for Diagnosing Dual-System VLAs
+
+- [arXiv 2612.14646](https://arxiv.org/abs/2612.14646) · v1 · [最新归档](../daily/2026-12-10.zh-CN.md#arxiv-2612.14646)
+- 收录历史: [2026-12-10 (v1, new)](../daily/2026-12-10.zh-CN.md#arxiv-2612.14646)
+
+RoboEscape 串联密室谜题，可用参考组件替代另一部分，从而独立评估规划和执行。
+
+## CaP-Safe: Benchmarking Adversarial Robustness of Agent-Generated Robot Programs
+
+- [arXiv 2612.13899](https://arxiv.org/abs/2612.13899) · v1 · [最新归档](../daily/2026-12-10.zh-CN.md#arxiv-2612.13899)
+- 收录历史: [2026-12-10 (v1, new)](../daily/2026-12-10.zh-CN.md#arxiv-2612.13899)
+
+CaP-Safe 评估独立运行的代理生成机器人程序从开发进入部署后是否仍然安全。
+
+## Agentic Progress Estimation for Robotic Tasks
+
+- [arXiv 2612.13848](https://arxiv.org/abs/2612.13848) · v1 · [最新归档](../daily/2026-12-10.zh-CN.md#arxiv-2612.13848)
+- 收录历史: [2026-12-10 (v1, new)](../daily/2026-12-10.zh-CN.md#arxiv-2612.13848)
+
+APE 分别用视觉语言代理跟踪夹爪、物体状态与接触，再综合判断失败时刻、原因及恢复起点。
+
+## Ranking Is Not Deciding: Anytime Regret Guarantees for Robot Policy Deployment
+
+- [arXiv 2612.13815](https://arxiv.org/abs/2612.13815) · v1 · [最新归档](../daily/2026-12-10.zh-CN.md#arxiv-2612.13815)
+- 收录历史: [2026-12-10 (v1, new)](../daily/2026-12-10.zh-CN.md#arxiv-2612.13815)
+
+DRIVE 按部署选择的遗憾而非单纯按估计成功率排名，决定下一次该测试哪个策略。
+
+## SCAPE: Scenario-Conditioned Simulation-Augmented Policy Evaluation
+
+- [arXiv 2608.19425](https://arxiv.org/abs/2608.19425) · v2 · [最新归档](../daily/2026-12-10.zh-CN.md#arxiv-2608.19425)
+- 收录历史: [2026-12-10 (v2, revised)](../daily/2026-12-10.zh-CN.md#arxiv-2608.19425)
+
+SCAPE 新增真实标签预算匹配的比较，对照场景条件估计与总体统计估计。
 
 ## VLA-HIL: Hardware-Aware Closed-Loop Evaluation of VLA Policies on Embedded Platforms
 

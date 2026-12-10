@@ -2,14 +2,98 @@
 
 [English](memory-skills.md) | [简体中文](memory-skills.zh-CN.md) | [所有主题](README.zh-CN.md)
 
-643 篇独立论文。以下为导航摘要；完整数值、实验限制与代码状态见每日归档。
+654 篇独立论文。以下为导航摘要；完整数值、实验限制与代码状态见每日归档。
+
+## Phycoder: Physical Coding Model via Efficient Reinforcement Learning for Generalizable and Native Robot-Use
+
+- [arXiv 2612.15470](https://arxiv.org/abs/2612.15470) · v1 · [最新归档](../daily/2026-12-10.zh-CN.md#arxiv-2612.15470)
+- 收录历史: [2026-12-10 (v1, new)](../daily/2026-12-10.zh-CN.md#arxiv-2612.15470)
+
+Phycoder 用在线强化学习训练视觉语言机器人代理，并管理展开中的交互上下文。
+
+## SpecRUA: Speculative Robot-Use Agents
+
+- [arXiv 2612.14929](https://arxiv.org/abs/2612.14929) · v1 · [最新归档](../daily/2026-12-10.zh-CN.md#arxiv-2612.14929)
+- 收录历史: [2026-12-10 (v1, new)](../daily/2026-12-10.zh-CN.md#arxiv-2612.14929)
+
+SpecRUA 将只读工具与推理并行，在动作执行时预备后续工具调用，待新观测到达后再完成定位。
+
+## Loss Goes Down, the Robot Picks the Wrong Bowl: Embodied Priors Make Coding Agents Lifelong Robot Learners
+
+- [arXiv 2612.14682](https://arxiv.org/abs/2612.14682) · v1 · [最新归档](../daily/2026-12-10.zh-CN.md#arxiv-2612.14682)
+- 收录历史: [2026-12-10 (v1, new)](../daily/2026-12-10.zh-CN.md#arxiv-2612.14682)
+
+PACE 给代码代理提供任务阶段、反事实探测和配对验证，以决定持续机器人学习中要保留什么。
+
+## Hybrid Episodic-Recurrent Memory-Augmented Vision-Language-Action Models for Long-Horizon Manipulation
+
+- [arXiv 2612.14495](https://arxiv.org/abs/2612.14495) · v1 · [最新归档](../daily/2026-12-10.zh-CN.md#arxiv-2612.14495)
+- 收录历史: [2026-12-10 (v1, new)](../daily/2026-12-10.zh-CN.md#arxiv-2612.14495)
+
+HERM-VLA 为长时序操作结合循环状态与选择性情景记忆检索。
+
+## RoboMemo: Semantic-Guided Online Memory for Long-Horizon Vision-Language-Action Policies
+
+- [arXiv 2612.14388](https://arxiv.org/abs/2612.14388) · v1 · [最新归档](../daily/2026-12-10.zh-CN.md#arxiv-2612.14388)
+- 收录历史: [2026-12-10 (v1, new)](../daily/2026-12-10.zh-CN.md#arxiv-2612.14388)
+
+RoboMemo 在线保存有语义意义的事件，再为后续 VLA 决策检索。
+
+## Dataset as Policy: Generalizing Dexterity through Agentic Composition
+
+- [arXiv 2612.14378](https://arxiv.org/abs/2612.14378) · v1 · [最新归档](../daily/2026-12-10.zh-CN.md#arxiv-2612.14378)
+- 收录历史: [2026-12-10 (v1, new)](../daily/2026-12-10.zh-CN.md#arxiv-2612.14378)
+
+Dataset as Policy 让代码代理检索并组合接触片段，无须先为新的灵巧任务训练策略。
+
+## MobileRUA: An Agent Framework for Household Mobile Manipulation
+
+- [arXiv 2612.14377](https://arxiv.org/abs/2612.14377) · v1 · [最新归档](../daily/2026-12-10.zh-CN.md#arxiv-2612.14377)
+- 收录历史: [2026-12-10 (v1, new)](../daily/2026-12-10.zh-CN.md#arxiv-2612.14377)
+
+MobileRUA 为家庭移动操作结合可达性场景表示、语义导航与底层原语。
+
+## Bind-and-Reconstruct Post-Training for VLA In-Context Learning
+
+- [arXiv 2612.14355](https://arxiv.org/abs/2612.14355) · v1 · [最新归档](../daily/2026-12-10.zh-CN.md#arxiv-2612.14355)
+- 收录历史: [2026-12-10 (v1, new)](../daily/2026-12-10.zh-CN.md#arxiv-2612.14355)
+
+BRIDGE 通过后训练绑定示教与当前查询，并重建示教动作，促使策略真正使用上下文。
+
+## When and What to Query in Robot Task Planning under Partial Observability
+
+- [arXiv 2612.14322](https://arxiv.org/abs/2612.14322) · v1 · [最新归档](../daily/2026-12-10.zh-CN.md#arxiv-2612.14322)
+- 收录历史: [2026-12-10 (v1, new)](../daily/2026-12-10.zh-CN.md#arxiv-2612.14322)
+
+规划器维护可能状态的信念，用不确定性决定何时询问外部来源，再选预计最能减少不确定性的问题。
+
+## GPS-VLA: Grounded Perceptual and Symbolic Memory for Vision-Language-Action Models
+
+- [arXiv 2612.14078](https://arxiv.org/abs/2612.14078) · v1 · [最新归档](../daily/2026-12-10.zh-CN.md#arxiv-2612.14078)
+- 收录历史: [2026-12-10 (v1, new)](../daily/2026-12-10.zh-CN.md#arxiv-2612.14078)
+
+GPS-VLA 将空间对齐的感知记忆和子任务进展的符号记录结合起来。
+
+## Hy-Embodied-Apexio-1.0: Always-On Perceptual Embodied X-agent for Interactive Operations
+
+- [arXiv 2612.13810](https://arxiv.org/abs/2612.13810) · v1 · [最新归档](../daily/2026-12-10.zh-CN.md#arxiv-2612.13810)
+- 收录历史: [2026-12-10 (v1, new)](../daily/2026-12-10.zh-CN.md#arxiv-2612.13810)
+
+Apexio 持续运行感知与动作循环，在场景事件、预测偏差或子目标完成时才唤醒独立推理模型。
 
 ## FlashRUA: Fast and Safe Robot-Use Agents via Action--Stop Decoupling
 
-- [arXiv 2612.13580](https://arxiv.org/abs/2612.13580) · v1 · [最新归档](../daily/2026-12-09.zh-CN.md#arxiv-2612.13580)
-- 收录历史: [2026-12-09 (v1, new)](../daily/2026-12-09.zh-CN.md#arxiv-2612.13580)
+- [arXiv 2612.13580](https://arxiv.org/abs/2612.13580) · v2 · [最新归档](../daily/2026-12-10.zh-CN.md#arxiv-2612.13580)
+- 收录历史: [2026-12-09 (v1, new)](../daily/2026-12-09.zh-CN.md#arxiv-2612.13580) · [2026-12-10 (v2, revised)](../daily/2026-12-10.zh-CN.md#arxiv-2612.13580)
 
-FlashRUA 分离持续运行的代码规划器、可复用动作函数与绑定当前动作的二值视觉 Spotter，可在正常完成或发生偏离时结束动作。
+FlashRUA 在原单动作模式外增加多步动作队列、三状态视觉终止和独立本体感知反射。
+
+## PyRUA-Dex: Learning Programmatic Policies for Dexterous Bimanual Manipulation with Coding Agents
+
+- [arXiv 2611.33144](https://arxiv.org/abs/2611.33144) · v2 · [最新归档](../daily/2026-12-10.zh-CN.md#arxiv-2611.33144)
+- 收录历史: [2026-11-25 (v1, new)](../daily/2026-11-25.zh-CN.md#arxiv-2611.33144) · [2026-12-10 (v2, revised)](../daily/2026-12-10.zh-CN.md#arxiv-2611.33144)
+
+PyRUA-Dex 增加探索阶段消融，比较并行代理、共享工作记忆与按阶段重置探索。
 
 ## CoEvoDAgger: A Self-Improving Agentic DAgger Framework for Robot Manipulation
 
@@ -864,13 +948,6 @@ LEAF 评测操作代理的失败发现与纠正，并比较保留哪些工具回
 - 收录历史: [2026-10-22 (v1, new)](../daily/2026-10-22.zh-CN.md#arxiv-2610.29560) · [2026-11-26 (v2, revised)](../daily/2026-11-26.zh-CN.md#arxiv-2610.29560)
 
 补充围绕固定 VLA 的候选诊断、修订与核验。
-
-## PyRUA-Dex: Learning Programmatic Policies for Dexterous Bimanual Manipulation with Coding Agents
-
-- [arXiv 2611.33144](https://arxiv.org/abs/2611.33144) · v1 · [最新归档](../daily/2026-11-25.zh-CN.md#arxiv-2611.33144)
-- 收录历史: [2026-11-25 (v1, new)](../daily/2026-11-25.zh-CN.md#arxiv-2611.33144)
-
-编程代理在仿真中探索、优化双手灵巧操作程序，再结合真机反馈与人工输入迭代。
 
 ## Atomic Policy: Composing Atomic Manipulation Skills with Agentic Reasoning
 

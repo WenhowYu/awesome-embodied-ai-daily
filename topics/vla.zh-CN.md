@@ -2,7 +2,70 @@
 
 [English](vla.md) | [简体中文](vla.zh-CN.md) | [所有主题](README.zh-CN.md)
 
-511 篇独立论文。以下为导航摘要；完整数值、实验限制与代码状态见每日归档。
+519 篇独立论文。以下为导航摘要；完整数值、实验限制与代码状态见每日归档。
+
+## RoboLive: Real-Time Robot Manipulation with Vision Language Models through Latent Grounding
+
+- [arXiv 2612.15093](https://arxiv.org/abs/2612.15093) · v1 · [最新归档](../daily/2026-12-10.zh-CN.md#arxiv-2612.15093)
+- 收录历史: [2026-12-10 (v1, new)](../daily/2026-12-10.zh-CN.md#arxiv-2612.15093)
+
+RoboLive 用潜在空间定位让通用视觉语言模型在物理交互中更快响应。
+
+## FlashVLA: Wiener-Gated Asynchronous Event-VLA for High-Speed, Extreme Low-Light, and 3D Dynamic Manipulation
+
+- [arXiv 2612.14717](https://arxiv.org/abs/2612.14717) · v1 · [最新归档](../daily/2026-12-10.zh-CN.md#arxiv-2612.14717)
+- 收录历史: [2026-12-10 (v1, new)](../daily/2026-12-10.zh-CN.md#arxiv-2612.14717)
+
+FlashVLA 将异步事件信号与图像帧融合，以支持运动模糊及低照度下的动态操作。
+
+## GeoAct: Explicit Geometric Action Decoding for Vision-Language-Action Models
+
+- [arXiv 2612.14599](https://arxiv.org/abs/2612.14599) · v1 · [最新归档](../daily/2026-12-10.zh-CN.md#arxiv-2612.14599)
+- 收录历史: [2026-12-10 (v1, new)](../daily/2026-12-10.zh-CN.md#arxiv-2612.14599)
+
+GeoAct 预测相对于已定位交互目标的动作，再把图像位移和深度变化转成控制坐标。
+
+## ViewLA: Recovering Frozen VLA Performance through Active Camera Control
+
+- [arXiv 2612.14488](https://arxiv.org/abs/2612.14488) · v1 · [最新归档](../daily/2026-12-10.zh-CN.md#arxiv-2612.14488)
+- 收录历史: [2026-12-10 (v1, new)](../daily/2026-12-10.zh-CN.md#arxiv-2612.14488)
+
+ViewLA 移动或调整相机焦距，恢复冻结 VLA 较熟悉的视角，不更改策略。
+
+## Physical-Action Distillation: Learning VLA Policies from Heterogeneous Black-Box Teachers
+
+- [arXiv 2612.14407](https://arxiv.org/abs/2612.14407) · v1 · [最新归档](../daily/2026-12-10.zh-CN.md#arxiv-2612.14407)
+- 收录历史: [2026-12-10 (v1, new)](../daily/2026-12-10.zh-CN.md#arxiv-2612.14407)
+
+Physical-Action Distillation 通过物理坐标下的动作对齐黑盒教师和多任务 VLA 学生，而不是对齐模型速度场。
+
+## RayWrist: Geometry-Guided Wrist-Token Completion for Frozen Vision-Language-Action Models
+
+- [arXiv 2612.14342](https://arxiv.org/abs/2612.14342) · v1 · [最新归档](../daily/2026-12-10.zh-CN.md#arxiv-2612.14342)
+- 收录历史: [2026-12-10 (v1, new)](../daily/2026-12-10.zh-CN.md#arxiv-2612.14342)
+
+RayWrist 用几何信息补全冻结 VLA 缺失的腕部图像特征。
+
+## Steering Frozen Vision-Language-Action Policies via Training-Free Instruction Write-Back
+
+- [arXiv 2612.14234](https://arxiv.org/abs/2612.14234) · v1 · [最新归档](../daily/2026-12-10.zh-CN.md#arxiv-2612.14234)
+- 收录历史: [2026-12-10 (v1, new)](../daily/2026-12-10.zh-CN.md#arxiv-2612.14234)
+
+指令回写依据请求指令与中性提示的差异引导冻结 VLA 的激活。
+
+## Gaia-VLA: A Geometric Spatial-Adaptive Vision-Language-Action Model
+
+- [arXiv 2612.14139](https://arxiv.org/abs/2612.14139) · v1 · [最新归档](../daily/2026-12-10.zh-CN.md#arxiv-2612.14139)
+- 收录历史: [2026-12-10 (v1, new)](../daily/2026-12-10.zh-CN.md#arxiv-2612.14139)
+
+Gaia-VLA 对几何空间特征进行适配，以应对相机与物体位姿变化。
+
+## Fast-RUA: Post-Training a Real-Time Robot-Use Agent
+
+- [arXiv 2612.06021](https://arxiv.org/abs/2612.06021) · v2 · [最新归档](../daily/2026-12-10.zh-CN.md#arxiv-2612.06021)
+- 收录历史: [2026-12-04 (v1, new)](../daily/2026-12-04.zh-CN.md#arxiv-2612.06021) · [2026-12-10 (v2, supplemental-revision)](../daily/2026-12-10.zh-CN.md#arxiv-2612.06021)
+
+Fast-RUA 澄清其真机部署检查点在监督微调阶段使用了与真机设置对齐的额外仿真轨迹。
 
 ## Controlling Robot Behavior at Inference Time: Weights-based SAE Steering in Vision Language Action Models
 
@@ -178,13 +241,6 @@ PCP 用动作条件协方差筛选视觉 token，无需另训模型或显式动�
 - 收录历史: [2026-12-04 (v1, new)](../daily/2026-12-04.zh-CN.md#arxiv-2612.06090)
 
 SageVLA-A2 用共享自回归骨干处理视觉历史、推理和离散动作，再用流匹配解码连续控制。
-
-## Fast-RUA: Post-Training a Real-Time Robot-Use Agent
-
-- [arXiv 2612.06021](https://arxiv.org/abs/2612.06021) · v1 · [最新归档](../daily/2026-12-04.zh-CN.md#arxiv-2612.06021)
-- 收录历史: [2026-12-04 (v1, new)](../daily/2026-12-04.zh-CN.md#arxiv-2612.06021)
-
-Fast-RUA 为 Qwen3.8-27B 配三维感知工具，做精简专家轨迹 SFT 与 VQA 混合训练，再用 LIBERO 在线 RL。
 
 ## Learning Task Completion: Unified Training for VLA and Egocentric Video
 

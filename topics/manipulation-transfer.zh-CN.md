@@ -2,7 +2,42 @@
 
 [English](manipulation-transfer.md) | [简体中文](manipulation-transfer.zh-CN.md) | [所有主题](README.zh-CN.md)
 
-778 篇独立论文。以下为导航摘要；完整数值、实验限制与代码状态见每日归档。
+783 篇独立论文。以下为导航摘要；完整数值、实验限制与代码状态见每日归档。
+
+## PRESAGE: Predictive RErouting for Safe Action GEneration
+
+- [arXiv 2612.14886](https://arxiv.org/abs/2612.14886) · v1 · [最新归档](../daily/2026-12-10.zh-CN.md#arxiv-2612.14886)
+- 收录历史: [2026-12-10 (v1, new)](../daily/2026-12-10.zh-CN.md#arxiv-2612.14886)
+
+PRESAGE 用生成引导和/或执行过滤给冻结生成策略的整臂动作绕障。
+
+## Unified Grasp Planning: Feasibility-Aware Refinement for Dexterous Grasping
+
+- [arXiv 2612.14616](https://arxiv.org/abs/2612.14616) · v1 · [最新归档](../daily/2026-12-10.zh-CN.md#arxiv-2612.14616)
+- 收录历史: [2026-12-10 (v1, new)](../daily/2026-12-10.zh-CN.md#arxiv-2612.14616)
+
+Unified Grasp Planning 先检查灵巧抓取候选的可行性，再分别比较仿真抬升与有条件真机迁移。
+
+## ESIMoF: Embodied Safety-Informed Motion Filtering for Robot Manipulators
+
+- [arXiv 2612.14562](https://arxiv.org/abs/2612.14562) · v1 · [最新归档](../daily/2026-12-10.zh-CN.md#arxiv-2612.14562)
+- 收录历史: [2026-12-10 (v1, new)](../daily/2026-12-10.zh-CN.md#arxiv-2612.14562)
+
+ESIMoF 离线局部修正全身轨迹候选，以满足建模的碰撞、关节和笛卡尔约束。
+
+## The Missing Data for Human-Interactive Physical Intelligence: Wearable-Free Human Real2Sim2Real
+
+- [arXiv 2612.14294](https://arxiv.org/abs/2612.14294) · v1 · [最新归档](../daily/2026-12-10.zh-CN.md#arxiv-2612.14294)
+- 收录历史: [2026-12-10 (v1, new)](../daily/2026-12-10.zh-CN.md#arxiv-2612.14294)
+
+该研究不借助穿戴设备，将自然人类交互重建到数字孪生，再测试人形机器人迁移。
+
+## RobotDLSS: Sim-to-Real Rendering from Reference Images
+
+- [arXiv 2612.14021](https://arxiv.org/abs/2612.14021) · v1 · [最新归档](../daily/2026-12-10.zh-CN.md#arxiv-2612.14021)
+- 收录历史: [2026-12-10 (v1, new)](../daily/2026-12-10.zh-CN.md#arxiv-2612.14021)
+
+RobotDLSS 用参考图像缩小物理仿真画面与真实环境之间的视觉差距。
 
 ## SimNet++: From Real Captures to Physically Interactive Worlds
 

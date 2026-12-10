@@ -2,7 +2,70 @@
 
 [English](evaluation.md) | [简体中文](evaluation.zh-CN.md) | [All topics](README.md)
 
-805 unique papers. These are navigation summaries; consult the daily entries for full metrics, caveats, and code status.
+814 unique papers. These are navigation summaries; consult the daily entries for full metrics, caveats, and code status.
+
+## RobotArena$\infty$ 360: Open-World Robot Evaluation with Simulation-Native Agentic Scoring
+
+- [arXiv 2612.15479](https://arxiv.org/abs/2612.15479) · v1 · [Latest entry](../daily/2026-12-10.md#arxiv-2612.15479)
+- Coverage history: [2026-12-10 (v1, new)](../daily/2026-12-10.md#arxiv-2612.15479)
+
+RobotArena∞ 360 reconstructs interactive twins and generates deterministic evaluation programs over simulator state.
+
+## Robot Daily Exam: Benchmarking Self-Improving Robot-Use Agents in Daily Work
+
+- [arXiv 2612.15352](https://arxiv.org/abs/2612.15352) · v1 · [Latest entry](../daily/2026-12-10.md#arxiv-2612.15352)
+- Coverage history: [2026-12-10 (v1, new)](../daily/2026-12-10.md#arxiv-2612.15352)
+
+Robot Daily Exam evaluates robot-use agents over successive simulated workdays with persistent state and reusable notes or code.
+
+## RoboExam: A Shared-Task Benchmark for Robotic Components and Systems
+
+- [arXiv 2612.15228](https://arxiv.org/abs/2612.15228) · v1 · [Latest entry](../daily/2026-12-10.md#arxiv-2612.15228)
+- Coverage history: [2026-12-10 (v1, new)](../daily/2026-12-10.md#arxiv-2612.15228)
+
+RoboExam uses common manipulation tasks to evaluate vision-language agents, action-conditioned forecasts and robot policies with separate component outcomes.
+
+## FairACT: Evaluating Demographic Fairness in Vision-Language-Action Models
+
+- [arXiv 2612.14847](https://arxiv.org/abs/2612.14847) · v1 · [Latest entry](../daily/2026-12-10.md#arxiv-2612.14847)
+- Coverage history: [2026-12-10 (v1, new)](../daily/2026-12-10.md#arxiv-2612.14847)
+
+FairACT measures demographic associations in executed VLA actions separately from those in the corresponding backbone's text outputs.
+
+## RoboEscape: A Physical Escape-Room Benchmark for Diagnosing Dual-System VLAs
+
+- [arXiv 2612.14646](https://arxiv.org/abs/2612.14646) · v1 · [Latest entry](../daily/2026-12-10.md#arxiv-2612.14646)
+- Coverage history: [2026-12-10 (v1, new)](../daily/2026-12-10.md#arxiv-2612.14646)
+
+RoboEscape chains puzzles while allowing the planner and executor to be evaluated with the other component supplied as a reference.
+
+## CaP-Safe: Benchmarking Adversarial Robustness of Agent-Generated Robot Programs
+
+- [arXiv 2612.13899](https://arxiv.org/abs/2612.13899) · v1 · [Latest entry](../daily/2026-12-10.md#arxiv-2612.13899)
+- Coverage history: [2026-12-10 (v1, new)](../daily/2026-12-10.md#arxiv-2612.13899)
+
+CaP-Safe evaluates whether standalone agent-generated robot programs remain safe as they move from development to deployment.
+
+## Agentic Progress Estimation for Robotic Tasks
+
+- [arXiv 2612.13848](https://arxiv.org/abs/2612.13848) · v1 · [Latest entry](../daily/2026-12-10.md#arxiv-2612.13848)
+- Coverage history: [2026-12-10 (v1, new)](../daily/2026-12-10.md#arxiv-2612.13848)
+
+APE asks separate vision-language agents about gripper motion, object changes and contact, then fuses those observations into failure timing, cause and re-entry point.
+
+## Ranking Is Not Deciding: Anytime Regret Guarantees for Robot Policy Deployment
+
+- [arXiv 2612.13815](https://arxiv.org/abs/2612.13815) · v1 · [Latest entry](../daily/2026-12-10.md#arxiv-2612.13815)
+- Coverage history: [2026-12-10 (v1, new)](../daily/2026-12-10.md#arxiv-2612.13815)
+
+DRIVE chooses additional trials based on deployment regret rather than simply ranking policies by estimated success.
+
+## SCAPE: Scenario-Conditioned Simulation-Augmented Policy Evaluation
+
+- [arXiv 2608.19425](https://arxiv.org/abs/2608.19425) · v2 · [Latest entry](../daily/2026-12-10.md#arxiv-2608.19425)
+- Coverage history: [2026-12-10 (v2, revised)](../daily/2026-12-10.md#arxiv-2608.19425)
+
+SCAPE adds a matched real-label-budget comparison of scenario-conditioned estimates with aggregate alternatives.
 
 ## VLA-HIL: Hardware-Aware Closed-Loop Evaluation of VLA Policies on Embedded Platforms
 

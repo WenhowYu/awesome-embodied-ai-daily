@@ -2,7 +2,70 @@
 
 [English](vla.md) | [简体中文](vla.zh-CN.md) | [All topics](README.md)
 
-511 unique papers. These are navigation summaries; consult the daily entries for full metrics, caveats, and code status.
+519 unique papers. These are navigation summaries; consult the daily entries for full metrics, caveats, and code status.
+
+## RoboLive: Real-Time Robot Manipulation with Vision Language Models through Latent Grounding
+
+- [arXiv 2612.15093](https://arxiv.org/abs/2612.15093) · v1 · [Latest entry](../daily/2026-12-10.md#arxiv-2612.15093)
+- Coverage history: [2026-12-10 (v1, new)](../daily/2026-12-10.md#arxiv-2612.15093)
+
+RoboLive uses latent grounding to let general-purpose vision-language models react faster during physical interaction.
+
+## FlashVLA: Wiener-Gated Asynchronous Event-VLA for High-Speed, Extreme Low-Light, and 3D Dynamic Manipulation
+
+- [arXiv 2612.14717](https://arxiv.org/abs/2612.14717) · v1 · [Latest entry](../daily/2026-12-10.md#arxiv-2612.14717)
+- Coverage history: [2026-12-10 (v1, new)](../daily/2026-12-10.md#arxiv-2612.14717)
+
+FlashVLA fuses asynchronous event cues with frames to support fast manipulation under motion blur and low light.
+
+## GeoAct: Explicit Geometric Action Decoding for Vision-Language-Action Models
+
+- [arXiv 2612.14599](https://arxiv.org/abs/2612.14599) · v1 · [Latest entry](../daily/2026-12-10.md#arxiv-2612.14599)
+- Coverage history: [2026-12-10 (v1, new)](../daily/2026-12-10.md#arxiv-2612.14599)
+
+GeoAct predicts motion relative to a grounded target and converts image displacement and depth into control coordinates.
+
+## ViewLA: Recovering Frozen VLA Performance through Active Camera Control
+
+- [arXiv 2612.14488](https://arxiv.org/abs/2612.14488) · v1 · [Latest entry](../daily/2026-12-10.md#arxiv-2612.14488)
+- Coverage history: [2026-12-10 (v1, new)](../daily/2026-12-10.md#arxiv-2612.14488)
+
+ViewLA moves and refocuses the camera to restore a frozen VLA's training-like viewpoint instead of changing the policy.
+
+## Physical-Action Distillation: Learning VLA Policies from Heterogeneous Black-Box Teachers
+
+- [arXiv 2612.14407](https://arxiv.org/abs/2612.14407) · v1 · [Latest entry](../daily/2026-12-10.md#arxiv-2612.14407)
+- Coverage history: [2026-12-10 (v1, new)](../daily/2026-12-10.md#arxiv-2612.14407)
+
+Physical-Action Distillation aligns black-box teachers and a multi-task VLA student using actions in physical coordinates rather than model velocity fields.
+
+## RayWrist: Geometry-Guided Wrist-Token Completion for Frozen Vision-Language-Action Models
+
+- [arXiv 2612.14342](https://arxiv.org/abs/2612.14342) · v1 · [Latest entry](../daily/2026-12-10.md#arxiv-2612.14342)
+- Coverage history: [2026-12-10 (v1, new)](../daily/2026-12-10.md#arxiv-2612.14342)
+
+RayWrist uses geometry to fill missing wrist-view features for a frozen VLA backbone.
+
+## Steering Frozen Vision-Language-Action Policies via Training-Free Instruction Write-Back
+
+- [arXiv 2612.14234](https://arxiv.org/abs/2612.14234) · v1 · [Latest entry](../daily/2026-12-10.md#arxiv-2612.14234)
+- Coverage history: [2026-12-10 (v1, new)](../daily/2026-12-10.md#arxiv-2612.14234)
+
+Instruction write-back steers frozen VLA activations toward the requested instruction relative to a neutral prompt.
+
+## Gaia-VLA: A Geometric Spatial-Adaptive Vision-Language-Action Model
+
+- [arXiv 2612.14139](https://arxiv.org/abs/2612.14139) · v1 · [Latest entry](../daily/2026-12-10.md#arxiv-2612.14139)
+- Coverage history: [2026-12-10 (v1, new)](../daily/2026-12-10.md#arxiv-2612.14139)
+
+Gaia-VLA adapts geometric spatial features for manipulation under changes in camera and object poses.
+
+## Fast-RUA: Post-Training a Real-Time Robot-Use Agent
+
+- [arXiv 2612.06021](https://arxiv.org/abs/2612.06021) · v2 · [Latest entry](../daily/2026-12-10.md#arxiv-2612.06021)
+- Coverage history: [2026-12-04 (v1, new)](../daily/2026-12-04.md#arxiv-2612.06021) · [2026-12-10 (v2, supplemental-revision)](../daily/2026-12-10.md#arxiv-2612.06021)
+
+Fast-RUA clarifies that the real-robot checkpoint received additional SFT trajectories in a simulator configured to match the physical setup.
 
 ## Controlling Robot Behavior at Inference Time: Weights-based SAE Steering in Vision Language Action Models
 
@@ -178,13 +241,6 @@ A time-conditioned image predictor supplies future visual waypoints to a humanoi
 - Coverage history: [2026-12-04 (v1, new)](../daily/2026-12-04.md#arxiv-2612.06090)
 
 SageVLA-A2 shares an autoregressive backbone for visual history, reasoning and discrete actions, with a flow-matching decoder for continuous motion.
-
-## Fast-RUA: Post-Training a Real-Time Robot-Use Agent
-
-- [arXiv 2612.06021](https://arxiv.org/abs/2612.06021) · v1 · [Latest entry](../daily/2026-12-04.md#arxiv-2612.06021)
-- Coverage history: [2026-12-04 (v1, new)](../daily/2026-12-04.md#arxiv-2612.06021)
-
-Fast-RUA post-trains Qwen3.8-27B with dedicated 3D tools, concise expert-trace SFT, VQA co-training and online LIBERO RL.
 
 ## Learning Task Completion: Unified Training for VLA and Egocentric Video
 

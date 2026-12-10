@@ -2,7 +2,63 @@
 
 [English](rl-adaptation.md) | [简体中文](rl-adaptation.zh-CN.md) | [所有主题](README.zh-CN.md)
 
-466 篇独立论文。以下为导航摘要；完整数值、实验限制与代码状态见每日归档。
+474 篇独立论文。以下为导航摘要；完整数值、实验限制与代码状态见每日归档。
+
+## Efficient Real-World RL Post-Training in OOD Environments
+
+- [arXiv 2612.15351](https://arxiv.org/abs/2612.15351) · v1 · [最新归档](../daily/2026-12-10.zh-CN.md#arxiv-2612.15351)
+- 收录历史: [2026-12-10 (v1, new)](../daily/2026-12-10.zh-CN.md#arxiv-2612.15351)
+
+DEPO 用真机强化学习适配流策略，以应对接触任务配置变化。
+
+## Expert-Inversion Priors: Where Frozen Flow-Matching Policies Should Begin
+
+- [arXiv 2612.14764](https://arxiv.org/abs/2612.14764) · v1 · [最新归档](../daily/2026-12-10.zh-CN.md#arxiv-2612.14764)
+- 收录历史: [2026-12-10 (v1, new)](../daily/2026-12-10.zh-CN.md#arxiv-2612.14764)
+
+Expert-Inversion Priors 用演示反演选择冻结流策略推理的起点。
+
+## Dynamics-Supervised Continuous Action Learning
+
+- [arXiv 2612.14443](https://arxiv.org/abs/2612.14443) · v1 · [最新归档](../daily/2026-12-10.zh-CN.md#arxiv-2612.14443)
+- 收录历史: [2026-12-10 (v1, new)](../daily/2026-12-10.zh-CN.md#arxiv-2612.14443)
+
+DSAL 在模仿学习中监督连续动作动力学，而不仅拟合离散动作命令。
+
+## Principal Policy Refinement
+
+- [arXiv 2612.14365](https://arxiv.org/abs/2612.14365) · v1 · [最新归档](../daily/2026-12-10.zh-CN.md#arxiv-2612.14365)
+- 收录历史: [2026-12-10 (v1, new)](../daily/2026-12-10.zh-CN.md#arxiv-2612.14365)
+
+主方向策略细化针对选定行为指标改进，同时约束对原策略其他行为的影响。
+
+## TACT: Tactile Adaptive Control by Tuning Generative Noise for Dexterous Hands
+
+- [arXiv 2612.14276](https://arxiv.org/abs/2612.14276) · v1 · [最新归档](../daily/2026-12-10.zh-CN.md#arxiv-2612.14276)
+- 收录历史: [2026-12-10 (v1, new)](../daily/2026-12-10.zh-CN.md#arxiv-2612.14276)
+
+TACT 根据触觉调节流模型的噪声输入，以适应未知物理属性下的抓取。
+
+## Asking Only When Necessary: Selective Human Intervention for Lab-Protocol-Aware VLA Adaptation
+
+- [arXiv 2612.14004](https://arxiv.org/abs/2612.14004) · v1 · [最新归档](../daily/2026-12-10.zh-CN.md#arxiv-2612.14004)
+- 收录历史: [2026-12-10 (v1, new)](../daily/2026-12-10.zh-CN.md#arxiv-2612.14004)
+
+该方法学习在场地协议约束下，适配后的 VLA 何时应在人类确认前暂缓执行。
+
+## Dynamism of a Trajectory: Encoding Coarse Intent into the Source of Flow-Matching Policies
+
+- [arXiv 2612.13884](https://arxiv.org/abs/2612.13884) · v1 · [最新归档](../daily/2026-12-10.zh-CN.md#arxiv-2612.13884)
+- 收录历史: [2026-12-10 (v1, new)](../daily/2026-12-10.zh-CN.md#arxiv-2612.13884)
+
+该方法以粗糙轨迹草图作为流匹配的起始条件，引导学得的机器人操作。
+
+## SEES: A Self-Evolving Embodied System via Failure-Guided VLA Policy Adaptation
+
+- [arXiv 2609.32698](https://arxiv.org/abs/2609.32698) · v2 · [最新归档](../daily/2026-12-10.zh-CN.md#arxiv-2609.32698)
+- 收录历史: [2026-12-10 (v2, revised)](../daily/2026-12-10.zh-CN.md#arxiv-2609.32698)
+
+SEES 扩充终止和瓶颈阶段选择的核查，区分共享受控轨迹和端到端适配决策。
 
 ## Adaptive Behavioral Foundation Models: Continual Training from Reward-Free Experience
 
