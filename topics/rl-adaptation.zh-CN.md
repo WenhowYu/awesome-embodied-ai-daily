@@ -2,7 +2,49 @@
 
 [English](rl-adaptation.md) | [简体中文](rl-adaptation.zh-CN.md) | [所有主题](README.zh-CN.md)
 
-474 篇独立论文。以下为导航摘要；完整数值、实验限制与代码状态见每日归档。
+479 篇独立论文。以下为导航摘要；完整数值、实验限制与代码状态见每日归档。
+
+## CanonMimic: A Canonical Interface for Zero-Shot Motion Tracking on Unseen Humanoids
+
+- [arXiv 2612.17317](https://arxiv.org/abs/2612.17317) · v1 · [最新归档](../daily/2026-12-11.zh-CN.md#arxiv-2612.17317)
+- 收录历史: [2026-12-11 (v1, new)](../daily/2026-12-11.zh-CN.md#arxiv-2612.17317)
+
+CanonMimic 对齐不同人形本体的观测与动作接口，再做形态条件运动跟踪。
+
+## SHEAR: Shaping Contact-Rich Assembly Policies with 1-DOF Compressive Force Feedback at Demonstration Time
+
+- [arXiv 2612.16675](https://arxiv.org/abs/2612.16675) · v1 · [最新归档](../daily/2026-12-11.zh-CN.md#arxiv-2612.16675)
+- 收录历史: [2026-12-11 (v1, new)](../daily/2026-12-11.zh-CN.md#arxiv-2612.16675)
+
+SHEAR 在示教中加入一维压缩力反馈，用停滞接触指标连接示教和策略行为。
+
+## Asynchronous Sim-Real Co-training for On-Policy Robot Learning with Limited Real Hardware
+
+- [arXiv 2612.16584](https://arxiv.org/abs/2612.16584) · v1 · [最新归档](../daily/2026-12-11.zh-CN.md#arxiv-2612.16584)
+- 收录历史: [2026-12-11 (v1, new)](../daily/2026-12-11.zh-CN.md#arxiv-2612.16584)
+
+ASRC 混合异步真机和仿真轨迹，使用考虑数据新鲜度的缓冲和考虑策略滞后的 PPO，包含冻结 pi0.5 的残差适配。
+
+## Emelia: An Exploration-Mastery-Distillation Loop for Generalizable Humanoid Locomanipulation
+
+- [arXiv 2612.16207](https://arxiv.org/abs/2612.16207) · v1 · [最新归档](../daily/2026-12-11.zh-CN.md#arxiv-2612.16207)
+- 收录历史: [2026-12-11 (v1, new)](../daily/2026-12-11.zh-CN.md#arxiv-2612.16207)
+
+Emelia 循环进行参考动作探索、闭环熟练化与蒸馏，用结果和过程检查共同筛选参考动作。
+
+## Live Imitation: Robot Learning in Minutes
+
+- [arXiv 2612.16126](https://arxiv.org/abs/2612.16126) · v1 · [最新归档](../daily/2026-12-11.zh-CN.md#arxiv-2612.16126)
+- 收录历史: [2026-12-11 (v1, new)](../daily/2026-12-11.zh-CN.md#arxiv-2612.16126)
+
+Live Imitation 从在线人工干预学习，每次查询都部署最新权重，允许回合内更新。
+
+## BodyHarness: An Efficient Path Toward General-Purpose Humanoid Autonomy
+
+- [arXiv 2612.16041](https://arxiv.org/abs/2612.16041) · v1 · [最新归档](../daily/2026-12-11.zh-CN.md#arxiv-2612.16041)
+- 收录历史: [2026-12-11 (v1, new)](../daily/2026-12-11.zh-CN.md#arxiv-2612.16041)
+
+VLM 根据观测确定子目标，调用在可微世界模型中训练的轻量全身控制专家；还能预演并修改部分运动 token。
 
 ## Efficient Real-World RL Post-Training in OOD Environments
 
@@ -1263,13 +1305,6 @@ WATO 对生成动作与未来状态进行动力学约束轨迹优化，并将任
 - 收录历史: [2026-11-16 (v1, new)](../daily/2026-11-16.zh-CN.md#arxiv-2611.17529)
 
 通过轨迹顺序与逐步扩展的课程适配I-JEPA表示，改善冻结视觉世界模型规划的目标代价。
-
-## Agentic-Teacher: An Agentic Data Engine for Failure-Driven VLA Post-Training
-
-- [arXiv 2611.17394](https://arxiv.org/abs/2611.17394) · v1 · [最新归档](../daily/2026-11-16.zh-CN.md#arxiv-2611.17394)
-- 收录历史: [2026-11-16 (v1, new)](../daily/2026-11-16.zh-CN.md#arxiv-2611.17394)
-
-Agentic-Teacher将VLA失败轨迹转为可执行代码教师示范，用于策略后训练。
 
 ## When Does On-Policy Interaction Help? Representational Tradeoffs in Value-Based Imitation Learning
 

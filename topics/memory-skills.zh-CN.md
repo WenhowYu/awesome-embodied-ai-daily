@@ -2,7 +2,91 @@
 
 [English](memory-skills.md) | [简体中文](memory-skills.zh-CN.md) | [所有主题](README.zh-CN.md)
 
-654 篇独立论文。以下为导航摘要；完整数值、实验限制与代码状态见每日归档。
+665 篇独立论文。以下为导航摘要；完整数值、实验限制与代码状态见每日归档。
+
+## PhysHow: Grounding Procedural Knowledge into Physical Experience
+
+- [arXiv 2612.17324](https://arxiv.org/abs/2612.17324) · v1 · [最新归档](../daily/2026-12-11.zh-CN.md#arxiv-2612.17324)
+- 收录历史: [2026-12-11 (v1, new)](../daily/2026-12-11.zh-CN.md#arxiv-2612.17324)
+
+PhysHow 从操作说明生成任务仿真环境，并要求不执行动作时失败、闭环专家执行时成功两项物理校验。
+
+## PyRUA-Coder 1.0: Towards a Real-Time Open-World Robot-Use Agent
+
+- [arXiv 2612.17172](https://arxiv.org/abs/2612.17172) · v1 · [最新归档](../daily/2026-12-11.zh-CN.md#arxiv-2612.17172)
+- 收录历史: [2026-12-11 (v1, new)](../daily/2026-12-11.zh-CN.md#arxiv-2612.17172)
+
+PyRUA-Coder 把可执行机器人程序与行级语义注释结合，减少独立长推理链。
+
+## From My Robot to Yours: Turning Local Experience into Transferable Robot Skills
+
+- [arXiv 2612.17072](https://arxiv.org/abs/2612.17072) · v1 · [最新归档](../daily/2026-12-11.zh-CN.md#arxiv-2612.17072)
+- 收录历史: [2026-12-11 (v1, new)](../daily/2026-12-11.zh-CN.md#arxiv-2612.17072)
+
+OpenSauce 把单机经验转化为显式可迁移技能，而不是更新模型权重。
+
+## CodeScaff: From Agent-Written Programs to Zero-Shot Mobile Bimanual Visuomotor Policies
+
+- [arXiv 2612.16912](https://arxiv.org/abs/2612.16912) · v1 · [最新归档](../daily/2026-12-11.zh-CN.md#arxiv-2612.16912)
+- 收录历史: [2026-12-11 (v1, new)](../daily/2026-12-11.zh-CN.md#arxiv-2612.16912)
+
+CodeScaff 以代理生成的程序为脚手架和纠正教师，在仿真中训练用于真机部署的视觉运动策略。
+
+## What to Follow in In-Context Imitation Learning
+
+- [arXiv 2612.16879](https://arxiv.org/abs/2612.16879) · v1 · [最新归档](../daily/2026-12-11.zh-CN.md#arxiv-2612.16879)
+- 收录历史: [2026-12-11 (v1, new)](../daily/2026-12-11.zh-CN.md#arxiv-2612.16879)
+
+OPTIC 测试上下文模仿究竟跟随示例物体还是位置，并通过更改训练配对改变这种偏好。
+
+## Learn, Then Edit: LLM-Agent Weight-Space Programming for Continual VLA Learning
+
+- [arXiv 2612.16706](https://arxiv.org/abs/2612.16706) · v1 · [最新归档](../daily/2026-12-11.zh-CN.md#arxiv-2612.16706)
+- 收录历史: [2026-12-11 (v1, new)](../daily/2026-12-11.zh-CN.md#arxiv-2612.16706)
+
+LLM 编码代理搜索权重编辑方案，在 VLA 适配之后保留旧任务能力，而非只优化新任务。
+
+## LoopROS: A Deployable Embodied Recursive Self-Improvement Framework Based on Logical and Physical Constraints
+
+- [arXiv 2612.16642](https://arxiv.org/abs/2612.16642) · v1 · [最新归档](../daily/2026-12-11.zh-CN.md#arxiv-2612.16642)
+- 收录历史: [2026-12-11 (v1, new)](../daily/2026-12-11.zh-CN.md#arxiv-2612.16642)
+
+LoopROS 用执行反馈、显式逻辑和物理轨迹约束迭代改进机器人技能。
+
+## Unified-RUA: Unifying Multimodal Reasoning and Continuous Trajectory Generation in a Robot-Use Agent
+
+- [arXiv 2612.16356](https://arxiv.org/abs/2612.16356) · v1 · [最新归档](../daily/2026-12-11.zh-CN.md#arxiv-2612.16356)
+- 收录历史: [2026-12-11 (v1, new)](../daily/2026-12-11.zh-CN.md#arxiv-2612.16356)
+
+Unified-RUA 用同一多模态模型生成连续轨迹，需要推理和工具调用时可复用缓存前缀。
+
+## HarnessWeaver: Continual Self-Improvement through Task-Conditioned Harness Composition and Model Routing
+
+- [arXiv 2612.16328](https://arxiv.org/abs/2612.16328) · v1 · [最新归档](../daily/2026-12-11.zh-CN.md#arxiv-2612.16328)
+- 收录历史: [2026-12-11 (v1, new)](../daily/2026-12-11.zh-CN.md#arxiv-2612.16328)
+
+HarnessWeaver 不更新模型参数，通过跨轮执行验证筛选类型化模型与运行框架组合。
+
+## Spatially-Grounded Lifelong Memory for Safe Task Planning of Embodied Agents
+
+- [arXiv 2612.16165](https://arxiv.org/abs/2612.16165) · v1 · [最新归档](../daily/2026-12-11.zh-CN.md#arxiv-2612.16165)
+- 收录历史: [2026-12-11 (v1, new)](../daily/2026-12-11.zh-CN.md#arxiv-2612.16165)
+
+分层图记忆保留拓扑地标与局部交互经验，再把风险证据回传给 VLM，在执行前触发重规划。
+
+## FlashRUA: Fast and Safe Robot-Use Agents via Action--Stop Decoupling
+
+- [arXiv 2612.13580](https://arxiv.org/abs/2612.13580) · v3 · [最新归档](../daily/2026-12-11.zh-CN.md#arxiv-2612.13580)
+- 收录历史: [2026-12-09 (v1, new)](../daily/2026-12-09.zh-CN.md#arxiv-2612.13580) · [2026-12-10 (v2, revised)](../daily/2026-12-10.zh-CN.md#arxiv-2612.13580) · [2026-12-11 (v3, revised)](../daily/2026-12-11.zh-CN.md#arxiv-2612.13580)
+
+v3 增加视觉空间后训练与队列级强化学习，包括经回放核验的事后队列拼接。
+
+## Agentic-Teacher: An Agentic Data Engine for Failure-Driven VLA Post-Training
+
+- [arXiv 2611.17394](https://arxiv.org/abs/2611.17394) · v2 · [最新归档](../daily/2026-12-11.zh-CN.md#arxiv-2611.17394)
+- 收录历史: [2026-11-16 (v1, new)](../daily/2026-11-16.zh-CN.md#arxiv-2611.17394) · [2026-12-11 (v2, revised)](../daily/2026-12-11.zh-CN.md#arxiv-2611.17394)
+
+v2 扩展失败轨迹聚类、可复用修复的验证与保存，以及仿真技能库用于真机纠正数据收集的说明。
 
 ## Phycoder: Physical Coding Model via Efficient Reinforcement Learning for Generalizable and Native Robot-Use
 
@@ -80,13 +164,6 @@ GPS-VLA 将空间对齐的感知记忆和子任务进展的符号记录结合起
 - 收录历史: [2026-12-10 (v1, new)](../daily/2026-12-10.zh-CN.md#arxiv-2612.13810)
 
 Apexio 持续运行感知与动作循环，在场景事件、预测偏差或子目标完成时才唤醒独立推理模型。
-
-## FlashRUA: Fast and Safe Robot-Use Agents via Action--Stop Decoupling
-
-- [arXiv 2612.13580](https://arxiv.org/abs/2612.13580) · v2 · [最新归档](../daily/2026-12-10.zh-CN.md#arxiv-2612.13580)
-- 收录历史: [2026-12-09 (v1, new)](../daily/2026-12-09.zh-CN.md#arxiv-2612.13580) · [2026-12-10 (v2, revised)](../daily/2026-12-10.zh-CN.md#arxiv-2612.13580)
-
-FlashRUA 在原单动作模式外增加多步动作队列、三状态视觉终止和独立本体感知反射。
 
 ## PyRUA-Dex: Learning Programmatic Policies for Dexterous Bimanual Manipulation with Coding Agents
 

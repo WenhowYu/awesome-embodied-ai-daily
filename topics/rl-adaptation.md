@@ -2,7 +2,49 @@
 
 [English](rl-adaptation.md) | [简体中文](rl-adaptation.zh-CN.md) | [All topics](README.md)
 
-474 unique papers. These are navigation summaries; consult the daily entries for full metrics, caveats, and code status.
+479 unique papers. These are navigation summaries; consult the daily entries for full metrics, caveats, and code status.
+
+## CanonMimic: A Canonical Interface for Zero-Shot Motion Tracking on Unseen Humanoids
+
+- [arXiv 2612.17317](https://arxiv.org/abs/2612.17317) · v1 · [Latest entry](../daily/2026-12-11.md#arxiv-2612.17317)
+- Coverage history: [2026-12-11 (v1, new)](../daily/2026-12-11.md#arxiv-2612.17317)
+
+CanonMimic standardizes observation and action conventions across different humanoid bodies before morphology-conditioned tracking.
+
+## SHEAR: Shaping Contact-Rich Assembly Policies with 1-DOF Compressive Force Feedback at Demonstration Time
+
+- [arXiv 2612.16675](https://arxiv.org/abs/2612.16675) · v1 · [Latest entry](../daily/2026-12-11.md#arxiv-2612.16675)
+- Coverage history: [2026-12-11 (v1, new)](../daily/2026-12-11.md#arxiv-2612.16675)
+
+SHEAR collects demonstrations with one-dimensional compressive force feedback and uses a stall-contact metric to link demonstrations and policy behavior.
+
+## Asynchronous Sim-Real Co-training for On-Policy Robot Learning with Limited Real Hardware
+
+- [arXiv 2612.16584](https://arxiv.org/abs/2612.16584) · v1 · [Latest entry](../daily/2026-12-11.md#arxiv-2612.16584)
+- Coverage history: [2026-12-11 (v1, new)](../daily/2026-12-11.md#arxiv-2612.16584)
+
+ASRC mixes asynchronous physical and simulated rollouts with freshness-aware buffering and lag-aware PPO, including residual adaptation of frozen pi0.5.
+
+## Emelia: An Exploration-Mastery-Distillation Loop for Generalizable Humanoid Locomanipulation
+
+- [arXiv 2612.16207](https://arxiv.org/abs/2612.16207) · v1 · [Latest entry](../daily/2026-12-11.md#arxiv-2612.16207)
+- Coverage history: [2026-12-11 (v1, new)](../daily/2026-12-11.md#arxiv-2612.16207)
+
+Emelia alternates reference discovery with closed-loop mastery and distillation, using both outcome and process checks to accept references.
+
+## Live Imitation: Robot Learning in Minutes
+
+- [arXiv 2612.16126](https://arxiv.org/abs/2612.16126) · v1 · [Latest entry](../daily/2026-12-11.md#arxiv-2612.16126)
+- Coverage history: [2026-12-11 (v1, new)](../daily/2026-12-11.md#arxiv-2612.16126)
+
+Live Imitation trains from online human intervention and serves the newest policy weights on each query, even within an episode.
+
+## BodyHarness: An Efficient Path Toward General-Purpose Humanoid Autonomy
+
+- [arXiv 2612.16041](https://arxiv.org/abs/2612.16041) · v1 · [Latest entry](../daily/2026-12-11.md#arxiv-2612.16041)
+- Coverage history: [2026-12-11 (v1, new)](../daily/2026-12-11.md#arxiv-2612.16041)
+
+A VLM grounds subgoals and invokes lightweight whole-body experts trained in a differentiable world model; it can preview and revise selected motor tokens.
 
 ## Efficient Real-World RL Post-Training in OOD Environments
 
@@ -1263,13 +1305,6 @@ WATO trains a joint world-action generator by differentiating task loss through 
 - Coverage history: [2026-11-16 (v1, new)](../daily/2026-11-16.md#arxiv-2611.17529)
 
 Improves goal costs for frozen visual world-model planning by adapting I-JEPA embeddings with trajectory order and a growing curriculum.
-
-## Agentic-Teacher: An Agentic Data Engine for Failure-Driven VLA Post-Training
-
-- [arXiv 2611.17394](https://arxiv.org/abs/2611.17394) · v1 · [Latest entry](../daily/2026-11-16.md#arxiv-2611.17394)
-- Coverage history: [2026-11-16 (v1, new)](../daily/2026-11-16.md#arxiv-2611.17394)
-
-Agentic-Teacher turns failed VLA rollouts into executable-code teacher demonstrations for post-training.
 
 ## When Does On-Policy Interaction Help? Representational Tradeoffs in Value-Based Imitation Learning
 

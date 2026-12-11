@@ -2,7 +2,91 @@
 
 [English](memory-skills.md) | [简体中文](memory-skills.zh-CN.md) | [All topics](README.md)
 
-654 unique papers. These are navigation summaries; consult the daily entries for full metrics, caveats, and code status.
+665 unique papers. These are navigation summaries; consult the daily entries for full metrics, caveats, and code status.
+
+## PhysHow: Grounding Procedural Knowledge into Physical Experience
+
+- [arXiv 2612.17324](https://arxiv.org/abs/2612.17324) · v1 · [Latest entry](../daily/2026-12-11.md#arxiv-2612.17324)
+- Coverage history: [2026-12-11 (v1, new)](../daily/2026-12-11.md#arxiv-2612.17324)
+
+PhysHow writes task simulators from procedure descriptions and requires both a fail-without-action and pass-with-an-expert physical check.
+
+## PyRUA-Coder 1.0: Towards a Real-Time Open-World Robot-Use Agent
+
+- [arXiv 2612.17172](https://arxiv.org/abs/2612.17172) · v1 · [Latest entry](../daily/2026-12-11.md#arxiv-2612.17172)
+- Coverage history: [2026-12-11 (v1, new)](../daily/2026-12-11.md#arxiv-2612.17172)
+
+PyRUA-Coder combines executable robot programs and line-level semantic annotations to avoid a separate long reasoning trace.
+
+## From My Robot to Yours: Turning Local Experience into Transferable Robot Skills
+
+- [arXiv 2612.17072](https://arxiv.org/abs/2612.17072) · v1 · [Latest entry](../daily/2026-12-11.md#arxiv-2612.17072)
+- Coverage history: [2026-12-11 (v1, new)](../daily/2026-12-11.md#arxiv-2612.17072)
+
+OpenSauce turns local robot experiences into explicit transferable skills instead of modifying model weights.
+
+## CodeScaff: From Agent-Written Programs to Zero-Shot Mobile Bimanual Visuomotor Policies
+
+- [arXiv 2612.16912](https://arxiv.org/abs/2612.16912) · v1 · [Latest entry](../daily/2026-12-11.md#arxiv-2612.16912)
+- Coverage history: [2026-12-11 (v1, new)](../daily/2026-12-11.md#arxiv-2612.16912)
+
+CodeScaff uses agent-written programs as scaffolds and corrective teachers to train visuomotor students in simulation for physical deployment.
+
+## What to Follow in In-Context Imitation Learning
+
+- [arXiv 2612.16879](https://arxiv.org/abs/2612.16879) · v1 · [Latest entry](../daily/2026-12-11.md#arxiv-2612.16879)
+- Coverage history: [2026-12-11 (v1, new)](../daily/2026-12-11.md#arxiv-2612.16879)
+
+OPTIC tests whether in-context imitation follows the demonstrated object or position, and manipulates training pairs to change this bias.
+
+## Learn, Then Edit: LLM-Agent Weight-Space Programming for Continual VLA Learning
+
+- [arXiv 2612.16706](https://arxiv.org/abs/2612.16706) · v1 · [Latest entry](../daily/2026-12-11.md#arxiv-2612.16706)
+- Coverage history: [2026-12-11 (v1, new)](../daily/2026-12-11.md#arxiv-2612.16706)
+
+An LLM coding agent searches weight edits that preserve old VLA capabilities after adaptation, rather than tuning only the new task.
+
+## LoopROS: A Deployable Embodied Recursive Self-Improvement Framework Based on Logical and Physical Constraints
+
+- [arXiv 2612.16642](https://arxiv.org/abs/2612.16642) · v1 · [Latest entry](../daily/2026-12-11.md#arxiv-2612.16642)
+- Coverage history: [2026-12-11 (v1, new)](../daily/2026-12-11.md#arxiv-2612.16642)
+
+LoopROS combines execution feedback with explicit logic and physical trajectory constraints for iterative robot skill improvement.
+
+## Unified-RUA: Unifying Multimodal Reasoning and Continuous Trajectory Generation in a Robot-Use Agent
+
+- [arXiv 2612.16356](https://arxiv.org/abs/2612.16356) · v1 · [Latest entry](../daily/2026-12-11.md#arxiv-2612.16356)
+- Coverage history: [2026-12-11 (v1, new)](../daily/2026-12-11.md#arxiv-2612.16356)
+
+Unified-RUA generates continuous trajectories with a shared multimodal model that can reuse a cached prefix for reasoning and tool calls.
+
+## HarnessWeaver: Continual Self-Improvement through Task-Conditioned Harness Composition and Model Routing
+
+- [arXiv 2612.16328](https://arxiv.org/abs/2612.16328) · v1 · [Latest entry](../daily/2026-12-11.md#arxiv-2612.16328)
+- Coverage history: [2026-12-11 (v1, new)](../daily/2026-12-11.md#arxiv-2612.16328)
+
+HarnessWeaver validates typed model-and-harness compositions across rounds without training model parameters.
+
+## Spatially-Grounded Lifelong Memory for Safe Task Planning of Embodied Agents
+
+- [arXiv 2612.16165](https://arxiv.org/abs/2612.16165) · v1 · [Latest entry](../daily/2026-12-11.md#arxiv-2612.16165)
+- Coverage history: [2026-12-11 (v1, new)](../daily/2026-12-11.md#arxiv-2612.16165)
+
+A hierarchical graph memory stores topological landmarks and localized interactions, then returns risk evidence to the VLM planner for replanning before execution.
+
+## FlashRUA: Fast and Safe Robot-Use Agents via Action--Stop Decoupling
+
+- [arXiv 2612.13580](https://arxiv.org/abs/2612.13580) · v3 · [Latest entry](../daily/2026-12-11.md#arxiv-2612.13580)
+- Coverage history: [2026-12-09 (v1, new)](../daily/2026-12-09.md#arxiv-2612.13580) · [2026-12-10 (v2, revised)](../daily/2026-12-10.md#arxiv-2612.13580) · [2026-12-11 (v3, revised)](../daily/2026-12-11.md#arxiv-2612.13580)
+
+v3 adds visual-spatial post-training and queue-level reinforcement learning, including replay-verified stitching of hindsight queues.
+
+## Agentic-Teacher: An Agentic Data Engine for Failure-Driven VLA Post-Training
+
+- [arXiv 2611.17394](https://arxiv.org/abs/2611.17394) · v2 · [Latest entry](../daily/2026-12-11.md#arxiv-2611.17394)
+- Coverage history: [2026-11-16 (v1, new)](../daily/2026-11-16.md#arxiv-2611.17394) · [2026-12-11 (v2, revised)](../daily/2026-12-11.md#arxiv-2611.17394)
+
+v2 expands how failed rollouts are clustered, how reusable repairs are verified and stored, and how the simulation skill library is used in hardware data collection.
 
 ## Phycoder: Physical Coding Model via Efficient Reinforcement Learning for Generalizable and Native Robot-Use
 
@@ -80,13 +164,6 @@ GPS-VLA combines spatially grounded perceptual memory with symbolic records of e
 - Coverage history: [2026-12-10 (v1, new)](../daily/2026-12-10.md#arxiv-2612.13810)
 
 Apexio runs a continuous perception-action loop and wakes a separate reasoning model on scene events, discrepancies or subgoal completion.
-
-## FlashRUA: Fast and Safe Robot-Use Agents via Action--Stop Decoupling
-
-- [arXiv 2612.13580](https://arxiv.org/abs/2612.13580) · v2 · [Latest entry](../daily/2026-12-10.md#arxiv-2612.13580)
-- Coverage history: [2026-12-09 (v1, new)](../daily/2026-12-09.md#arxiv-2612.13580) · [2026-12-10 (v2, revised)](../daily/2026-12-10.md#arxiv-2612.13580)
-
-FlashRUA adds multi-step action queues, ternary visual stopping, and separate proprioceptive reflexes on top of the earlier single-action mode.
 
 ## PyRUA-Dex: Learning Programmatic Policies for Dexterous Bimanual Manipulation with Coding Agents
 

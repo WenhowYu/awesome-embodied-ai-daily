@@ -2,7 +2,77 @@
 
 [English](world-models.md) | [简体中文](world-models.zh-CN.md) | [所有主题](README.zh-CN.md)
 
-644 篇独立论文。以下为导航摘要；完整数值、实验限制与代码状态见每日归档。
+654 篇独立论文。以下为导航摘要；完整数值、实验限制与代码状态见每日归档。
+
+## Real-Time VLAs with World Model Foresight
+
+- [arXiv 2612.17132](https://arxiv.org/abs/2612.17132) · v1 · [最新归档](../daily/2026-12-11.zh-CN.md#arxiv-2612.17132)
+- 收录历史: [2026-12-11 (v1, new)](../daily/2026-12-11.zh-CN.md#arxiv-2612.17132)
+
+WM4VLA 在已提交动作执行期间先用蒸馏世界模型预测下一分块开始时的观测，再让 VLA 规划。
+
+## Diagnose Before You Distill: Few-Step World-Action Models Without Training
+
+- [arXiv 2612.17052](https://arxiv.org/abs/2612.17052) · v1 · [最新归档](../daily/2026-12-11.zh-CN.md#arxiv-2612.17052)
+- 收录历史: [2026-12-11 (v1, new)](../daily/2026-12-11.zh-CN.md#arxiv-2612.17052)
+
+论文先诊断少步去噪中的条件错误，再校正推理条件，无需额外网络调用。
+
+## Think Like Doctor Strange: Marginalizing over Imagined Futures in Latent World-Action Models
+
+- [arXiv 2612.16972](https://arxiv.org/abs/2612.16972) · v1 · [最新归档](../daily/2026-12-11.zh-CN.md#arxiv-2612.16972)
+- 收录历史: [2026-12-11 (v1, new)](../daily/2026-12-11.zh-CN.md#arxiv-2612.16972)
+
+MIRAI 用无动作视频预训练潜空间 WAM，测试时汇总多个可能未来，而非依赖单次采样。
+
+## When Good Plans Rank Low: A Geometry-Guided Planner for Visual World Models
+
+- [arXiv 2612.16738](https://arxiv.org/abs/2612.16738) · v1 · [最新归档](../daily/2026-12-11.zh-CN.md#arxiv-2612.16738)
+- 收录历史: [2026-12-11 (v1, new)](../daily/2026-12-11.zh-CN.md#arxiv-2612.16738)
+
+在冻结视觉世界模型的几何敏感子空间中给候选路径排序，并做短时域重规划。
+
+## ResWAM: Causal Tracing and Restoring of Action Errors in Adversarial World Action Models
+
+- [arXiv 2612.16481](https://arxiv.org/abs/2612.16481) · v1 · [最新归档](../daily/2026-12-11.zh-CN.md#arxiv-2612.16481)
+- 收录历史: [2026-12-11 (v1, new)](../daily/2026-12-11.zh-CN.md#arxiv-2612.16481)
+
+ResWAM 通过因果激活恢复研究高效世界动作模型在视觉扰动下的动作错误。
+
+## GeoAlign-WAM: A 4D World Action Model for Generalizable and Robust Robot Manipulation Using Video Foundation Prior
+
+- [arXiv 2612.16256](https://arxiv.org/abs/2612.16256) · v1 · [最新归档](../daily/2026-12-11.zh-CN.md#arxiv-2612.16256)
+- 收录历史: [2026-12-11 (v1, new)](../daily/2026-12-11.zh-CN.md#arxiv-2612.16256)
+
+GeoAlign-WAM 结合 RGB 与机器人基座坐标系点图，并用未来隐变量上的训练期辅助动作监督对齐空间预测与控制。
+
+## Learning Latent Skills for Hierarchical World Models
+
+- [arXiv 2612.16244](https://arxiv.org/abs/2612.16244) · v1 · [最新归档](../daily/2026-12-11.zh-CN.md#arxiv-2612.16244)
+- 收录历史: [2026-12-11 (v1, new)](../daily/2026-12-11.zh-CN.md#arxiv-2612.16244)
+
+WISH 在分层潜动作世界模型中把视频潜技能与语言、变长分段对齐。
+
+## ExFlow: Learning Executable Control Plans through Rollout-Grounded Training across Diverse World Models
+
+- [arXiv 2612.16079](https://arxiv.org/abs/2612.16079) · v1 · [最新归档](../daily/2026-12-11.zh-CN.md#arxiv-2612.16079)
+- 收录历史: [2026-12-11 (v1, new)](../daily/2026-12-11.zh-CN.md#arxiv-2612.16079)
+
+ExFlow 先通过滚动预测学习可执行规划接口，再训练目标条件流，为冻结的视觉世界模型生成候选计划。
+
+## WorldSimProbe: Diagnosing Simulator Faithfulness in Action-Conditioned World Models for Embodied Manipulation
+
+- [arXiv 2608.09298](https://arxiv.org/abs/2608.09298) · v2 · [最新归档](../daily/2026-12-11.zh-CN.md#arxiv-2608.09298)
+- 收录历史: [2026-12-11 (v2, revised)](../daily/2026-12-11.zh-CN.md#arxiv-2608.09298)
+
+v2 加入针对性训练干预，并扩展仿真保真度测试的下游策略评估。
+
+## C$^3$ache: Accelerating World Action Models with Cross Inference Chunk Cache
+
+- [arXiv 2606.08962](https://arxiv.org/abs/2606.08962) · v2 · [最新归档](../daily/2026-12-11.zh-CN.md#arxiv-2606.08962)
+- 收录历史: [2026-12-11 (v2, revised)](../daily/2026-12-11.zh-CN.md#arxiv-2606.08962)
+
+v2 将跨分块推理缓存测试从 Fast-WAM 扩展到 DreamZero 和 StarWAM。
 
 ## Steer-S1: Scaling World-Action Models via Steerability Pretraining
 

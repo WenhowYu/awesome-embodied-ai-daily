@@ -2,7 +2,70 @@
 
 [English](vla.md) | [简体中文](vla.zh-CN.md) | [所有主题](README.zh-CN.md)
 
-519 篇独立论文。以下为导航摘要；完整数值、实验限制与代码状态见每日归档。
+527 篇独立论文。以下为导航摘要；完整数值、实验限制与代码状态见每日归档。
+
+## DoS-VLA: Distilling Optimized Safety Policies into Vision-Language-Action Models
+
+- [arXiv 2612.17024](https://arxiv.org/abs/2612.17024) · v1 · [最新归档](../daily/2026-12-11.zh-CN.md#arxiv-2612.17024)
+- 收录历史: [2026-12-11 (v1, new)](../daily/2026-12-11.zh-CN.md#arxiv-2612.17024)
+
+DoS-VLA 通过事件感知采样蒸馏特权自适应安全教师的动作，学生部署时不需优化器。
+
+## MiDiVLA: Pretraining Vision-Language-Action Models with Multi-Scale Decoupled Latent Actions from Internet Videos
+
+- [arXiv 2612.16918](https://arxiv.org/abs/2612.16918) · v1 · [最新归档](../daily/2026-12-11.zh-CN.md#arxiv-2612.16918)
+- 收录历史: [2026-12-11 (v1, new)](../daily/2026-12-11.zh-CN.md#arxiv-2612.16918)
+
+MiDiVLA 从无标签视频学习多尺度潜动作伪标签，再用机器人数据适配。
+
+## FocalRoute: Where to Focus, What to Preserve for Visual Token Compression in Vision-Language-Action Models
+
+- [arXiv 2612.16444](https://arxiv.org/abs/2612.16444) · v1 · [最新归档](../daily/2026-12-11.zh-CN.md#arxiv-2612.16444)
+- 收录历史: [2026-12-11 (v1, new)](../daily/2026-12-11.zh-CN.md#arxiv-2612.16444)
+
+FocalRoute 在固定多视角视觉预算内，同时保留局部细节 token 和汇聚场景上下文。
+
+## STARFlow Policy: Learning Robot Actions with Normalizing Flows
+
+- [arXiv 2612.16334](https://arxiv.org/abs/2612.16334) · v1 · [最新归档](../daily/2026-12-11.zh-CN.md#arxiv-2612.16334)
+- 收录历史: [2026-12-11 (v1, new)](../daily/2026-12-11.zh-CN.md#arxiv-2612.16334)
+
+STARFlow 为采样的计划与连续动作分块建模可计算的联合似然，支持对两者做奖励微调。
+
+## SAVER: Leveraging Successful Demonstrations for Anomaly Diagnosis and Factor-Guided VLA Execution Recovery
+
+- [arXiv 2612.16278](https://arxiv.org/abs/2612.16278) · v1 · [最新归档](../daily/2026-12-11.zh-CN.md#arxiv-2612.16278)
+- 收录历史: [2026-12-11 (v1, new)](../daily/2026-12-11.zh-CN.md#arxiv-2612.16278)
+
+SAVER 从成功示教学习执行一致性与各物理因素偏差，再从成功经验中选择局部纠正目标。
+
+## Visual State-Attention Stagnation for Detecting and Escaping VLA Failures
+
+- [arXiv 2612.16143](https://arxiv.org/abs/2612.16143) · v1 · [最新归档](../daily/2026-12-11.zh-CN.md#arxiv-2612.16143)
+- 收录历史: [2026-12-11 (v1, new)](../daily/2026-12-11.zh-CN.md#arxiv-2612.16143)
+
+无需训练的检测器跟踪视觉状态及动作相关注意力的停滞，并通过放大当前视觉信息干预策略。
+
+## How Far Next: Interaction-Guided Adaptive Action Chunking for Vision-Language-Action Policies
+
+- [arXiv 2612.16123](https://arxiv.org/abs/2612.16123) · v1 · [最新归档](../daily/2026-12-11.zh-CN.md#arxiv-2612.16123)
+- 收录历史: [2026-12-11 (v1, new)](../daily/2026-12-11.zh-CN.md#arxiv-2612.16123)
+
+IGAC 用候选动作分歧设定初始执行长度，再结合腕视角和夹爪反馈自适应调整。
+
+## Edge-Expert VLA: Efficient Multi-View Integration for Vision-Language-Action Models
+
+- [arXiv 2612.15996](https://arxiv.org/abs/2612.15996) · v1 · [最新归档](../daily/2026-12-11.zh-CN.md#arxiv-2612.15996)
+- 收录历史: [2026-12-11 (v1, new)](../daily/2026-12-11.zh-CN.md#arxiv-2612.15996)
+
+EE-VLA 给每个额外相机配置紧凑专家，直接为动作模块提供条件而不经过大 VLM。
+
+## Human Demonstrations and RL Data Yield Different Chunking Effectiveness: Activity Sparsity as a Key Indicato
+
+- [arXiv 2612.15903](https://arxiv.org/abs/2612.15903) · v1 · [最新归档](../daily/2026-12-11.zh-CN.md#arxiv-2612.15903)
+- 收录历史: [2026-12-11 (v1, new)](../daily/2026-12-11.zh-CN.md#arxiv-2612.15903)
+
+研究把动作分块的收益与各动作维度持续不动作的时间联系起来。
 
 ## RoboLive: Real-Time Robot Manipulation with Vision Language Models through Latent Grounding
 
@@ -1592,13 +1655,6 @@ ESI通过LLM-VLA师生自改进循环收集成功经验，改善任务执行。
 - 收录历史: [2026-11-16 (v1, new)](../daily/2026-11-16.zh-CN.md#arxiv-2611.17566)
 
 将VLM对物体间危险关系的判断落地为任务条件化三维风险场，用于调整名义机器人运动。
-
-## Agentic-Teacher: An Agentic Data Engine for Failure-Driven VLA Post-Training
-
-- [arXiv 2611.17394](https://arxiv.org/abs/2611.17394) · v1 · [最新归档](../daily/2026-11-16.zh-CN.md#arxiv-2611.17394)
-- 收录历史: [2026-11-16 (v1, new)](../daily/2026-11-16.zh-CN.md#arxiv-2611.17394)
-
-Agentic-Teacher将VLA失败轨迹转为可执行代码教师示范，用于策略后训练。
 
 ## The Missing Touch: Sensing and Displaying Localized Contact Geometry Brings Teleoperation Closer to Human Dexterity
 

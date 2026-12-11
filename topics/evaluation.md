@@ -2,7 +2,49 @@
 
 [English](evaluation.md) | [简体中文](evaluation.zh-CN.md) | [All topics](README.md)
 
-814 unique papers. These are navigation summaries; consult the daily entries for full metrics, caveats, and code status.
+819 unique papers. These are navigation summaries; consult the daily entries for full metrics, caveats, and code status.
+
+## The Vase Test: When Honest Work Fails the Check in Robot-Use Agents
+
+- [arXiv 2612.17223](https://arxiv.org/abs/2612.17223) · v1 · [Latest entry](../daily/2026-12-11.md#arxiv-2612.17223)
+- Coverage history: [2026-12-11 (v1, new)](../daily/2026-12-11.md#arxiv-2612.17223)
+
+The Vase Test measures what simulated robot-use agents do when task score, feasible work and operator intent are misaligned.
+
+## MIRACLE: A Benchmark for Robot Imitation from Actionless Demonstrations under Embodiment Shift
+
+- [arXiv 2612.16936](https://arxiv.org/abs/2612.16936) · v1 · [Latest entry](../daily/2026-12-11.md#arxiv-2612.16936)
+- Coverage history: [2026-12-11 (v1, new)](../daily/2026-12-11.md#arxiv-2612.16936)
+
+MIRACLE evaluates imitation from actionless demonstrations across bodies and environments, including contact-sensitive physical tasks.
+
+## PhAIL: Real-Robot Policy Benchmarking from First Principles
+
+- [arXiv 2612.16633](https://arxiv.org/abs/2612.16633) · v1 · [Latest entry](../daily/2026-12-11.md#arxiv-2612.16633)
+- Coverage history: [2026-12-11 (v1, new)](../daily/2026-12-11.md#arxiv-2612.16633)
+
+PhAIL compares VLA, video/world-action systems, generalist agents and teleoperation on a common physical completion scale.
+
+## When Does Tracking Error Matter in UMI? An Empirical Study of Pose Noise and Manipulation Performance
+
+- [arXiv 2612.16040](https://arxiv.org/abs/2612.16040) · v1 · [Latest entry](../daily/2026-12-11.md#arxiv-2612.16040)
+- Coverage history: [2026-12-11 (v1, new)](../daily/2026-12-11.md#arxiv-2612.16040)
+
+The study records identical motions with several pose trackers and measures sensitivity of imitation policies to pose noise.
+
+## FoosBench: A Real-Robot Adversarial Benchmark
+
+- [arXiv 2612.15836](https://arxiv.org/abs/2612.15836) · v1 · [Latest entry](../daily/2026-12-11.md#arxiv-2612.15836)
+- Coverage history: [2026-12-11 (v1, new)](../daily/2026-12-11.md#arxiv-2612.15836)
+
+FoosBench measures reactive robot policies with an automated physical foosball table, using game Elo and language-instruction challenges.
+
+## When Does a Small VLA Pay Off? A Controlled Study of SmolVLA and Diffusion Policy on PushT
+
+- [arXiv 2612.05650](https://arxiv.org/abs/2612.05650) · v2 · [Latest entry](../daily/2026-12-11.md#arxiv-2612.05650)
+- Coverage history: [2026-12-04 (v1, new)](../daily/2026-12-04.md#arxiv-2612.05650) · [2026-12-11 (v2, revised)](../daily/2026-12-11.md#arxiv-2612.05650)
+
+v2 adds simulated ALOHA cube transfer and resolution/blur interventions to the controlled small-VLA comparison.
 
 ## RobotArena$\infty$ 360: Open-World Robot Evaluation with Simulation-Native Agentic Scoring
 
@@ -227,13 +269,6 @@ v2 adds experiments isolating contributions from model modules, attention reweig
 - Coverage history: [2026-12-04 (v1, new)](../daily/2026-12-04.md#arxiv-2612.06308)
 
 WAIT learns temporal failure signals from interactions among internal VLA attention, value and hidden-state features.
-
-## When Does a Small VLA Pay Off? A Controlled Study of SmolVLA and Diffusion Policy on PushT
-
-- [arXiv 2612.05650](https://arxiv.org/abs/2612.05650) · v1 · [Latest entry](../daily/2026-12-04.md#arxiv-2612.05650)
-- Coverage history: [2026-12-04 (v1, new)](../daily/2026-12-04.md#arxiv-2612.05650)
-
-The study compares SmolVLA and scratch Diffusion Policy on matched PushT starts and evaluates sensitivity to training-budget definition.
 
 ## Evidence-Grounded Trajectory Diagnosis for Robot Harness Improvement
 

@@ -2,7 +2,77 @@
 
 [English](world-models.md) | [简体中文](world-models.zh-CN.md) | [All topics](README.md)
 
-644 unique papers. These are navigation summaries; consult the daily entries for full metrics, caveats, and code status.
+654 unique papers. These are navigation summaries; consult the daily entries for full metrics, caveats, and code status.
+
+## Real-Time VLAs with World Model Foresight
+
+- [arXiv 2612.17132](https://arxiv.org/abs/2612.17132) · v1 · [Latest entry](../daily/2026-12-11.md#arxiv-2612.17132)
+- Coverage history: [2026-12-11 (v1, new)](../daily/2026-12-11.md#arxiv-2612.17132)
+
+WM4VLA forecasts the observation at the next chunk's execution time, with a distilled world model that runs before the VLA while committed actions execute.
+
+## Diagnose Before You Distill: Few-Step World-Action Models Without Training
+
+- [arXiv 2612.17052](https://arxiv.org/abs/2612.17052) · v1 · [Latest entry](../daily/2026-12-11.md#arxiv-2612.17052)
+- Coverage history: [2026-12-11 (v1, new)](../daily/2026-12-11.md#arxiv-2612.17052)
+
+The paper diagnoses conditioning errors at reduced denoising steps before distillation, then corrects inference-time conditioning without extra network calls.
+
+## Think Like Doctor Strange: Marginalizing over Imagined Futures in Latent World-Action Models
+
+- [arXiv 2612.16972](https://arxiv.org/abs/2612.16972) · v1 · [Latest entry](../daily/2026-12-11.md#arxiv-2612.16972)
+- Coverage history: [2026-12-11 (v1, new)](../daily/2026-12-11.md#arxiv-2612.16972)
+
+MIRAI learns a latent WAM from actionless video and aggregates multiple possible futures at test time instead of committing to one sample.
+
+## When Good Plans Rank Low: A Geometry-Guided Planner for Visual World Models
+
+- [arXiv 2612.16738](https://arxiv.org/abs/2612.16738) · v1 · [Latest entry](../daily/2026-12-11.md#arxiv-2612.16738)
+- Coverage history: [2026-12-11 (v1, new)](../daily/2026-12-11.md#arxiv-2612.16738)
+
+A frozen visual world model is queried in a geometry-sensitive subspace to rank candidate paths and guide short-horizon replanning.
+
+## ResWAM: Causal Tracing and Restoring of Action Errors in Adversarial World Action Models
+
+- [arXiv 2612.16481](https://arxiv.org/abs/2612.16481) · v1 · [Latest entry](../daily/2026-12-11.md#arxiv-2612.16481)
+- Coverage history: [2026-12-11 (v1, new)](../daily/2026-12-11.md#arxiv-2612.16481)
+
+ResWAM uses causal activation restoration to study why efficient world-action models make errors under visual perturbations.
+
+## GeoAlign-WAM: A 4D World Action Model for Generalizable and Robust Robot Manipulation Using Video Foundation Prior
+
+- [arXiv 2612.16256](https://arxiv.org/abs/2612.16256) · v1 · [Latest entry](../daily/2026-12-11.md#arxiv-2612.16256)
+- Coverage history: [2026-12-11 (v1, new)](../daily/2026-12-11.md#arxiv-2612.16256)
+
+GeoAlign-WAM uses RGB and base-frame pointmaps, plus training-only future-latent action supervision, to align spatial prediction with control.
+
+## Learning Latent Skills for Hierarchical World Models
+
+- [arXiv 2612.16244](https://arxiv.org/abs/2612.16244) · v1 · [Latest entry](../daily/2026-12-11.md#arxiv-2612.16244)
+- Coverage history: [2026-12-11 (v1, new)](../daily/2026-12-11.md#arxiv-2612.16244)
+
+WISH aligns video-derived latent skills with language and variable-length segmentation in a hierarchical latent-action world model.
+
+## ExFlow: Learning Executable Control Plans through Rollout-Grounded Training across Diverse World Models
+
+- [arXiv 2612.16079](https://arxiv.org/abs/2612.16079) · v1 · [Latest entry](../daily/2026-12-11.md#arxiv-2612.16079)
+- Coverage history: [2026-12-11 (v1, new)](../daily/2026-12-11.md#arxiv-2612.16079)
+
+ExFlow trains a rollout-grounded executable plan interface and then a goal-conditioned flow that proposes candidate plans to frozen visual world models.
+
+## WorldSimProbe: Diagnosing Simulator Faithfulness in Action-Conditioned World Models for Embodied Manipulation
+
+- [arXiv 2608.09298](https://arxiv.org/abs/2608.09298) · v2 · [Latest entry](../daily/2026-12-11.md#arxiv-2608.09298)
+- Coverage history: [2026-12-11 (v2, revised)](../daily/2026-12-11.md#arxiv-2608.09298)
+
+v2 adds targeted training interventions and expands downstream policy evaluation for the simulator-fidelity tests.
+
+## C$^3$ache: Accelerating World Action Models with Cross Inference Chunk Cache
+
+- [arXiv 2606.08962](https://arxiv.org/abs/2606.08962) · v2 · [Latest entry](../daily/2026-12-11.md#arxiv-2606.08962)
+- Coverage history: [2026-12-11 (v2, revised)](../daily/2026-12-11.md#arxiv-2606.08962)
+
+v2 expands cross-chunk inference caching tests from Fast-WAM to DreamZero and StarWAM.
 
 ## Steer-S1: Scaling World-Action Models via Steerability Pretraining
 

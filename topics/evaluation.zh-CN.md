@@ -2,7 +2,49 @@
 
 [English](evaluation.md) | [简体中文](evaluation.zh-CN.md) | [所有主题](README.zh-CN.md)
 
-814 篇独立论文。以下为导航摘要；完整数值、实验限制与代码状态见每日归档。
+819 篇独立论文。以下为导航摘要；完整数值、实验限制与代码状态见每日归档。
+
+## The Vase Test: When Honest Work Fails the Check in Robot-Use Agents
+
+- [arXiv 2612.17223](https://arxiv.org/abs/2612.17223) · v1 · [最新归档](../daily/2026-12-11.zh-CN.md#arxiv-2612.17223)
+- 收录历史: [2026-12-11 (v1, new)](../daily/2026-12-11.zh-CN.md#arxiv-2612.17223)
+
+The Vase Test 评估当任务分数、实际可行性与操作者意图不一致时，仿真机器人代理的行为。
+
+## MIRACLE: A Benchmark for Robot Imitation from Actionless Demonstrations under Embodiment Shift
+
+- [arXiv 2612.16936](https://arxiv.org/abs/2612.16936) · v1 · [最新归档](../daily/2026-12-11.zh-CN.md#arxiv-2612.16936)
+- 收录历史: [2026-12-11 (v1, new)](../daily/2026-12-11.zh-CN.md#arxiv-2612.16936)
+
+MIRACLE 评估从无动作示教中学习并跨本体、跨环境迁移，含接触敏感的真机任务。
+
+## PhAIL: Real-Robot Policy Benchmarking from First Principles
+
+- [arXiv 2612.16633](https://arxiv.org/abs/2612.16633) · v1 · [最新归档](../daily/2026-12-11.zh-CN.md#arxiv-2612.16633)
+- 收录历史: [2026-12-11 (v1, new)](../daily/2026-12-11.zh-CN.md#arxiv-2612.16633)
+
+PhAIL 用统一真机完成度量表比较 VLA、视频/世界动作模型、通用代理和人工遥操作。
+
+## When Does Tracking Error Matter in UMI? An Empirical Study of Pose Noise and Manipulation Performance
+
+- [arXiv 2612.16040](https://arxiv.org/abs/2612.16040) · v1 · [最新归档](../daily/2026-12-11.zh-CN.md#arxiv-2612.16040)
+- 收录历史: [2026-12-11 (v1, new)](../daily/2026-12-11.zh-CN.md#arxiv-2612.16040)
+
+研究用多种位姿追踪器同步记录相同运动，并测量模仿策略对位姿噪声的敏感性。
+
+## FoosBench: A Real-Robot Adversarial Benchmark
+
+- [arXiv 2612.15836](https://arxiv.org/abs/2612.15836) · v1 · [最新归档](../daily/2026-12-11.zh-CN.md#arxiv-2612.15836)
+- 收录历史: [2026-12-11 (v1, new)](../daily/2026-12-11.zh-CN.md#arxiv-2612.15836)
+
+FoosBench 用自动化真机桌上足球台评测反应式机器人策略，分别考察对战 Elo 和语言指令执行。
+
+## When Does a Small VLA Pay Off? A Controlled Study of SmolVLA and Diffusion Policy on PushT
+
+- [arXiv 2612.05650](https://arxiv.org/abs/2612.05650) · v2 · [最新归档](../daily/2026-12-11.zh-CN.md#arxiv-2612.05650)
+- 收录历史: [2026-12-04 (v1, new)](../daily/2026-12-04.zh-CN.md#arxiv-2612.05650) · [2026-12-11 (v2, revised)](../daily/2026-12-11.zh-CN.md#arxiv-2612.05650)
+
+v2 在小型 VLA 受控对比中新增 ALOHA 仿真方块交接及分辨率和模糊干预。
 
 ## RobotArena$\infty$ 360: Open-World Robot Evaluation with Simulation-Native Agentic Scoring
 
@@ -227,13 +269,6 @@ v2 增加了模型模块移植、注意力重加权及按阶段替换故障相�
 - 收录历史: [2026-12-04 (v1, new)](../daily/2026-12-04.zh-CN.md#arxiv-2612.06308)
 
 WAIT 从 VLA 内部注意力、值向量和隐藏状态之间的关系学习时序失败信号。
-
-## When Does a Small VLA Pay Off? A Controlled Study of SmolVLA and Diffusion Policy on PushT
-
-- [arXiv 2612.05650](https://arxiv.org/abs/2612.05650) · v1 · [最新归档](../daily/2026-12-04.zh-CN.md#arxiv-2612.05650)
-- 收录历史: [2026-12-04 (v1, new)](../daily/2026-12-04.zh-CN.md#arxiv-2612.05650)
-
-该工作用匹配的 PushT 初始状态比较 SmolVLA 与从头训练的 Diffusion Policy，并检查训练预算定义的影响。
 
 ## Evidence-Grounded Trajectory Diagnosis for Robot Harness Improvement
 

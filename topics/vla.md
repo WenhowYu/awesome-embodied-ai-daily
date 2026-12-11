@@ -2,7 +2,70 @@
 
 [English](vla.md) | [简体中文](vla.zh-CN.md) | [All topics](README.md)
 
-519 unique papers. These are navigation summaries; consult the daily entries for full metrics, caveats, and code status.
+527 unique papers. These are navigation summaries; consult the daily entries for full metrics, caveats, and code status.
+
+## DoS-VLA: Distilling Optimized Safety Policies into Vision-Language-Action Models
+
+- [arXiv 2612.17024](https://arxiv.org/abs/2612.17024) · v1 · [Latest entry](../daily/2026-12-11.md#arxiv-2612.17024)
+- Coverage history: [2026-12-11 (v1, new)](../daily/2026-12-11.md#arxiv-2612.17024)
+
+DoS-VLA distills actions from a privileged adaptive safety teacher using event-aware sampling, without requiring the optimizer at student deployment.
+
+## MiDiVLA: Pretraining Vision-Language-Action Models with Multi-Scale Decoupled Latent Actions from Internet Videos
+
+- [arXiv 2612.16918](https://arxiv.org/abs/2612.16918) · v1 · [Latest entry](../daily/2026-12-11.md#arxiv-2612.16918)
+- Coverage history: [2026-12-11 (v1, new)](../daily/2026-12-11.md#arxiv-2612.16918)
+
+MiDiVLA learns multi-scale latent action pseudo-labels from unlabeled video, then adapts to robot data.
+
+## FocalRoute: Where to Focus, What to Preserve for Visual Token Compression in Vision-Language-Action Models
+
+- [arXiv 2612.16444](https://arxiv.org/abs/2612.16444) · v1 · [Latest entry](../daily/2026-12-11.md#arxiv-2612.16444)
+- Coverage history: [2026-12-11 (v1, new)](../daily/2026-12-11.md#arxiv-2612.16444)
+
+FocalRoute jointly selects detailed tokens and aggregates context under a fixed visual budget across views.
+
+## STARFlow Policy: Learning Robot Actions with Normalizing Flows
+
+- [arXiv 2612.16334](https://arxiv.org/abs/2612.16334) · v1 · [Latest entry](../daily/2026-12-11.md#arxiv-2612.16334)
+- Coverage history: [2026-12-11 (v1, new)](../daily/2026-12-11.md#arxiv-2612.16334)
+
+STARFlow uses a tractable joint likelihood for sampled plans and continuous action chunks, permitting reward fine-tuning of both.
+
+## SAVER: Leveraging Successful Demonstrations for Anomaly Diagnosis and Factor-Guided VLA Execution Recovery
+
+- [arXiv 2612.16278](https://arxiv.org/abs/2612.16278) · v1 · [Latest entry](../daily/2026-12-11.md#arxiv-2612.16278)
+- Coverage history: [2026-12-11 (v1, new)](../daily/2026-12-11.md#arxiv-2612.16278)
+
+SAVER learns execution consistency and factor-specific deviations from successful demonstrations, then selects local corrections from those demonstrations.
+
+## Visual State-Attention Stagnation for Detecting and Escaping VLA Failures
+
+- [arXiv 2612.16143](https://arxiv.org/abs/2612.16143) · v1 · [Latest entry](../daily/2026-12-11.md#arxiv-2612.16143)
+- Coverage history: [2026-12-11 (v1, new)](../daily/2026-12-11.md#arxiv-2612.16143)
+
+A training-free detector tracks stagnation in visual state and action-related attention; a matching intervention amplifies current visual evidence.
+
+## How Far Next: Interaction-Guided Adaptive Action Chunking for Vision-Language-Action Policies
+
+- [arXiv 2612.16123](https://arxiv.org/abs/2612.16123) · v1 · [Latest entry](../daily/2026-12-11.md#arxiv-2612.16123)
+- Coverage history: [2026-12-11 (v1, new)](../daily/2026-12-11.md#arxiv-2612.16123)
+
+IGAC combines disagreement among candidate actions with wrist images and gripper feedback to adapt how much of a chunk is executed.
+
+## Edge-Expert VLA: Efficient Multi-View Integration for Vision-Language-Action Models
+
+- [arXiv 2612.15996](https://arxiv.org/abs/2612.15996) · v1 · [Latest entry](../daily/2026-12-11.md#arxiv-2612.15996)
+- Coverage history: [2026-12-11 (v1, new)](../daily/2026-12-11.md#arxiv-2612.15996)
+
+EE-VLA encodes each extra camera with a compact expert that conditions the action expert without entering the large VLM.
+
+## Human Demonstrations and RL Data Yield Different Chunking Effectiveness: Activity Sparsity as a Key Indicato
+
+- [arXiv 2612.15903](https://arxiv.org/abs/2612.15903) · v1 · [Latest entry](../daily/2026-12-11.md#arxiv-2612.15903)
+- Coverage history: [2026-12-11 (v1, new)](../daily/2026-12-11.md#arxiv-2612.15903)
+
+The study connects the usefulness of action chunking to how long action dimensions remain inactive.
 
 ## RoboLive: Real-Time Robot Manipulation with Vision Language Models through Latent Grounding
 
@@ -1592,13 +1655,6 @@ Makes robotic safety constraints explicit in a textual library, with applicabili
 - Coverage history: [2026-11-16 (v1, new)](../daily/2026-11-16.md#arxiv-2611.17566)
 
 Grounds VLM object-pair hazard judgments into task-conditioned 3D risk fields that modify nominal robot motion.
-
-## Agentic-Teacher: An Agentic Data Engine for Failure-Driven VLA Post-Training
-
-- [arXiv 2611.17394](https://arxiv.org/abs/2611.17394) · v1 · [Latest entry](../daily/2026-11-16.md#arxiv-2611.17394)
-- Coverage history: [2026-11-16 (v1, new)](../daily/2026-11-16.md#arxiv-2611.17394)
-
-Agentic-Teacher turns failed VLA rollouts into executable-code teacher demonstrations for post-training.
 
 ## The Missing Touch: Sensing and Displaying Localized Contact Geometry Brings Teleoperation Closer to Human Dexterity
 

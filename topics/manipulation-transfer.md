@@ -2,7 +2,56 @@
 
 [English](manipulation-transfer.md) | [简体中文](manipulation-transfer.zh-CN.md) | [All topics](README.md)
 
-783 unique papers. These are navigation summaries; consult the daily entries for full metrics, caveats, and code status.
+790 unique papers. These are navigation summaries; consult the daily entries for full metrics, caveats, and code status.
+
+## Generative Action Synthesis: Inferring Robot Actions from Kinematic Demonstrations
+
+- [arXiv 2612.17334](https://arxiv.org/abs/2612.17334) · v1 · [Latest entry](../daily/2026-12-11.md#arxiv-2612.17334)
+- Coverage history: [2026-12-11 (v1, new)](../daily/2026-12-11.md#arxiv-2612.17334)
+
+GAS estimates differences between observed hand states and commanded joint targets, then synthesizes actions for kinematic-only demonstrations.
+
+## TouchMeter: Grounding Robotic Reward Models in Physical Interaction Events
+
+- [arXiv 2612.17163](https://arxiv.org/abs/2612.17163) · v1 · [Latest entry](../daily/2026-12-11.md#arxiv-2612.17163)
+- Coverage history: [2026-12-11 (v1, new)](../daily/2026-12-11.md#arxiv-2612.17163)
+
+TouchMeter grounds robotic reward in contact-related events extracted from tactile changes or gripper transitions.
+
+## REVEAL: Agentic In-Hand Manipulation for Visual Exploration
+
+- [arXiv 2612.16866](https://arxiv.org/abs/2612.16866) · v1 · [Latest entry](../daily/2026-12-11.md#arxiv-2612.16866)
+- Coverage history: [2026-12-11 (v1, new)](../daily/2026-12-11.md#arxiv-2612.16866)
+
+REVEAL uses active in-hand motion and new observations to expose previously unseen parts of a manipulated object.
+
+## REUSE: REgrasping for USE in Task-Conditioned In-Hand Manipulation
+
+- [arXiv 2612.16579](https://arxiv.org/abs/2612.16579) · v1 · [Latest entry](../daily/2026-12-11.md#arxiv-2612.16579)
+- Coverage history: [2026-12-11 (v1, new)](../daily/2026-12-11.md#arxiv-2612.16579)
+
+REUSE uses object and wrist evidence to plan regrasping for a specific subsequent tool use.
+
+## LabFixer: A Policy-Agnostic Execution Framework for Reliable Embodied Manipulation in Biomedical Laboratories
+
+- [arXiv 2612.16223](https://arxiv.org/abs/2612.16223) · v1 · [Latest entry](../daily/2026-12-11.md#arxiv-2612.16223)
+- Coverage history: [2026-12-11 (v1, new)](../daily/2026-12-11.md#arxiv-2612.16223)
+
+LabFixer builds measurable RGB-D locators and uses separate monitoring and correction around existing manipulation policies.
+
+## OnCue: Reusing a Humanoid Whole-Body Policy for Precision Manipulation
+
+- [arXiv 2612.16075](https://arxiv.org/abs/2612.16075) · v1 · [Latest entry](../daily/2026-12-11.md#arxiv-2612.16075)
+- Coverage history: [2026-12-11 (v1, new)](../daily/2026-12-11.md#arxiv-2612.16075)
+
+OnCue compensates for arm-command-induced joint responses in the feedback to a frozen whole-body policy, while retaining physical IMU feedback.
+
+## Harness4D: Closed-Loop 4D Perception, Physical Verification, and Interaction-Specific Refinement for Agentic Monocular Real2Sim
+
+- [arXiv 2612.08678](https://arxiv.org/abs/2612.08678) · v2 · [Latest entry](../daily/2026-12-11.md#arxiv-2612.08678)
+- Coverage history: [2026-12-11 (v2, revised)](../daily/2026-12-11.md#arxiv-2612.08678)
+
+v2 expands the verification and evaluation of generated 4D scene programs, including explicit solid containment checks and full-timeline threshold audits.
 
 ## PRESAGE: Predictive RErouting for Safe Action GEneration
 

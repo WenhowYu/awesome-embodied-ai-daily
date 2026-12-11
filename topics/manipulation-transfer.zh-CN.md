@@ -2,7 +2,56 @@
 
 [English](manipulation-transfer.md) | [简体中文](manipulation-transfer.zh-CN.md) | [所有主题](README.zh-CN.md)
 
-783 篇独立论文。以下为导航摘要；完整数值、实验限制与代码状态见每日归档。
+790 篇独立论文。以下为导航摘要；完整数值、实验限制与代码状态见每日归档。
+
+## Generative Action Synthesis: Inferring Robot Actions from Kinematic Demonstrations
+
+- [arXiv 2612.17334](https://arxiv.org/abs/2612.17334) · v1 · [最新归档](../daily/2026-12-11.zh-CN.md#arxiv-2612.17334)
+- 收录历史: [2026-12-11 (v1, new)](../daily/2026-12-11.zh-CN.md#arxiv-2612.17334)
+
+GAS 学习观测手部状态与关节控制目标之间的差值，为只有运动学记录的示教合成动作。
+
+## TouchMeter: Grounding Robotic Reward Models in Physical Interaction Events
+
+- [arXiv 2612.17163](https://arxiv.org/abs/2612.17163) · v1 · [最新归档](../daily/2026-12-11.zh-CN.md#arxiv-2612.17163)
+- 收录历史: [2026-12-11 (v1, new)](../daily/2026-12-11.zh-CN.md#arxiv-2612.17163)
+
+TouchMeter 将机器人奖励与接触事件对齐，从触觉变化或夹爪状态切换提取监督。
+
+## REVEAL: Agentic In-Hand Manipulation for Visual Exploration
+
+- [arXiv 2612.16866](https://arxiv.org/abs/2612.16866) · v1 · [最新归档](../daily/2026-12-11.zh-CN.md#arxiv-2612.16866)
+- 收录历史: [2026-12-11 (v1, new)](../daily/2026-12-11.zh-CN.md#arxiv-2612.16866)
+
+REVEAL 用主动手内运动和新观测看清被操作物体原本不可见的部分。
+
+## REUSE: REgrasping for USE in Task-Conditioned In-Hand Manipulation
+
+- [arXiv 2612.16579](https://arxiv.org/abs/2612.16579) · v1 · [最新归档](../daily/2026-12-11.zh-CN.md#arxiv-2612.16579)
+- 收录历史: [2026-12-11 (v1, new)](../daily/2026-12-11.zh-CN.md#arxiv-2612.16579)
+
+REUSE 用物体信息与腕视角为后续特定工具用途规划重抓。
+
+## LabFixer: A Policy-Agnostic Execution Framework for Reliable Embodied Manipulation in Biomedical Laboratories
+
+- [arXiv 2612.16223](https://arxiv.org/abs/2612.16223) · v1 · [最新归档](../daily/2026-12-11.zh-CN.md#arxiv-2612.16223)
+- 收录历史: [2026-12-11 (v1, new)](../daily/2026-12-11.zh-CN.md#arxiv-2612.16223)
+
+LabFixer 构建可测量的 RGB-D 定位器，在已有操作策略外加独立监控和纠正。
+
+## OnCue: Reusing a Humanoid Whole-Body Policy for Precision Manipulation
+
+- [arXiv 2612.16075](https://arxiv.org/abs/2612.16075) · v1 · [最新归档](../daily/2026-12-11.zh-CN.md#arxiv-2612.16075)
+- 收录历史: [2026-12-11 (v1, new)](../daily/2026-12-11.zh-CN.md#arxiv-2612.16075)
+
+OnCue 对冻结全身策略的关节反馈扣除独立臂控引起的预测响应，同时保留真实 IMU 反馈。
+
+## Harness4D: Closed-Loop 4D Perception, Physical Verification, and Interaction-Specific Refinement for Agentic Monocular Real2Sim
+
+- [arXiv 2612.08678](https://arxiv.org/abs/2612.08678) · v2 · [最新归档](../daily/2026-12-11.zh-CN.md#arxiv-2612.08678)
+- 收录历史: [2026-12-11 (v2, revised)](../daily/2026-12-11.zh-CN.md#arxiv-2612.08678)
+
+v2 扩展生成式 4D 场景程序的验证与评估，包括显式实体包含检查和完整时间轴上的阈值审计。
 
 ## PRESAGE: Predictive RErouting for Safe Action GEneration
 
