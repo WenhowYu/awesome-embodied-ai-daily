@@ -2,7 +2,77 @@
 
 [English](manipulation-transfer.md) | [简体中文](manipulation-transfer.zh-CN.md) | [All topics](README.md)
 
-790 unique papers. These are navigation summaries; consult the daily entries for full metrics, caveats, and code status.
+799 unique papers. These are navigation summaries; consult the daily entries for full metrics, caveats, and code status.
+
+## Closed-Loop Symbolic Cost Learning for Bimanual Trajectory Optimization
+
+- [arXiv 2612.18632](https://arxiv.org/abs/2612.18632) · v1 · [Latest entry](../daily/2026-12-14.md#arxiv-2612.18632)
+- Coverage history: [2026-12-14 (v1, new)](../daily/2026-12-14.md#arxiv-2612.18632)
+
+Uses an LLM to propose inspectable symbolic costs for a bimanual trajectory optimizer, then refines them from closed-loop rollouts.
+
+## SHADOW: Steering Generalist Humanoid Control through Terrain and Contact Gradients
+
+- [arXiv 2612.18505](https://arxiv.org/abs/2612.18505) · v1 · [Latest entry](../daily/2026-12-14.md#arxiv-2612.18505)
+- Coverage history: [2026-12-14 (v1, new)](../daily/2026-12-14.md#arxiv-2612.18505)
+
+Preserves gradients through terrain geometry and contact in a learned dynamics model to train humanoid tracking and recovery.
+
+## Sound2Place: Learning Gentle and Stable Robotic Placement from Contact Audio Rewards
+
+- [arXiv 2612.18391](https://arxiv.org/abs/2612.18391) · v1 · [Latest entry](../daily/2026-12-14.md#arxiv-2612.18391)
+- Coverage history: [2026-12-14 (v1, new)](../daily/2026-12-14.md#arxiv-2612.18391)
+
+Learns gentle placement using audio rewards for initial impact, repeated contacts and post-release vibration across generated and real audio.
+
+## RISC-3D: Reconstructing Interactive 3D Scenes from Real-World Captures
+
+- [arXiv 2612.18343](https://arxiv.org/abs/2612.18343) · v1 · [Latest entry](../daily/2026-12-14.md#arxiv-2612.18343)
+- Coverage history: [2026-12-14 (v1, new)](../daily/2026-12-14.md#arxiv-2612.18343)
+
+Converts multi-room radiance reconstructions into simulatable scenes with rigid, articulated and built-in objects and stable support relations.
+
+## DASH: Drifting Across SE(3) in a Single sHot
+
+- [arXiv 2612.18276](https://arxiv.org/abs/2612.18276) · v1 · [Latest entry](../daily/2026-12-14.md#arxiv-2612.18276)
+- Coverage history: [2026-12-14 (v1, new)](../daily/2026-12-14.md#arxiv-2612.18276)
+
+Extends one-step drifting generation to SE(3) using geometry-matched kernels and normalized drift estimates.
+
+## EgoReal2Sim: Generating Physically Grounded Egocentric Interactions via Self-Improving Agentic Simulation
+
+- [arXiv 2612.18100](https://arxiv.org/abs/2612.18100) · v1 · [Latest entry](../daily/2026-12-14.md#arxiv-2612.18100)
+- Coverage history: [2026-12-14 (v1, new)](../daily/2026-12-14.md#arxiv-2612.18100)
+
+Generates and verifies hand-object interactions with force labels through real-to-sim reconstruction and reusable tools revised from failures.
+
+## DiffusionPack: Offline Bin Packing with Custom Human Preferences
+
+- [arXiv 2612.18077](https://arxiv.org/abs/2612.18077) · v1 · [Latest entry](../daily/2026-12-14.md#arxiv-2612.18077)
+- Coverage history: [2026-12-14 (v1, new)](../daily/2026-12-14.md#arxiv-2612.18077)
+
+Generates full packing layouts by diffusion, projecting for feasibility while using inpainting for hard constraints and guidance for soft preferences.
+
+## DexGS: Learning Dynamic Dexterous Grasping via Large-Scale Reverse Trajectory Pre-Training
+
+- [arXiv 2612.18062](https://arxiv.org/abs/2612.18062) · v1 · [Latest entry](../daily/2026-12-14.md#arxiv-2612.18062)
+- Coverage history: [2026-12-14 (v1, new)](../daily/2026-12-14.md#arxiv-2612.18062)
+
+Synthesizes dynamic multi-finger trajectories by planning backward from verified static grasp endpoints and pretrains a grasping policy on them.
+
+## Hide, Erase, or Replace? An Empirical Study of Cross-Gripper Policy Transfer
+
+- [arXiv 2612.17795](https://arxiv.org/abs/2612.17795) · v1 · [Latest entry](../daily/2026-12-14.md#arxiv-2612.17795)
+- Coverage history: [2026-12-14 (v1, new)](../daily/2026-12-14.md#arxiv-2612.17795)
+
+Matches hidden, erased, replaced and unchanged wrist-camera imagery across gripper transfers involving distinct contact strategies.
+
+## EgoREACH: A Real-World Egocentric Dataset of Actions, Camera Trajectories, and 3D Hand Poses at Work
+
+- [arXiv 2612.17667](https://arxiv.org/abs/2612.17667) · v1 · [Latest entry](../daily/2026-12-14.md#arxiv-2612.17667)
+- Coverage history: [2026-12-14 (v1, new)](../daily/2026-12-14.md#arxiv-2612.17667)
+
+EgoREACH aligns stereo video, actions and hand poses in a shared metric frame using stereo and inertial reconstruction.
 
 ## Generative Action Synthesis: Inferring Robot Actions from Kinematic Demonstrations
 
@@ -3748,13 +3818,6 @@ DARE retrospectively corrects earlier predicted object states and reruns relatio
 - Coverage history: [2026-11-03 (v1, new)](../daily/2026-11-03.md#arxiv-2611.01748)
 
 CompliantBot trains whole-body yielding and task resumption using an interaction-force field and load-dependent reward weighting.
-
-## ODE Policy: Robot Learning via Action Dynamics, Not Actions
-
-- [arXiv 2611.01729](https://arxiv.org/abs/2611.01729) · v1 · [Latest entry](../daily/2026-11-03.md#arxiv-2611.01729)
-- Coverage history: [2026-11-03 (v1, new)](../daily/2026-11-03.md#arxiv-2611.01729)
-
-ODE Policy learns action derivatives and integrates from the previous action, aiming for continuous control across imitation and RL.
 
 ## Xiaomi Auto World Model 2.0: Causal World Models for Real-World Driving and Embodied Intelligence
 

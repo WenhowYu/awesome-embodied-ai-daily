@@ -2,7 +2,49 @@
 
 [English](world-models.md) | [简体中文](world-models.zh-CN.md) | [All topics](README.md)
 
-654 unique papers. These are navigation summaries; consult the daily entries for full metrics, caveats, and code status.
+660 unique papers. These are navigation summaries; consult the daily entries for full metrics, caveats, and code status.
+
+## Visual Thought Action Model: Grounding Video Foundation Models for Generalizable Robot Manipulation
+
+- [arXiv 2612.19032](https://arxiv.org/abs/2612.19032) · v1 · [Latest entry](../daily/2026-12-14.md#arxiv-2612.19032)
+- Coverage history: [2026-12-14 (v1, new)](../daily/2026-12-14.md#arxiv-2612.19032)
+
+Turns imagined subtask video into compact action-grounded memory for high-frequency VLA control.
+
+## Action-Conditioned Video World Model as a Generalist Robotic Data Platform
+
+- [arXiv 2612.18985](https://arxiv.org/abs/2612.18985) · v1 · [Latest entry](../daily/2026-12-14.md#arxiv-2612.18985)
+- Coverage history: [2026-12-14 (v1, new)](../daily/2026-12-14.md#arxiv-2612.18985)
+
+Echo-RoboWorld packages generated egocentric videos with synchronized commanded arm trajectories and provenance without assigning success labels.
+
+## WorldMemory: Unifying Recall and Prediction in World Action Models
+
+- [arXiv 2612.18403](https://arxiv.org/abs/2612.18403) · v1 · [Latest entry](../daily/2026-12-14.md#arxiv-2612.18403)
+- Coverage history: [2026-12-14 (v1, new)](../daily/2026-12-14.md#arxiv-2612.18403)
+
+The same recurrent World DiT reconstructs selected past clips during training and predicts future scenes for robot action using a fixed memory-token budget.
+
+## Imagine Beyond, Plan the Next: Future-Context Planning with Latent World Models
+
+- [arXiv 2612.18243](https://arxiv.org/abs/2612.18243) · v1 · [Latest entry](../daily/2026-12-14.md#arxiv-2612.18243)
+- Coverage history: [2026-12-14 (v1, new)](../daily/2026-12-14.md#arxiv-2612.18243)
+
+Predicts sparse future states and conditions a local subgoal solver on them, then uses a frozen latent model to score actions against that subgoal.
+
+## Learning Stable Visual Tokens for Predictive Robot Control
+
+- [arXiv 2612.18040](https://arxiv.org/abs/2612.18040) · v1 · [Latest entry](../daily/2026-12-14.md#arxiv-2612.18040)
+- Coverage history: [2026-12-14 (v1, new)](../daily/2026-12-14.md#arxiv-2612.18040)
+
+Trains a visual tokenizer with contrastive separation so small visual changes are less likely to cause abrupt token reassignment.
+
+## σ-Shift: Rethinking Flow Initialization for One-Step Action Generation in World-Action Models
+
+- [arXiv 2612.18007](https://arxiv.org/abs/2612.18007) · v1 · [Latest entry](../daily/2026-12-14.md#arxiv-2612.18007)
+- Coverage history: [2026-12-14 (v1, new)](../daily/2026-12-14.md#arxiv-2612.18007)
+
+Queries a frozen flow action expert at interior noise levels using an action-structured prior rather than predicting from the full-noise endpoint.
 
 ## Real-Time VLAs with World Model Foresight
 

@@ -2,7 +2,63 @@
 
 [English](rl-adaptation.md) | [简体中文](rl-adaptation.zh-CN.md) | [All topics](README.md)
 
-479 unique papers. These are navigation summaries; consult the daily entries for full metrics, caveats, and code status.
+486 unique papers. These are navigation summaries; consult the daily entries for full metrics, caveats, and code status.
+
+## SLEEVE: Robot-Gated Interventions from Critic Value Trends in Reinforcement Learning
+
+- [arXiv 2612.18798](https://arxiv.org/abs/2612.18798) · v1 · [Latest entry](../daily/2026-12-14.md#arxiv-2612.18798)
+- Coverage history: [2026-12-14 (v1, new)](../daily/2026-12-14.md#arxiv-2612.18798)
+
+Uses a slope of existing critic values to request human takeover during RL instead of training a separate intervention classifier.
+
+## Neural Motion Generator: Learning Ordered Multi-Goal Motion without Demonstrations
+
+- [arXiv 2612.18506](https://arxiv.org/abs/2612.18506) · v1 · [Latest entry](../daily/2026-12-14.md#arxiv-2612.18506)
+- Coverage history: [2026-12-14 (v1, new)](../daily/2026-12-14.md#arxiv-2612.18506)
+
+Generates feasible goal sequences from kinematic walks without action labels and optimizes a reactive policy with analytic pathwise gradients.
+
+## Practice to Recover, Learn to Practice: Recursive Self-Improvement of Assembly Recovery through Real-to-Sim Practice
+
+- [arXiv 2612.18043](https://arxiv.org/abs/2612.18043) · v1 · [Latest entry](../daily/2026-12-14.md#arxiv-2612.18043)
+- Coverage history: [2026-12-14 (v1, new)](../daily/2026-12-14.md#arxiv-2612.18043)
+
+RePract traces true assembly geometry failures using laser inspection, samples matching simulator states and iteratively improves recovery programs and practice selection.
+
+## Sim-to-Real Policy Repair using Weight-Space Programming
+
+- [arXiv 2612.17806](https://arxiv.org/abs/2612.17806) · v1 · [Latest entry](../daily/2026-12-14.md#arxiv-2612.17806)
+- Coverage history: [2026-12-14 (v1, new)](../daily/2026-12-14.md#arxiv-2612.17806)
+
+Uses rollout traces to guide LLM-proposed direct edits to policy weights without gradient fine-tuning.
+
+## CLAMPS: Trans-Dimensional Uncertainty Calibration for Contact-Rich Tasks
+
+- [arXiv 2612.17805](https://arxiv.org/abs/2612.17805) · v1 · [Latest entry](../daily/2026-12-14.md#arxiv-2612.17805)
+- Coverage history: [2026-12-14 (v1, new)](../daily/2026-12-14.md#arxiv-2612.17805)
+
+Calibrates particle-based uncertainty separately across free space and contact manifolds without adding unsupported contact modes.
+
+## Rethinking Exploration in Online RL with Diffusion-Based Robot Policies
+
+- [arXiv 2612.17766](https://arxiv.org/abs/2612.17766) · v1 · [Latest entry](../daily/2026-12-14.md#arxiv-2612.17766)
+- Coverage history: [2026-12-14 (v1, new)](../daily/2026-12-14.md#arxiv-2612.17766)
+
+PACE-GRPO perturbs final actions rather than intermediate denoising, shares offsets over time and confines exploration to an episode window.
+
+## How To Integrate Control Barrier Functions into Reinforcement Learning for Safe Robot Navigation: A Comparative Study
+
+- [arXiv 2612.17736](https://arxiv.org/abs/2612.17736) · v1 · [Latest entry](../daily/2026-12-14.md#arxiv-2612.17736)
+- Coverage history: [2026-12-14 (v1, new)](../daily/2026-12-14.md#arxiv-2612.17736)
+
+Compares six families of integrating barrier functions into navigation RL, including reward, environment filtering, and differentiable policy filtering.
+
+## BodyFutures: Predictive Interoception for Preserving Future Action Capacity Under Self-Induced Degradation
+
+- [arXiv 2612.17733](https://arxiv.org/abs/2612.17733) · v1 · [Latest entry](../daily/2026-12-14.md#arxiv-2612.17733)
+- Coverage history: [2026-12-14 (v1, new)](../daily/2026-12-14.md#arxiv-2612.17733)
+
+An action-conditioned interoceptive world model predicts capability loss and supplies a preservation cost during policy training.
 
 ## CanonMimic: A Canonical Interface for Zero-Shot Motion Tracking on Unseen Humanoids
 
@@ -2341,13 +2397,6 @@ CompliantBot trains whole-body yielding and task resumption using an interaction
 - Coverage history: [2026-11-03 (v1, new)](../daily/2026-11-03.md#arxiv-2611.01747)
 
 OMCE jointly evolves experience memory and an online contextual-bandit controller selecting DIRECT, EPISODE, GUIDE, or DISTILL.
-
-## ODE Policy: Robot Learning via Action Dynamics, Not Actions
-
-- [arXiv 2611.01729](https://arxiv.org/abs/2611.01729) · v1 · [Latest entry](../daily/2026-11-03.md#arxiv-2611.01729)
-- Coverage history: [2026-11-03 (v1, new)](../daily/2026-11-03.md#arxiv-2611.01729)
-
-ODE Policy learns action derivatives and integrates from the previous action, aiming for continuous control across imitation and RL.
 
 ## HuG: Learning Humanoid Whole-Body Affordance-Aware Grasping with Active Perception
 

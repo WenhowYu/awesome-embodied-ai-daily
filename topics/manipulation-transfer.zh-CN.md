@@ -2,7 +2,77 @@
 
 [English](manipulation-transfer.md) | [简体中文](manipulation-transfer.zh-CN.md) | [所有主题](README.zh-CN.md)
 
-790 篇独立论文。以下为导航摘要；完整数值、实验限制与代码状态见每日归档。
+799 篇独立论文。以下为导航摘要；完整数值、实验限制与代码状态见每日归档。
+
+## Closed-Loop Symbolic Cost Learning for Bimanual Trajectory Optimization
+
+- [arXiv 2612.18632](https://arxiv.org/abs/2612.18632) · v1 · [最新归档](../daily/2026-12-14.zh-CN.md#arxiv-2612.18632)
+- 收录历史: [2026-12-14 (v1, new)](../daily/2026-12-14.zh-CN.md#arxiv-2612.18632)
+
+让语言模型为双臂轨迹优化器写可检查的符号代价，再依据闭环回放迭代。
+
+## SHADOW: Steering Generalist Humanoid Control through Terrain and Contact Gradients
+
+- [arXiv 2612.18505](https://arxiv.org/abs/2612.18505) · v1 · [最新归档](../daily/2026-12-14.zh-CN.md#arxiv-2612.18505)
+- 收录历史: [2026-12-14 (v1, new)](../daily/2026-12-14.zh-CN.md#arxiv-2612.18505)
+
+在可微动力学模型中保留经过地形几何和足部接触的梯度，用于训练人形跟踪和恢复。
+
+## Sound2Place: Learning Gentle and Stable Robotic Placement from Contact Audio Rewards
+
+- [arXiv 2612.18391](https://arxiv.org/abs/2612.18391) · v1 · [最新归档](../daily/2026-12-14.zh-CN.md#arxiv-2612.18391)
+- 收录历史: [2026-12-14 (v1, new)](../daily/2026-12-14.zh-CN.md#arxiv-2612.18391)
+
+用初次冲击、重复接触和释放后尾部振动的声音奖励，连接仿真合成音频和真实录音。
+
+## RISC-3D: Reconstructing Interactive 3D Scenes from Real-World Captures
+
+- [arXiv 2612.18343](https://arxiv.org/abs/2612.18343) · v1 · [最新归档](../daily/2026-12-14.zh-CN.md#arxiv-2612.18343)
+- 收录历史: [2026-12-14 (v1, new)](../daily/2026-12-14.zh-CN.md#arxiv-2612.18343)
+
+把多房间实景重建转换成具有刚体、可动结构及固定家具、并满足支撑关系的交互仿真场景。
+
+## DASH: Drifting Across SE(3) in a Single sHot
+
+- [arXiv 2612.18276](https://arxiv.org/abs/2612.18276) · v1 · [最新归档](../daily/2026-12-14.zh-CN.md#arxiv-2612.18276)
+- 收录历史: [2026-12-14 (v1, new)](../daily/2026-12-14.zh-CN.md#arxiv-2612.18276)
+
+用几何匹配核和归一化漂移估计，将单步漂移生成扩展到 SE(3)。
+
+## EgoReal2Sim: Generating Physically Grounded Egocentric Interactions via Self-Improving Agentic Simulation
+
+- [arXiv 2612.18100](https://arxiv.org/abs/2612.18100) · v1 · [最新归档](../daily/2026-12-14.zh-CN.md#arxiv-2612.18100)
+- 收录历史: [2026-12-14 (v1, new)](../daily/2026-12-14.zh-CN.md#arxiv-2612.18100)
+
+通过实录转仿真和依据失败迭代的工具，生成可验证、带受力标注的手物交互。
+
+## DiffusionPack: Offline Bin Packing with Custom Human Preferences
+
+- [arXiv 2612.18077](https://arxiv.org/abs/2612.18077) · v1 · [最新归档](../daily/2026-12-14.zh-CN.md#arxiv-2612.18077)
+- 收录历史: [2026-12-14 (v1, new)](../daily/2026-12-14.zh-CN.md#arxiv-2612.18077)
+
+用扩散生成完整装箱布局，再投影满足物理可行性，以补全处理硬约束、引导处理软偏好。
+
+## DexGS: Learning Dynamic Dexterous Grasping via Large-Scale Reverse Trajectory Pre-Training
+
+- [arXiv 2612.18062](https://arxiv.org/abs/2612.18062) · v1 · [最新归档](../daily/2026-12-14.zh-CN.md#arxiv-2612.18062)
+- 收录历史: [2026-12-14 (v1, new)](../daily/2026-12-14.zh-CN.md#arxiv-2612.18062)
+
+由已验证的静态抓取端点反向构造动态多指抓取轨迹，用于策略预训练。
+
+## Hide, Erase, or Replace? An Empirical Study of Cross-Gripper Policy Transfer
+
+- [arXiv 2612.17795](https://arxiv.org/abs/2612.17795) · v1 · [最新归档](../daily/2026-12-14.zh-CN.md#arxiv-2612.17795)
+- 收录历史: [2026-12-14 (v1, new)](../daily/2026-12-14.zh-CN.md#arxiv-2612.17795)
+
+在匹配条件下比较腕相机图像中隐藏、擦除、换绘末端和不修改四种策略，涉及不同接触模式。
+
+## EgoREACH: A Real-World Egocentric Dataset of Actions, Camera Trajectories, and 3D Hand Poses at Work
+
+- [arXiv 2612.17667](https://arxiv.org/abs/2612.17667) · v1 · [最新归档](../daily/2026-12-14.zh-CN.md#arxiv-2612.17667)
+- 收录历史: [2026-12-14 (v1, new)](../daily/2026-12-14.zh-CN.md#arxiv-2612.17667)
+
+EgoREACH 通过双目与惯性重建，把第一视角视频、动作与手姿对齐到统一的度量坐标系。
 
 ## Generative Action Synthesis: Inferring Robot Actions from Kinematic Demonstrations
 
@@ -3748,13 +3818,6 @@ DARE追溯修正先前预测物体状态、重跑关系动力学，规划低扰�
 - 收录历史: [2026-11-03 (v1, new)](../daily/2026-11-03.zh-CN.md#arxiv-2611.01748)
 
 CompliantBot通过交互力场与负载相关奖励权重训练全身顺应与任务恢复。
-
-## ODE Policy: Robot Learning via Action Dynamics, Not Actions
-
-- [arXiv 2611.01729](https://arxiv.org/abs/2611.01729) · v1 · [最新归档](../daily/2026-11-03.zh-CN.md#arxiv-2611.01729)
-- 收录历史: [2026-11-03 (v1, new)](../daily/2026-11-03.zh-CN.md#arxiv-2611.01729)
-
-ODE Policy学习动作导数并从上一动作积分，面向模仿学习和RL连续控制。
 
 ## Xiaomi Auto World Model 2.0: Causal World Models for Real-World Driving and Embodied Intelligence
 

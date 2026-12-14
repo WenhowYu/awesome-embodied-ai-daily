@@ -2,7 +2,35 @@
 
 [English](vla.md) | [简体中文](vla.zh-CN.md) | [All topics](README.md)
 
-527 unique papers. These are navigation summaries; consult the daily entries for full metrics, caveats, and code status.
+530 unique papers. These are navigation summaries; consult the daily entries for full metrics, caveats, and code status.
+
+## $Σ$-0: Learning Humanoid Dexterous Whole-Body Manipulation from Any Demonstration
+
+- [arXiv 2612.18396](https://arxiv.org/abs/2612.18396) · v1 · [Latest entry](../daily/2026-12-14.md#arxiv-2612.18396)
+- Coverage history: [2026-12-14 (v1, new)](../daily/2026-12-14.md#arxiv-2612.18396)
+
+Standardizes diverse demonstrations as achieved body and fingertip geometry, executed through a fixed whole-body controller.
+
+## Residual Velocity Steering: Adapting Frozen Flow VLAs Beyond Demonstrations
+
+- [arXiv 2612.18383](https://arxiv.org/abs/2612.18383) · v1 · [Latest entry](../daily/2026-12-14.md#arxiv-2612.18383)
+- Coverage history: [2026-12-14 (v1, new)](../daily/2026-12-14.md#arxiv-2612.18383)
+
+Builds a tiny demonstration residual bank and modifies intermediate flow velocity while retaining the pretrained VLA.
+
+## LAXE: Learning a Unified Latent Action Space across Embodiments
+
+- [arXiv 2612.17745](https://arxiv.org/abs/2612.17745) · v1 · [Latest entry](../daily/2026-12-14.md#arxiv-2612.17745)
+- Coverage history: [2026-12-14 (v1, new)](../daily/2026-12-14.md#arxiv-2612.17745)
+
+Uses a shared visual latent action space and an adapted WAM decoder to map latent actions to embodiment-specific controls and predicted video.
+
+## ODE Policy: Robot Learning via Action Dynamics, Not Actions
+
+- [arXiv 2611.01729](https://arxiv.org/abs/2611.01729) · v2 · [Latest entry](../daily/2026-12-14.md#arxiv-2611.01729)
+- Coverage history: [2026-11-03 (v1, new)](../daily/2026-11-03.md#arxiv-2611.01729) · [2026-12-14 (v2, revised)](../daily/2026-12-14.md#arxiv-2611.01729)
+
+v2 expands the whole-body and dexterous physical evaluations and details chunk continuity and binary-gripper handling.
 
 ## DoS-VLA: Distilling Optimized Safety Policies into Vision-Language-Action Models
 
@@ -2530,13 +2558,6 @@ Jointly predicts RGB video, actions, and GeoDelta geometric motion; spatial inte
 - Coverage history: [2026-11-03 (v1, new)](../daily/2026-11-03.md#arxiv-2611.02101)
 
 A cross-layer safety study tests interactions between inference delay and camera-distribution shift in π0.5 closed-loop control.
-
-## ODE Policy: Robot Learning via Action Dynamics, Not Actions
-
-- [arXiv 2611.01729](https://arxiv.org/abs/2611.01729) · v1 · [Latest entry](../daily/2026-11-03.md#arxiv-2611.01729)
-- Coverage history: [2026-11-03 (v1, new)](../daily/2026-11-03.md#arxiv-2611.01729)
-
-ODE Policy learns action derivatives and integrates from the previous action, aiming for continuous control across imitation and RL.
 
 ## $TF^2$-Steering: Action Refinement with Tactile Forecasts and Feedback via Velocity-Field Steering
 

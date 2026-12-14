@@ -2,7 +2,77 @@
 
 [English](memory-skills.md) | [简体中文](memory-skills.zh-CN.md) | [All topics](README.md)
 
-665 unique papers. These are navigation summaries; consult the daily entries for full metrics, caveats, and code status.
+673 unique papers. These are navigation summaries; consult the daily entries for full metrics, caveats, and code status.
+
+## PLAMI: Efficient Robot Agents for Long-Horizon Manipulation
+
+- [arXiv 2612.19034](https://arxiv.org/abs/2612.19034) · v1 · [Latest entry](../daily/2026-12-14.md#arxiv-2612.19034)
+- Coverage history: [2026-12-14 (v1, new)](../daily/2026-12-14.md#arxiv-2612.19034)
+
+PLAMI sends subtasks to a frozen VLA, reviews structured execution evidence and uses selective direct control for recovery.
+
+## LiveSpace: Online Spatial Memory and Real-Time Reasoning for Streaming Spatial Intelligence
+
+- [arXiv 2612.18693](https://arxiv.org/abs/2612.18693) · v1 · [Latest entry](../daily/2026-12-14.md#arxiv-2612.18693)
+- Coverage history: [2026-12-14 (v1, new)](../daily/2026-12-14.md#arxiv-2612.18693)
+
+Maintains persistent 3D objects and history from incoming video and retrieves question-specific spatial and temporal evidence for a frozen MLLM.
+
+## Thinker-RSI: A Self-Improving Agentic Harness for Humanoid Robot
+
+- [arXiv 2612.18668](https://arxiv.org/abs/2612.18668) · v1 · [Latest entry](../daily/2026-12-14.md#arxiv-2612.18668)
+- Coverage history: [2026-12-14 (v1, new)](../daily/2026-12-14.md#arxiv-2612.18668)
+
+Combines reasoning, heterogeneous skills and real-time control; separates harness-level experience updates from policy updates.
+
+## CoGrow: Agentic Co-Evolution for Mastering Long-Horizon Tasks
+
+- [arXiv 2612.18192](https://arxiv.org/abs/2612.18192) · v1 · [Latest entry](../daily/2026-12-14.md#arxiv-2612.18192)
+- Coverage history: [2026-12-14 (v1, new)](../daily/2026-12-14.md#arxiv-2612.18192)
+
+CoGrow alternates targeted controller RL with restructuring a planner harness when local improvement stalls.
+
+## VENOM: A Persistent Embodied Agent with Continuous Presence, Multi-Horizon Tasks, and Evidence-Preserving Memory
+
+- [arXiv 2612.18131](https://arxiv.org/abs/2612.18131) · v1 · [Latest entry](../daily/2026-12-14.md#arxiv-2612.18131)
+- Coverage history: [2026-12-14 (v1, new)](../daily/2026-12-14.md#arxiv-2612.18131)
+
+Separates standing duties, missions, reminders and bounded actions while maintaining timestamped observations and dropping late callbacks from cancelled work.
+
+## ReCaP: Resumable Code as Policy with On-Demand LLM Recovery
+
+- [arXiv 2612.17848](https://arxiv.org/abs/2612.17848) · v1 · [Latest entry](../daily/2026-12-14.md#arxiv-2612.17848)
+- Coverage history: [2026-12-14 (v1, new)](../daily/2026-12-14.md#arxiv-2612.17848)
+
+ReCaP couples compiled Code-as-Policy and coded monitoring with a recovery agent that resumes through explicit phase contracts and hands control back.
+
+## Active Scene Graphs in CORTEX: a probabilistic cognitive architecture designed around active inference
+
+- [arXiv 2612.17694](https://arxiv.org/abs/2612.17694) · v1 · [Latest entry](../daily/2026-12-14.md#arxiv-2612.17694)
+- Coverage history: [2026-12-14 (v1, new)](../daily/2026-12-14.md#arxiv-2612.17694)
+
+Lets scene graph nodes represent uncertain beliefs and propose camera views based on expected information gain.
+
+## Fast-MOSAIC: Parallel Skill-Centric Manipulation Planning via Non-Sequential Search
+
+- [arXiv 2612.17692](https://arxiv.org/abs/2612.17692) · v1 · [Latest entry](../daily/2026-12-14.md#arxiv-2612.17692)
+- Coverage history: [2026-12-14 (v1, new)](../daily/2026-12-14.md#arxiv-2612.17692)
+
+Evaluates sampled skills and connectors asynchronously so long-horizon planning need not serialize every skill evaluation.
+
+## Learning Reusable Partial-Order Skills from Agent Traces
+
+- [arXiv 2612.17451](https://arxiv.org/abs/2612.17451) · v1 · [Latest entry](../daily/2026-12-14.md#arxiv-2612.17451)
+- Coverage history: [2026-12-14 (v1, new)](../daily/2026-12-14.md#arxiv-2612.17451)
+
+Infers reusable partial-order skills and repair from labelled agent traces rather than imposing a fixed action sequence.
+
+## RAEM: Retrieval-Aware Episodic Memory with Hindsight Credit Assignment for Long-Horizon Robotic Manipulation
+
+- [arXiv 2612.12668](https://arxiv.org/abs/2612.12668) · v2 · [Latest entry](../daily/2026-12-14.md#arxiv-2612.12668)
+- Coverage history: [2026-12-09 (v1, new)](../daily/2026-12-09.md#arxiv-2612.12668) · [2026-12-14 (v2, revised)](../daily/2026-12-14.md#arxiv-2612.12668)
+
+v2 updates the RoboMME tables and evaluation aggregation and revises some memory-task breakdowns.
 
 ## PhysHow: Grounding Procedural Knowledge into Physical Experience
 
@@ -31,13 +101,6 @@ OpenSauce turns local robot experiences into explicit transferable skills instea
 - Coverage history: [2026-12-11 (v1, new)](../daily/2026-12-11.md#arxiv-2612.16912)
 
 CodeScaff uses agent-written programs as scaffolds and corrective teachers to train visuomotor students in simulation for physical deployment.
-
-## What to Follow in In-Context Imitation Learning
-
-- [arXiv 2612.16879](https://arxiv.org/abs/2612.16879) · v1 · [Latest entry](../daily/2026-12-11.md#arxiv-2612.16879)
-- Coverage history: [2026-12-11 (v1, new)](../daily/2026-12-11.md#arxiv-2612.16879)
-
-OPTIC tests whether in-context imitation follows the demonstrated object or position, and manipulates training pairs to change this bias.
 
 ## Learn, Then Edit: LLM-Agent Weight-Space Programming for Continual VLA Learning
 
@@ -220,13 +283,6 @@ Embodied Veto previews end-effector paths from a frozen VLA and uses obstacle ge
 - Coverage history: [2026-12-09 (v1, new)](../daily/2026-12-09.md#arxiv-2612.12774)
 
 Forget-Me-Not uses pose-tagged and attention-selected visual memory for humanoid locomotion and loco-manipulation.
-
-## RAEM: Retrieval-Aware Episodic Memory with Hindsight Credit Assignment for Long-Horizon Robotic Manipulation
-
-- [arXiv 2612.12668](https://arxiv.org/abs/2612.12668) · v1 · [Latest entry](../daily/2026-12-09.md#arxiv-2612.12668)
-- Coverage history: [2026-12-09 (v1, new)](../daily/2026-12-09.md#arxiv-2612.12668)
-
-RAEM uses semantic retrieval over stored visual keyframes and trains which frames to keep using hindsight credit for later successful retrieval.
 
 ## Observation-Guided Coordination of Geometry and Local VLA Policies for Long-Horizon Manipulation
 

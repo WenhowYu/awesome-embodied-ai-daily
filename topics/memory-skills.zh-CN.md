@@ -2,7 +2,77 @@
 
 [English](memory-skills.md) | [简体中文](memory-skills.zh-CN.md) | [所有主题](README.zh-CN.md)
 
-665 篇独立论文。以下为导航摘要；完整数值、实验限制与代码状态见每日归档。
+673 篇独立论文。以下为导航摘要；完整数值、实验限制与代码状态见每日归档。
+
+## PLAMI: Efficient Robot Agents for Long-Horizon Manipulation
+
+- [arXiv 2612.19034](https://arxiv.org/abs/2612.19034) · v1 · [最新归档](../daily/2026-12-14.zh-CN.md#arxiv-2612.19034)
+- 收录历史: [2026-12-14 (v1, new)](../daily/2026-12-14.zh-CN.md#arxiv-2612.19034)
+
+PLAMI 将子任务交给冻结 VLA，读取结构化执行证据，再选择性地用直接控制恢复。
+
+## LiveSpace: Online Spatial Memory and Real-Time Reasoning for Streaming Spatial Intelligence
+
+- [arXiv 2612.18693](https://arxiv.org/abs/2612.18693) · v1 · [最新归档](../daily/2026-12-14.zh-CN.md#arxiv-2612.18693)
+- 收录历史: [2026-12-14 (v1, new)](../daily/2026-12-14.zh-CN.md#arxiv-2612.18693)
+
+随视频流维护持续存在的三维对象及其历史，再按问题检索时空证据供冻结多模态模型回答。
+
+## Thinker-RSI: A Self-Improving Agentic Harness for Humanoid Robot
+
+- [arXiv 2612.18668](https://arxiv.org/abs/2612.18668) · v1 · [最新归档](../daily/2026-12-14.zh-CN.md#arxiv-2612.18668)
+- 收录历史: [2026-12-14 (v1, new)](../daily/2026-12-14.zh-CN.md#arxiv-2612.18668)
+
+组合推理、异构技能与实时控制，分别维护执行框架的经验迭代和底层策略更新。
+
+## CoGrow: Agentic Co-Evolution for Mastering Long-Horizon Tasks
+
+- [arXiv 2612.18192](https://arxiv.org/abs/2612.18192) · v1 · [最新归档](../daily/2026-12-14.zh-CN.md#arxiv-2612.18192)
+- 收录历史: [2026-12-14 (v1, new)](../daily/2026-12-14.zh-CN.md#arxiv-2612.18192)
+
+CoGrow 对瓶颈技能做有针对性的在线强化学习，局部改善停滞后再调整规划器和技能划分。
+
+## VENOM: A Persistent Embodied Agent with Continuous Presence, Multi-Horizon Tasks, and Evidence-Preserving Memory
+
+- [arXiv 2612.18131](https://arxiv.org/abs/2612.18131) · v1 · [最新归档](../daily/2026-12-14.zh-CN.md#arxiv-2612.18131)
+- 收录历史: [2026-12-14 (v1, new)](../daily/2026-12-14.zh-CN.md#arxiv-2612.18131)
+
+区分长期职责、任务目标、提醒和有界动作；保留观测时间和证据，隔离已取消任务的迟到回调。
+
+## ReCaP: Resumable Code as Policy with On-Demand LLM Recovery
+
+- [arXiv 2612.17848](https://arxiv.org/abs/2612.17848) · v1 · [最新归档](../daily/2026-12-14.zh-CN.md#arxiv-2612.17848)
+- 收录历史: [2026-12-14 (v1, new)](../daily/2026-12-14.zh-CN.md#arxiv-2612.17848)
+
+ReCaP 组合编译式 Code-as-Policy、代码监控和按需恢复代理，通过显式阶段契约恢复，再把控制权交回原程序。
+
+## Active Scene Graphs in CORTEX: a probabilistic cognitive architecture designed around active inference
+
+- [arXiv 2612.17694](https://arxiv.org/abs/2612.17694) · v1 · [最新归档](../daily/2026-12-14.zh-CN.md#arxiv-2612.17694)
+- 收录历史: [2026-12-14 (v1, new)](../daily/2026-12-14.zh-CN.md#arxiv-2612.17694)
+
+将场景图节点做成带不确定性的信念，各节点可按预期信息增益提议新的观测视角。
+
+## Fast-MOSAIC: Parallel Skill-Centric Manipulation Planning via Non-Sequential Search
+
+- [arXiv 2612.17692](https://arxiv.org/abs/2612.17692) · v1 · [最新归档](../daily/2026-12-14.zh-CN.md#arxiv-2612.17692)
+- 收录历史: [2026-12-14 (v1, new)](../daily/2026-12-14.zh-CN.md#arxiv-2612.17692)
+
+异步评估采样技能与连接段，不必沿长程计划串行评估每项技能。
+
+## Learning Reusable Partial-Order Skills from Agent Traces
+
+- [arXiv 2612.17451](https://arxiv.org/abs/2612.17451) · v1 · [最新归档](../daily/2026-12-14.zh-CN.md#arxiv-2612.17451)
+- 收录历史: [2026-12-14 (v1, new)](../daily/2026-12-14.zh-CN.md#arxiv-2612.17451)
+
+从带动作标签的代理轨迹推断可复用的偏序技能和修复，不强制每次采用固定动作顺序。
+
+## RAEM: Retrieval-Aware Episodic Memory with Hindsight Credit Assignment for Long-Horizon Robotic Manipulation
+
+- [arXiv 2612.12668](https://arxiv.org/abs/2612.12668) · v2 · [最新归档](../daily/2026-12-14.zh-CN.md#arxiv-2612.12668)
+- 收录历史: [2026-12-09 (v1, new)](../daily/2026-12-09.zh-CN.md#arxiv-2612.12668) · [2026-12-14 (v2, revised)](../daily/2026-12-14.zh-CN.md#arxiv-2612.12668)
+
+v2 更新 RoboMME 表格和评测汇总口径，并修订部分记忆子任务分析。
 
 ## PhysHow: Grounding Procedural Knowledge into Physical Experience
 
@@ -31,13 +101,6 @@ OpenSauce 把单机经验转化为显式可迁移技能，而不是更新模型�
 - 收录历史: [2026-12-11 (v1, new)](../daily/2026-12-11.zh-CN.md#arxiv-2612.16912)
 
 CodeScaff 以代理生成的程序为脚手架和纠正教师，在仿真中训练用于真机部署的视觉运动策略。
-
-## What to Follow in In-Context Imitation Learning
-
-- [arXiv 2612.16879](https://arxiv.org/abs/2612.16879) · v1 · [最新归档](../daily/2026-12-11.zh-CN.md#arxiv-2612.16879)
-- 收录历史: [2026-12-11 (v1, new)](../daily/2026-12-11.zh-CN.md#arxiv-2612.16879)
-
-OPTIC 测试上下文模仿究竟跟随示例物体还是位置，并通过更改训练配对改变这种偏好。
 
 ## Learn, Then Edit: LLM-Agent Weight-Space Programming for Continual VLA Learning
 
@@ -220,13 +283,6 @@ Embodied Veto 预览冻结 VLA 生成的末端路径，依据障碍几何在执�
 - 收录历史: [2026-12-09 (v1, new)](../daily/2026-12-09.zh-CN.md#arxiv-2612.12774)
 
 Forget-Me-Not 以位姿标记和注意力筛选视觉记忆，用于人形行走及移动操作。
-
-## RAEM: Retrieval-Aware Episodic Memory with Hindsight Credit Assignment for Long-Horizon Robotic Manipulation
-
-- [arXiv 2612.12668](https://arxiv.org/abs/2612.12668) · v1 · [最新归档](../daily/2026-12-09.zh-CN.md#arxiv-2612.12668)
-- 收录历史: [2026-12-09 (v1, new)](../daily/2026-12-09.zh-CN.md#arxiv-2612.12668)
-
-RAEM 对视觉关键帧建语义索引，并依据后续检索帮助成功的事后证据学习写入和淘汰。
 
 ## Observation-Guided Coordination of Geometry and Local VLA Policies for Long-Horizon Manipulation
 

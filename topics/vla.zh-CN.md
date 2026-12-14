@@ -2,7 +2,35 @@
 
 [English](vla.md) | [简体中文](vla.zh-CN.md) | [所有主题](README.zh-CN.md)
 
-527 篇独立论文。以下为导航摘要；完整数值、实验限制与代码状态见每日归档。
+530 篇独立论文。以下为导航摘要；完整数值、实验限制与代码状态见每日归档。
+
+## $Σ$-0: Learning Humanoid Dexterous Whole-Body Manipulation from Any Demonstration
+
+- [arXiv 2612.18396](https://arxiv.org/abs/2612.18396) · v1 · [最新归档](../daily/2026-12-14.zh-CN.md#arxiv-2612.18396)
+- 收录历史: [2026-12-14 (v1, new)](../daily/2026-12-14.zh-CN.md#arxiv-2612.18396)
+
+把不同采集来源统一为实际达到的身体和指尖几何，执行使用同一全身控制器。
+
+## Residual Velocity Steering: Adapting Frozen Flow VLAs Beyond Demonstrations
+
+- [arXiv 2612.18383](https://arxiv.org/abs/2612.18383) · v1 · [最新归档](../daily/2026-12-14.zh-CN.md#arxiv-2612.18383)
+- 收录历史: [2026-12-14 (v1, new)](../daily/2026-12-14.zh-CN.md#arxiv-2612.18383)
+
+用少量示教构建残差库，调整流匹配速度场而不改 VLA 参数。
+
+## LAXE: Learning a Unified Latent Action Space across Embodiments
+
+- [arXiv 2612.17745](https://arxiv.org/abs/2612.17745) · v1 · [最新归档](../daily/2026-12-14.zh-CN.md#arxiv-2612.17745)
+- 收录历史: [2026-12-14 (v1, new)](../daily/2026-12-14.zh-CN.md#arxiv-2612.17745)
+
+使用共享的视觉潜动作空间，并适配 WAM 解码器以预测视频及各本体动作。
+
+## ODE Policy: Robot Learning via Action Dynamics, Not Actions
+
+- [arXiv 2611.01729](https://arxiv.org/abs/2611.01729) · v2 · [最新归档](../daily/2026-12-14.zh-CN.md#arxiv-2611.01729)
+- 收录历史: [2026-11-03 (v1, new)](../daily/2026-11-03.zh-CN.md#arxiv-2611.01729) · [2026-12-14 (v2, revised)](../daily/2026-12-14.zh-CN.md#arxiv-2611.01729)
+
+v2 扩展了全身及灵巧操作真机评测，并补足动作块连续性与二值夹爪处理说明。
 
 ## DoS-VLA: Distilling Optimized Safety Policies into Vision-Language-Action Models
 
@@ -2530,13 +2558,6 @@ RoboColosseum结合分布式盲测真机比较与固定数据微调，覆盖四�
 - 收录历史: [2026-11-03 (v1, new)](../daily/2026-11-03.zh-CN.md#arxiv-2611.02101)
 
 跨层安全研究测试π0.5闭环控制中推理延迟与相机分布偏移的交互。
-
-## ODE Policy: Robot Learning via Action Dynamics, Not Actions
-
-- [arXiv 2611.01729](https://arxiv.org/abs/2611.01729) · v1 · [最新归档](../daily/2026-11-03.zh-CN.md#arxiv-2611.01729)
-- 收录历史: [2026-11-03 (v1, new)](../daily/2026-11-03.zh-CN.md#arxiv-2611.01729)
-
-ODE Policy学习动作导数并从上一动作积分，面向模仿学习和RL连续控制。
 
 ## $TF^2$-Steering: Action Refinement with Tactile Forecasts and Feedback via Velocity-Field Steering
 

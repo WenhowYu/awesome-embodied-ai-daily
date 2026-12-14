@@ -2,7 +2,56 @@
 
 [English](evaluation.md) | [简体中文](evaluation.zh-CN.md) | [所有主题](README.zh-CN.md)
 
-819 篇独立论文。以下为导航摘要；完整数值、实验限制与代码状态见每日归档。
+826 篇独立论文。以下为导航摘要；完整数值、实验限制与代码状态见每日归档。
+
+## One More Look and It'll Explode: LLM-Controlled Robots Lose Reachable Goals Before They Look Again
+
+- [arXiv 2612.18240](https://arxiv.org/abs/2612.18240) · v1 · [最新归档](../daily/2026-12-14.zh-CN.md#arxiv-2612.18240)
+- 收录历史: [2026-12-14 (v1, new)](../daily/2026-12-14.zh-CN.md#arxiv-2612.18240)
+
+用配对仿真检查点区分首次动作本身造成的不可恢复，与晚观察造成的机会损失；iKUN 有选择地替换首次提案。
+
+## Beyond Task Success in Language-Conditioned Robotics
+
+- [arXiv 2612.18169](https://arxiv.org/abs/2612.18169) · v1 · [最新归档](../daily/2026-12-14.zh-CN.md#arxiv-2612.18169)
+- 收录历史: [2026-12-14 (v1, new)](../daily/2026-12-14.zh-CN.md#arxiv-2612.18169)
+
+研究微调 VLA 的语言是否真正决定行为，并比较语言生成代价在预测控制重规划下的差异。
+
+## A Common Language for Robot Task Comparison: Similarity Metrics Built on Timed Automata
+
+- [arXiv 2612.17623](https://arxiv.org/abs/2612.17623) · v1 · [最新归档](../daily/2026-12-14.zh-CN.md#arxiv-2612.17623)
+- 收录历史: [2026-12-14 (v1, new)](../daily/2026-12-14.zh-CN.md#arxiv-2612.17623)
+
+把任务阶段、持续时间与传感器事件编码成时间自动机，并定义有界度量以比较执行过程。
+
+## Benchmarking and Improving Robot Policies under Timing Shifts of Uncontrolled Partners
+
+- [arXiv 2612.17541](https://arxiv.org/abs/2612.17541) · v1 · [最新归档](../daily/2026-12-14.zh-CN.md#arxiv-2612.17541)
+- 收录历史: [2026-12-14 (v1, new)](../daily/2026-12-14.zh-CN.md#arxiv-2612.17541)
+
+CollaParte 保持搭档机械臂的分工和路径，只改变它的时序；Fermata 通过训练目标或独立门控让受控臂等待就绪信号，而不是照搬示教节奏。
+
+## What Does GPT-6-Astra Score When Nothing Is Tailored to a Benchmark?
+
+- [arXiv 2612.17522](https://arxiv.org/abs/2612.17522) · v1 · [最新归档](../daily/2026-12-14.zh-CN.md#arxiv-2612.17522)
+- 收录历史: [2026-12-14 (v1, new)](../daily/2026-12-14.zh-CN.md#arxiv-2612.17522)
+
+starRoboEval 将基准作为独立服务运行，用同一套未经任务定制的提示和决策循环在 14 个仿真基准上评测 GPT-6-Astra。
+
+## What to Follow in In-Context Imitation Learning
+
+- [arXiv 2612.16879](https://arxiv.org/abs/2612.16879) · v2 · [最新归档](../daily/2026-12-14.zh-CN.md#arxiv-2612.16879)
+- 收录历史: [2026-12-11 (v1, new)](../daily/2026-12-11.zh-CN.md#arxiv-2612.16879) · [2026-12-14 (v2, revised)](../daily/2026-12-14.zh-CN.md#arxiv-2612.16879)
+
+v2 扩展了回放失败分析，区分目标选错、终点选错与执行失败。
+
+## FailureSpot: Label-Efficient Timestamp-Level Failure Detection for Vision-Language-Action Models
+
+- [arXiv 2609.04277](https://arxiv.org/abs/2609.04277) · v2 · [最新归档](../daily/2026-12-14.zh-CN.md#arxiv-2609.04277)
+- 收录历史: [2026-12-14 (v2, revised)](../daily/2026-12-14.zh-CN.md#arxiv-2609.04277)
+
+v2 新增 WidowX 真机上的 π0 时间点级失败检测及更多消融。
 
 ## The Vase Test: When Honest Work Fails the Check in Robot-Use Agents
 

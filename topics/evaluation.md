@@ -2,7 +2,56 @@
 
 [English](evaluation.md) | [简体中文](evaluation.zh-CN.md) | [All topics](README.md)
 
-819 unique papers. These are navigation summaries; consult the daily entries for full metrics, caveats, and code status.
+826 unique papers. These are navigation summaries; consult the daily entries for full metrics, caveats, and code status.
+
+## One More Look and It'll Explode: LLM-Controlled Robots Lose Reachable Goals Before They Look Again
+
+- [arXiv 2612.18240](https://arxiv.org/abs/2612.18240) · v1 · [Latest entry](../daily/2026-12-14.md#arxiv-2612.18240)
+- Coverage history: [2026-12-14 (v1, new)](../daily/2026-12-14.md#arxiv-2612.18240)
+
+Uses paired simulator checkpoints to separate reachability lost by committing to a command from reachability lost by delaying observation. iKUN selectively overrides the first proposal to preserve recoverability.
+
+## Beyond Task Success in Language-Conditioned Robotics
+
+- [arXiv 2612.18169](https://arxiv.org/abs/2612.18169) · v1 · [Latest entry](../daily/2026-12-14.md#arxiv-2612.18169)
+- Coverage history: [2026-12-14 (v1, new)](../daily/2026-12-14.md#arxiv-2612.18169)
+
+Studies whether language is causally grounded in fine-tuned VLAs and whether predictive replanning reduces variation from language-generated costs.
+
+## A Common Language for Robot Task Comparison: Similarity Metrics Built on Timed Automata
+
+- [arXiv 2612.17623](https://arxiv.org/abs/2612.17623) · v1 · [Latest entry](../daily/2026-12-14.md#arxiv-2612.17623)
+- Coverage history: [2026-12-14 (v1, new)](../daily/2026-12-14.md#arxiv-2612.17623)
+
+Turns task phases, durations and sensor events into timed automata and defines bounded distances for comparing executions.
+
+## Benchmarking and Improving Robot Policies under Timing Shifts of Uncontrolled Partners
+
+- [arXiv 2612.17541](https://arxiv.org/abs/2612.17541) · v1 · [Latest entry](../daily/2026-12-14.md#arxiv-2612.17541)
+- Coverage history: [2026-12-14 (v1, new)](../daily/2026-12-14.md#arxiv-2612.17541)
+
+CollaParte changes the timing of one arm while preserving its role and path; Fermata trains or gates the other arm to wait for readiness instead of starting on the demonstrated clock.
+
+## What Does GPT-6-Astra Score When Nothing Is Tailored to a Benchmark?
+
+- [arXiv 2612.17522](https://arxiv.org/abs/2612.17522) · v1 · [Latest entry](../daily/2026-12-14.md#arxiv-2612.17522)
+- Coverage history: [2026-12-14 (v1, new)](../daily/2026-12-14.md#arxiv-2612.17522)
+
+starRoboEval runs each benchmark as an isolated service and applies one untuned prompt and decision loop to GPT-6-Astra across 14 simulation benchmarks.
+
+## What to Follow in In-Context Imitation Learning
+
+- [arXiv 2612.16879](https://arxiv.org/abs/2612.16879) · v2 · [Latest entry](../daily/2026-12-14.md#arxiv-2612.16879)
+- Coverage history: [2026-12-11 (v1, new)](../daily/2026-12-11.md#arxiv-2612.16879) · [2026-12-14 (v2, revised)](../daily/2026-12-14.md#arxiv-2612.16879)
+
+v2 expands the rollout failure analysis to distinguish wrong target, wrong endpoint and execution failure.
+
+## FailureSpot: Label-Efficient Timestamp-Level Failure Detection for Vision-Language-Action Models
+
+- [arXiv 2609.04277](https://arxiv.org/abs/2609.04277) · v2 · [Latest entry](../daily/2026-12-14.md#arxiv-2609.04277)
+- Coverage history: [2026-12-14 (v2, revised)](../daily/2026-12-14.md#arxiv-2609.04277)
+
+v2 adds a physical WidowX evaluation of timestamp-level failure detection with π0 along with more extensive ablations.
 
 ## The Vase Test: When Honest Work Fails the Check in Robot-Use Agents
 

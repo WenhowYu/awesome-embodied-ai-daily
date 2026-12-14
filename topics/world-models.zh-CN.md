@@ -2,7 +2,49 @@
 
 [English](world-models.md) | [简体中文](world-models.zh-CN.md) | [所有主题](README.zh-CN.md)
 
-654 篇独立论文。以下为导航摘要；完整数值、实验限制与代码状态见每日归档。
+660 篇独立论文。以下为导航摘要；完整数值、实验限制与代码状态见每日归档。
+
+## Visual Thought Action Model: Grounding Video Foundation Models for Generalizable Robot Manipulation
+
+- [arXiv 2612.19032](https://arxiv.org/abs/2612.19032) · v1 · [最新归档](../daily/2026-12-14.zh-CN.md#arxiv-2612.19032)
+- 收录历史: [2026-12-14 (v1, new)](../daily/2026-12-14.zh-CN.md#arxiv-2612.19032)
+
+把想象出的子任务视频压缩为与动作对齐的记忆，供高频 VLA 闭环控制。
+
+## Action-Conditioned Video World Model as a Generalist Robotic Data Platform
+
+- [arXiv 2612.18985](https://arxiv.org/abs/2612.18985) · v1 · [最新归档](../daily/2026-12-14.zh-CN.md#arxiv-2612.18985)
+- 收录历史: [2026-12-14 (v1, new)](../daily/2026-12-14.zh-CN.md#arxiv-2612.18985)
+
+Echo-RoboWorld 将生成的第一视角视频、同步双臂指令轨迹及来源打包，不臆造任务成功标签。
+
+## WorldMemory: Unifying Recall and Prediction in World Action Models
+
+- [arXiv 2612.18403](https://arxiv.org/abs/2612.18403) · v1 · [最新归档](../daily/2026-12-14.zh-CN.md#arxiv-2612.18403)
+- 收录历史: [2026-12-14 (v1, new)](../daily/2026-12-14.zh-CN.md#arxiv-2612.18403)
+
+同一个递归 World DiT 训练时重建抽取的历史片段，并用固定数量的记忆 token 预测未来和生成动作。
+
+## Imagine Beyond, Plan the Next: Future-Context Planning with Latent World Models
+
+- [arXiv 2612.18243](https://arxiv.org/abs/2612.18243) · v1 · [最新归档](../daily/2026-12-14.zh-CN.md#arxiv-2612.18243)
+- 收录历史: [2026-12-14 (v1, new)](../daily/2026-12-14.zh-CN.md#arxiv-2612.18243)
+
+先预测稀疏的远期状态，再据此生成近端子目标，并用冻结潜空间模型对动作候选打分。
+
+## Learning Stable Visual Tokens for Predictive Robot Control
+
+- [arXiv 2612.18040](https://arxiv.org/abs/2612.18040) · v1 · [最新归档](../daily/2026-12-14.zh-CN.md#arxiv-2612.18040)
+- 收录历史: [2026-12-14 (v1, new)](../daily/2026-12-14.zh-CN.md#arxiv-2612.18040)
+
+用对比训练分离潜空间模式，减少轻微视觉变化引发的离散 token 跳变。
+
+## σ-Shift: Rethinking Flow Initialization for One-Step Action Generation in World-Action Models
+
+- [arXiv 2612.18007](https://arxiv.org/abs/2612.18007) · v1 · [最新归档](../daily/2026-12-14.zh-CN.md#arxiv-2612.18007)
+- 收录历史: [2026-12-14 (v1, new)](../daily/2026-12-14.zh-CN.md#arxiv-2612.18007)
+
+利用结构化动作先验，在中间噪声水平查询冻结的流匹配动作专家，而非从全噪声端点开始。
 
 ## Real-Time VLAs with World Model Foresight
 

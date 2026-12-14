@@ -2,7 +2,63 @@
 
 [English](rl-adaptation.md) | [简体中文](rl-adaptation.zh-CN.md) | [所有主题](README.zh-CN.md)
 
-479 篇独立论文。以下为导航摘要；完整数值、实验限制与代码状态见每日归档。
+486 篇独立论文。以下为导航摘要；完整数值、实验限制与代码状态见每日归档。
+
+## SLEEVE: Robot-Gated Interventions from Critic Value Trends in Reinforcement Learning
+
+- [arXiv 2612.18798](https://arxiv.org/abs/2612.18798) · v1 · [最新归档](../daily/2026-12-14.zh-CN.md#arxiv-2612.18798)
+- 收录历史: [2026-12-14 (v1, new)](../daily/2026-12-14.zh-CN.md#arxiv-2612.18798)
+
+根据已有 RL critic 的价值趋势触发人工接管，不额外训练干预分类器。
+
+## Neural Motion Generator: Learning Ordered Multi-Goal Motion without Demonstrations
+
+- [arXiv 2612.18506](https://arxiv.org/abs/2612.18506) · v1 · [最新归档](../daily/2026-12-14.zh-CN.md#arxiv-2612.18506)
+- 收录历史: [2026-12-14 (v1, new)](../daily/2026-12-14.zh-CN.md#arxiv-2612.18506)
+
+从运动学随机游走构造可解的多目标序列，不保留动作标签，用路径解析梯度训练反应式策略。
+
+## Practice to Recover, Learn to Practice: Recursive Self-Improvement of Assembly Recovery through Real-to-Sim Practice
+
+- [arXiv 2612.18043](https://arxiv.org/abs/2612.18043) · v1 · [最新归档](../daily/2026-12-14.zh-CN.md#arxiv-2612.18043)
+- 收录历史: [2026-12-14 (v1, new)](../daily/2026-12-14.zh-CN.md#arxiv-2612.18043)
+
+RePract 用激光验收识别真实装配几何失败，通过相似仿真状态练习，迭代恢复程序及下一轮练习采样。
+
+## Sim-to-Real Policy Repair using Weight-Space Programming
+
+- [arXiv 2612.17806](https://arxiv.org/abs/2612.17806) · v1 · [最新归档](../daily/2026-12-14.zh-CN.md#arxiv-2612.17806)
+- 收录历史: [2026-12-14 (v1, new)](../daily/2026-12-14.zh-CN.md#arxiv-2612.17806)
+
+用训练与部署轨迹定位策略失效，让语言模型直接编辑权重而不做梯度微调。
+
+## CLAMPS: Trans-Dimensional Uncertainty Calibration for Contact-Rich Tasks
+
+- [arXiv 2612.17805](https://arxiv.org/abs/2612.17805) · v1 · [最新归档](../daily/2026-12-14.zh-CN.md#arxiv-2612.17805)
+- 收录历史: [2026-12-14 (v1, new)](../daily/2026-12-14.zh-CN.md#arxiv-2612.17805)
+
+基于粒子估计构造跨自由空间与接触流形的校准区域，不人为加入无数据支持的接触模式。
+
+## Rethinking Exploration in Online RL with Diffusion-Based Robot Policies
+
+- [arXiv 2612.17766](https://arxiv.org/abs/2612.17766) · v1 · [最新归档](../daily/2026-12-14.zh-CN.md#arxiv-2612.17766)
+- 收录历史: [2026-12-14 (v1, new)](../daily/2026-12-14.zh-CN.md#arxiv-2612.17766)
+
+PACE-GRPO 对去噪后的动作加扰动，让偏移跨时间相干，并限制在回合内的短探索窗口。
+
+## How To Integrate Control Barrier Functions into Reinforcement Learning for Safe Robot Navigation: A Comparative Study
+
+- [arXiv 2612.17736](https://arxiv.org/abs/2612.17736) · v1 · [最新归档](../daily/2026-12-14.zh-CN.md#arxiv-2612.17736)
+- 收录历史: [2026-12-14 (v1, new)](../daily/2026-12-14.zh-CN.md#arxiv-2612.17736)
+
+比较六类将控制障碍函数融入导航强化学习的方案，包括奖励惩罚、环境层过滤和可微策略层过滤。
+
+## BodyFutures: Predictive Interoception for Preserving Future Action Capacity Under Self-Induced Degradation
+
+- [arXiv 2612.17733](https://arxiv.org/abs/2612.17733) · v1 · [最新归档](../daily/2026-12-14.zh-CN.md#arxiv-2612.17733)
+- 收录历史: [2026-12-14 (v1, new)](../daily/2026-12-14.zh-CN.md#arxiv-2612.17733)
+
+动作条件化的内部状态世界模型预测本体能力衰退，并为策略训练提供保留未来能力的代价。
 
 ## CanonMimic: A Canonical Interface for Zero-Shot Motion Tracking on Unseen Humanoids
 
@@ -2341,13 +2397,6 @@ CompliantBot通过交互力场与负载相关奖励权重训练全身顺应与�
 - 收录历史: [2026-11-03 (v1, new)](../daily/2026-11-03.zh-CN.md#arxiv-2611.01747)
 
 OMCE同时演化经验记忆和在线上下文bandit控制器，在直接执行、回合经验、指导及蒸馏四种模式间选择。
-
-## ODE Policy: Robot Learning via Action Dynamics, Not Actions
-
-- [arXiv 2611.01729](https://arxiv.org/abs/2611.01729) · v1 · [最新归档](../daily/2026-11-03.zh-CN.md#arxiv-2611.01729)
-- 收录历史: [2026-11-03 (v1, new)](../daily/2026-11-03.zh-CN.md#arxiv-2611.01729)
-
-ODE Policy学习动作导数并从上一动作积分，面向模仿学习和RL连续控制。
 
 ## HuG: Learning Humanoid Whole-Body Affordance-Aware Grasping with Active Perception
 
