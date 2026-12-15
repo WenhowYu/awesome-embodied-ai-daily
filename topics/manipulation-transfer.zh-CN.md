@@ -2,7 +2,14 @@
 
 [English](manipulation-transfer.md) | [简体中文](manipulation-transfer.zh-CN.md) | [所有主题](README.zh-CN.md)
 
-799 篇独立论文。以下为导航摘要；完整数值、实验限制与代码状态见每日归档。
+800 篇独立论文。以下为导航摘要；完整数值、实验限制与代码状态见每日归档。
+
+## ILA: Interaction Latents as Actions for Contact-Rich Manipulation
+
+- [arXiv 2610.18855](https://arxiv.org/abs/2610.18855) · v3 · [最新归档](../daily/2026-12-15.zh-CN.md#arxiv-2610.18855)
+- 收录历史: [2026-12-15 (v3, revised)](../daily/2026-12-15.zh-CN.md#arxiv-2610.18855)
+
+v3 添加六任务仿真套件，并扩展联合运动与接触潜动作的迁移及离线改进分析。
 
 ## Closed-Loop Symbolic Cost Learning for Bimanual Trajectory Optimization
 

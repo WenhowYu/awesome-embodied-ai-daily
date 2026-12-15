@@ -2,7 +2,112 @@
 
 [English](world-models.md) | [简体中文](world-models.zh-CN.md) | [所有主题](README.zh-CN.md)
 
-660 篇独立论文。以下为导航摘要；完整数值、实验限制与代码状态见每日归档。
+675 篇独立论文。以下为导航摘要；完整数值、实验限制与代码状态见每日归档。
+
+## Spotlight-WAM: Interaction Grounding for Few-Shot Robot Manipulation
+
+- [arXiv 2612.22905](https://arxiv.org/abs/2612.22905) · v1 · [最新归档](../daily/2026-12-15.zh-CN.md#arxiv-2612.22905)
+- 收录历史: [2026-12-15 (v1, new)](../daily/2026-12-15.zh-CN.md#arxiv-2612.22905)
+
+加入交互区域先验，让 WAM 在少示教下聚焦任务相关部分。
+
+## MRAS-WM: Test-Time Adaptation of Frozen World Models for Predictive Action Selection
+
+- [arXiv 2612.22378](https://arxiv.org/abs/2612.22378) · v1 · [最新归档](../daily/2026-12-15.zh-CN.md#arxiv-2612.22378)
+- 收录历史: [2026-12-15 (v1, new)](../daily/2026-12-15.zh-CN.md#arxiv-2612.22378)
+
+测试时用实行动作的结果给冻结世界模型拟合候选相关的修正。
+
+## Drift-JEPA: Drift-Aware Joint-Embedding Predictive World Models for Long-Horizon Visual Planning
+
+- [arXiv 2612.22331](https://arxiv.org/abs/2612.22331) · v1 · [最新归档](../daily/2026-12-15.zh-CN.md#arxiv-2612.22331)
+- 收录历史: [2026-12-15 (v1, new)](../daily/2026-12-15.zh-CN.md#arxiv-2612.22331)
+
+让 JEPA 在带漂移的表征上做恢复训练，减轻长预测误差，不在推理时加模块。
+
+## Planning from Imitation: Slow Features and On-Policy Data for JEPA World Models
+
+- [arXiv 2612.22322](https://arxiv.org/abs/2612.22322) · v1 · [最新归档](../daily/2026-12-15.zh-CN.md#arxiv-2612.22322)
+- 收录历史: [2026-12-15 (v1, new)](../daily/2026-12-15.zh-CN.md#arxiv-2612.22322)
+
+以模仿策略初始化 JEPA 搜索，在慢变化特征上评价目标，再用自身轨迹迭代。
+
+## Fast World Models Without Losing Sight of Objects
+
+- [arXiv 2612.20875](https://arxiv.org/abs/2612.20875) · v1 · [最新归档](../daily/2026-12-15.zh-CN.md#arxiv-2612.20875)
+- 收录历史: [2026-12-15 (v1, new)](../daily/2026-12-15.zh-CN.md#arxiv-2612.20875)
+
+压缩视觉 token，同时保留遮挡情境规划所需的物体信息。
+
+## DuplexWAM: Memory Deserves Its Own Expert in World Action Models
+
+- [arXiv 2612.20826](https://arxiv.org/abs/2612.20826) · v1 · [最新归档](../daily/2026-12-15.zh-CN.md#arxiv-2612.20826)
+- 收录历史: [2026-12-15 (v1, new)](../daily/2026-12-15.zh-CN.md#arxiv-2612.20826)
+
+给 WAM 增加独立 MemoryDiT 读取并缓存历史关键帧，VideoDiT 专注当前窗口。
+
+## Hierarchical Reinforcement Learning with Temporally-extended Latent Action World Models
+
+- [arXiv 2612.20272](https://arxiv.org/abs/2612.20272) · v1 · [最新归档](../daily/2026-12-15.zh-CN.md#arxiv-2612.20272)
+- 收录历史: [2026-12-15 (v1, new)](../daily/2026-12-15.zh-CN.md#arxiv-2612.20272)
+
+学习有时间跨度的潜动作及自回归子目标，把不同轨迹经验拼成长程计划。
+
+## Deletion Tuning for JEPA World Models: Subtractive Adaptation for Robot Control
+
+- [arXiv 2612.20225](https://arxiv.org/abs/2612.20225) · v1 · [最新归档](../daily/2026-12-15.zh-CN.md#arxiv-2612.20225)
+- 收录历史: [2026-12-15 (v1, new)](../daily/2026-12-15.zh-CN.md#arxiv-2612.20225)
+
+通过删除预测器部分子网适应 JEPA 世界模型，而不是增加更新参数。
+
+## Planning Far by Imagining Near: Long-Horizon Control with Short-Horizon World Models
+
+- [arXiv 2612.20149](https://arxiv.org/abs/2612.20149) · v1 · [最新归档](../daily/2026-12-15.zh-CN.md#arxiv-2612.20149)
+- 收录历史: [2026-12-15 (v1, new)](../daily/2026-12-15.zh-CN.md#arxiv-2612.20149)
+
+从示教学习近端视觉子目标，把轨迹先验与短视距世界模型结合。
+
+## LRTI: Latent Real-Time Iteration for Per-Step Feedback in World-Model Planning
+
+- [arXiv 2612.19749](https://arxiv.org/abs/2612.19749) · v1 · [最新归档](../daily/2026-12-15.zh-CN.md#arxiv-2612.19749)
+- 收录历史: [2026-12-15 (v1, new)](../daily/2026-12-15.zh-CN.md#arxiv-2612.19749)
+
+在耗时规划之间用快速潜空间修正提供逐步反馈。
+
+## KeyTree: Efficient RL Post-Training for Interactive Robot World Models with Adaptive Prefix Trees
+
+- [arXiv 2612.19717](https://arxiv.org/abs/2612.19717) · v1 · [最新归档](../daily/2026-12-15.zh-CN.md#arxiv-2612.19717)
+- 收录历史: [2026-12-15 (v1, new)](../daily/2026-12-15.zh-CN.md#arxiv-2612.19717)
+
+为世界模型强化学习后训练复用回放前缀，有选择地创建分支。
+
+## Bri4Dge: Bridging Agent Reasoning with World Model Prediction through 4D Point Steering
+
+- [arXiv 2612.19475](https://arxiv.org/abs/2612.19475) · v1 · [最新归档](../daily/2026-12-15.zh-CN.md#arxiv-2612.19475)
+- 收录历史: [2026-12-15 (v1, new)](../daily/2026-12-15.zh-CN.md#arxiv-2612.19475)
+
+让代理修改显式四维点轨迹，再由修订计划生成预测和动作。
+
+## Robotic Reward-R1: RL-Based Reward Model Training for World-Model-Driven VLA Policy
+
+- [arXiv 2612.19314](https://arxiv.org/abs/2612.19314) · v1 · [最新归档](../daily/2026-12-15.zh-CN.md#arxiv-2612.19314)
+- 收录历史: [2026-12-15 (v1, new)](../daily/2026-12-15.zh-CN.md#arxiv-2612.19314)
+
+训练先推理再打分的视频语言奖励模型，判定生成的机器人片段是否达成目标。
+
+## Forward Proposals, Backward Anchors: Bidirectional Planning in Hierarchical World Models
+
+- [arXiv 2612.19224](https://arxiv.org/abs/2612.19224) · v1 · [最新归档](../daily/2026-12-15.zh-CN.md#arxiv-2612.19224)
+- 收录历史: [2026-12-15 (v1, new)](../daily/2026-12-15.zh-CN.md#arxiv-2612.19224)
+
+在层级世界模型里用目标侧反向搜索锚定正向候选，以改善绕行规划。
+
+## JEPAGeneralist: Generalizing Action-Conditioned Latent World Models with Video Model Rewards
+
+- [arXiv 2612.19163](https://arxiv.org/abs/2612.19163) · v1 · [最新归档](../daily/2026-12-15.zh-CN.md#arxiv-2612.19163)
+- 收录历史: [2026-12-15 (v1, new)](../daily/2026-12-15.zh-CN.md#arxiv-2612.19163)
+
+用视频模型奖励筛选合成转移，训练动作条件 JEPA 动力学。
 
 ## Visual Thought Action Model: Grounding Video Foundation Models for Generalizable Robot Manipulation
 

@@ -2,7 +2,77 @@
 
 [English](memory-skills.md) | [简体中文](memory-skills.zh-CN.md) | [所有主题](README.zh-CN.md)
 
-673 篇独立论文。以下为导航摘要；完整数值、实验限制与代码状态见每日归档。
+682 篇独立论文。以下为导航摘要；完整数值、实验限制与代码状态见每日归档。
+
+## AtomHarness: Atomic-Level Harnessing for Efficient Agentic Robots
+
+- [arXiv 2612.22959](https://arxiv.org/abs/2612.22959) · v1 · [最新归档](../daily/2026-12-15.zh-CN.md#arxiv-2612.22959)
+- 收录历史: [2026-12-15 (v1, new)](../daily/2026-12-15.zh-CN.md#arxiv-2612.22959)
+
+把计划拆成原子动作，由解析原语或冻结 VLA 执行，验收短动作效果，失败才调用代理。
+
+## Bayesian-RUA: Posterior-Guided Epistemic Control Across Robot-Use Agents
+
+- [arXiv 2612.22791](https://arxiv.org/abs/2612.22791) · v1 · [最新归档](../daily/2026-12-15.zh-CN.md#arxiv-2612.22791)
+- 收录历史: [2026-12-15 (v1, new)](../daily/2026-12-15.zh-CN.md#arxiv-2612.22791)
+
+跟踪机器人代理观测的后验不确定性，再选择补观测或修正执行。
+
+## Emerge-ICL: A Unified Interaction Context for Robot Use Agent System
+
+- [arXiv 2612.22199](https://arxiv.org/abs/2612.22199) · v1 · [最新归档](../daily/2026-12-15.zh-CN.md#arxiv-2612.22199)
+- 收录历史: [2026-12-15 (v1, new)](../daily/2026-12-15.zh-CN.md#arxiv-2612.22199)
+
+把 VLA 提案、观测和回执放在统一上下文中，用于选择执行长度或局部纠正。
+
+## AGenCode: Agents Synthesize Generalizable Low-Level Code Policies for Dexterous Manipulation and Humanoid Control
+
+- [arXiv 2612.20951](https://arxiv.org/abs/2612.20951) · v1 · [最新归档](../daily/2026-12-15.zh-CN.md#arxiv-2612.20951)
+- 收录历史: [2026-12-15 (v1, new)](../daily/2026-12-15.zh-CN.md#arxiv-2612.20951)
+
+合成闭环机器人控制脚本，冻结后在留出实例上测试。
+
+## $R^2$-WAM: Functional Reuse and Refinement of Historical Adaptations for WAMs
+
+- [arXiv 2612.20948](https://arxiv.org/abs/2612.20948) · v1 · [最新归档](../daily/2026-12-15.zh-CN.md#arxiv-2612.20948)
+- 收录历史: [2026-12-15 (v1, new)](../daily/2026-12-15.zh-CN.md#arxiv-2612.20948)
+
+按视频、上下文和动作功能检索并组合历史 WAM 适配器，再学习新的残差补缺。
+
+## RTGR: Request, Teach, Ground, and Reuse for Agentic Robot Skill Learning through Kinesthetic Teaching
+
+- [arXiv 2612.20904](https://arxiv.org/abs/2612.20904) · v1 · [最新归档](../daily/2026-12-15.zh-CN.md#arxiv-2612.20904)
+- 收录历史: [2026-12-15 (v1, new)](../daily/2026-12-15.zh-CN.md#arxiv-2612.20904)
+
+只对受阻片段请求拖动示教，把测得的相对运动转换为可复用技能代码。
+
+## Embodied Task Topology: Discovering Task Relationships from Embodied Motion
+
+- [arXiv 2612.20749](https://arxiv.org/abs/2612.20749) · v1 · [最新归档](../daily/2026-12-15.zh-CN.md#arxiv-2612.20749)
+- 收录历史: [2026-12-15 (v1, new)](../daily/2026-12-15.zh-CN.md#arxiv-2612.20749)
+
+按实际运动建立任务关系，并据此选择要迁移的源策略。
+
+## MemoryDP: Memory-Augmented Causal Diffusion Policy for State-Ambiguous Manipulation
+
+- [arXiv 2612.20459](https://arxiv.org/abs/2612.20459) · v1 · [最新归档](../daily/2026-12-15.zh-CN.md#arxiv-2612.20459)
+- 收录历史: [2026-12-15 (v1, new)](../daily/2026-12-15.zh-CN.md#arxiv-2612.20459)
+
+给因果扩散策略加入记忆，用外观相同但任务状态不同的场景测试。
+
+## Self-Shot In-Context Learning for Robot-Use Agents
+
+- [arXiv 2612.20074](https://arxiv.org/abs/2612.20074) · v1 · [最新归档](../daily/2026-12-15.zh-CN.md#arxiv-2612.20074)
+- 收录历史: [2026-12-15 (v1, new)](../daily/2026-12-15.zh-CN.md#arxiv-2612.20074)
+
+把代理自身产生的经验作为上下文示例，不要求每项任务都有人工专家示教。
+
+## DemoEvo: Agentic Evolution beyond a Single Human Demonstration toward Deployable Robot Skills
+
+- [arXiv 2612.19550](https://arxiv.org/abs/2612.19550) · v1 · [最新归档](../daily/2026-12-15.zh-CN.md#arxiv-2612.19550)
+- 收录历史: [2026-12-15 (v1, new)](../daily/2026-12-15.zh-CN.md#arxiv-2612.19550)
+
+由一次示教出发，在仿真中迭代闭环技能程序，冻结后部署。
 
 ## PLAMI: Efficient Robot Agents for Long-Horizon Manipulation
 
@@ -3657,13 +3727,6 @@ JEDI 将示范压缩为潜在槽，用冻结 video-JEPA 空间中的查询阶段
 - 收录历史: [2026-10-30 (v1, new)](../daily/2026-10-30.zh-CN.md#arxiv-2610.40248)
 
 LoRA 语言规划器根据结构化场景选择技能、物体和几何目标，由 RL 控制器执行四足推物和移动。
-
-## RoboAtom: Large-scale Atomic-Action Supervision for Robot Learning
-
-- [arXiv 2610.40207](https://arxiv.org/abs/2610.40207) · v1 · [最新归档](../daily/2026-10-30.zh-CN.md#arxiv-2610.40207)
-- 收录历史: [2026-10-30 (v1, new)](../daily/2026-10-30.zh-CN.md#arxiv-2610.40207)
-
-RoboAtom 跨机器人数据集统一时间对齐的原子动作标签，结合人工标注、重复技能序列传播与质控，并提供技能识别基准及分层策略训练。
 
 ## Video Generation Meets Agent Harness: Agentic Video Generation, Agentic World Modeling and Recursive Self-Improvement
 

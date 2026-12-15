@@ -2,7 +2,84 @@
 
 [English](vla.md) | [简体中文](vla.zh-CN.md) | [所有主题](README.zh-CN.md)
 
-530 篇独立论文。以下为导航摘要；完整数值、实验限制与代码状态见每日归档。
+540 篇独立论文。以下为导航摘要；完整数值、实验限制与代码状态见每日归档。
+
+## PRIORA: Integrating Multimodal Reasoning and Learned Action Priors for Generalist Robot Manipulation
+
+- [arXiv 2612.22936](https://arxiv.org/abs/2612.22936) · v1 · [最新归档](../daily/2026-12-15.zh-CN.md#arxiv-2612.22936)
+- 收录历史: [2026-12-15 (v1, new)](../daily/2026-12-15.zh-CN.md#arxiv-2612.22936)
+
+以多模态上下文审查学习策略的动作候选，选择保留、修正或替换。
+
+## SemAct-VLA: Causal Mask-to-Action Tuning for Online Target Rebinding
+
+- [arXiv 2612.21044](https://arxiv.org/abs/2612.21044) · v1 · [最新归档](../daily/2026-12-15.zh-CN.md#arxiv-2612.21044)
+- 收录历史: [2026-12-15 (v1, new)](../daily/2026-12-15.zh-CN.md#arxiv-2612.21044)
+
+用视觉目标掩码在回合中重新绑定 VLA 操作对象，用相同事件状态分叉评测。
+
+## I-WAM: Data-Efficient In-Context Learning from Human Videos with Supervised Interaction Tokens
+
+- [arXiv 2612.21000](https://arxiv.org/abs/2612.21000) · v1 · [最新归档](../daily/2026-12-15.zh-CN.md#arxiv-2612.21000)
+- 收录历史: [2026-12-15 (v1, new)](../daily/2026-12-15.zh-CN.md#arxiv-2612.21000)
+
+从人和机器人配对视频监督交互 token，部署时以单段新人类 RGB 视频为条件。
+
+## When Fine-Tuning Drifts: Mitigating Policy Drift with Base Action-Field Regularization
+
+- [arXiv 2612.20995](https://arxiv.org/abs/2612.20995) · v1 · [最新归档](../daily/2026-12-15.zh-CN.md#arxiv-2612.20995)
+- 收录历史: [2026-12-15 (v1, new)](../daily/2026-12-15.zh-CN.md#arxiv-2612.20995)
+
+在目标误差和能力漂移之间权衡，训练时约束微调动作场偏离预训练动作场。
+
+## Stage-Wise Deterministic Inference for Vision-Language-Action Models
+
+- [arXiv 2612.20552](https://arxiv.org/abs/2612.20552) · v1 · [最新归档](../daily/2026-12-15.zh-CN.md#arxiv-2612.20552)
+- 收录历史: [2026-12-15 (v1, new)](../daily/2026-12-15.zh-CN.md#arxiv-2612.20552)
+
+固定各推理阶段的执行宽度并隔离请求随机噪声，避免因拼批而改变动作。
+
+## Sys0.5: Decoupling Action Generation from Physical Execution for Dexterous Manipulation
+
+- [arXiv 2612.19876](https://arxiv.org/abs/2612.19876) · v1 · [最新归档](../daily/2026-12-15.zh-CN.md#arxiv-2612.19876)
+- 收录历史: [2026-12-15 (v1, new)](../daily/2026-12-15.zh-CN.md#arxiv-2612.19876)
+
+在灵巧操作中把快速传感控制层与较慢的上游动作生成分开。
+
+## Reshaping Action Flow: Behavior Correction for Flow-Matching Vision-Language-Action Policies
+
+- [arXiv 2612.19798](https://arxiv.org/abs/2612.19798) · v1 · [最新归档](../daily/2026-12-15.zh-CN.md#arxiv-2612.19798)
+- 收录历史: [2026-12-15 (v1, new)](../daily/2026-12-15.zh-CN.md#arxiv-2612.19798)
+
+通过引导速度目标纠正流匹配 VLA，并投影纠正梯度以少干扰原有能力。
+
+## EASE: Guiding Vision-Language-Action Model Quantization with Execution-Aware Sensitivity
+
+- [arXiv 2612.19715](https://arxiv.org/abs/2612.19715) · v1 · [最新归档](../daily/2026-12-15.zh-CN.md#arxiv-2612.19715)
+- 收录历史: [2026-12-15 (v1, new)](../daily/2026-12-15.zh-CN.md#arxiv-2612.19715)
+
+按机器人当前构型中动作误差对实际执行的影响，为 VLA 各层分配量化优先级。
+
+## Learning Where to Look: Privileged Observation-Goal Distillation for Active VLA Manipulation
+
+- [arXiv 2612.19612](https://arxiv.org/abs/2612.19612) · v1 · [最新归档](../daily/2026-12-15.zh-CN.md#arxiv-2612.19612)
+- 收录历史: [2026-12-15 (v1, new)](../daily/2026-12-15.zh-CN.md#arxiv-2612.19612)
+
+在训练中用特权信息监督操作前的观测目标，部署时只使用普通观测。
+
+## Action-Free Spatial Supervision Boosts Hand-Eye Generalization
+
+- [arXiv 2612.19323](https://arxiv.org/abs/2612.19323) · v1 · [最新归档](../daily/2026-12-15.zh-CN.md#arxiv-2612.19323)
+- 收录历史: [2026-12-15 (v1, new)](../daily/2026-12-15.zh-CN.md#arxiv-2612.19323)
+
+引入不依赖目标机器人动作示教的视觉末端位置监督。
+
+## RoboAtom: Large-scale Atomic-Action Supervision for Robot Learning
+
+- [arXiv 2610.40207](https://arxiv.org/abs/2610.40207) · v2 · [最新归档](../daily/2026-12-15.zh-CN.md#arxiv-2610.40207)
+- 收录历史: [2026-10-30 (v1, new)](../daily/2026-10-30.zh-CN.md#arxiv-2610.40207) · [2026-12-15 (v2, revised)](../daily/2026-12-15.zh-CN.md#arxiv-2610.40207)
+
+v2 增加原子动作标注对照，并明示汇总提升中掩盖的分项下降。
 
 ## $Σ$-0: Learning Humanoid Dexterous Whole-Body Manipulation from Any Demonstration
 
@@ -2796,13 +2873,6 @@ TouchBridge 协同设计人类与机器人视觉/触觉接口，无需物体网�
 - 收录历史: [2026-10-30 (v1, new)](../daily/2026-10-30.zh-CN.md#arxiv-2610.40271)
 
 Gaussian Action Readout 冻结流策略骨干，将输出层改为高斯读出，获得单次前向采样和闭式似然。
-
-## RoboAtom: Large-scale Atomic-Action Supervision for Robot Learning
-
-- [arXiv 2610.40207](https://arxiv.org/abs/2610.40207) · v1 · [最新归档](../daily/2026-10-30.zh-CN.md#arxiv-2610.40207)
-- 收录历史: [2026-10-30 (v1, new)](../daily/2026-10-30.zh-CN.md#arxiv-2610.40207)
-
-RoboAtom 跨机器人数据集统一时间对齐的原子动作标签，结合人工标注、重复技能序列传播与质控，并提供技能识别基准及分层策略训练。
 
 ## Learning Safe Flow Matching Robot Policies from Binary Feasibility Oracles
 

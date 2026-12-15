@@ -2,7 +2,77 @@
 
 [English](memory-skills.md) | [简体中文](memory-skills.zh-CN.md) | [All topics](README.md)
 
-673 unique papers. These are navigation summaries; consult the daily entries for full metrics, caveats, and code status.
+682 unique papers. These are navigation summaries; consult the daily entries for full metrics, caveats, and code status.
+
+## AtomHarness: Atomic-Level Harnessing for Efficient Agentic Robots
+
+- [arXiv 2612.22959](https://arxiv.org/abs/2612.22959) · v1 · [Latest entry](../daily/2026-12-15.md#arxiv-2612.22959)
+- Coverage history: [2026-12-15 (v1, new)](../daily/2026-12-15.md#arxiv-2612.22959)
+
+Decomposes plans into atomic actions, uses analytic primitives or a frozen VLA, checks their effects, and invokes an agent on failures.
+
+## Bayesian-RUA: Posterior-Guided Epistemic Control Across Robot-Use Agents
+
+- [arXiv 2612.22791](https://arxiv.org/abs/2612.22791) · v1 · [Latest entry](../daily/2026-12-15.md#arxiv-2612.22791)
+- Coverage history: [2026-12-15 (v1, new)](../daily/2026-12-15.md#arxiv-2612.22791)
+
+Tracks posterior uncertainty over robot-use observations and chooses corrective sensing or execution responses.
+
+## Emerge-ICL: A Unified Interaction Context for Robot Use Agent System
+
+- [arXiv 2612.22199](https://arxiv.org/abs/2612.22199) · v1 · [Latest entry](../daily/2026-12-15.md#arxiv-2612.22199)
+- Coverage history: [2026-12-15 (v1, new)](../daily/2026-12-15.md#arxiv-2612.22199)
+
+Retains shared interaction context over VLA proposals, vision and receipts to decide how much to execute or whether to correct.
+
+## AGenCode: Agents Synthesize Generalizable Low-Level Code Policies for Dexterous Manipulation and Humanoid Control
+
+- [arXiv 2612.20951](https://arxiv.org/abs/2612.20951) · v1 · [Latest entry](../daily/2026-12-15.md#arxiv-2612.20951)
+- Coverage history: [2026-12-15 (v1, new)](../daily/2026-12-15.md#arxiv-2612.20951)
+
+Synthesizes closed-loop robot control scripts and freezes them before evaluating held-out instances.
+
+## $R^2$-WAM: Functional Reuse and Refinement of Historical Adaptations for WAMs
+
+- [arXiv 2612.20948](https://arxiv.org/abs/2612.20948) · v1 · [Latest entry](../daily/2026-12-15.md#arxiv-2612.20948)
+- Coverage history: [2026-12-15 (v1, new)](../daily/2026-12-15.md#arxiv-2612.20948)
+
+Ranks and combines saved WAM adapters by function, then learns a residual for gaps in the reusable bank.
+
+## RTGR: Request, Teach, Ground, and Reuse for Agentic Robot Skill Learning through Kinesthetic Teaching
+
+- [arXiv 2612.20904](https://arxiv.org/abs/2612.20904) · v1 · [Latest entry](../daily/2026-12-15.md#arxiv-2612.20904)
+- Coverage history: [2026-12-15 (v1, new)](../daily/2026-12-15.md#arxiv-2612.20904)
+
+Asks for kinesthetic teaching only for a blocked segment and converts the measured relative motion into reusable skill code.
+
+## Embodied Task Topology: Discovering Task Relationships from Embodied Motion
+
+- [arXiv 2612.20749](https://arxiv.org/abs/2612.20749) · v1 · [Latest entry](../daily/2026-12-15.md#arxiv-2612.20749)
+- Coverage history: [2026-12-15 (v1, new)](../daily/2026-12-15.md#arxiv-2612.20749)
+
+Builds task relationships from motion and uses them to select a source policy for transfer.
+
+## MemoryDP: Memory-Augmented Causal Diffusion Policy for State-Ambiguous Manipulation
+
+- [arXiv 2612.20459](https://arxiv.org/abs/2612.20459) · v1 · [Latest entry](../daily/2026-12-15.md#arxiv-2612.20459)
+- Coverage history: [2026-12-15 (v1, new)](../daily/2026-12-15.md#arxiv-2612.20459)
+
+Adds memory to a causal diffusion policy and tests observations that recur in distinct task states.
+
+## Self-Shot In-Context Learning for Robot-Use Agents
+
+- [arXiv 2612.20074](https://arxiv.org/abs/2612.20074) · v1 · [Latest entry](../daily/2026-12-15.md#arxiv-2612.20074)
+- Coverage history: [2026-12-15 (v1, new)](../daily/2026-12-15.md#arxiv-2612.20074)
+
+Reuses agent-generated experience as in-context guidance rather than requiring a human expert demonstration for each task.
+
+## DemoEvo: Agentic Evolution beyond a Single Human Demonstration toward Deployable Robot Skills
+
+- [arXiv 2612.19550](https://arxiv.org/abs/2612.19550) · v1 · [Latest entry](../daily/2026-12-15.md#arxiv-2612.19550)
+- Coverage history: [2026-12-15 (v1, new)](../daily/2026-12-15.md#arxiv-2612.19550)
+
+Starts from one demonstration and iteratively tests and refines closed-loop skill programs in simulation for frozen deployment.
 
 ## PLAMI: Efficient Robot Agents for Long-Horizon Manipulation
 
@@ -3657,13 +3727,6 @@ Agents build reusable category-level articulated generators instead of reasoning
 - Coverage history: [2026-10-30 (v1, new)](../daily/2026-10-30.md#arxiv-2610.40248)
 
 A LoRA-trained language planner selects skills, objects and geometric targets from structured scene state, while RL controllers execute quadruped pushing and locomotion.
-
-## RoboAtom: Large-scale Atomic-Action Supervision for Robot Learning
-
-- [arXiv 2610.40207](https://arxiv.org/abs/2610.40207) · v1 · [Latest entry](../daily/2026-10-30.md#arxiv-2610.40207)
-- Coverage history: [2026-10-30 (v1, new)](../daily/2026-10-30.md#arxiv-2610.40207)
-
-RoboAtom standardizes time-aligned atomic-action labels across existing robot datasets, combining manual annotation, propagation across repeated skill orders and quality control. It couples a skill-recognition benchmark with hierarchical policy training.
 
 ## Video Generation Meets Agent Harness: Agentic Video Generation, Agentic World Modeling and Recursive Self-Improvement
 

@@ -2,7 +2,112 @@
 
 [English](world-models.md) | [简体中文](world-models.zh-CN.md) | [All topics](README.md)
 
-660 unique papers. These are navigation summaries; consult the daily entries for full metrics, caveats, and code status.
+675 unique papers. These are navigation summaries; consult the daily entries for full metrics, caveats, and code status.
+
+## Spotlight-WAM: Interaction Grounding for Few-Shot Robot Manipulation
+
+- [arXiv 2612.22905](https://arxiv.org/abs/2612.22905) · v1 · [Latest entry](../daily/2026-12-15.md#arxiv-2612.22905)
+- Coverage history: [2026-12-15 (v1, new)](../daily/2026-12-15.md#arxiv-2612.22905)
+
+Adds an interaction grounding prior to help WAMs focus on task-relevant regions from few demonstrations.
+
+## MRAS-WM: Test-Time Adaptation of Frozen World Models for Predictive Action Selection
+
+- [arXiv 2612.22378](https://arxiv.org/abs/2612.22378) · v1 · [Latest entry](../daily/2026-12-15.md#arxiv-2612.22378)
+- Coverage history: [2026-12-15 (v1, new)](../daily/2026-12-15.md#arxiv-2612.22378)
+
+Uses executed outcomes to fit candidate-dependent corrections to frozen world-model predictions at test time.
+
+## Drift-JEPA: Drift-Aware Joint-Embedding Predictive World Models for Long-Horizon Visual Planning
+
+- [arXiv 2612.22331](https://arxiv.org/abs/2612.22331) · v1 · [Latest entry](../daily/2026-12-15.md#arxiv-2612.22331)
+- Coverage history: [2026-12-15 (v1, new)](../daily/2026-12-15.md#arxiv-2612.22331)
+
+Trains a JEPA predictor on drifted representations so it can correct autoregressive rollout error without new inference modules.
+
+## Planning from Imitation: Slow Features and On-Policy Data for JEPA World Models
+
+- [arXiv 2612.22322](https://arxiv.org/abs/2612.22322) · v1 · [Latest entry](../daily/2026-12-15.md#arxiv-2612.22322)
+- Coverage history: [2026-12-15 (v1, new)](../daily/2026-12-15.md#arxiv-2612.22322)
+
+Starts JEPA search with an imitation policy, scores slow-feature objectives and trains on its collected trajectories.
+
+## Fast World Models Without Losing Sight of Objects
+
+- [arXiv 2612.20875](https://arxiv.org/abs/2612.20875) · v1 · [Latest entry](../daily/2026-12-15.md#arxiv-2612.20875)
+- Coverage history: [2026-12-15 (v1, new)](../daily/2026-12-15.md#arxiv-2612.20875)
+
+Compresses visual tokens yet preserves object information for latent planning under occlusion.
+
+## DuplexWAM: Memory Deserves Its Own Expert in World Action Models
+
+- [arXiv 2612.20826](https://arxiv.org/abs/2612.20826) · v1 · [Latest entry](../daily/2026-12-15.md#arxiv-2612.20826)
+- Coverage history: [2026-12-15 (v1, new)](../daily/2026-12-15.md#arxiv-2612.20826)
+
+Adds a separate MemoryDiT with cached historical keyframes while keeping VideoDiT focused on the current window.
+
+## Hierarchical Reinforcement Learning with Temporally-extended Latent Action World Models
+
+- [arXiv 2612.20272](https://arxiv.org/abs/2612.20272) · v1 · [Latest entry](../daily/2026-12-15.md#arxiv-2612.20272)
+- Coverage history: [2026-12-15 (v1, new)](../daily/2026-12-15.md#arxiv-2612.20272)
+
+Learns temporally extended latent actions and autoregressive subgoals to stitch trajectories into longer plans.
+
+## Deletion Tuning for JEPA World Models: Subtractive Adaptation for Robot Control
+
+- [arXiv 2612.20225](https://arxiv.org/abs/2612.20225) · v1 · [Latest entry](../daily/2026-12-15.md#arxiv-2612.20225)
+- Coverage history: [2026-12-15 (v1, new)](../daily/2026-12-15.md#arxiv-2612.20225)
+
+Adapts JEPA world models by removing parts of predictor subnetworks rather than adding update parameters.
+
+## Planning Far by Imagining Near: Long-Horizon Control with Short-Horizon World Models
+
+- [arXiv 2612.20149](https://arxiv.org/abs/2612.20149) · v1 · [Latest entry](../daily/2026-12-15.md#arxiv-2612.20149)
+- Coverage history: [2026-12-15 (v1, new)](../daily/2026-12-15.md#arxiv-2612.20149)
+
+Learns intermediate visual goals from demonstrations, combining a trajectory prior with a short-horizon world model.
+
+## LRTI: Latent Real-Time Iteration for Per-Step Feedback in World-Model Planning
+
+- [arXiv 2612.19749](https://arxiv.org/abs/2612.19749) · v1 · [Latest entry](../daily/2026-12-15.md#arxiv-2612.19749)
+- Coverage history: [2026-12-15 (v1, new)](../daily/2026-12-15.md#arxiv-2612.19749)
+
+Uses rapid latent corrections between expensive planner searches to provide per-step feedback.
+
+## KeyTree: Efficient RL Post-Training for Interactive Robot World Models with Adaptive Prefix Trees
+
+- [arXiv 2612.19717](https://arxiv.org/abs/2612.19717) · v1 · [Latest entry](../daily/2026-12-15.md#arxiv-2612.19717)
+- Coverage history: [2026-12-15 (v1, new)](../daily/2026-12-15.md#arxiv-2612.19717)
+
+Shares rollout prefixes and proposes branches selectively for world-model RL post-training.
+
+## Bri4Dge: Bridging Agent Reasoning with World Model Prediction through 4D Point Steering
+
+- [arXiv 2612.19475](https://arxiv.org/abs/2612.19475) · v1 · [Latest entry](../daily/2026-12-15.md#arxiv-2612.19475)
+- Coverage history: [2026-12-15 (v1, new)](../daily/2026-12-15.md#arxiv-2612.19475)
+
+Lets an agent edit an explicit 4D point plan, then regenerates the prediction and actions from the corrected plan.
+
+## Robotic Reward-R1: RL-Based Reward Model Training for World-Model-Driven VLA Policy
+
+- [arXiv 2612.19314](https://arxiv.org/abs/2612.19314) · v1 · [Latest entry](../daily/2026-12-15.md#arxiv-2612.19314)
+- Coverage history: [2026-12-15 (v1, new)](../daily/2026-12-15.md#arxiv-2612.19314)
+
+Trains a video-language reward model with reasoning to score whether generated robot clips achieve their goals.
+
+## Forward Proposals, Backward Anchors: Bidirectional Planning in Hierarchical World Models
+
+- [arXiv 2612.19224](https://arxiv.org/abs/2612.19224) · v1 · [Latest entry](../daily/2026-12-15.md#arxiv-2612.19224)
+- Coverage history: [2026-12-15 (v1, new)](../daily/2026-12-15.md#arxiv-2612.19224)
+
+Anchors forward proposals with goal-side search in hierarchical world models to improve detour planning.
+
+## JEPAGeneralist: Generalizing Action-Conditioned Latent World Models with Video Model Rewards
+
+- [arXiv 2612.19163](https://arxiv.org/abs/2612.19163) · v1 · [Latest entry](../daily/2026-12-15.md#arxiv-2612.19163)
+- Coverage history: [2026-12-15 (v1, new)](../daily/2026-12-15.md#arxiv-2612.19163)
+
+Uses video-model rewards to choose synthetic transitions for training action-conditioned JEPA dynamics.
 
 ## Visual Thought Action Model: Grounding Video Foundation Models for Generalizable Robot Manipulation
 

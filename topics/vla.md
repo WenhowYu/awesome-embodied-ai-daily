@@ -2,7 +2,84 @@
 
 [English](vla.md) | [简体中文](vla.zh-CN.md) | [All topics](README.md)
 
-530 unique papers. These are navigation summaries; consult the daily entries for full metrics, caveats, and code status.
+540 unique papers. These are navigation summaries; consult the daily entries for full metrics, caveats, and code status.
+
+## PRIORA: Integrating Multimodal Reasoning and Learned Action Priors for Generalist Robot Manipulation
+
+- [arXiv 2612.22936](https://arxiv.org/abs/2612.22936) · v1 · [Latest entry](../daily/2026-12-15.md#arxiv-2612.22936)
+- Coverage history: [2026-12-15 (v1, new)](../daily/2026-12-15.md#arxiv-2612.22936)
+
+Reviews learned motion proposals with multimodal context and selectively keeps, refines or replaces them.
+
+## SemAct-VLA: Causal Mask-to-Action Tuning for Online Target Rebinding
+
+- [arXiv 2612.21044](https://arxiv.org/abs/2612.21044) · v1 · [Latest entry](../daily/2026-12-15.md#arxiv-2612.21044)
+- Coverage history: [2026-12-15 (v1, new)](../daily/2026-12-15.md#arxiv-2612.21044)
+
+Uses grounded target masks to change an ongoing VLA task and forks matched event states for evaluation.
+
+## I-WAM: Data-Efficient In-Context Learning from Human Videos with Supervised Interaction Tokens
+
+- [arXiv 2612.21000](https://arxiv.org/abs/2612.21000) · v1 · [Latest entry](../daily/2026-12-15.md#arxiv-2612.21000)
+- Coverage history: [2026-12-15 (v1, new)](../daily/2026-12-15.md#arxiv-2612.21000)
+
+Supervises interaction tokens from paired human and robot videos to condition manipulation on a single new human RGB video.
+
+## When Fine-Tuning Drifts: Mitigating Policy Drift with Base Action-Field Regularization
+
+- [arXiv 2612.20995](https://arxiv.org/abs/2612.20995) · v1 · [Latest entry](../daily/2026-12-15.md#arxiv-2612.20995)
+- Coverage history: [2026-12-15 (v1, new)](../daily/2026-12-15.md#arxiv-2612.20995)
+
+Regularizes a fine-tuned action field toward its pretrained reference while monitoring the target-error versus drift trade-off.
+
+## Stage-Wise Deterministic Inference for Vision-Language-Action Models
+
+- [arXiv 2612.20552](https://arxiv.org/abs/2612.20552) · v1 · [Latest entry](../daily/2026-12-15.md#arxiv-2612.20552)
+- Coverage history: [2026-12-15 (v1, new)](../daily/2026-12-15.md#arxiv-2612.20552)
+
+Fixes execution widths by inference stage and isolates per-request noise to avoid action changes caused by batching.
+
+## Sys0.5: Decoupling Action Generation from Physical Execution for Dexterous Manipulation
+
+- [arXiv 2612.19876](https://arxiv.org/abs/2612.19876) · v1 · [Latest entry](../daily/2026-12-15.md#arxiv-2612.19876)
+- Coverage history: [2026-12-15 (v1, new)](../daily/2026-12-15.md#arxiv-2612.19876)
+
+Separates a fast sensorimotor execution layer from slower upstream action generation for dexterous control.
+
+## Reshaping Action Flow: Behavior Correction for Flow-Matching Vision-Language-Action Policies
+
+- [arXiv 2612.19798](https://arxiv.org/abs/2612.19798) · v1 · [Latest entry](../daily/2026-12-15.md#arxiv-2612.19798)
+- Coverage history: [2026-12-15 (v1, new)](../daily/2026-12-15.md#arxiv-2612.19798)
+
+Uses guided velocity targets and projects correction gradients away from a retention subspace to limit loss of prior competence.
+
+## EASE: Guiding Vision-Language-Action Model Quantization with Execution-Aware Sensitivity
+
+- [arXiv 2612.19715](https://arxiv.org/abs/2612.19715) · v1 · [Latest entry](../daily/2026-12-15.md#arxiv-2612.19715)
+- Coverage history: [2026-12-15 (v1, new)](../daily/2026-12-15.md#arxiv-2612.19715)
+
+Prioritizes quantized VLA layers by the downstream significance of their action error in the robot's current configuration.
+
+## Learning Where to Look: Privileged Observation-Goal Distillation for Active VLA Manipulation
+
+- [arXiv 2612.19612](https://arxiv.org/abs/2612.19612) · v1 · [Latest entry](../daily/2026-12-15.md#arxiv-2612.19612)
+- Coverage history: [2026-12-15 (v1, new)](../daily/2026-12-15.md#arxiv-2612.19612)
+
+Distills privileged training goals for moving the camera before manipulation, with only ordinary observations at deployment.
+
+## Action-Free Spatial Supervision Boosts Hand-Eye Generalization
+
+- [arXiv 2612.19323](https://arxiv.org/abs/2612.19323) · v1 · [Latest entry](../daily/2026-12-15.md#arxiv-2612.19323)
+- Coverage history: [2026-12-15 (v1, new)](../daily/2026-12-15.md#arxiv-2612.19323)
+
+Adds visual end-effector position supervision without requiring target-robot action demonstrations.
+
+## RoboAtom: Large-scale Atomic-Action Supervision for Robot Learning
+
+- [arXiv 2610.40207](https://arxiv.org/abs/2610.40207) · v2 · [Latest entry](../daily/2026-12-15.md#arxiv-2610.40207)
+- Coverage history: [2026-10-30 (v1, new)](../daily/2026-10-30.md#arxiv-2610.40207) · [2026-12-15 (v2, revised)](../daily/2026-12-15.md#arxiv-2610.40207)
+
+v2 adds a controlled comparison of atomic-action annotations and breaks out regressions that aggregate gains obscure.
 
 ## $Σ$-0: Learning Humanoid Dexterous Whole-Body Manipulation from Any Demonstration
 
@@ -2796,13 +2873,6 @@ TouchBridge co-designs human and robot visual/tactile interfaces and retargets f
 - Coverage history: [2026-10-30 (v1, new)](../daily/2026-10-30.md#arxiv-2610.40271)
 
 Gaussian Action Readout replaces a flow policy output layer with a Gaussian model while freezing its backbone, providing one-pass sampling and closed-form likelihoods.
-
-## RoboAtom: Large-scale Atomic-Action Supervision for Robot Learning
-
-- [arXiv 2610.40207](https://arxiv.org/abs/2610.40207) · v1 · [Latest entry](../daily/2026-10-30.md#arxiv-2610.40207)
-- Coverage history: [2026-10-30 (v1, new)](../daily/2026-10-30.md#arxiv-2610.40207)
-
-RoboAtom standardizes time-aligned atomic-action labels across existing robot datasets, combining manual annotation, propagation across repeated skill orders and quality control. It couples a skill-recognition benchmark with hierarchical policy training.
 
 ## Learning Safe Flow Matching Robot Policies from Binary Feasibility Oracles
 

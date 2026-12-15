@@ -2,7 +2,35 @@
 
 [English](rl-adaptation.md) | [简体中文](rl-adaptation.zh-CN.md) | [All topics](README.md)
 
-486 unique papers. These are navigation summaries; consult the daily entries for full metrics, caveats, and code status.
+490 unique papers. These are navigation summaries; consult the daily entries for full metrics, caveats, and code status.
+
+## REACH: Trust-Weighted Sensor Fusion through Reachability Estimation for Robust Robot Policy Learning
+
+- [arXiv 2612.20363](https://arxiv.org/abs/2612.20363) · v1 · [Latest entry](../daily/2026-12-15.md#arxiv-2612.20363)
+- Coverage history: [2026-12-15 (v1, new)](../daily/2026-12-15.md#arxiv-2612.20363)
+
+Weights sensor latents by their dynamic consistency with previously observed trajectories.
+
+## Beyond Temporal Compression: Accelerating Visuomotor Policy Execution through Multi-Timescale Coordination
+
+- [arXiv 2612.19693](https://arxiv.org/abs/2612.19693) · v1 · [Latest entry](../daily/2026-12-15.md#arxiv-2612.19693)
+- Coverage history: [2026-12-15 (v1, new)](../daily/2026-12-15.md#arxiv-2612.19693)
+
+Coordinates slower task-scale predictions with fast execution refinements rather than uniformly compressing the action timeline.
+
+## SHAPE: Scaling Collaborative Planning in LLM-Powered Heterogeneous Multi-Robot Systems
+
+- [arXiv 2612.19615](https://arxiv.org/abs/2612.19615) · v1 · [Latest entry](../daily/2026-12-15.md#arxiv-2612.19615)
+- Coverage history: [2026-12-15 (v1, new)](../daily/2026-12-15.md#arxiv-2612.19615)
+
+Coordinates heterogeneous robots through structured shared task state and capability-aware allocation.
+
+## Online RL Must Earn Control of the Robot
+
+- [arXiv 2612.19296](https://arxiv.org/abs/2612.19296) · v1 · [Latest entry](../daily/2026-12-15.md#arxiv-2612.19296)
+- Coverage history: [2026-12-15 (v1, new)](../daily/2026-12-15.md#arxiv-2612.19296)
+
+EARN trains a challenger in parallel and grants control based on observed performance rather than estimated uncertainty.
 
 ## SLEEVE: Robot-Gated Interventions from Critic Value Trends in Reinforcement Learning
 

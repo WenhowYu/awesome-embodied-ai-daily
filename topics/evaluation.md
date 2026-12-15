@@ -2,14 +2,56 @@
 
 [English](evaluation.md) | [简体中文](evaluation.zh-CN.md) | [All topics](README.md)
 
-826 unique papers. These are navigation summaries; consult the daily entries for full metrics, caveats, and code status.
+831 unique papers. These are navigation summaries; consult the daily entries for full metrics, caveats, and code status.
+
+## Runtime Monitoring of Robot Behavior with Model-Checked Differentiable Ternary Logic Networks
+
+- [arXiv 2612.22822](https://arxiv.org/abs/2612.22822) · v1 · [Latest entry](../daily/2026-12-15.md#arxiv-2612.22822)
+- Coverage history: [2026-12-15 (v1, new)](../daily/2026-12-15.md#arxiv-2612.22822)
+
+Learns a differentiable three-valued temporal monitor and checks agreement bounds with an exact monitor.
+
+## Embodied-SafeWorld: A Comprehensive Benchmark for Human-Centric Safety in Embodied AI
+
+- [arXiv 2612.21936](https://arxiv.org/abs/2612.21936) · v1 · [Latest entry](../daily/2026-12-15.md#arxiv-2612.21936)
+- Coverage history: [2026-12-15 (v1, new)](../daily/2026-12-15.md#arxiv-2612.21936)
+
+Separates generated-behavior and simulated execution evaluation with matched safe and hazardous scenarios.
+
+## A Controlled Evaluation of Memory Architectures for Embodied Long-Horizon Planning
+
+- [arXiv 2612.21549](https://arxiv.org/abs/2612.21549) · v1 · [Latest entry](../daily/2026-12-15.md#arxiv-2612.21549)
+- Coverage history: [2026-12-15 (v1, new)](../daily/2026-12-15.md#arxiv-2612.21549)
+
+Matches training experience and controller across wiki, graph and procedural memories for an embodied planner.
+
+## Is Action Repair Enough for Embodied Planning? Joint Grounding-Action Repair from Plan Evidence
+
+- [arXiv 2612.21312](https://arxiv.org/abs/2612.21312) · v1 · [Latest entry](../daily/2026-12-15.md#arxiv-2612.21312)
+- Coverage history: [2026-12-15 (v1, new)](../daily/2026-12-15.md#arxiv-2612.21312)
+
+Repairs both grounding and action schemas using positive and annotated failure plans as constraints.
+
+## Understanding Active Perception in MLLM-Based Robot Policies
+
+- [arXiv 2612.20083](https://arxiv.org/abs/2612.20083) · v1 · [Latest entry](../daily/2026-12-15.md#arxiv-2612.20083)
+- Coverage history: [2026-12-15 (v1, new)](../daily/2026-12-15.md#arxiv-2612.20083)
+
+Analyzes when a robot agent requests more camera views and whether the acquired evidence affects later actions.
+
+## Tabletop Benchmarks Hide the Gap: Evaluating Frontier LLMs on Real Humanoids and Dexterous Hands
+
+- [arXiv 2612.19531](https://arxiv.org/abs/2612.19531) · v1 · [Latest entry](../daily/2026-12-15.md#arxiv-2612.19531)
+- Coverage history: [2026-12-15 (v1, new)](../daily/2026-12-15.md#arxiv-2612.19531)
+
+Benchmarks frontier agents on physical humanoid and dexterous-hand tasks rather than only tabletop gripper tasks.
 
 ## One More Look and It'll Explode: LLM-Controlled Robots Lose Reachable Goals Before They Look Again
 
-- [arXiv 2612.18240](https://arxiv.org/abs/2612.18240) · v1 · [Latest entry](../daily/2026-12-14.md#arxiv-2612.18240)
-- Coverage history: [2026-12-14 (v1, new)](../daily/2026-12-14.md#arxiv-2612.18240)
+- [arXiv 2612.18240](https://arxiv.org/abs/2612.18240) · v2 · [Latest entry](../daily/2026-12-15.md#arxiv-2612.18240)
+- Coverage history: [2026-12-14 (v1, new)](../daily/2026-12-14.md#arxiv-2612.18240) · [2026-12-15 (v2, revised)](../daily/2026-12-15.md#arxiv-2612.18240)
 
-Uses paired simulator checkpoints to separate reachability lost by committing to a command from reachability lost by delaying observation. iKUN selectively overrides the first proposal to preserve recoverability.
+v2 adds disaggregated comparison against the lookahead planner and separates nominal realized success from simulator-oracle reachability.
 
 ## Beyond Task Success in Language-Conditioned Robotics
 
@@ -4294,13 +4336,6 @@ Measures whether every tool-call prefix is executable, distinguishing final succ
 - Coverage history: [2026-10-30 (v1, new)](../daily/2026-10-30.md#arxiv-2610.40430)
 
 DEED adapts a VLA with instruction/visual demonstration expansion, balanced sampling and task-specific chunk-to-control execution design.
-
-## RoboAtom: Large-scale Atomic-Action Supervision for Robot Learning
-
-- [arXiv 2610.40207](https://arxiv.org/abs/2610.40207) · v1 · [Latest entry](../daily/2026-10-30.md#arxiv-2610.40207)
-- Coverage history: [2026-10-30 (v1, new)](../daily/2026-10-30.md#arxiv-2610.40207)
-
-RoboAtom standardizes time-aligned atomic-action labels across existing robot datasets, combining manual annotation, propagation across repeated skill orders and quality control. It couples a skill-recognition benchmark with hierarchical policy training.
 
 ## VideoMemBench: How Well Do MLLMs Remember in Video Conversations?
 

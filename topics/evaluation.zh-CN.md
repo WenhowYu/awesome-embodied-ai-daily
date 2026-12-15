@@ -2,14 +2,56 @@
 
 [English](evaluation.md) | [简体中文](evaluation.zh-CN.md) | [所有主题](README.zh-CN.md)
 
-826 篇独立论文。以下为导航摘要；完整数值、实验限制与代码状态见每日归档。
+831 篇独立论文。以下为导航摘要；完整数值、实验限制与代码状态见每日归档。
+
+## Runtime Monitoring of Robot Behavior with Model-Checked Differentiable Ternary Logic Networks
+
+- [arXiv 2612.22822](https://arxiv.org/abs/2612.22822) · v1 · [最新归档](../daily/2026-12-15.zh-CN.md#arxiv-2612.22822)
+- 收录历史: [2026-12-15 (v1, new)](../daily/2026-12-15.zh-CN.md#arxiv-2612.22822)
+
+训练可微三值时序监测器，并核验它相对精确监测器的判定界。
+
+## Embodied-SafeWorld: A Comprehensive Benchmark for Human-Centric Safety in Embodied AI
+
+- [arXiv 2612.21936](https://arxiv.org/abs/2612.21936) · v1 · [最新归档](../daily/2026-12-15.zh-CN.md#arxiv-2612.21936)
+- 收录历史: [2026-12-15 (v1, new)](../daily/2026-12-15.zh-CN.md#arxiv-2612.21936)
+
+用匹配的安全和风险情境，分别测行为生成和仿真执行。
+
+## A Controlled Evaluation of Memory Architectures for Embodied Long-Horizon Planning
+
+- [arXiv 2612.21549](https://arxiv.org/abs/2612.21549) · v1 · [最新归档](../daily/2026-12-15.zh-CN.md#arxiv-2612.21549)
+- 收录历史: [2026-12-15 (v1, new)](../daily/2026-12-15.zh-CN.md#arxiv-2612.21549)
+
+给具身规划器的 Wiki、知识图谱和过程记忆匹配训练经验及控制器。
+
+## Is Action Repair Enough for Embodied Planning? Joint Grounding-Action Repair from Plan Evidence
+
+- [arXiv 2612.21312](https://arxiv.org/abs/2612.21312) · v1 · [最新归档](../daily/2026-12-15.zh-CN.md#arxiv-2612.21312)
+- 收录历史: [2026-12-15 (v1, new)](../daily/2026-12-15.zh-CN.md#arxiv-2612.21312)
+
+用正例计划和标注失效步的负例约束，同时修复感知落地与动作模式。
+
+## Understanding Active Perception in MLLM-Based Robot Policies
+
+- [arXiv 2612.20083](https://arxiv.org/abs/2612.20083) · v1 · [最新归档](../daily/2026-12-15.zh-CN.md#arxiv-2612.20083)
+- 收录历史: [2026-12-15 (v1, new)](../daily/2026-12-15.zh-CN.md#arxiv-2612.20083)
+
+分析机器人代理何时主动补看，以及新视图是否影响后续动作。
+
+## Tabletop Benchmarks Hide the Gap: Evaluating Frontier LLMs on Real Humanoids and Dexterous Hands
+
+- [arXiv 2612.19531](https://arxiv.org/abs/2612.19531) · v1 · [最新归档](../daily/2026-12-15.zh-CN.md#arxiv-2612.19531)
+- 收录历史: [2026-12-15 (v1, new)](../daily/2026-12-15.zh-CN.md#arxiv-2612.19531)
+
+把前沿代理放在真机人形及灵巧手任务上比较，而不局限于桌面夹爪。
 
 ## One More Look and It'll Explode: LLM-Controlled Robots Lose Reachable Goals Before They Look Again
 
-- [arXiv 2612.18240](https://arxiv.org/abs/2612.18240) · v1 · [最新归档](../daily/2026-12-14.zh-CN.md#arxiv-2612.18240)
-- 收录历史: [2026-12-14 (v1, new)](../daily/2026-12-14.zh-CN.md#arxiv-2612.18240)
+- [arXiv 2612.18240](https://arxiv.org/abs/2612.18240) · v2 · [最新归档](../daily/2026-12-15.zh-CN.md#arxiv-2612.18240)
+- 收录历史: [2026-12-14 (v1, new)](../daily/2026-12-14.zh-CN.md#arxiv-2612.18240) · [2026-12-15 (v2, revised)](../daily/2026-12-15.zh-CN.md#arxiv-2612.18240)
 
-用配对仿真检查点区分首次动作本身造成的不可恢复，与晚观察造成的机会损失；iKUN 有选择地替换首次提案。
+v2 增补和前瞻规划器的分解结果，区分实际完成与由仿真检查点给出的可达性。
 
 ## Beyond Task Success in Language-Conditioned Robotics
 
@@ -4294,13 +4336,6 @@ BURGER 用语言条件机器人绘画，在低成本扩大示范时区分语言�
 - 收录历史: [2026-10-30 (v1, new)](../daily/2026-10-30.zh-CN.md#arxiv-2610.40430)
 
 DEED 通过指令与视觉示范扩展、均衡采样以及任务特定动作段执行设计来适配 VLA。
-
-## RoboAtom: Large-scale Atomic-Action Supervision for Robot Learning
-
-- [arXiv 2610.40207](https://arxiv.org/abs/2610.40207) · v1 · [最新归档](../daily/2026-10-30.zh-CN.md#arxiv-2610.40207)
-- 收录历史: [2026-10-30 (v1, new)](../daily/2026-10-30.zh-CN.md#arxiv-2610.40207)
-
-RoboAtom 跨机器人数据集统一时间对齐的原子动作标签，结合人工标注、重复技能序列传播与质控，并提供技能识别基准及分层策略训练。
 
 ## VideoMemBench: How Well Do MLLMs Remember in Video Conversations?
 

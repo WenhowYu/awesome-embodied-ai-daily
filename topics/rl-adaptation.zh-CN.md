@@ -2,7 +2,35 @@
 
 [English](rl-adaptation.md) | [简体中文](rl-adaptation.zh-CN.md) | [所有主题](README.zh-CN.md)
 
-486 篇独立论文。以下为导航摘要；完整数值、实验限制与代码状态见每日归档。
+490 篇独立论文。以下为导航摘要；完整数值、实验限制与代码状态见每日归档。
+
+## REACH: Trust-Weighted Sensor Fusion through Reachability Estimation for Robust Robot Policy Learning
+
+- [arXiv 2612.20363](https://arxiv.org/abs/2612.20363) · v1 · [最新归档](../daily/2026-12-15.zh-CN.md#arxiv-2612.20363)
+- 收录历史: [2026-12-15 (v1, new)](../daily/2026-12-15.zh-CN.md#arxiv-2612.20363)
+
+根据各传感器潜变量与既往轨迹动态的一致性，为传感融合分配权重。
+
+## Beyond Temporal Compression: Accelerating Visuomotor Policy Execution through Multi-Timescale Coordination
+
+- [arXiv 2612.19693](https://arxiv.org/abs/2612.19693) · v1 · [最新归档](../daily/2026-12-15.zh-CN.md#arxiv-2612.19693)
+- 收录历史: [2026-12-15 (v1, new)](../daily/2026-12-15.zh-CN.md#arxiv-2612.19693)
+
+用较慢的任务预测配合高频执行修正，而非统一压缩动作时间轴。
+
+## SHAPE: Scaling Collaborative Planning in LLM-Powered Heterogeneous Multi-Robot Systems
+
+- [arXiv 2612.19615](https://arxiv.org/abs/2612.19615) · v1 · [最新归档](../daily/2026-12-15.zh-CN.md#arxiv-2612.19615)
+- 收录历史: [2026-12-15 (v1, new)](../daily/2026-12-15.zh-CN.md#arxiv-2612.19615)
+
+用结构化共享任务状态与能力匹配来协调异构机器人。
+
+## Online RL Must Earn Control of the Robot
+
+- [arXiv 2612.19296](https://arxiv.org/abs/2612.19296) · v1 · [最新归档](../daily/2026-12-15.zh-CN.md#arxiv-2612.19296)
+- 收录历史: [2026-12-15 (v1, new)](../daily/2026-12-15.zh-CN.md#arxiv-2612.19296)
+
+EARN 并行训练候选策略，按观测到的任务表现而非不确定性估计决定何时交出控制。
 
 ## SLEEVE: Robot-Gated Interventions from Critic Value Trends in Reinforcement Learning
 

@@ -2,7 +2,14 @@
 
 [English](manipulation-transfer.md) | [简体中文](manipulation-transfer.zh-CN.md) | [All topics](README.md)
 
-799 unique papers. These are navigation summaries; consult the daily entries for full metrics, caveats, and code status.
+800 unique papers. These are navigation summaries; consult the daily entries for full metrics, caveats, and code status.
+
+## ILA: Interaction Latents as Actions for Contact-Rich Manipulation
+
+- [arXiv 2610.18855](https://arxiv.org/abs/2610.18855) · v3 · [Latest entry](../daily/2026-12-15.md#arxiv-2610.18855)
+- Coverage history: [2026-12-15 (v3, revised)](../daily/2026-12-15.md#arxiv-2610.18855)
+
+v3 adds a six-task simulation suite and expands transfer and offline-improvement analyses for joint motion-contact latents.
 
 ## Closed-Loop Symbolic Cost Learning for Bimanual Trajectory Optimization
 
