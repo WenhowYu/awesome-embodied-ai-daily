@@ -2,7 +2,98 @@
 
 [English](vla.md) | [简体中文](vla.zh-CN.md) | [All topics](README.md)
 
-540 unique papers. These are navigation summaries; consult the daily entries for full metrics, caveats, and code status.
+553 unique papers. These are navigation summaries; consult the daily entries for full metrics, caveats, and code status.
+
+## Grounding Dexterous World Action Models in Physical Representations
+
+- [arXiv 2612.24998](https://arxiv.org/abs/2612.24998) · v1 · [Latest entry](../daily/2026-12-16.md#arxiv-2612.24998)
+- Coverage history: [2026-12-16 (v1, new)](../daily/2026-12-16.md#arxiv-2612.24998)
+
+Uses physically connected video, hand-object point flow, hand topology and actions to supervise dexterous WAMs.
+
+## Camera is All You Need: Teaching VLA Contact-rich Manipulation without Force Sensors
+
+- [arXiv 2612.24864](https://arxiv.org/abs/2612.24864) · v1 · [Latest entry](../daily/2026-12-16.md#arxiv-2612.24864)
+- Coverage history: [2026-12-16 (v1, new)](../daily/2026-12-16.md#arxiv-2612.24864)
+
+ExTra learns reached motion separately from contact offsets estimated with robot joint effort, without an added force sensor.
+
+## Identifying Embodiment Gaps as Context for Cross-Embodiment Robotic Policy Learning
+
+- [arXiv 2612.24804](https://arxiv.org/abs/2612.24804) · v1 · [Latest entry](../daily/2026-12-16.md#arxiv-2612.24804)
+- Coverage history: [2026-12-16 (v1, new)](../daily/2026-12-16.md#arxiv-2612.24804)
+
+Uses explicit embodiment-gap descriptions as context to condition policy learning across platforms.
+
+## Think, SteerACT, and Verify: Orchestrating Intent-Driven Robot Systems in Real Time
+
+- [arXiv 2612.24688](https://arxiv.org/abs/2612.24688) · v1 · [Latest entry](../daily/2026-12-16.md#arxiv-2612.24688)
+- Coverage history: [2026-12-16 (v1, new)](../daily/2026-12-16.md#arxiv-2612.24688)
+
+Pairs on-demand planning with fast visual control and asynchronous verification that flushes stale chunks.
+
+## WeaveVLA: Should Long-Horizon Robot Policies Keep Their Weights Fixed?
+
+- [arXiv 2612.24678](https://arxiv.org/abs/2612.24678) · v1 · [Latest entry](../daily/2026-12-16.md#arxiv-2612.24678)
+- Coverage history: [2026-12-16 (v1, new)](../daily/2026-12-16.md#arxiv-2612.24678)
+
+Generates context-conditioned LoRA weights once per action query and reuses them through chunk generation.
+
+## Learning What Not to See: Saliency-Guided Counterfactual Recomposition for Robust Vision-Language-Action Policies
+
+- [arXiv 2612.24176](https://arxiv.org/abs/2612.24176) · v1 · [Latest entry](../daily/2026-12-16.md#arxiv-2612.24176)
+- Coverage history: [2026-12-16 (v1, new)](../daily/2026-12-16.md#arxiv-2612.24176)
+
+Uses attribution-guided counterfactual scene edits to reduce distraction-driven VLA behavior.
+
+## Realtime-VLA TURBO: Unlocking Faster-than-Demonstration Execution Without Retraining
+
+- [arXiv 2612.24127](https://arxiv.org/abs/2612.24127) · v1 · [Latest entry](../daily/2026-12-16.md#arxiv-2612.24127)
+- Coverage history: [2026-12-16 (v1, new)](../daily/2026-12-16.md#arxiv-2612.24127)
+
+Retimes learned trajectories using demonstration motion statistics while preserving waypoints and order.
+
+## Cosmos-Latent-Policy: Video Foundation Model is Action Policy Learner in Latent Space
+
+- [arXiv 2612.23913](https://arxiv.org/abs/2612.23913) · v1 · [Latest entry](../daily/2026-12-16.md#arxiv-2612.23913)
+- Coverage history: [2026-12-16 (v1, new)](../daily/2026-12-16.md#arxiv-2612.23913)
+
+Adapts a video foundation model to generate robot actions in the latent space rather than rendering future pixels at inference.
+
+## SIFT-VLA: Attention-Map-Free Relevance-Diversity Pruning for FlashAttention-Compatible Vision-Language-Action Inference
+
+- [arXiv 2612.23894](https://arxiv.org/abs/2612.23894) · v1 · [Latest entry](../daily/2026-12-16.md#arxiv-2612.23894)
+- Coverage history: [2026-12-16 (v1, new)](../daily/2026-12-16.md#arxiv-2612.23894)
+
+Prunes redundant VLA visual tokens without extracting attention maps, preserving compatibility with FlashAttention.
+
+## Worlds Teach, Actions Execute: Decoupled World-to-Action Distillation for Robot Manipulation
+
+- [arXiv 2612.23828](https://arxiv.org/abs/2612.23828) · v1 · [Latest entry](../daily/2026-12-16.md#arxiv-2612.23828)
+- Coverage history: [2026-12-16 (v1, new)](../daily/2026-12-16.md#arxiv-2612.23828)
+
+Distills world-model supervision into an action model so the world component is unnecessary at runtime.
+
+## Lumo-2-PT: Post-Training Lumo-2 for Fine-Grained Language Control
+
+- [arXiv 2612.23741](https://arxiv.org/abs/2612.23741) · v1 · [Latest entry](../daily/2026-12-16.md#arxiv-2612.23741)
+- Coverage history: [2026-12-16 (v1, new)](../daily/2026-12-16.md#arxiv-2612.23741)
+
+Post-trains Lumo-2 for fine-grained language control and composes these commands with an LLM planner.
+
+## Knowing How Far Is Not Knowing Which Way: Robotics Progress Ranking Model for Test-Time Steering
+
+- [arXiv 2612.23627](https://arxiv.org/abs/2612.23627) · v1 · [Latest entry](../daily/2026-12-16.md#arxiv-2612.23627)
+- Coverage history: [2026-12-16 (v1, new)](../daily/2026-12-16.md#arxiv-2612.23627)
+
+Trains a local progress ranking model on counterfactual robot rollouts rather than treating scalar progress as a direction to move.
+
+## A Few Minutes of Robot Motion Make Location Words Usable for a VLA
+
+- [arXiv 2612.23524](https://arxiv.org/abs/2612.23524) · v1 · [Latest entry](../daily/2026-12-16.md#arxiv-2612.23524)
+- Coverage history: [2026-12-16 (v1, new)](../daily/2026-12-16.md#arxiv-2612.23524)
+
+Uses short robot-motion data to learn location-conditioned reaching separately from grasp behavior.
 
 ## PRIORA: Integrating Multimodal Reasoning and Learned Action Priors for Generalist Robot Manipulation
 

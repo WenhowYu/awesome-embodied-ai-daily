@@ -2,7 +2,56 @@
 
 [English](manipulation-transfer.md) | [简体中文](manipulation-transfer.zh-CN.md) | [所有主题](README.zh-CN.md)
 
-800 篇独立论文。以下为导航摘要；完整数值、实验限制与代码状态见每日归档。
+807 篇独立论文。以下为导航摘要；完整数值、实验限制与代码状态见每日归档。
+
+## Anneal: Hand Pose, Camera Trajectory, and Action Language from a Single World Model for Egocentric Video
+
+- [arXiv 2612.24835](https://arxiv.org/abs/2612.24835) · v1 · [最新归档](../daily/2026-12-16.zh-CN.md#arxiv-2612.24835)
+- 收录历史: [2026-12-16 (v1, new)](../daily/2026-12-16.zh-CN.md#arxiv-2612.24835)
+
+从第一视角视频联合预测手姿、相机轨迹和动作语言。
+
+## Knowing Where to Go: Generalizing Mobile Manipulation to Unseen Environments from a Single Video
+
+- [arXiv 2612.24470](https://arxiv.org/abs/2612.24470) · v1 · [最新归档](../daily/2026-12-16.zh-CN.md#arxiv-2612.24470)
+- 收录历史: [2026-12-16 (v1, new)](../daily/2026-12-16.zh-CN.md#arxiv-2612.24470)
+
+从单个视频提取空间提示，给新布局下的移动操作策略使用。
+
+## EnvDex: Learning Dexterous Manipulation with Environmental Contacts from One Object Trajectory and Scene Geometry
+
+- [arXiv 2612.23722](https://arxiv.org/abs/2612.23722) · v1 · [最新归档](../daily/2026-12-16.zh-CN.md#arxiv-2612.23722)
+- 收录历史: [2026-12-16 (v1, new)](../daily/2026-12-16.zh-CN.md#arxiv-2612.23722)
+
+只用一条物体轨迹及环境几何，训练利用环境接触的灵巧操作策略。
+
+## $Σ_0$: From Human Interaction and Motion to Humanoid Loco-Manipulation
+
+- [arXiv 2612.23701](https://arxiv.org/abs/2612.23701) · v1 · [最新归档](../daily/2026-12-16.zh-CN.md#arxiv-2612.23701)
+- 收录历史: [2026-12-16 (v1, new)](../daily/2026-12-16.zh-CN.md#arxiv-2612.23701)
+
+结合人体运动与交互先验，预训练轨迹无需先重定向到目标机器人。
+
+## Decomposing Bimanual Manipulation Tasks via Temporal Action Cohesion
+
+- [arXiv 2612.23404](https://arxiv.org/abs/2612.23404) · v1 · [最新归档](../daily/2026-12-16.zh-CN.md#arxiv-2612.23404)
+- 收录历史: [2026-12-16 (v1, new)](../daily/2026-12-16.zh-CN.md#arxiv-2612.23404)
+
+用双臂示教中的时间共现关系聚类动作，发现子任务。
+
+## SceneFields: Fast Scene Representation for Robotic Manipulation
+
+- [arXiv 2612.23382](https://arxiv.org/abs/2612.23382) · v1 · [最新归档](../daily/2026-12-16.zh-CN.md#arxiv-2612.23382)
+- 收录历史: [2026-12-16 (v1, new)](../daily/2026-12-16.zh-CN.md#arxiv-2612.23382)
+
+从双目图像低延迟生成几何场，用于抓取和避碰。
+
+## DeformGen: Dynamics-Based Topology Augmentation for Deformable Manipulation Policy Learning
+
+- [arXiv 2606.25939](https://arxiv.org/abs/2606.25939) · v3 · [最新归档](../daily/2026-12-16.zh-CN.md#arxiv-2606.25939)
+- 收录历史: [2026-12-16 (v3, revised)](../daily/2026-12-16.zh-CN.md#arxiv-2606.25939)
+
+v3 新增真机迁移实验，并扩展对可变形物体状态增强规模的评测。
 
 ## ILA: Interaction Latents as Actions for Contact-Rich Manipulation
 

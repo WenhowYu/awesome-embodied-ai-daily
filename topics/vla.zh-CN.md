@@ -2,7 +2,98 @@
 
 [English](vla.md) | [简体中文](vla.zh-CN.md) | [所有主题](README.zh-CN.md)
 
-540 篇独立论文。以下为导航摘要；完整数值、实验限制与代码状态见每日归档。
+553 篇独立论文。以下为导航摘要；完整数值、实验限制与代码状态见每日归档。
+
+## Grounding Dexterous World Action Models in Physical Representations
+
+- [arXiv 2612.24998](https://arxiv.org/abs/2612.24998) · v1 · [最新归档](../daily/2026-12-16.zh-CN.md#arxiv-2612.24998)
+- 收录历史: [2026-12-16 (v1, new)](../daily/2026-12-16.zh-CN.md#arxiv-2612.24998)
+
+用物理关联的视频、手物点流、手部拓扑与动作监督灵巧 WAM。
+
+## Camera is All You Need: Teaching VLA Contact-rich Manipulation without Force Sensors
+
+- [arXiv 2612.24864](https://arxiv.org/abs/2612.24864) · v1 · [最新归档](../daily/2026-12-16.zh-CN.md#arxiv-2612.24864)
+- 收录历史: [2026-12-16 (v1, new)](../daily/2026-12-16.zh-CN.md#arxiv-2612.24864)
+
+ExTra 把已达到的运动和用关节驱动力估计的接触偏移分开学习，无需加装力传感器。
+
+## Identifying Embodiment Gaps as Context for Cross-Embodiment Robotic Policy Learning
+
+- [arXiv 2612.24804](https://arxiv.org/abs/2612.24804) · v1 · [最新归档](../daily/2026-12-16.zh-CN.md#arxiv-2612.24804)
+- 收录历史: [2026-12-16 (v1, new)](../daily/2026-12-16.zh-CN.md#arxiv-2612.24804)
+
+把本体差异显式编码为上下文，用于跨平台策略学习。
+
+## Think, SteerACT, and Verify: Orchestrating Intent-Driven Robot Systems in Real Time
+
+- [arXiv 2612.24688](https://arxiv.org/abs/2612.24688) · v1 · [最新归档](../daily/2026-12-16.zh-CN.md#arxiv-2612.24688)
+- 收录历史: [2026-12-16 (v1, new)](../daily/2026-12-16.zh-CN.md#arxiv-2612.24688)
+
+组合按需规划、快速视觉控制和异步验证，由验证模块丢弃过时的动作块。
+
+## WeaveVLA: Should Long-Horizon Robot Policies Keep Their Weights Fixed?
+
+- [arXiv 2612.24678](https://arxiv.org/abs/2612.24678) · v1 · [最新归档](../daily/2026-12-16.zh-CN.md#arxiv-2612.24678)
+- 收录历史: [2026-12-16 (v1, new)](../daily/2026-12-16.zh-CN.md#arxiv-2612.24678)
+
+每次动作查询生成上下文条件 LoRA，再在整块生成中复用。
+
+## Learning What Not to See: Saliency-Guided Counterfactual Recomposition for Robust Vision-Language-Action Policies
+
+- [arXiv 2612.24176](https://arxiv.org/abs/2612.24176) · v1 · [最新归档](../daily/2026-12-16.zh-CN.md#arxiv-2612.24176)
+- 收录历史: [2026-12-16 (v1, new)](../daily/2026-12-16.zh-CN.md#arxiv-2612.24176)
+
+按照归因信号编辑反事实场景，减轻与任务无关干扰物造成的 VLA 偏差。
+
+## Realtime-VLA TURBO: Unlocking Faster-than-Demonstration Execution Without Retraining
+
+- [arXiv 2612.24127](https://arxiv.org/abs/2612.24127) · v1 · [最新归档](../daily/2026-12-16.zh-CN.md#arxiv-2612.24127)
+- 收录历史: [2026-12-16 (v1, new)](../daily/2026-12-16.zh-CN.md#arxiv-2612.24127)
+
+借示教动作统计为轨迹重新分配时间，不改变路点与顺序。
+
+## Cosmos-Latent-Policy: Video Foundation Model is Action Policy Learner in Latent Space
+
+- [arXiv 2612.23913](https://arxiv.org/abs/2612.23913) · v1 · [最新归档](../daily/2026-12-16.zh-CN.md#arxiv-2612.23913)
+- 收录历史: [2026-12-16 (v1, new)](../daily/2026-12-16.zh-CN.md#arxiv-2612.23913)
+
+把视频基础模型适配为潜空间动作策略，推理不需渲染未来画面。
+
+## SIFT-VLA: Attention-Map-Free Relevance-Diversity Pruning for FlashAttention-Compatible Vision-Language-Action Inference
+
+- [arXiv 2612.23894](https://arxiv.org/abs/2612.23894) · v1 · [最新归档](../daily/2026-12-16.zh-CN.md#arxiv-2612.23894)
+- 收录历史: [2026-12-16 (v1, new)](../daily/2026-12-16.zh-CN.md#arxiv-2612.23894)
+
+不提取注意力图就裁剪冗余视觉 token，保留对 FlashAttention 的支持。
+
+## Worlds Teach, Actions Execute: Decoupled World-to-Action Distillation for Robot Manipulation
+
+- [arXiv 2612.23828](https://arxiv.org/abs/2612.23828) · v1 · [最新归档](../daily/2026-12-16.zh-CN.md#arxiv-2612.23828)
+- 收录历史: [2026-12-16 (v1, new)](../daily/2026-12-16.zh-CN.md#arxiv-2612.23828)
+
+把世界模型监督蒸馏进动作模型，部署时不再调用世界模型。
+
+## Lumo-2-PT: Post-Training Lumo-2 for Fine-Grained Language Control
+
+- [arXiv 2612.23741](https://arxiv.org/abs/2612.23741) · v1 · [最新归档](../daily/2026-12-16.zh-CN.md#arxiv-2612.23741)
+- 收录历史: [2026-12-16 (v1, new)](../daily/2026-12-16.zh-CN.md#arxiv-2612.23741)
+
+后训练 Lumo-2 执行细粒度语言指令，并用语言模型规划器组合这些指令。
+
+## Knowing How Far Is Not Knowing Which Way: Robotics Progress Ranking Model for Test-Time Steering
+
+- [arXiv 2612.23627](https://arxiv.org/abs/2612.23627) · v1 · [最新归档](../daily/2026-12-16.zh-CN.md#arxiv-2612.23627)
+- 收录历史: [2026-12-16 (v1, new)](../daily/2026-12-16.zh-CN.md#arxiv-2612.23627)
+
+用反事实回合训练近端进度排序器，不把进度标量直接当作动作方向。
+
+## A Few Minutes of Robot Motion Make Location Words Usable for a VLA
+
+- [arXiv 2612.23524](https://arxiv.org/abs/2612.23524) · v1 · [最新归档](../daily/2026-12-16.zh-CN.md#arxiv-2612.23524)
+- 收录历史: [2026-12-16 (v1, new)](../daily/2026-12-16.zh-CN.md#arxiv-2612.23524)
+
+用短时间机器人运动数据教策略理解位置条件，区分到达与抓取能力。
 
 ## PRIORA: Integrating Multimodal Reasoning and Learned Action Priors for Generalist Robot Manipulation
 

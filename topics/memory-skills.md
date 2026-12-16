@@ -2,7 +2,70 @@
 
 [English](memory-skills.md) | [简体中文](memory-skills.zh-CN.md) | [All topics](README.md)
 
-682 unique papers. These are navigation summaries; consult the daily entries for full metrics, caveats, and code status.
+689 unique papers. These are navigation summaries; consult the daily entries for full metrics, caveats, and code status.
+
+## RehearseBot: Specification-Grounded Rehearsal in Physical Sandboxes for Agentic Manipulation
+
+- [arXiv 2612.24939](https://arxiv.org/abs/2612.24939) · v1 · [Latest entry](../daily/2026-12-16.md#arxiv-2612.24939)
+- Coverage history: [2026-12-16 (v1, new)](../daily/2026-12-16.md#arxiv-2612.24939)
+
+Rehearses code in reconstructed physical sandboxes, checking a formal task specification and preserving successful repairs as skills.
+
+## Mind the Cache: Agentic KV Memory Control for World Action Models
+
+- [arXiv 2612.24836](https://arxiv.org/abs/2612.24836) · v1 · [Latest entry](../daily/2026-12-16.md#arxiv-2612.24836)
+- Coverage history: [2026-12-16 (v1, new)](../daily/2026-12-16.md#arxiv-2612.24836)
+
+Lets a reasoning agent write task status, keyframes and region information directly into a world-action model's KV cache.
+
+## PHASE: History-Aware Perception for Memory-Dependent Robot Manipulation
+
+- [arXiv 2612.24579](https://arxiv.org/abs/2612.24579) · v1 · [Latest entry](../daily/2026-12-16.md#arxiv-2612.24579)
+- Coverage history: [2026-12-16 (v1, new)](../daily/2026-12-16.md#arxiv-2612.24579)
+
+Caches past observations once and reads them to adapt the current frame's visual tokens, not a planner's context.
+
+## ARISE: Rehearsing Robot Actions with a Self-Evolving Stage-Structured Skill Tree
+
+- [arXiv 2612.24235](https://arxiv.org/abs/2612.24235) · v1 · [Latest entry](../daily/2026-12-16.md#arxiv-2612.24235)
+- Coverage history: [2026-12-16 (v1, new)](../daily/2026-12-16.md#arxiv-2612.24235)
+
+ARISE visually rehearses proposed trajectories before execution and updates a shared stage-structured skill tree from failures.
+
+## ReScope-H: Breakpoint-Driven Minimal-Disruption Plan Repair for Heterogeneous Multi-Robot Collaboration
+
+- [arXiv 2612.23704](https://arxiv.org/abs/2612.23704) · v1 · [Latest entry](../daily/2026-12-16.md#arxiv-2612.23704)
+- Coverage history: [2026-12-16 (v1, new)](../daily/2026-12-16.md#arxiv-2612.23704)
+
+Repairs the local segment at a multi-robot planning breakpoint instead of replacing the whole plan.
+
+## SCALPEL: a SCoped Action-Level Patching and Evaluation Loop for Robot Code Policies
+
+- [arXiv 2612.23648](https://arxiv.org/abs/2612.23648) · v1 · [Latest entry](../daily/2026-12-16.md#arxiv-2612.23648)
+- Coverage history: [2026-12-16 (v1, new)](../daily/2026-12-16.md#arxiv-2612.23648)
+
+Scopes a code-policy patch to one responsible action and tests its applicability and successor entry conditions.
+
+## FleetAlign: Aligning Embodied Multi-Agent Systems against Compounding Gray Failure
+
+- [arXiv 2612.23083](https://arxiv.org/abs/2612.23083) · v1 · [Latest entry](../daily/2026-12-16.md#arxiv-2612.23083)
+- Coverage history: [2026-12-16 (v1, new)](../daily/2026-12-16.md#arxiv-2612.23083)
+
+Maintains handover attainability across agents using shared constraints and predictive rollout checks.
+
+## AgentDexSpan: Spanning Dexterous Manipulation via Agent-Explored Skill Bases
+
+- [arXiv 2612.10606](https://arxiv.org/abs/2612.10606) · v2 · [Latest entry](../daily/2026-12-16.md#arxiv-2612.10606)
+- Coverage history: [2026-12-08 (v1, new)](../daily/2026-12-08.md#arxiv-2612.10606) · [2026-12-16 (v2, revised)](../daily/2026-12-16.md#arxiv-2612.10606)
+
+v2 expands the distinction between discovered skill specifications and compiled executable skills and adds physical deployment evaluation.
+
+## Reasoning on Call: Efficient Agentic Robot Control for Long-Horizon Robot Manipulation
+
+- [arXiv 2611.26341](https://arxiv.org/abs/2611.26341) · v2 · [Latest entry](../daily/2026-12-16.md#arxiv-2611.26341)
+- Coverage history: [2026-11-20 (v1, new)](../daily/2026-11-20.md#arxiv-2611.26341) · [2026-12-16 (v2, revised)](../daily/2026-12-16.md#arxiv-2611.26341)
+
+v2 adds a physical comparison with GPT-as-Policy and extends intervention-overhead analysis.
 
 ## AtomHarness: Atomic-Level Harnessing for Efficient Agentic Robots
 
@@ -416,13 +479,6 @@ W-MoE routes residual skill experts using predicted futures and commits a risk-c
 - Coverage history: [2026-12-08 (v1, new)](../daily/2026-12-08.md#arxiv-2612.10984)
 
 NavRelay shares execution history across navigation skills and checks whether cited completion evidence matches execution records.
-
-## AgentDexSpan: Spanning Dexterous Manipulation via Agent-Explored Skill Bases
-
-- [arXiv 2612.10606](https://arxiv.org/abs/2612.10606) · v1 · [Latest entry](../daily/2026-12-08.md#arxiv-2612.10606)
-- Coverage history: [2026-12-08 (v1, new)](../daily/2026-12-08.md#arxiv-2612.10606)
-
-AgentDexSpan compiles recurring physical transitions into a library of explicit reusable skills using object-centric contact structure.
 
 ## CARIO: Coding Agents for Long-Horizon Mobile Manipulation
 
@@ -1774,13 +1830,6 @@ Folds records by entity, semantic and temporal structure and verifies fact recov
 - Coverage history: [2026-11-20 (v1, new)](../daily/2026-11-20.md#arxiv-2611.26376)
 
 Aligns geometry, task specs and control interfaces across three benchmarks and six embodiments to refine shared skills without weight updates. 2700 learning rollouts per agent; frozen skills transfer to four new embodiments and five additional agent models, not interaction-free.
-
-## Reasoning on Call: Efficient Agentic Robot Control for Long-Horizon Robot Manipulation
-
-- [arXiv 2611.26341](https://arxiv.org/abs/2611.26341) · v1 · [Latest entry](../daily/2026-11-20.md#arxiv-2611.26341)
-- Coverage history: [2026-11-20 (v1, new)](../daily/2026-11-20.md#arxiv-2611.26341)
-
-Ordered interaction memory and progress monitoring trigger agent review for execution repair and replanning. RMBench +24.0 pp and 65.3% fewer tokens versus strongest agent baseline; also evaluated on three hardware tasks.
 
 ## EmbodyAgent: Post-Training Embodied VLM Agents via Distillation, SFT, and RL
 

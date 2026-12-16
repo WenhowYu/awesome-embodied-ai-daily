@@ -2,7 +2,35 @@
 
 [English](rl-adaptation.md) | [简体中文](rl-adaptation.zh-CN.md) | [All topics](README.md)
 
-490 unique papers. These are navigation summaries; consult the daily entries for full metrics, caveats, and code status.
+494 unique papers. These are navigation summaries; consult the daily entries for full metrics, caveats, and code status.
+
+## CHIMERA: Compact Hybrid Intelligence for Precise Long-Horizon Robotic Assembly
+
+- [arXiv 2612.24612](https://arxiv.org/abs/2612.24612) · v1 · [Latest entry](../daily/2026-12-16.md#arxiv-2612.24612)
+- Coverage history: [2026-12-16 (v1, new)](../daily/2026-12-16.md#arxiv-2612.24612)
+
+Combines planning, precision control, and compressed policy deployment for long-horizon humanoid assembly.
+
+## UViP: Learning Action-Aligned Sensor Utility for Adaptive Visuotactile Manipulation
+
+- [arXiv 2612.23979](https://arxiv.org/abs/2612.23979) · v1 · [Latest entry](../daily/2026-12-16.md#arxiv-2612.23979)
+- Coverage history: [2026-12-16 (v1, new)](../daily/2026-12-16.md#arxiv-2612.23979)
+
+Predicts time-varying sensor utility and modulates vision and touch features as well as their attention.
+
+## INVAR: Randomization-Invariant Visual Representations for Zero-Shot Sim-to-Real
+
+- [arXiv 2612.23888](https://arxiv.org/abs/2612.23888) · v1 · [Latest entry](../daily/2026-12-16.md#arxiv-2612.23888)
+- Coverage history: [2026-12-16 (v1, new)](../daily/2026-12-16.md#arxiv-2612.23888)
+
+Learns visual representations invariant to rendering randomization separately from downstream policies.
+
+## AGCCD: Agentic Gripper and Controller Co-Design with Causal Failure Tracing
+
+- [arXiv 2612.23116](https://arxiv.org/abs/2612.23116) · v1 · [Latest entry](../daily/2026-12-16.md#arxiv-2612.23116)
+- Coverage history: [2026-12-16 (v1, new)](../daily/2026-12-16.md#arxiv-2612.23116)
+
+Uses causal failure tracing in a joint gripper and controller design loop.
 
 ## REACH: Trust-Weighted Sensor Fusion through Reachability Estimation for Robust Robot Policy Learning
 

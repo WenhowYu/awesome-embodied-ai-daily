@@ -2,7 +2,42 @@
 
 [English](world-models.md) | [简体中文](world-models.zh-CN.md) | [所有主题](README.zh-CN.md)
 
-675 篇独立论文。以下为导航摘要；完整数值、实验限制与代码状态见每日归档。
+680 篇独立论文。以下为导航摘要；完整数值、实验限制与代码状态见每日归档。
+
+## Resolving Rotational Ambiguity in JEPA World Models with Anisotropic Predictors
+
+- [arXiv 2612.24874](https://arxiv.org/abs/2612.24874) · v1 · [最新归档](../daily/2026-12-16.zh-CN.md#arxiv-2612.24874)
+- 收录历史: [2026-12-16 (v1, new)](../daily/2026-12-16.zh-CN.md#arxiv-2612.24874)
+
+用各向异性预测器和正则化减少 JEPA 坐标可任意旋转的问题。
+
+## CoFa-Plan: Compact Factorized World Models for Generative Visual Planning
+
+- [arXiv 2612.24422](https://arxiv.org/abs/2612.24422) · v1 · [最新归档](../daily/2026-12-16.zh-CN.md#arxiv-2612.24422)
+- 收录历史: [2026-12-16 (v1, new)](../daily/2026-12-16.zh-CN.md#arxiv-2612.24422)
+
+将世界模型规划分解为紧凑模块，并从预测到达状态刷新长程计划。
+
+## From States to Transitions: Revisiting Representation Alignment in World-Action Models
+
+- [arXiv 2612.24271](https://arxiv.org/abs/2612.24271) · v1 · [最新归档](../daily/2026-12-16.zh-CN.md#arxiv-2612.24271)
+- 收录历史: [2026-12-16 (v1, new)](../daily/2026-12-16.zh-CN.md#arxiv-2612.24271)
+
+让 WAM 动作对齐语义、几何变化的潜变量，而不是未来静态状态。
+
+## When to Observe Again: Adaptive Execution Horizons for World Action Models
+
+- [arXiv 2612.24268](https://arxiv.org/abs/2612.24268) · v1 · [最新归档](../daily/2026-12-16.zh-CN.md#arxiv-2612.24268)
+- 收录历史: [2026-12-16 (v1, new)](../daily/2026-12-16.zh-CN.md#arxiv-2612.24268)
+
+从真实观测与想象 token 的相对注意力决定执行多少步再重看。
+
+## RoboWorld4D: A Coherent 4D World Model Toward Real-Time Scene Forecasting for Robotic Manipulation
+
+- [arXiv 2612.23210](https://arxiv.org/abs/2612.23210) · v1 · [最新归档](../daily/2026-12-16.zh-CN.md#arxiv-2612.23210)
+- 收录历史: [2026-12-16 (v1, new)](../daily/2026-12-16.zh-CN.md#arxiv-2612.23210)
+
+用时空一致的四维场景预测引导机器人操作闭环。
 
 ## Spotlight-WAM: Interaction Grounding for Few-Shot Robot Manipulation
 

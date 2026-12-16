@@ -2,7 +2,70 @@
 
 [English](evaluation.md) | [简体中文](evaluation.zh-CN.md) | [所有主题](README.zh-CN.md)
 
-831 篇独立论文。以下为导航摘要；完整数值、实验限制与代码状态见每日归档。
+840 篇独立论文。以下为导航摘要；完整数值、实验限制与代码状态见每日归档。
+
+## RoboRSIBench: Benchmarking Recursive Self-Improvement in Embodied Agents
+
+- [arXiv 2612.25122](https://arxiv.org/abs/2612.25122) · v1 · [最新归档](../daily/2026-12-16.zh-CN.md#arxiv-2612.25122)
+- 收录历史: [2026-12-16 (v1, new)](../daily/2026-12-16.zh-CN.md#arxiv-2612.25122)
+
+RoboRSIBench 将可获反馈的练习和冻结经验的盲测分开；考试要求代理自行报告完成，再由不可见的物理检查验收。
+
+## Smoke Before Fire: Sequential VLA Failure Detection for Timely Robot-Use Agent Intervention
+
+- [arXiv 2612.24820](https://arxiv.org/abs/2612.24820) · v1 · [最新归档](../daily/2026-12-16.zh-CN.md#arxiv-2612.24820)
+- 收录历史: [2026-12-16 (v1, new)](../daily/2026-12-16.zh-CN.md#arxiv-2612.24820)
+
+ReSET 累积有序动作块中持续异常的证据，短暂异常后可重置，报警再调用恢复代理。
+
+## Done or Gone Wrong, at a Glance: An Online Judge for Closed-Loop Embodied Agents
+
+- [arXiv 2612.24607](https://arxiv.org/abs/2612.24607) · v1 · [最新归档](../daily/2026-12-16.zh-CN.md#arxiv-2612.24607)
+- 收录历史: [2026-12-16 (v1, new)](../daily/2026-12-16.zh-CN.md#arxiv-2612.24607)
+
+Glancer 用单个流式视觉判别器同时检测子任务完成与失败。
+
+## Under Pressure: Characterizing the Reliability of Learned Rewards in Real-World Robot Reinforcement Learning
+
+- [arXiv 2612.24602](https://arxiv.org/abs/2612.24602) · v1 · [最新归档](../daily/2026-12-16.zh-CN.md#arxiv-2612.24602)
+- 收录历史: [2026-12-16 (v1, new)](../daily/2026-12-16.zh-CN.md#arxiv-2612.24602)
+
+改变真机强化学习的奖励优化压力，独立验收真实任务完成以测试学习奖励。
+
+## RoboTouch: Benchmarking the Robustness of Visuo-Tactile Manipulation under Tactile Observation Failures
+
+- [arXiv 2612.24575](https://arxiv.org/abs/2612.24575) · v1 · [最新归档](../daily/2026-12-16.zh-CN.md#arxiv-2612.24575)
+- 收录历史: [2026-12-16 (v1, new)](../daily/2026-12-16.zh-CN.md#arxiv-2612.24575)
+
+评测视觉触觉操作策略在触觉流缺失、饱和与过时等故障下的表现。
+
+## Embodied-AD: Industrial Anomaly Detection through Robotic View Acquisition
+
+- [arXiv 2612.24290](https://arxiv.org/abs/2612.24290) · v1 · [最新归档](../daily/2026-12-16.zh-CN.md#arxiv-2612.24290)
+- 收录历史: [2026-12-16 (v1, new)](../daily/2026-12-16.zh-CN.md#arxiv-2612.24290)
+
+用可达性、覆盖度和校准证据选择用于工业异常检测的主动视角。
+
+## GazeSafe: A Multi-Arm Simulation Benchmark for Gaze-Guided Heavy-Load Assistance
+
+- [arXiv 2612.23479](https://arxiv.org/abs/2612.23479) · v1 · [最新归档](../daily/2026-12-16.zh-CN.md#arxiv-2612.23479)
+- 收录历史: [2026-12-16 (v1, new)](../daily/2026-12-16.zh-CN.md#arxiv-2612.23479)
+
+针对带视线输入的多臂负载协作，分别定义任务与安全验收。
+
+## CapabilityBench: A Persistent-Life Benchmark for Embodied Agent Capabilities
+
+- [arXiv 2612.23203](https://arxiv.org/abs/2612.23203) · v1 · [最新归档](../daily/2026-12-16.zh-CN.md#arxiv-2612.23203)
+- 收录历史: [2026-12-16 (v1, new)](../daily/2026-12-16.zh-CN.md#arxiv-2612.23203)
+
+评测具身代理遇到跨时间记忆、环境变化、定时或事件触发请求时的持续运行能力。
+
+## RoVer: Robot Reward Model as Test-Time Verifier for Vision-Language-Action Model
+
+- [arXiv 2510.10975](https://arxiv.org/abs/2510.10975) · v3 · [最新归档](../daily/2026-12-16.zh-CN.md#arxiv-2510.10975)
+- 收录历史: [2026-12-16 (v3, revised)](../daily/2026-12-16.zh-CN.md#arxiv-2510.10975)
+
+v3 将验证器评测扩展到 SIMPLER 和真机 π0.5，并增加候选数量与延迟分析。
 
 ## Runtime Monitoring of Robot Behavior with Model-Checked Differentiable Ternary Logic Networks
 

@@ -2,7 +2,35 @@
 
 [English](rl-adaptation.md) | [简体中文](rl-adaptation.zh-CN.md) | [所有主题](README.zh-CN.md)
 
-490 篇独立论文。以下为导航摘要；完整数值、实验限制与代码状态见每日归档。
+494 篇独立论文。以下为导航摘要；完整数值、实验限制与代码状态见每日归档。
+
+## CHIMERA: Compact Hybrid Intelligence for Precise Long-Horizon Robotic Assembly
+
+- [arXiv 2612.24612](https://arxiv.org/abs/2612.24612) · v1 · [最新归档](../daily/2026-12-16.zh-CN.md#arxiv-2612.24612)
+- 收录历史: [2026-12-16 (v1, new)](../daily/2026-12-16.zh-CN.md#arxiv-2612.24612)
+
+组合规划、精细控制及压缩策略部署，用于长程人形机器人装配。
+
+## UViP: Learning Action-Aligned Sensor Utility for Adaptive Visuotactile Manipulation
+
+- [arXiv 2612.23979](https://arxiv.org/abs/2612.23979) · v1 · [最新归档](../daily/2026-12-16.zh-CN.md#arxiv-2612.23979)
+- 收录历史: [2026-12-16 (v1, new)](../daily/2026-12-16.zh-CN.md#arxiv-2612.23979)
+
+预测随动作变化的传感器效用，同时调节视觉、触觉特征及其注意力。
+
+## INVAR: Randomization-Invariant Visual Representations for Zero-Shot Sim-to-Real
+
+- [arXiv 2612.23888](https://arxiv.org/abs/2612.23888) · v1 · [最新归档](../daily/2026-12-16.zh-CN.md#arxiv-2612.23888)
+- 收录历史: [2026-12-16 (v1, new)](../daily/2026-12-16.zh-CN.md#arxiv-2612.23888)
+
+先学对渲染随机化不敏感的视觉特征，再训练下游控制策略。
+
+## AGCCD: Agentic Gripper and Controller Co-Design with Causal Failure Tracing
+
+- [arXiv 2612.23116](https://arxiv.org/abs/2612.23116) · v1 · [最新归档](../daily/2026-12-16.zh-CN.md#arxiv-2612.23116)
+- 收录历史: [2026-12-16 (v1, new)](../daily/2026-12-16.zh-CN.md#arxiv-2612.23116)
+
+用因果失败追踪联动设计机械夹爪与控制器。
 
 ## REACH: Trust-Weighted Sensor Fusion through Reachability Estimation for Robust Robot Policy Learning
 

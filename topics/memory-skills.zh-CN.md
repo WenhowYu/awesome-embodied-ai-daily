@@ -2,7 +2,70 @@
 
 [English](memory-skills.md) | [简体中文](memory-skills.zh-CN.md) | [所有主题](README.zh-CN.md)
 
-682 篇独立论文。以下为导航摘要；完整数值、实验限制与代码状态见每日归档。
+689 篇独立论文。以下为导航摘要；完整数值、实验限制与代码状态见每日归档。
+
+## RehearseBot: Specification-Grounded Rehearsal in Physical Sandboxes for Agentic Manipulation
+
+- [arXiv 2612.24939](https://arxiv.org/abs/2612.24939) · v1 · [最新归档](../daily/2026-12-16.zh-CN.md#arxiv-2612.24939)
+- 收录历史: [2026-12-16 (v1, new)](../daily/2026-12-16.zh-CN.md#arxiv-2612.24939)
+
+在重建的物理沙盒中预演程序，按形式化任务规格验收，并把有效修补保存为技能。
+
+## Mind the Cache: Agentic KV Memory Control for World Action Models
+
+- [arXiv 2612.24836](https://arxiv.org/abs/2612.24836) · v1 · [最新归档](../daily/2026-12-16.zh-CN.md#arxiv-2612.24836)
+- 收录历史: [2026-12-16 (v1, new)](../daily/2026-12-16.zh-CN.md#arxiv-2612.24836)
+
+让推理代理把任务状态、关键帧及区域信息直接写入世界动作模型的 KV 缓存。
+
+## PHASE: History-Aware Perception for Memory-Dependent Robot Manipulation
+
+- [arXiv 2612.24579](https://arxiv.org/abs/2612.24579) · v1 · [最新归档](../daily/2026-12-16.zh-CN.md#arxiv-2612.24579)
+- 收录历史: [2026-12-16 (v1, new)](../daily/2026-12-16.zh-CN.md#arxiv-2612.24579)
+
+将历史写入紧凑缓存，再让当前帧读取它来改变视觉 token，不是把历史交给规划器。
+
+## ARISE: Rehearsing Robot Actions with a Self-Evolving Stage-Structured Skill Tree
+
+- [arXiv 2612.24235](https://arxiv.org/abs/2612.24235) · v1 · [最新归档](../daily/2026-12-16.zh-CN.md#arxiv-2612.24235)
+- 收录历史: [2026-12-16 (v1, new)](../daily/2026-12-16.zh-CN.md#arxiv-2612.24235)
+
+ARISE 在执行前视觉预演动作，并从失败中迭代共享的分阶段技能树。
+
+## ReScope-H: Breakpoint-Driven Minimal-Disruption Plan Repair for Heterogeneous Multi-Robot Collaboration
+
+- [arXiv 2612.23704](https://arxiv.org/abs/2612.23704) · v1 · [最新归档](../daily/2026-12-16.zh-CN.md#arxiv-2612.23704)
+- 收录历史: [2026-12-16 (v1, new)](../daily/2026-12-16.zh-CN.md#arxiv-2612.23704)
+
+定位多机器人任务的执行断点，局部修补而非整体重排。
+
+## SCALPEL: a SCoped Action-Level Patching and Evaluation Loop for Robot Code Policies
+
+- [arXiv 2612.23648](https://arxiv.org/abs/2612.23648) · v1 · [最新归档](../daily/2026-12-16.zh-CN.md#arxiv-2612.23648)
+- 收录历史: [2026-12-16 (v1, new)](../daily/2026-12-16.zh-CN.md#arxiv-2612.23648)
+
+把代码策略修补限制到责任动作，检查适用条件及下个动作的入口条件。
+
+## FleetAlign: Aligning Embodied Multi-Agent Systems against Compounding Gray Failure
+
+- [arXiv 2612.23083](https://arxiv.org/abs/2612.23083) · v1 · [最新归档](../daily/2026-12-16.zh-CN.md#arxiv-2612.23083)
+- 收录历史: [2026-12-16 (v1, new)](../daily/2026-12-16.zh-CN.md#arxiv-2612.23083)
+
+通过共享约束与预测回放核查，降低多代理交接中可完成性逐步丧失的风险。
+
+## AgentDexSpan: Spanning Dexterous Manipulation via Agent-Explored Skill Bases
+
+- [arXiv 2612.10606](https://arxiv.org/abs/2612.10606) · v2 · [最新归档](../daily/2026-12-16.zh-CN.md#arxiv-2612.10606)
+- 收录历史: [2026-12-08 (v1, new)](../daily/2026-12-08.zh-CN.md#arxiv-2612.10606) · [2026-12-16 (v2, revised)](../daily/2026-12-16.zh-CN.md#arxiv-2612.10606)
+
+v2 扩展已发现技能规格和已编译技能的区分，并增加真机部署评测。
+
+## Reasoning on Call: Efficient Agentic Robot Control for Long-Horizon Robot Manipulation
+
+- [arXiv 2611.26341](https://arxiv.org/abs/2611.26341) · v2 · [最新归档](../daily/2026-12-16.zh-CN.md#arxiv-2611.26341)
+- 收录历史: [2026-11-20 (v1, new)](../daily/2026-11-20.zh-CN.md#arxiv-2611.26341) · [2026-12-16 (v2, revised)](../daily/2026-12-16.zh-CN.md#arxiv-2611.26341)
+
+v2 新增与 GPT-as-Policy 的真机比较，并扩展对接管开销的分析。
 
 ## AtomHarness: Atomic-Level Harnessing for Efficient Agentic Robots
 
@@ -416,13 +479,6 @@ W-MoE 以预测未来路由残差技能专家，并按风险选取要执行的�
 - 收录历史: [2026-12-08 (v1, new)](../daily/2026-12-08.zh-CN.md#arxiv-2612.10984)
 
 NavRelay 在导航技能间共享执行历史，并检查引用的完成证据是否与执行记录一致。
-
-## AgentDexSpan: Spanning Dexterous Manipulation via Agent-Explored Skill Bases
-
-- [arXiv 2612.10606](https://arxiv.org/abs/2612.10606) · v1 · [最新归档](../daily/2026-12-08.zh-CN.md#arxiv-2612.10606)
-- 收录历史: [2026-12-08 (v1, new)](../daily/2026-12-08.zh-CN.md#arxiv-2612.10606)
-
-AgentDexSpan 用物体中心的接触结构，将反复出现的物理转移编译为显式可复用技能。
 
 ## CARIO: Coding Agents for Long-Horizon Mobile Manipulation
 
@@ -1774,13 +1830,6 @@ ProbeAgent 从失败轨迹提出假设，并更改背景、保留疑似成因来
 - 收录历史: [2026-11-20 (v1, new)](../daily/2026-11-20.zh-CN.md#arxiv-2611.26376)
 
 以统一坐标、任务规约与控制接口跨三套基准和六种本体收集经验，优化技能与编排而不更新模型权重。每代理 2700 条学习回合，冻结技能后测四种新本体和五种额外代理；不等于无交互成本。
-
-## Reasoning on Call: Efficient Agentic Robot Control for Long-Horizon Robot Manipulation
-
-- [arXiv 2611.26341](https://arxiv.org/abs/2611.26341) · v1 · [最新归档](../daily/2026-11-20.zh-CN.md#arxiv-2611.26341)
-- 收录历史: [2026-11-20 (v1, new)](../daily/2026-11-20.zh-CN.md#arxiv-2611.26341)
-
-有序交互记忆与时序进度监视器触发高层按需介入，分别处理执行修复和计划重排。RMBench 较最强代理基线成功率高 24.0 个百分点、token 少 65.3%，另有三项真机长程任务。
 
 ## EmbodyAgent: Post-Training Embodied VLM Agents via Distillation, SFT, and RL
 

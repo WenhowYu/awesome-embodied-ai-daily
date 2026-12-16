@@ -2,7 +2,56 @@
 
 [English](manipulation-transfer.md) | [简体中文](manipulation-transfer.zh-CN.md) | [All topics](README.md)
 
-800 unique papers. These are navigation summaries; consult the daily entries for full metrics, caveats, and code status.
+807 unique papers. These are navigation summaries; consult the daily entries for full metrics, caveats, and code status.
+
+## Anneal: Hand Pose, Camera Trajectory, and Action Language from a Single World Model for Egocentric Video
+
+- [arXiv 2612.24835](https://arxiv.org/abs/2612.24835) · v1 · [Latest entry](../daily/2026-12-16.md#arxiv-2612.24835)
+- Coverage history: [2026-12-16 (v1, new)](../daily/2026-12-16.md#arxiv-2612.24835)
+
+Jointly predicts hand pose, camera motion and action language from egocentric video.
+
+## Knowing Where to Go: Generalizing Mobile Manipulation to Unseen Environments from a Single Video
+
+- [arXiv 2612.24470](https://arxiv.org/abs/2612.24470) · v1 · [Latest entry](../daily/2026-12-16.md#arxiv-2612.24470)
+- Coverage history: [2026-12-16 (v1, new)](../daily/2026-12-16.md#arxiv-2612.24470)
+
+Uses spatial guidance extracted from one video for a low-level policy in unseen mobile manipulation layouts.
+
+## EnvDex: Learning Dexterous Manipulation with Environmental Contacts from One Object Trajectory and Scene Geometry
+
+- [arXiv 2612.23722](https://arxiv.org/abs/2612.23722) · v1 · [Latest entry](../daily/2026-12-16.md#arxiv-2612.23722)
+- Coverage history: [2026-12-16 (v1, new)](../daily/2026-12-16.md#arxiv-2612.23722)
+
+Uses one object trajectory and environmental geometry to train a dexterous policy that exploits environmental contacts.
+
+## $Σ_0$: From Human Interaction and Motion to Humanoid Loco-Manipulation
+
+- [arXiv 2612.23701](https://arxiv.org/abs/2612.23701) · v1 · [Latest entry](../daily/2026-12-16.md#arxiv-2612.23701)
+- Coverage history: [2026-12-16 (v1, new)](../daily/2026-12-16.md#arxiv-2612.23701)
+
+Combines complementary human motion and interaction priors without retargeting human pretraining trajectories.
+
+## Decomposing Bimanual Manipulation Tasks via Temporal Action Cohesion
+
+- [arXiv 2612.23404](https://arxiv.org/abs/2612.23404) · v1 · [Latest entry](../daily/2026-12-16.md#arxiv-2612.23404)
+- Coverage history: [2026-12-16 (v1, new)](../daily/2026-12-16.md#arxiv-2612.23404)
+
+Discovers subtasks by grouping actions with temporal cohesion across bimanual demonstrations.
+
+## SceneFields: Fast Scene Representation for Robotic Manipulation
+
+- [arXiv 2612.23382](https://arxiv.org/abs/2612.23382) · v1 · [Latest entry](../daily/2026-12-16.md#arxiv-2612.23382)
+- Coverage history: [2026-12-16 (v1, new)](../daily/2026-12-16.md#arxiv-2612.23382)
+
+Builds low-latency geometric fields from stereo for grasping and collision-aware execution.
+
+## DeformGen: Dynamics-Based Topology Augmentation for Deformable Manipulation Policy Learning
+
+- [arXiv 2606.25939](https://arxiv.org/abs/2606.25939) · v3 · [Latest entry](../daily/2026-12-16.md#arxiv-2606.25939)
+- Coverage history: [2026-12-16 (v3, revised)](../daily/2026-12-16.md#arxiv-2606.25939)
+
+v3 adds real-robot transfer experiments and expands evaluation of deformable state augmentation scale.
 
 ## ILA: Interaction Latents as Actions for Contact-Rich Manipulation
 

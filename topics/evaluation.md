@@ -2,7 +2,70 @@
 
 [English](evaluation.md) | [简体中文](evaluation.zh-CN.md) | [All topics](README.md)
 
-831 unique papers. These are navigation summaries; consult the daily entries for full metrics, caveats, and code status.
+840 unique papers. These are navigation summaries; consult the daily entries for full metrics, caveats, and code status.
+
+## RoboRSIBench: Benchmarking Recursive Self-Improvement in Embodied Agents
+
+- [arXiv 2612.25122](https://arxiv.org/abs/2612.25122) · v1 · [Latest entry](../daily/2026-12-16.md#arxiv-2612.25122)
+- Coverage history: [2026-12-16 (v1, new)](../daily/2026-12-16.md#arxiv-2612.25122)
+
+RoboRSIBench separates feedback-enabled practice from blind exams with frozen experience. The exam requires an agent-declared done and a hidden physical check.
+
+## Smoke Before Fire: Sequential VLA Failure Detection for Timely Robot-Use Agent Intervention
+
+- [arXiv 2612.24820](https://arxiv.org/abs/2612.24820) · v1 · [Latest entry](../daily/2026-12-16.md#arxiv-2612.24820)
+- Coverage history: [2026-12-16 (v1, new)](../daily/2026-12-16.md#arxiv-2612.24820)
+
+ReSET accumulates persistent anomalies in ordered action chunks and resets after transient anomalies before calling a recovery agent.
+
+## Done or Gone Wrong, at a Glance: An Online Judge for Closed-Loop Embodied Agents
+
+- [arXiv 2612.24607](https://arxiv.org/abs/2612.24607) · v1 · [Latest entry](../daily/2026-12-16.md#arxiv-2612.24607)
+- Coverage history: [2026-12-16 (v1, new)](../daily/2026-12-16.md#arxiv-2612.24607)
+
+Glancer uses one streaming visual judge for subtask completion and failure detection.
+
+## Under Pressure: Characterizing the Reliability of Learned Rewards in Real-World Robot Reinforcement Learning
+
+- [arXiv 2612.24602](https://arxiv.org/abs/2612.24602) · v1 · [Latest entry](../daily/2026-12-16.md#arxiv-2612.24602)
+- Coverage history: [2026-12-16 (v1, new)](../daily/2026-12-16.md#arxiv-2612.24602)
+
+Stress-tests learned rewards in physical RL by varying optimization pressure and checking true task completion independently.
+
+## RoboTouch: Benchmarking the Robustness of Visuo-Tactile Manipulation under Tactile Observation Failures
+
+- [arXiv 2612.24575](https://arxiv.org/abs/2612.24575) · v1 · [Latest entry](../daily/2026-12-16.md#arxiv-2612.24575)
+- Coverage history: [2026-12-16 (v1, new)](../daily/2026-12-16.md#arxiv-2612.24575)
+
+Tests what happens when visuospatial manipulation policies receive missing, saturated or stale tactile signals.
+
+## Embodied-AD: Industrial Anomaly Detection through Robotic View Acquisition
+
+- [arXiv 2612.24290](https://arxiv.org/abs/2612.24290) · v1 · [Latest entry](../daily/2026-12-16.md#arxiv-2612.24290)
+- Coverage history: [2026-12-16 (v1, new)](../daily/2026-12-16.md#arxiv-2612.24290)
+
+Selects active camera views for industrial anomaly detection using reachability, coverage and calibrated evidence.
+
+## GazeSafe: A Multi-Arm Simulation Benchmark for Gaze-Guided Heavy-Load Assistance
+
+- [arXiv 2612.23479](https://arxiv.org/abs/2612.23479) · v1 · [Latest entry](../daily/2026-12-16.md#arxiv-2612.23479)
+- Coverage history: [2026-12-16 (v1, new)](../daily/2026-12-16.md#arxiv-2612.23479)
+
+Introduces task and safety scoring for coordinated multi-arm load assistance with gaze inputs.
+
+## CapabilityBench: A Persistent-Life Benchmark for Embodied Agent Capabilities
+
+- [arXiv 2612.23203](https://arxiv.org/abs/2612.23203) · v1 · [Latest entry](../daily/2026-12-16.md#arxiv-2612.23203)
+- Coverage history: [2026-12-16 (v1, new)](../daily/2026-12-16.md#arxiv-2612.23203)
+
+Benchmarks persistent robot agents across gaps in time, changing environments, and time- or event-conditioned requests.
+
+## RoVer: Robot Reward Model as Test-Time Verifier for Vision-Language-Action Model
+
+- [arXiv 2510.10975](https://arxiv.org/abs/2510.10975) · v3 · [Latest entry](../daily/2026-12-16.md#arxiv-2510.10975)
+- Coverage history: [2026-12-16 (v3, revised)](../daily/2026-12-16.md#arxiv-2510.10975)
+
+v3 expands the verifier evaluation to SIMPLER and physical π0.5, and adds a candidate-budget latency analysis.
 
 ## Runtime Monitoring of Robot Behavior with Model-Checked Differentiable Ternary Logic Networks
 

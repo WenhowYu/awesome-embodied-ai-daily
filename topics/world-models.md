@@ -2,7 +2,42 @@
 
 [English](world-models.md) | [简体中文](world-models.zh-CN.md) | [All topics](README.md)
 
-675 unique papers. These are navigation summaries; consult the daily entries for full metrics, caveats, and code status.
+680 unique papers. These are navigation summaries; consult the daily entries for full metrics, caveats, and code status.
+
+## Resolving Rotational Ambiguity in JEPA World Models with Anisotropic Predictors
+
+- [arXiv 2612.24874](https://arxiv.org/abs/2612.24874) · v1 · [Latest entry](../daily/2026-12-16.md#arxiv-2612.24874)
+- Coverage history: [2026-12-16 (v1, new)](../daily/2026-12-16.md#arxiv-2612.24874)
+
+Uses anisotropic prediction and a regularizer to reduce rotational ambiguity of learned JEPA coordinates.
+
+## CoFa-Plan: Compact Factorized World Models for Generative Visual Planning
+
+- [arXiv 2612.24422](https://arxiv.org/abs/2612.24422) · v1 · [Latest entry](../daily/2026-12-16.md#arxiv-2612.24422)
+- Coverage history: [2026-12-16 (v1, new)](../daily/2026-12-16.md#arxiv-2612.24422)
+
+Factorizes world-model planning into compact components and refreshes long plans from predicted arrival states.
+
+## From States to Transitions: Revisiting Representation Alignment in World-Action Models
+
+- [arXiv 2612.24271](https://arxiv.org/abs/2612.24271) · v1 · [Latest entry](../daily/2026-12-16.md#arxiv-2612.24271)
+- Coverage history: [2026-12-16 (v1, new)](../daily/2026-12-16.md#arxiv-2612.24271)
+
+Aligns WAM actions with latent semantic and geometric transitions rather than static future states.
+
+## When to Observe Again: Adaptive Execution Horizons for World Action Models
+
+- [arXiv 2612.24268](https://arxiv.org/abs/2612.24268) · v1 · [Latest entry](../daily/2026-12-16.md#arxiv-2612.24268)
+- Coverage history: [2026-12-16 (v1, new)](../daily/2026-12-16.md#arxiv-2612.24268)
+
+Adapts the number of actions to execute before reobserving from the relative attention paid to observations and imagined tokens.
+
+## RoboWorld4D: A Coherent 4D World Model Toward Real-Time Scene Forecasting for Robotic Manipulation
+
+- [arXiv 2612.23210](https://arxiv.org/abs/2612.23210) · v1 · [Latest entry](../daily/2026-12-16.md#arxiv-2612.23210)
+- Coverage history: [2026-12-16 (v1, new)](../daily/2026-12-16.md#arxiv-2612.23210)
+
+Uses coherent 4D scene forecasting to guide closed-loop robot manipulation.
 
 ## Spotlight-WAM: Interaction Grounding for Few-Shot Robot Manipulation
 
