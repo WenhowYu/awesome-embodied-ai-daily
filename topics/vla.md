@@ -2,7 +2,56 @@
 
 [English](vla.md) | [简体中文](vla.zh-CN.md) | [All topics](README.md)
 
-553 unique papers. These are navigation summaries; consult the daily entries for full metrics, caveats, and code status.
+560 unique papers. These are navigation summaries; consult the daily entries for full metrics, caveats, and code status.
+
+## Learn Your Geometry: Camera Geometry-Aware Multi-View Transformers for View-Robust Robot Imitation Policies
+
+- [arXiv 2612.26913](https://arxiv.org/abs/2612.26913) · v1 · [Latest entry](../daily/2026-12-17.md#arxiv-2612.26913)
+- Coverage history: [2026-12-17 (v1, new)](../daily/2026-12-17.md#arxiv-2612.26913)
+
+Modulates multi-view attention by relative calibrated camera geometry.
+
+## WAIM: Scaling Cross-Embodiment Manipulation with World Action Image Models
+
+- [arXiv 2612.26898](https://arxiv.org/abs/2612.26898) · v1 · [Latest entry](../daily/2026-12-17.md#arxiv-2612.26898)
+- Coverage history: [2026-12-17 (v1, new)](../daily/2026-12-17.md#arxiv-2612.26898)
+
+Renders end-effector poses and gripper state into a shared action-image space for cross-robot learning.
+
+## Kernel-Guided Optimal Transport for Visual Token Compression in Vision-Language-Action Policies
+
+- [arXiv 2612.26459](https://arxiv.org/abs/2612.26459) · v1 · [Latest entry](../daily/2026-12-17.md#arxiv-2612.26459)
+- Coverage history: [2026-12-17 (v1, new)](../daily/2026-12-17.md#arxiv-2612.26459)
+
+Compresses visual tokens using previous adopted action queries and a visual-affinity kernel.
+
+## EffectVLA: Grounding Action Representations through Effect Prediction
+
+- [arXiv 2612.25986](https://arxiv.org/abs/2612.25986) · v1 · [Latest entry](../daily/2026-12-17.md#arxiv-2612.25986)
+- Coverage history: [2026-12-17 (v1, new)](../daily/2026-12-17.md#arxiv-2612.25986)
+
+Supervises action-expert features with the latent visual change caused by the action.
+
+## Demonstration-Free VLA Adaptation by Inferring Actions from Task-Agnostic Probing
+
+- [arXiv 2612.25949](https://arxiv.org/abs/2612.25949) · v1 · [Latest entry](../daily/2026-12-17.md#arxiv-2612.25949)
+- Coverage history: [2026-12-17 (v1, new)](../daily/2026-12-17.md#arxiv-2612.25949)
+
+Adapts the manipulation action expert via inverse dynamics learned from task-agnostic probes.
+
+## Rethinking High-Fidelity View Synthesis: Simple Homography Augmentation for Viewpoint-Robust VLAs
+
+- [arXiv 2612.25825](https://arxiv.org/abs/2612.25825) · v1 · [Latest entry](../daily/2026-12-17.md#arxiv-2612.25825)
+- Coverage history: [2026-12-17 (v1, new)](../daily/2026-12-17.md#arxiv-2612.25825)
+
+Uses homographies to augment viewpoints without learned novel-view synthesis.
+
+## Web-VLA: Pretraining Generalist Vision-Language-Action Models on In-the-Wild Internet Videos
+
+- [arXiv 2612.25745](https://arxiv.org/abs/2612.25745) · v1 · [Latest entry](../daily/2026-12-17.md#arxiv-2612.25745)
+- Coverage history: [2026-12-17 (v1, new)](../daily/2026-12-17.md#arxiv-2612.25745)
+
+Pretrains VLA from diverse Internet videos and adapts data mixtures using task feedback.
 
 ## Grounding Dexterous World Action Models in Physical Representations
 

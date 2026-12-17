@@ -2,7 +2,91 @@
 
 [English](memory-skills.md) | [简体中文](memory-skills.zh-CN.md) | [所有主题](README.zh-CN.md)
 
-689 篇独立论文。以下为导航摘要；完整数值、实验限制与代码状态见每日归档。
+700 篇独立论文。以下为导航摘要；完整数值、实验限制与代码状态见每日归档。
+
+## Act to See: Evolving Articulated Memory for Vision-Language Manipulation
+
+- [arXiv 2612.27082](https://arxiv.org/abs/2612.27082) · v1 · [最新归档](../daily/2026-12-17.zh-CN.md#arxiv-2612.27082)
+- 收录历史: [2026-12-17 (v1, new)](../daily/2026-12-17.zh-CN.md#arxiv-2612.27082)
+
+将持续更新的 URDF 与进度和交互结果一起保存，用于操作关节物体。
+
+## StreamRUA: Full-Duplex Streaming Robot-Use Agents
+
+- [arXiv 2612.26902](https://arxiv.org/abs/2612.26902) · v1 · [最新归档](../daily/2026-12-17.zh-CN.md#arxiv-2612.26902)
+- 收录历史: [2026-12-17 (v1, new)](../daily/2026-12-17.zh-CN.md#arxiv-2612.26902)
+
+流式生成指令，在下发前用实时三维跟踪与机器人状态重新检查缓冲命令。
+
+## Can Astra Guide a VLA to Solve RoboMME? A Self-Evolving Harness for Memory-Dependent Manipulation
+
+- [arXiv 2612.26742](https://arxiv.org/abs/2612.26742) · v1 · [最新归档](../daily/2026-12-17.zh-CN.md#arxiv-2612.26742)
+- 收录历史: [2026-12-17 (v1, new)](../daily/2026-12-17.zh-CN.md#arxiv-2612.26742)
+
+Astra 为 GroundSG 分配控制步数与复核触发条件，更新监督经验而不改 VLA 权重。
+
+## Explicit Intelligence: Scaling Real-Time and Closed-Loop Code-as-Policies for Robot Deployments
+
+- [arXiv 2612.26639](https://arxiv.org/abs/2612.26639) · v1 · [最新归档](../daily/2026-12-17.zh-CN.md#arxiv-2612.26639)
+- 收录历史: [2026-12-17 (v1, new)](../daily/2026-12-17.zh-CN.md#arxiv-2612.26639)
+
+把长时任务表示为由可参数化执行技能构成的嵌套状态图。
+
+## XR-Harness: Unified Embodiment Primitives for Physical Foundation Models
+
+- [arXiv 2612.26417](https://arxiv.org/abs/2612.26417) · v1 · [最新归档](../daily/2026-12-17.zh-CN.md#arxiv-2612.26417)
+- 收录历史: [2026-12-17 (v1, new)](../daily/2026-12-17.zh-CN.md#arxiv-2612.26417)
+
+用统一具身原语串起推理、控制、验证和可撤回干预。
+
+## EventGate: Hand-Object Interaction-Weighted Event Gating for Proactive Robotic Assistance
+
+- [arXiv 2612.26362](https://arxiv.org/abs/2612.26362) · v1 · [最新归档](../daily/2026-12-17.zh-CN.md#arxiv-2612.26362)
+- 收录历史: [2026-12-17 (v1, new)](../daily/2026-12-17.zh-CN.md#arxiv-2612.26362)
+
+利用定位到的手物交互事件触发主动辅助判断。
+
+## Fast Monitor, Slow Agent: Learning Phase-Aware Monitors for Robot Code Policies via Dynamically Stratified GRPO
+
+- [arXiv 2612.26338](https://arxiv.org/abs/2612.26338) · v1 · [最新归档](../daily/2026-12-17.zh-CN.md#arxiv-2612.26338)
+- 收录历史: [2026-12-17 (v1, new)](../daily/2026-12-17.zh-CN.md#arxiv-2612.26338)
+
+学习分阶段监控器暂停机器人程序，由代理结合新画面决定恢复还是改写。
+
+## LLM$^{2}$RBTP: Verified Multi-Robot Behavior Tree Planning and Runtime Adaptation
+
+- [arXiv 2612.26157](https://arxiv.org/abs/2612.26157) · v1 · [最新归档](../daily/2026-12-17.zh-CN.md#arxiv-2612.26157)
+- 收录历史: [2026-12-17 (v1, new)](../daily/2026-12-17.zh-CN.md#arxiv-2612.26157)
+
+验证同步行为树的修订，并在提交时复核任务、版本、表征状态与产物。
+
+## RAMP: Risk-Aware Memory-Guided Planning for Embodied Agents
+
+- [arXiv 2612.25795](https://arxiv.org/abs/2612.25795) · v1 · [最新归档](../daily/2026-12-17.zh-CN.md#arxiv-2612.25795)
+- 收录历史: [2026-12-17 (v1, new)](../daily/2026-12-17.zh-CN.md#arxiv-2612.25795)
+
+召回适用的风险记忆，在导航提案执行前独立检查。
+
+## SkillGEM: Agentic Skill Discovery through Action-Effect Mining - A Case Study on Real-World Robot Garment Manipulation
+
+- [arXiv 2612.25417](https://arxiv.org/abs/2612.25417) · v1 · [最新归档](../daily/2026-12-17.zh-CN.md#arxiv-2612.25417)
+- 收录历史: [2026-12-17 (v1, new)](../daily/2026-12-17.zh-CN.md#arxiv-2612.25417)
+
+从失败中的动作效果挖掘并整理可复用的布料操作技能。
+
+## Ad hoc Protocols with Code-as-Policy for Decentralized Multi-Robot Control
+
+- [arXiv 2612.25186](https://arxiv.org/abs/2612.25186) · v1 · [最新归档](../daily/2026-12-17.zh-CN.md#arxiv-2612.25186)
+- 收录历史: [2026-12-17 (v1, new)](../daily/2026-12-17.zh-CN.md#arxiv-2612.25186)
+
+把临时协作协议编译成机器人本地执行程序。
+
+## SEEK: Self-Evolution through Execution Knowledge for Agentic Robot Manipulation
+
+- [arXiv 2611.33915](https://arxiv.org/abs/2611.33915) · v2 · [最新归档](../daily/2026-12-17.zh-CN.md#arxiv-2611.33915)
+- 收录历史: [2026-11-26 (v1, new)](../daily/2026-11-26.zh-CN.md#arxiv-2611.33915) · [2026-12-17 (v2, revised)](../daily/2026-12-17.zh-CN.md#arxiv-2611.33915)
+
+v2 新增 42 项 RoboDojo 任务的同模型 Astra 直接控制对照。
 
 ## RehearseBot: Specification-Grounded Rehearsal in Physical Sandboxes for Agentic Manipulation
 
@@ -1172,13 +1256,6 @@ LEAF 评测操作代理的失败发现与纠正，并比较保留哪些工具回
 - 收录历史: [2026-11-26 (v1, new)](../daily/2026-11-26.zh-CN.md#arxiv-2611.34014)
 
 少样本模仿中，将视动记忆的软检索作为残差动作的输入。
-
-## SEEK: Self-Evolution through Execution Knowledge for Agentic Robot Manipulation
-
-- [arXiv 2611.33915](https://arxiv.org/abs/2611.33915) · v1 · [最新归档](../daily/2026-11-26.zh-CN.md#arxiv-2611.33915)
-- 收录历史: [2026-11-26 (v1, new)](../daily/2026-11-26.zh-CN.md#arxiv-2611.33915)
-
-保存可执行程序，并以旧程序未覆盖条件的执行证据驱动修订。
 
 ## RegHarness: Regulating What Code-as-Policy Agents Keep from Steps to Skills
 

@@ -2,7 +2,63 @@
 
 [English](rl-adaptation.md) | [简体中文](rl-adaptation.zh-CN.md) | [所有主题](README.zh-CN.md)
 
-494 篇独立论文。以下为导航摘要；完整数值、实验限制与代码状态见每日归档。
+502 篇独立论文。以下为导航摘要；完整数值、实验限制与代码状态见每日归档。
+
+## TrustIntervene: Certified Interventions via World Modeling for Real-Robot Agentic Reinforcement Learning
+
+- [arXiv 2612.26920](https://arxiv.org/abs/2612.26920) · v1 · [最新归档](../daily/2026-12-17.zh-CN.md#arxiv-2612.26920)
+- 收录历史: [2026-12-17 (v1, new)](../daily/2026-12-17.zh-CN.md#arxiv-2612.26920)
+
+在真机 RL 干预前用任务角色掩码和深度预测纠偏结果。
+
+## GigaBrain-R0: Recursive Self-Improvement-Empowered Online RL for Precise Robotic Manipulation
+
+- [arXiv 2612.26856](https://arxiv.org/abs/2612.26856) · v1 · [最新归档](../daily/2026-12-17.zh-CN.md#arxiv-2612.26856)
+- 收录历史: [2026-12-17 (v1, new)](../daily/2026-12-17.zh-CN.md#arxiv-2612.26856)
+
+固定监督模型负责判定、复位、异常处理，支持真机在线 RL。
+
+## Leaping Beyond the Teacher via Reinforced On-Policy Distillation for Robotic Manipulation
+
+- [arXiv 2612.26675](https://arxiv.org/abs/2612.26675) · v1 · [最新归档](../daily/2026-12-17.zh-CN.md#arxiv-2612.26675)
+- 收录历史: [2026-12-17 (v1, new)](../daily/2026-12-17.zh-CN.md#arxiv-2612.26675)
+
+在 on-policy 操作蒸馏中将训练重心由教师引导转向环境反馈。
+
+## FourSight: Foreseeing and Fixing the Four Sources of Lost Success in Imitation Policies
+
+- [arXiv 2612.25992](https://arxiv.org/abs/2612.25992) · v1 · [最新归档](../daily/2026-12-17.zh-CN.md#arxiv-2612.25992)
+- 收录历史: [2026-12-17 (v1, new)](../daily/2026-12-17.zh-CN.md#arxiv-2612.25992)
+
+将模仿策略失败拆成数据偏差、训练种子、采样噪声与执行误差。
+
+## TOSS: Test-Time On-Policy Self-Distillation for Continual Self-Improvement
+
+- [arXiv 2612.25962](https://arxiv.org/abs/2612.25962) · v1 · [最新归档](../daily/2026-12-17.zh-CN.md#arxiv-2612.25962)
+- 收录历史: [2026-12-17 (v1, new)](../daily/2026-12-17.zh-CN.md#arxiv-2612.25962)
+
+用无标注多模态数据流做测试时 on-policy 自蒸馏。
+
+## ADAPT-M: Adaptive Observation-Conditioned Priors for Multi-Task Robotic Manipulation
+
+- [arXiv 2612.25728](https://arxiv.org/abs/2612.25728) · v1 · [最新归档](../daily/2026-12-17.zh-CN.md#arxiv-2612.25728)
+- 收录历史: [2026-12-17 (v1, new)](../daily/2026-12-17.zh-CN.md#arxiv-2612.25728)
+
+让单步 CVAE 动作头的先验由观测决定，再训练残差策略。
+
+## Separating Benign Micro-Slip from Grasp Failure: Cross-Gripper FiLM Tactile-Wrist Fusion and Cost-Aware Reflex Control under Stribeck Contact
+
+- [arXiv 2612.25707](https://arxiv.org/abs/2612.25707) · v1 · [最新归档](../daily/2026-12-17.zh-CN.md#arxiv-2612.25707)
+- 收录历史: [2026-12-17 (v1, new)](../daily/2026-12-17.zh-CN.md#arxiv-2612.25707)
+
+联合指尖触觉和腕部信号，区分无害微滑与抓握失败。
+
+## Waymark: Milestone Rewards for Long-Horizon Vision-Language-Action Policies
+
+- [arXiv 2609.36352](https://arxiv.org/abs/2609.36352) · v2 · [最新归档](../daily/2026-12-17.zh-CN.md#arxiv-2609.36352)
+- 收录历史: [2026-12-17 (v2, revised)](../daily/2026-12-17.zh-CN.md#arxiv-2609.36352)
+
+v2 加入学习式进度对照、判定时序与奖励量级控制，扩展里程碑奖励分析。
 
 ## CHIMERA: Compact Hybrid Intelligence for Precise Long-Horizon Robotic Assembly
 

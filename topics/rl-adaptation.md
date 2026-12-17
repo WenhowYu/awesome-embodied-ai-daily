@@ -2,7 +2,63 @@
 
 [English](rl-adaptation.md) | [简体中文](rl-adaptation.zh-CN.md) | [All topics](README.md)
 
-494 unique papers. These are navigation summaries; consult the daily entries for full metrics, caveats, and code status.
+502 unique papers. These are navigation summaries; consult the daily entries for full metrics, caveats, and code status.
+
+## TrustIntervene: Certified Interventions via World Modeling for Real-Robot Agentic Reinforcement Learning
+
+- [arXiv 2612.26920](https://arxiv.org/abs/2612.26920) · v1 · [Latest entry](../daily/2026-12-17.md#arxiv-2612.26920)
+- Coverage history: [2026-12-17 (v1, new)](../daily/2026-12-17.md#arxiv-2612.26920)
+
+Imagines corrections with task-role masks and depth before allowing intervention in real-robot RL.
+
+## GigaBrain-R0: Recursive Self-Improvement-Empowered Online RL for Precise Robotic Manipulation
+
+- [arXiv 2612.26856](https://arxiv.org/abs/2612.26856) · v1 · [Latest entry](../daily/2026-12-17.md#arxiv-2612.26856)
+- Coverage history: [2026-12-17 (v1, new)](../daily/2026-12-17.md#arxiv-2612.26856)
+
+Uses a fixed supervisory model to judge, reset and handle exceptions during online robot RL.
+
+## Leaping Beyond the Teacher via Reinforced On-Policy Distillation for Robotic Manipulation
+
+- [arXiv 2612.26675](https://arxiv.org/abs/2612.26675) · v1 · [Latest entry](../daily/2026-12-17.md#arxiv-2612.26675)
+- Coverage history: [2026-12-17 (v1, new)](../daily/2026-12-17.md#arxiv-2612.26675)
+
+Shifts from teacher guidance to environment feedback during on-policy manipulation distillation.
+
+## FourSight: Foreseeing and Fixing the Four Sources of Lost Success in Imitation Policies
+
+- [arXiv 2612.25992](https://arxiv.org/abs/2612.25992) · v1 · [Latest entry](../daily/2026-12-17.md#arxiv-2612.25992)
+- Coverage history: [2026-12-17 (v1, new)](../daily/2026-12-17.md#arxiv-2612.25992)
+
+Separates dataset bias, training seed, sampling noise and execution error in imitation-policy failures.
+
+## TOSS: Test-Time On-Policy Self-Distillation for Continual Self-Improvement
+
+- [arXiv 2612.25962](https://arxiv.org/abs/2612.25962) · v1 · [Latest entry](../daily/2026-12-17.md#arxiv-2612.25962)
+- Coverage history: [2026-12-17 (v1, new)](../daily/2026-12-17.md#arxiv-2612.25962)
+
+Runs on-policy self-distillation on unlabeled multimodal streams at test time.
+
+## ADAPT-M: Adaptive Observation-Conditioned Priors for Multi-Task Robotic Manipulation
+
+- [arXiv 2612.25728](https://arxiv.org/abs/2612.25728) · v1 · [Latest entry](../daily/2026-12-17.md#arxiv-2612.25728)
+- Coverage history: [2026-12-17 (v1, new)](../daily/2026-12-17.md#arxiv-2612.25728)
+
+Conditions the prior of a one-pass CVAE action head on observations, then refines via residual policy learning.
+
+## Separating Benign Micro-Slip from Grasp Failure: Cross-Gripper FiLM Tactile-Wrist Fusion and Cost-Aware Reflex Control under Stribeck Contact
+
+- [arXiv 2612.25707](https://arxiv.org/abs/2612.25707) · v1 · [Latest entry](../daily/2026-12-17.md#arxiv-2612.25707)
+- Coverage history: [2026-12-17 (v1, new)](../daily/2026-12-17.md#arxiv-2612.25707)
+
+Combines fingertip and wrist evidence to distinguish harmless slip from grip failure.
+
+## Waymark: Milestone Rewards for Long-Horizon Vision-Language-Action Policies
+
+- [arXiv 2609.36352](https://arxiv.org/abs/2609.36352) · v2 · [Latest entry](../daily/2026-12-17.md#arxiv-2609.36352)
+- Coverage history: [2026-12-17 (v2, revised)](../daily/2026-12-17.md#arxiv-2609.36352)
+
+v2 expands milestone reward analysis with learned progress comparators, timing tests and reward-scale controls.
 
 ## CHIMERA: Compact Hybrid Intelligence for Precise Long-Horizon Robotic Assembly
 

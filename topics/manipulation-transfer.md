@@ -2,7 +2,56 @@
 
 [English](manipulation-transfer.md) | [简体中文](manipulation-transfer.zh-CN.md) | [All topics](README.md)
 
-807 unique papers. These are navigation summaries; consult the daily entries for full metrics, caveats, and code status.
+814 unique papers. These are navigation summaries; consult the daily entries for full metrics, caveats, and code status.
+
+## MonoCatch: Learning to Intercept and Secure Thrown Objects with a Dexterous Hand
+
+- [arXiv 2612.26945](https://arxiv.org/abs/2612.26945) · v1 · [Latest entry](../daily/2026-12-17.md#arxiv-2612.26945)
+- Coverage history: [2026-12-17 (v1, new)](../daily/2026-12-17.md#arxiv-2612.26945)
+
+Predicts interception from early video and learns cushioning and grasp closure.
+
+## HOI2ROI: Toward Reliable Indoor Humanoid Loco-Manipulation from Generated Human-Object Interaction
+
+- [arXiv 2612.26246](https://arxiv.org/abs/2612.26246) · v1 · [Latest entry](../daily/2026-12-17.md#arxiv-2612.26246)
+- Coverage history: [2026-12-17 (v1, new)](../daily/2026-12-17.md#arxiv-2612.26246)
+
+Refines generated human–object interactions for humanoid tracking and pick-up.
+
+## asFinger: Harnessing Parametric Design for Robot Learning with A Simple Finger
+
+- [arXiv 2612.26141](https://arxiv.org/abs/2612.26141) · v1 · [Latest entry](../daily/2026-12-17.md#arxiv-2612.26141)
+- Coverage history: [2026-12-17 (v1, new)](../daily/2026-12-17.md#arxiv-2612.26141)
+
+Generates aligned CAD, print and simulation representations for a tactile tool.
+
+## Narcissus: Any-Video, Any-Robot Real-to-Sim for Sim-to-Real Agent Evolution
+
+- [arXiv 2612.26114](https://arxiv.org/abs/2612.26114) · v1 · [Latest entry](../daily/2026-12-17.md#arxiv-2612.26114)
+- Coverage history: [2026-12-17 (v1, new)](../daily/2026-12-17.md#arxiv-2612.26114)
+
+Builds physics and visual twins from ordinary robot videos for iterative policy and code evaluation.
+
+## EgoTrack: Learning Humanoid Loco-Manipulation from Human Egocentric Demonstrations
+
+- [arXiv 2612.25410](https://arxiv.org/abs/2612.25410) · v1 · [Latest entry](../daily/2026-12-17.md#arxiv-2612.25410)
+- Coverage history: [2026-12-17 (v1, new)](../daily/2026-12-17.md#arxiv-2612.25410)
+
+Retargets human egocentric data into a common whole-body action space and adapts with limited teleoperation.
+
+## MotionPyramid: Decide Slowly, Track Fast with Coarse-to-Fine Humanoid Motion Tokens
+
+- [arXiv 2606.20705](https://arxiv.org/abs/2606.20705) · v3 · [Latest entry](../daily/2026-12-17.md#arxiv-2606.20705)
+- Coverage history: [2026-12-17 (v3, revised)](../daily/2026-12-17.md#arxiv-2606.20705)
+
+v3 adds decoder perturbation tests while upper-level motion codes are held fixed.
+
+## UniVTAC: A Unified Simulation Platform for Visuo-Tactile Manipulation Data Generation, Learning, and Benchmarking
+
+- [arXiv 2602.10093](https://arxiv.org/abs/2602.10093) · v2 · [Latest entry](../daily/2026-12-17.md#arxiv-2602.10093)
+- Coverage history: [2026-12-17 (v2, revised)](../daily/2026-12-17.md#arxiv-2602.10093)
+
+v2 expands tactile baselines, pretraining-scale tests and rollout uncertainty reporting.
 
 ## Anneal: Hand Pose, Camera Trajectory, and Action Language from a Single World Model for Egocentric Video
 

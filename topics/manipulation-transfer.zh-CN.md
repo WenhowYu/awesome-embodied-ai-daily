@@ -2,7 +2,56 @@
 
 [English](manipulation-transfer.md) | [简体中文](manipulation-transfer.zh-CN.md) | [所有主题](README.zh-CN.md)
 
-807 篇独立论文。以下为导航摘要；完整数值、实验限制与代码状态见每日归档。
+814 篇独立论文。以下为导航摘要；完整数值、实验限制与代码状态见每日归档。
+
+## MonoCatch: Learning to Intercept and Secure Thrown Objects with a Dexterous Hand
+
+- [arXiv 2612.26945](https://arxiv.org/abs/2612.26945) · v1 · [最新归档](../daily/2026-12-17.zh-CN.md#arxiv-2612.26945)
+- 收录历史: [2026-12-17 (v1, new)](../daily/2026-12-17.zh-CN.md#arxiv-2612.26945)
+
+由早期视觉预测拦截，学习缓冲与闭合抓握。
+
+## HOI2ROI: Toward Reliable Indoor Humanoid Loco-Manipulation from Generated Human-Object Interaction
+
+- [arXiv 2612.26246](https://arxiv.org/abs/2612.26246) · v1 · [最新归档](../daily/2026-12-17.zh-CN.md#arxiv-2612.26246)
+- 收录历史: [2026-12-17 (v1, new)](../daily/2026-12-17.zh-CN.md#arxiv-2612.26246)
+
+修正生成的人物交互动作，用于人形机器人跟踪与拾取。
+
+## asFinger: Harnessing Parametric Design for Robot Learning with A Simple Finger
+
+- [arXiv 2612.26141](https://arxiv.org/abs/2612.26141) · v1 · [最新归档](../daily/2026-12-17.zh-CN.md#arxiv-2612.26141)
+- 收录历史: [2026-12-17 (v1, new)](../daily/2026-12-17.zh-CN.md#arxiv-2612.26141)
+
+为触觉工具生成统一的 CAD、打印与仿真表示。
+
+## Narcissus: Any-Video, Any-Robot Real-to-Sim for Sim-to-Real Agent Evolution
+
+- [arXiv 2612.26114](https://arxiv.org/abs/2612.26114) · v1 · [最新归档](../daily/2026-12-17.zh-CN.md#arxiv-2612.26114)
+- 收录历史: [2026-12-17 (v1, new)](../daily/2026-12-17.zh-CN.md#arxiv-2612.26114)
+
+从普通机器人视频建立物理和视觉孪生，用于迭代评测控制策略和代码。
+
+## EgoTrack: Learning Humanoid Loco-Manipulation from Human Egocentric Demonstrations
+
+- [arXiv 2612.25410](https://arxiv.org/abs/2612.25410) · v1 · [最新归档](../daily/2026-12-17.zh-CN.md#arxiv-2612.25410)
+- 收录历史: [2026-12-17 (v1, new)](../daily/2026-12-17.zh-CN.md#arxiv-2612.25410)
+
+把人类第一视角数据重定向到共享全身动作空间，并用少量遥操作适配。
+
+## MotionPyramid: Decide Slowly, Track Fast with Coarse-to-Fine Humanoid Motion Tokens
+
+- [arXiv 2606.20705](https://arxiv.org/abs/2606.20705) · v3 · [最新归档](../daily/2026-12-17.zh-CN.md#arxiv-2606.20705)
+- 收录历史: [2026-12-17 (v3, revised)](../daily/2026-12-17.zh-CN.md#arxiv-2606.20705)
+
+v3 新增固定上层动作码时的解码器扰动对照。
+
+## UniVTAC: A Unified Simulation Platform for Visuo-Tactile Manipulation Data Generation, Learning, and Benchmarking
+
+- [arXiv 2602.10093](https://arxiv.org/abs/2602.10093) · v2 · [最新归档](../daily/2026-12-17.zh-CN.md#arxiv-2602.10093)
+- 收录历史: [2026-12-17 (v2, revised)](../daily/2026-12-17.zh-CN.md#arxiv-2602.10093)
+
+v2 扩展触觉基线、预训练数据规模测试与回合统计不确定性分析。
 
 ## Anneal: Hand Pose, Camera Trajectory, and Action Language from a Single World Model for Egocentric Video
 

@@ -2,7 +2,70 @@
 
 [English](world-models.md) | [简体中文](world-models.zh-CN.md) | [所有主题](README.zh-CN.md)
 
-680 篇独立论文。以下为导航摘要；完整数值、实验限制与代码状态见每日归档。
+689 篇独立论文。以下为导航摘要；完整数值、实验限制与代码状态见每日归档。
+
+## Cardea: Learning How Much Robot Policies Should Rely on Imagination
+
+- [arXiv 2612.27229](https://arxiv.org/abs/2612.27229) · v1 · [最新归档](../daily/2026-12-17.zh-CN.md#arxiv-2612.27229)
+- 收录历史: [2026-12-17 (v1, new)](../daily/2026-12-17.zh-CN.md#arxiv-2612.27229)
+
+学习随状态变化的门控，控制动作对想象未来的依赖。
+
+## You Only Denoise Once: $L_1$ Fine-Tuning for One-Step Action Prediction in World Action Models
+
+- [arXiv 2612.27170](https://arxiv.org/abs/2612.27170) · v1 · [最新归档](../daily/2026-12-17.zh-CN.md#arxiv-2612.27170)
+- 收录历史: [2026-12-17 (v1, new)](../daily/2026-12-17.zh-CN.md#arxiv-2612.27170)
+
+用直接 L1 损失将 WAM 迭代动作去噪微调成单步预测。
+
+## EtherWM: Large Video Models for Minute-Long Robot World Modeling
+
+- [arXiv 2612.26939](https://arxiv.org/abs/2612.26939) · v1 · [最新归档](../daily/2026-12-17.zh-CN.md#arxiv-2612.26939)
+- 收录历史: [2026-12-17 (v1, new)](../daily/2026-12-17.zh-CN.md#arxiv-2612.26939)
+
+在长时机器人视频生成中引入学习式状态转移修正。
+
+## Sampling-based Model Predictive Control over Latent World Models for Interaction-Aware Planning
+
+- [arXiv 2612.26579](https://arxiv.org/abs/2612.26579) · v1 · [最新归档](../daily/2026-12-17.zh-CN.md#arxiv-2612.26579)
+- 收录历史: [2026-12-17 (v1, new)](../daily/2026-12-17.zh-CN.md#arxiv-2612.26579)
+
+将学习到的交互模型用于采样式 MPC 的潜空间滚动预测。
+
+## CoLa-WAM: Learning Compact Task-Aware Latents for Real-Time World Action Models
+
+- [arXiv 2612.26488](https://arxiv.org/abs/2612.26488) · v1 · [最新归档](../daily/2026-12-17.zh-CN.md#arxiv-2612.26488)
+- 收录历史: [2026-12-17 (v1, new)](../daily/2026-12-17.zh-CN.md#arxiv-2612.26488)
+
+学习紧凑的任务相关视觉潜变量，联合预测未来和动作。
+
+## Inertial-JEPA: Efficient Object-Centric World Modeling Based on Inertial Residuals
+
+- [arXiv 2612.26477](https://arxiv.org/abs/2612.26477) · v1 · [最新归档](../daily/2026-12-17.zh-CN.md#arxiv-2612.26477)
+- 收录历史: [2026-12-17 (v1, new)](../daily/2026-12-17.zh-CN.md#arxiv-2612.26477)
+
+把超出惯性预测的剩余运动用于建模物体交互。
+
+## LARO: Look-Ahead and Roll-Out with a Dual-Mode World-Action Model for Visual Navigation
+
+- [arXiv 2612.26008](https://arxiv.org/abs/2612.26008) · v1 · [最新归档](../daily/2026-12-17.zh-CN.md#arxiv-2612.26008)
+- 收录历史: [2026-12-17 (v1, new)](../daily/2026-12-17.zh-CN.md#arxiv-2612.26008)
+
+用共享潜空间模型提出目标导向运动并排序候选结果。
+
+## Characterizing Responsiveness in Interactive World Model Serving
+
+- [arXiv 2612.25931](https://arxiv.org/abs/2612.25931) · v1 · [最新归档](../daily/2026-12-17.zh-CN.md#arxiv-2612.25931)
+- 收录历史: [2026-12-17 (v1, new)](../daily/2026-12-17.zh-CN.md#arxiv-2612.25931)
+
+拆开交互世界模型采用新动作的等待与画面显示延迟。
+
+## World-Model-Based System Identification and Adaptive Humanoid Control
+
+- [arXiv 2612.25700](https://arxiv.org/abs/2612.25700) · v1 · [最新归档](../daily/2026-12-17.zh-CN.md#arxiv-2612.25700)
+- 收录历史: [2026-12-17 (v1, new)](../daily/2026-12-17.zh-CN.md#arxiv-2612.25700)
+
+依据真实轨迹预测误差优化动力学参数，完成系统辨识与适配。
 
 ## Resolving Rotational Ambiguity in JEPA World Models with Anisotropic Predictors
 

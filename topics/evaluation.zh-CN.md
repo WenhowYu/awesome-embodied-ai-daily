@@ -2,7 +2,77 @@
 
 [English](evaluation.md) | [简体中文](evaluation.zh-CN.md) | [所有主题](README.zh-CN.md)
 
-840 篇独立论文。以下为导航摘要；完整数值、实验限制与代码状态见每日归档。
+850 篇独立论文。以下为导航摘要；完整数值、实验限制与代码状态见每日归档。
+
+## MOSAIC: Benchmarking Late-Bound Robotic Manipulation
+
+- [arXiv 2612.27226](https://arxiv.org/abs/2612.27226) · v1 · [最新归档](../daily/2026-12-17.zh-CN.md#arxiv-2612.27226)
+- 收录历史: [2026-12-17 (v1, new)](../daily/2026-12-17.zh-CN.md#arxiv-2612.27226)
+
+评测先积累经历、后收到任务的操作，并只取回相关视觉历史。
+
+## Safety Handshakes: Bidirectional Assurances for Hierarchical Embodied Systems
+
+- [arXiv 2612.27056](https://arxiv.org/abs/2612.27056) · v1 · [最新归档](../daily/2026-12-17.zh-CN.md#arxiv-2612.27056)
+- 收录历史: [2026-12-17 (v1, new)](../daily/2026-12-17.zh-CN.md#arxiv-2612.27056)
+
+在语义与物理控制层之间协调安全检查，同时保留各层的执行约束。
+
+## Knowing Is Not Acting: When Better Representations Fail to Improve Robot Control
+
+- [arXiv 2612.26909](https://arxiv.org/abs/2612.26909) · v1 · [最新归档](../daily/2026-12-17.zh-CN.md#arxiv-2612.26909)
+- 收录历史: [2026-12-17 (v1, new)](../daily/2026-12-17.zh-CN.md#arxiv-2612.26909)
+
+区分表征探针精度与扰动下的闭环控制表现。
+
+## Correlation Is Not Agreement: Rethinking World Models as Robot Policy Evaluators
+
+- [arXiv 2612.26425](https://arxiv.org/abs/2612.26425) · v1 · [最新归档](../daily/2026-12-17.zh-CN.md#arxiv-2612.26425)
+- 收录历史: [2026-12-17 (v1, new)](../daily/2026-12-17.zh-CN.md#arxiv-2612.26425)
+
+将世界模型结论与匹配的真实执行配对，而非仅看总体相关性。
+
+## RoboRookie: Benchmarking Embodied Manipulation in Realistic Hidden-State Search Tasks
+
+- [arXiv 2612.26252](https://arxiv.org/abs/2612.26252) · v1 · [最新归档](../daily/2026-12-17.zh-CN.md#arxiv-2612.26252)
+- 收录历史: [2026-12-17 (v1, new)](../daily/2026-12-17.zh-CN.md#arxiv-2612.26252)
+
+在目标可能被遮挡且数量未知时，评测开放式操作搜索。
+
+## LIBERO-Belt: Benchmarking Vision-Language-Action Models When the World Keeps Moving
+
+- [arXiv 2612.25945](https://arxiv.org/abs/2612.25945) · v1 · [最新归档](../daily/2026-12-17.zh-CN.md#arxiv-2612.25945)
+- 收录历史: [2026-12-17 (v1, new)](../daily/2026-12-17.zh-CN.md#arxiv-2612.25945)
+
+将移动目标和未知重复次数引入异步 LIBERO 评测。
+
+## Where Does Cluttered Manipulation Stand? A Six-Paradigm SOTA Audit on FetchBench++
+
+- [arXiv 2612.25782](https://arxiv.org/abs/2612.25782) · v1 · [最新归档](../daily/2026-12-17.zh-CN.md#arxiv-2612.25782)
+- 收录历史: [2026-12-17 (v1, new)](../daily/2026-12-17.zh-CN.md#arxiv-2612.25782)
+
+在明确的碰撞和掉落约束下比较杂乱场景取物方案。
+
+## RoboQuiz 1.0: Towards General Physical Agents
+
+- [arXiv 2612.25717](https://arxiv.org/abs/2612.25717) · v1 · [最新归档](../daily/2026-12-17.zh-CN.md#arxiv-2612.25717)
+- 收录历史: [2026-12-17 (v1, new)](../daily/2026-12-17.zh-CN.md#arxiv-2612.25717)
+
+用关联的任务与分布变化评测物理代理的判断、预见和执行。
+
+## RUABench: A Real-Time Dynamic Manipulation Benchmark for Robot-Use Agents
+
+- [arXiv 2612.25287](https://arxiv.org/abs/2612.25287) · v1 · [最新归档](../daily/2026-12-17.zh-CN.md#arxiv-2612.25287)
+- 收录历史: [2026-12-17 (v1, new)](../daily/2026-12-17.zh-CN.md#arxiv-2612.25287)
+
+在推理期间场景仍持续变化，评测具身代理能否及时闭环。
+
+## WBI-Arena: Benchmarking Humanoid Whole-Body Intelligence in Physical Interaction
+
+- [arXiv 2607.06052](https://arxiv.org/abs/2607.06052) · v2 · [最新归档](../daily/2026-12-17.zh-CN.md#arxiv-2607.06052)
+- 收录历史: [2026-12-17 (v2, revised)](../daily/2026-12-17.zh-CN.md#arxiv-2607.06052)
+
+v2 重设评测框架，将力反馈回放与任务驱动闭环交互并列。
 
 ## RoboRSIBench: Benchmarking Recursive Self-Improvement in Embodied Agents
 

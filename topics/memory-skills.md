@@ -2,7 +2,91 @@
 
 [English](memory-skills.md) | [简体中文](memory-skills.zh-CN.md) | [All topics](README.md)
 
-689 unique papers. These are navigation summaries; consult the daily entries for full metrics, caveats, and code status.
+700 unique papers. These are navigation summaries; consult the daily entries for full metrics, caveats, and code status.
+
+## Act to See: Evolving Articulated Memory for Vision-Language Manipulation
+
+- [arXiv 2612.27082](https://arxiv.org/abs/2612.27082) · v1 · [Latest entry](../daily/2026-12-17.md#arxiv-2612.27082)
+- Coverage history: [2026-12-17 (v1, new)](../daily/2026-12-17.md#arxiv-2612.27082)
+
+Maintains an evolving URDF alongside progress and interaction outcomes for articulated objects.
+
+## StreamRUA: Full-Duplex Streaming Robot-Use Agents
+
+- [arXiv 2612.26902](https://arxiv.org/abs/2612.26902) · v1 · [Latest entry](../daily/2026-12-17.md#arxiv-2612.26902)
+- Coverage history: [2026-12-17 (v1, new)](../daily/2026-12-17.md#arxiv-2612.26902)
+
+Revalidates streamed queued commands against live 3D tracks and state before dispatch.
+
+## Can Astra Guide a VLA to Solve RoboMME? A Self-Evolving Harness for Memory-Dependent Manipulation
+
+- [arXiv 2612.26742](https://arxiv.org/abs/2612.26742) · v1 · [Latest entry](../daily/2026-12-17.md#arxiv-2612.26742)
+- Coverage history: [2026-12-17 (v1, new)](../daily/2026-12-17.md#arxiv-2612.26742)
+
+Uses Astra to allocate GroundSG control steps and trigger reviews, updating supervision experience without changing VLA weights.
+
+## Explicit Intelligence: Scaling Real-Time and Closed-Loop Code-as-Policies for Robot Deployments
+
+- [arXiv 2612.26639](https://arxiv.org/abs/2612.26639) · v1 · [Latest entry](../daily/2026-12-17.md#arxiv-2612.26639)
+- Coverage history: [2026-12-17 (v1, new)](../daily/2026-12-17.md#arxiv-2612.26639)
+
+Represents long workflows as nested statecharts built from parameterized executable skills.
+
+## XR-Harness: Unified Embodiment Primitives for Physical Foundation Models
+
+- [arXiv 2612.26417](https://arxiv.org/abs/2612.26417) · v1 · [Latest entry](../daily/2026-12-17.md#arxiv-2612.26417)
+- Coverage history: [2026-12-17 (v1, new)](../daily/2026-12-17.md#arxiv-2612.26417)
+
+Uses shared embodiment primitives for reasoning, control, verification and reversible intervention.
+
+## EventGate: Hand-Object Interaction-Weighted Event Gating for Proactive Robotic Assistance
+
+- [arXiv 2612.26362](https://arxiv.org/abs/2612.26362) · v1 · [Latest entry](../daily/2026-12-17.md#arxiv-2612.26362)
+- Coverage history: [2026-12-17 (v1, new)](../daily/2026-12-17.md#arxiv-2612.26362)
+
+Gates proactive assistance on localized hand–object interaction events.
+
+## Fast Monitor, Slow Agent: Learning Phase-Aware Monitors for Robot Code Policies via Dynamically Stratified GRPO
+
+- [arXiv 2612.26338](https://arxiv.org/abs/2612.26338) · v1 · [Latest entry](../daily/2026-12-17.md#arxiv-2612.26338)
+- Coverage history: [2026-12-17 (v1, new)](../daily/2026-12-17.md#arxiv-2612.26338)
+
+Learns a phase-aware monitor that pauses robot programs and lets the agent resume or revise using fresh views.
+
+## LLM$^{2}$RBTP: Verified Multi-Robot Behavior Tree Planning and Runtime Adaptation
+
+- [arXiv 2612.26157](https://arxiv.org/abs/2612.26157) · v1 · [Latest entry](../daily/2026-12-17.md#arxiv-2612.26157)
+- Coverage history: [2026-12-17 (v1, new)](../daily/2026-12-17.md#arxiv-2612.26157)
+
+Validates synchronized behavior-tree revisions and rechecks mission, revision, represented state and artifact at commit.
+
+## RAMP: Risk-Aware Memory-Guided Planning for Embodied Agents
+
+- [arXiv 2612.25795](https://arxiv.org/abs/2612.25795) · v1 · [Latest entry](../daily/2026-12-17.md#arxiv-2612.25795)
+- Coverage history: [2026-12-17 (v1, new)](../daily/2026-12-17.md#arxiv-2612.25795)
+
+Retrieves applicable risk memories and checks a navigation proposal before execution.
+
+## SkillGEM: Agentic Skill Discovery through Action-Effect Mining - A Case Study on Real-World Robot Garment Manipulation
+
+- [arXiv 2612.25417](https://arxiv.org/abs/2612.25417) · v1 · [Latest entry](../daily/2026-12-17.md#arxiv-2612.25417)
+- Coverage history: [2026-12-17 (v1, new)](../daily/2026-12-17.md#arxiv-2612.25417)
+
+Mines action effects from failures and consolidates them into reusable garment-manipulation skills.
+
+## Ad hoc Protocols with Code-as-Policy for Decentralized Multi-Robot Control
+
+- [arXiv 2612.25186](https://arxiv.org/abs/2612.25186) · v1 · [Latest entry](../daily/2026-12-17.md#arxiv-2612.25186)
+- Coverage history: [2026-12-17 (v1, new)](../daily/2026-12-17.md#arxiv-2612.25186)
+
+Compiles ad hoc robot coordination protocols into local executable code.
+
+## SEEK: Self-Evolution through Execution Knowledge for Agentic Robot Manipulation
+
+- [arXiv 2611.33915](https://arxiv.org/abs/2611.33915) · v2 · [Latest entry](../daily/2026-12-17.md#arxiv-2611.33915)
+- Coverage history: [2026-11-26 (v1, new)](../daily/2026-11-26.md#arxiv-2611.33915) · [2026-12-17 (v2, revised)](../daily/2026-12-17.md#arxiv-2611.33915)
+
+v2 adds a same-model Astra direct-control comparison over 42 RoboDojo tasks.
 
 ## RehearseBot: Specification-Grounded Rehearsal in Physical Sandboxes for Agentic Manipulation
 
@@ -1172,13 +1256,6 @@ Uses unresolved uncertainty to choose investigations and admit new reusable skil
 - Coverage history: [2026-11-26 (v1, new)](../daily/2026-11-26.md#arxiv-2611.34014)
 
 Uses soft visuomotor recall as input to learned residual actions in few-shot imitation.
-
-## SEEK: Self-Evolution through Execution Knowledge for Agentic Robot Manipulation
-
-- [arXiv 2611.33915](https://arxiv.org/abs/2611.33915) · v1 · [Latest entry](../daily/2026-11-26.md#arxiv-2611.33915)
-- Coverage history: [2026-11-26 (v1, new)](../daily/2026-11-26.md#arxiv-2611.33915)
-
-Retains executable procedures and uses evidence about uncovered conditions for revision.
 
 ## RegHarness: Regulating What Code-as-Policy Agents Keep from Steps to Skills
 

@@ -2,7 +2,70 @@
 
 [English](world-models.md) | [简体中文](world-models.zh-CN.md) | [All topics](README.md)
 
-680 unique papers. These are navigation summaries; consult the daily entries for full metrics, caveats, and code status.
+689 unique papers. These are navigation summaries; consult the daily entries for full metrics, caveats, and code status.
+
+## Cardea: Learning How Much Robot Policies Should Rely on Imagination
+
+- [arXiv 2612.27229](https://arxiv.org/abs/2612.27229) · v1 · [Latest entry](../daily/2026-12-17.md#arxiv-2612.27229)
+- Coverage history: [2026-12-17 (v1, new)](../daily/2026-12-17.md#arxiv-2612.27229)
+
+Learns a state-dependent gate on how strongly actions attend to imagined futures.
+
+## You Only Denoise Once: $L_1$ Fine-Tuning for One-Step Action Prediction in World Action Models
+
+- [arXiv 2612.27170](https://arxiv.org/abs/2612.27170) · v1 · [Latest entry](../daily/2026-12-17.md#arxiv-2612.27170)
+- Coverage history: [2026-12-17 (v1, new)](../daily/2026-12-17.md#arxiv-2612.27170)
+
+Fine-tunes iterative WAM action denoisers into one-pass predictors with a direct L1 loss.
+
+## EtherWM: Large Video Models for Minute-Long Robot World Modeling
+
+- [arXiv 2612.26939](https://arxiv.org/abs/2612.26939) · v1 · [Latest entry](../daily/2026-12-17.md#arxiv-2612.26939)
+- Coverage history: [2026-12-17 (v1, new)](../daily/2026-12-17.md#arxiv-2612.26939)
+
+Adds learned transition corrections to long-horizon robot video generation.
+
+## Sampling-based Model Predictive Control over Latent World Models for Interaction-Aware Planning
+
+- [arXiv 2612.26579](https://arxiv.org/abs/2612.26579) · v1 · [Latest entry](../daily/2026-12-17.md#arxiv-2612.26579)
+- Coverage history: [2026-12-17 (v1, new)](../daily/2026-12-17.md#arxiv-2612.26579)
+
+Plans by rolling out a learned latent interaction model inside sampling-based MPC.
+
+## CoLa-WAM: Learning Compact Task-Aware Latents for Real-Time World Action Models
+
+- [arXiv 2612.26488](https://arxiv.org/abs/2612.26488) · v1 · [Latest entry](../daily/2026-12-17.md#arxiv-2612.26488)
+- Coverage history: [2026-12-17 (v1, new)](../daily/2026-12-17.md#arxiv-2612.26488)
+
+Learns compact task-specific visual latents for joint future and action prediction.
+
+## Inertial-JEPA: Efficient Object-Centric World Modeling Based on Inertial Residuals
+
+- [arXiv 2612.26477](https://arxiv.org/abs/2612.26477) · v1 · [Latest entry](../daily/2026-12-17.md#arxiv-2612.26477)
+- Coverage history: [2026-12-17 (v1, new)](../daily/2026-12-17.md#arxiv-2612.26477)
+
+Models object interaction as residual motion beyond an inertial prediction.
+
+## LARO: Look-Ahead and Roll-Out with a Dual-Mode World-Action Model for Visual Navigation
+
+- [arXiv 2612.26008](https://arxiv.org/abs/2612.26008) · v1 · [Latest entry](../daily/2026-12-17.md#arxiv-2612.26008)
+- Coverage history: [2026-12-17 (v1, new)](../daily/2026-12-17.md#arxiv-2612.26008)
+
+Uses a shared latent model to propose goal-directed motion and rank candidate outcomes.
+
+## Characterizing Responsiveness in Interactive World Model Serving
+
+- [arXiv 2612.25931](https://arxiv.org/abs/2612.25931) · v1 · [Latest entry](../daily/2026-12-17.md#arxiv-2612.25931)
+- Coverage history: [2026-12-17 (v1, new)](../daily/2026-12-17.md#arxiv-2612.25931)
+
+Separates time to apply an updated action from display delay when serving interactive world models.
+
+## World-Model-Based System Identification and Adaptive Humanoid Control
+
+- [arXiv 2612.25700](https://arxiv.org/abs/2612.25700) · v1 · [Latest entry](../daily/2026-12-17.md#arxiv-2612.25700)
+- Coverage history: [2026-12-17 (v1, new)](../daily/2026-12-17.md#arxiv-2612.25700)
+
+Optimizes latent dynamics parameters against real trajectory prediction errors for system identification.
 
 ## Resolving Rotational Ambiguity in JEPA World Models with Anisotropic Predictors
 

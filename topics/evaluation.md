@@ -2,7 +2,77 @@
 
 [English](evaluation.md) | [简体中文](evaluation.zh-CN.md) | [All topics](README.md)
 
-840 unique papers. These are navigation summaries; consult the daily entries for full metrics, caveats, and code status.
+850 unique papers. These are navigation summaries; consult the daily entries for full metrics, caveats, and code status.
+
+## MOSAIC: Benchmarking Late-Bound Robotic Manipulation
+
+- [arXiv 2612.27226](https://arxiv.org/abs/2612.27226) · v1 · [Latest entry](../daily/2026-12-17.md#arxiv-2612.27226)
+- Coverage history: [2026-12-17 (v1, new)](../daily/2026-12-17.md#arxiv-2612.27226)
+
+Benchmarks tasks specified after experience collection and retrieves only relevant visual history.
+
+## Safety Handshakes: Bidirectional Assurances for Hierarchical Embodied Systems
+
+- [arXiv 2612.27056](https://arxiv.org/abs/2612.27056) · v1 · [Latest entry](../daily/2026-12-17.md#arxiv-2612.27056)
+- Coverage history: [2026-12-17 (v1, new)](../daily/2026-12-17.md#arxiv-2612.27056)
+
+Coordinates assurance across semantic and physical control layers while preserving local authority.
+
+## Knowing Is Not Acting: When Better Representations Fail to Improve Robot Control
+
+- [arXiv 2612.26909](https://arxiv.org/abs/2612.26909) · v1 · [Latest entry](../daily/2026-12-17.md#arxiv-2612.26909)
+- Coverage history: [2026-12-17 (v1, new)](../daily/2026-12-17.md#arxiv-2612.26909)
+
+Separates representation-probe accuracy from control outcomes under perturbation.
+
+## Correlation Is Not Agreement: Rethinking World Models as Robot Policy Evaluators
+
+- [arXiv 2612.26425](https://arxiv.org/abs/2612.26425) · v1 · [Latest entry](../daily/2026-12-17.md#arxiv-2612.26425)
+- Coverage history: [2026-12-17 (v1, new)](../daily/2026-12-17.md#arxiv-2612.26425)
+
+Pairs world-model outcomes with matched physical rollouts instead of relying on aggregate correlation.
+
+## RoboRookie: Benchmarking Embodied Manipulation in Realistic Hidden-State Search Tasks
+
+- [arXiv 2612.26252](https://arxiv.org/abs/2612.26252) · v1 · [Latest entry](../daily/2026-12-17.md#arxiv-2612.26252)
+- Coverage history: [2026-12-17 (v1, new)](../daily/2026-12-17.md#arxiv-2612.26252)
+
+Tests open-ended manipulation when target visibility and count are not guaranteed.
+
+## LIBERO-Belt: Benchmarking Vision-Language-Action Models When the World Keeps Moving
+
+- [arXiv 2612.25945](https://arxiv.org/abs/2612.25945) · v1 · [Latest entry](../daily/2026-12-17.md#arxiv-2612.25945)
+- Coverage history: [2026-12-17 (v1, new)](../daily/2026-12-17.md#arxiv-2612.25945)
+
+Adds moving targets and unknown repeat counts to asynchronous LIBERO evaluation.
+
+## Where Does Cluttered Manipulation Stand? A Six-Paradigm SOTA Audit on FetchBench++
+
+- [arXiv 2612.25782](https://arxiv.org/abs/2612.25782) · v1 · [Latest entry](../daily/2026-12-17.md#arxiv-2612.25782)
+- Coverage history: [2026-12-17 (v1, new)](../daily/2026-12-17.md#arxiv-2612.25782)
+
+Compares clutter retrieval methods with explicit collision and drop constraints.
+
+## RoboQuiz 1.0: Towards General Physical Agents
+
+- [arXiv 2612.25717](https://arxiv.org/abs/2612.25717) · v1 · [Latest entry](../daily/2026-12-17.md#arxiv-2612.25717)
+- Coverage history: [2026-12-17 (v1, new)](../daily/2026-12-17.md#arxiv-2612.25717)
+
+Tests physical-agent judgment, foresight and execution under related tasks and shifts.
+
+## RUABench: A Real-Time Dynamic Manipulation Benchmark for Robot-Use Agents
+
+- [arXiv 2612.25287](https://arxiv.org/abs/2612.25287) · v1 · [Latest entry](../daily/2026-12-17.md#arxiv-2612.25287)
+- Coverage history: [2026-12-17 (v1, new)](../daily/2026-12-17.md#arxiv-2612.25287)
+
+Benchmarks robot-use agents while scenes continue evolving during inference.
+
+## WBI-Arena: Benchmarking Humanoid Whole-Body Intelligence in Physical Interaction
+
+- [arXiv 2607.06052](https://arxiv.org/abs/2607.06052) · v2 · [Latest entry](../daily/2026-12-17.md#arxiv-2607.06052)
+- Coverage history: [2026-12-17 (v2, revised)](../daily/2026-12-17.md#arxiv-2607.06052)
+
+v2 redesigns the benchmark around force replay and goal-driven closed-loop interaction.
 
 ## RoboRSIBench: Benchmarking Recursive Self-Improvement in Embodied Agents
 

@@ -2,7 +2,56 @@
 
 [English](vla.md) | [简体中文](vla.zh-CN.md) | [所有主题](README.zh-CN.md)
 
-553 篇独立论文。以下为导航摘要；完整数值、实验限制与代码状态见每日归档。
+560 篇独立论文。以下为导航摘要；完整数值、实验限制与代码状态见每日归档。
+
+## Learn Your Geometry: Camera Geometry-Aware Multi-View Transformers for View-Robust Robot Imitation Policies
+
+- [arXiv 2612.26913](https://arxiv.org/abs/2612.26913) · v1 · [最新归档](../daily/2026-12-17.zh-CN.md#arxiv-2612.26913)
+- 收录历史: [2026-12-17 (v1, new)](../daily/2026-12-17.zh-CN.md#arxiv-2612.26913)
+
+用标定后的相对相机几何调制多视角注意力。
+
+## WAIM: Scaling Cross-Embodiment Manipulation with World Action Image Models
+
+- [arXiv 2612.26898](https://arxiv.org/abs/2612.26898) · v1 · [最新归档](../daily/2026-12-17.zh-CN.md#arxiv-2612.26898)
+- 收录历史: [2026-12-17 (v1, new)](../daily/2026-12-17.zh-CN.md#arxiv-2612.26898)
+
+将末端位姿和夹爪状态渲染进统一动作图像空间，支持跨机器人学习。
+
+## Kernel-Guided Optimal Transport for Visual Token Compression in Vision-Language-Action Policies
+
+- [arXiv 2612.26459](https://arxiv.org/abs/2612.26459) · v1 · [最新归档](../daily/2026-12-17.zh-CN.md#arxiv-2612.26459)
+- 收录历史: [2026-12-17 (v1, new)](../daily/2026-12-17.zh-CN.md#arxiv-2612.26459)
+
+借助上次采用的动作查询及视觉亲和核压缩视觉 token。
+
+## EffectVLA: Grounding Action Representations through Effect Prediction
+
+- [arXiv 2612.25986](https://arxiv.org/abs/2612.25986) · v1 · [最新归档](../daily/2026-12-17.zh-CN.md#arxiv-2612.25986)
+- 收录历史: [2026-12-17 (v1, new)](../daily/2026-12-17.zh-CN.md#arxiv-2612.25986)
+
+用动作引起的视觉潜变量变化监督动作专家的内部表征。
+
+## Demonstration-Free VLA Adaptation by Inferring Actions from Task-Agnostic Probing
+
+- [arXiv 2612.25949](https://arxiv.org/abs/2612.25949) · v1 · [最新归档](../daily/2026-12-17.zh-CN.md#arxiv-2612.25949)
+- 收录历史: [2026-12-17 (v1, new)](../daily/2026-12-17.zh-CN.md#arxiv-2612.25949)
+
+利用与任务无关的试探数据训练逆动力学，适配操作动作专家。
+
+## Rethinking High-Fidelity View Synthesis: Simple Homography Augmentation for Viewpoint-Robust VLAs
+
+- [arXiv 2612.25825](https://arxiv.org/abs/2612.25825) · v1 · [最新归档](../daily/2026-12-17.zh-CN.md#arxiv-2612.25825)
+- 收录历史: [2026-12-17 (v1, new)](../daily/2026-12-17.zh-CN.md#arxiv-2612.25825)
+
+用单应变换增强视角，不需学习式新视角生成。
+
+## Web-VLA: Pretraining Generalist Vision-Language-Action Models on In-the-Wild Internet Videos
+
+- [arXiv 2612.25745](https://arxiv.org/abs/2612.25745) · v1 · [最新归档](../daily/2026-12-17.zh-CN.md#arxiv-2612.25745)
+- 收录历史: [2026-12-17 (v1, new)](../daily/2026-12-17.zh-CN.md#arxiv-2612.25745)
+
+用多样化网络视频预训练 VLA，再根据任务反馈调整训练数据配比。
 
 ## Grounding Dexterous World Action Models in Physical Representations
 
