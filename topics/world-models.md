@@ -2,7 +2,133 @@
 
 [English](world-models.md) | [简体中文](world-models.zh-CN.md) | [All topics](README.md)
 
-689 unique papers. These are navigation summaries; consult the daily entries for full metrics, caveats, and code status.
+705 unique papers. These are navigation summaries; consult the daily entries for full metrics, caveats, and code status.
+
+## MEO-WM: Multi-view Efficiency-Oriented World Model for Better Zero-Shot Robotic Planning
+
+- [arXiv 2612.29441](https://arxiv.org/abs/2612.29441) · v1 · [Latest entry](../daily/2026-12-18.md#arxiv-2612.29441)
+- Coverage history: [2026-12-18 (v1, new)](../daily/2026-12-18.md#arxiv-2612.29441)
+
+Uses multi-view latent planning with view-dependent goal contributions.
+
+## WAMology: What Matters in World Action Modeling
+
+- [arXiv 2612.29375](https://arxiv.org/abs/2612.29375) · v1 · [Latest entry](../daily/2026-12-18.md#arxiv-2612.29375)
+- Coverage history: [2026-12-18 (v1, new)](../daily/2026-12-18.md#arxiv-2612.29375)
+
+Systematically compares WAM architectures, visual targets and sequence design.
+
+## SwiftWAM: Rolling Multi-Horizon Latent World-Action Models from Scratch for Real-Time Manipulation
+
+- [arXiv 2612.29342](https://arxiv.org/abs/2612.29342) · v1 · [Latest entry](../daily/2026-12-18.md#arxiv-2612.29342)
+- Coverage history: [2026-12-18 (v1, new)](../daily/2026-12-18.md#arxiv-2612.29342)
+
+Uses rolling multi-horizon latent predictions and evaluates asynchronous WAM control.
+
+## Imitative Autonomous Play for Robotic World Model Data Collection
+
+- [arXiv 2612.29261](https://arxiv.org/abs/2612.29261) · v1 · [Latest entry](../daily/2026-12-18.md#arxiv-2612.29261)
+- Coverage history: [2026-12-18 (v1, new)](../daily/2026-12-18.md#arxiv-2612.29261)
+
+Trains an autonomous play policy to collect robot world-model data from limited teleoperated play.
+
+## DualWM: Feature-Space Planning and Video Generation from a Single Diffusion Network
+
+- [arXiv 2612.29191](https://arxiv.org/abs/2612.29191) · v1 · [Latest entry](../daily/2026-12-18.md#arxiv-2612.29191)
+- Coverage history: [2026-12-18 (v1, new)](../daily/2026-12-18.md#arxiv-2612.29191)
+
+Trains one diffusion network for latent motion planning and video generation.
+
+## Spec-WAM: Efficient World-Action Models with Feedback-Grounded Speculative Inference
+
+- [arXiv 2612.29141](https://arxiv.org/abs/2612.29141) · v1 · [Latest entry](../daily/2026-12-18.md#arxiv-2612.29141)
+- Coverage history: [2026-12-18 (v1, new)](../daily/2026-12-18.md#arxiv-2612.29141)
+
+Drafts a future action chunk and checks its reuse against feedback before serving it.
+
+## SpikeWAM: Spiking World-Action Model for Efficient Closed-Loop Planning
+
+- [arXiv 2612.28804](https://arxiv.org/abs/2612.28804) · v1 · [Latest entry](../daily/2026-12-18.md#arxiv-2612.28804)
+- Coverage history: [2026-12-18 (v1, new)](../daily/2026-12-18.md#arxiv-2612.28804)
+
+Uses event-driven spiking prediction for efficient closed-loop planning.
+
+## RoboForcing: Streaming Action-Conditioned World Models across Embodiments
+
+- [arXiv 2612.28590](https://arxiv.org/abs/2612.28590) · v1 · [Latest entry](../daily/2026-12-18.md#arxiv-2612.28590)
+- Coverage history: [2026-12-18 (v1, new)](../daily/2026-12-18.md#arxiv-2612.28590)
+
+Distills a streaming action-conditioned video generator across embodiments.
+
+## A$^2$-JEPA: From Continuation to Consequences, Learning Action Dynamics in JEPA World Models
+
+- [arXiv 2612.28528](https://arxiv.org/abs/2612.28528) · v1 · [Latest entry](../daily/2026-12-18.md#arxiv-2612.28528)
+- Coverage history: [2026-12-18 (v1, new)](../daily/2026-12-18.md#arxiv-2612.28528)
+
+Uses inverse dynamics and varied actions to encourage action-sensitive JEPA predictions.
+
+## CoWM: Budget-Adaptive Latent Planning with Action-Coherent World Model
+
+- [arXiv 2612.28519](https://arxiv.org/abs/2612.28519) · v1 · [Latest entry](../daily/2026-12-18.md#arxiv-2612.28519)
+- Coverage history: [2026-12-18 (v1, new)](../daily/2026-12-18.md#arxiv-2612.28519)
+
+Adapts latent planning effort to compute budgets without retraining.
+
+## GAF-WAM: Geometry-Aligned Features for Direct Geometric Conditioning within the Action Expert in World Action Models
+
+- [arXiv 2612.28387](https://arxiv.org/abs/2612.28387) · v1 · [Latest entry](../daily/2026-12-18.md#arxiv-2612.28387)
+- Coverage history: [2026-12-18 (v1, new)](../daily/2026-12-18.md#arxiv-2612.28387)
+
+Conditions the action expert directly on geometric anchors and predicted action effects.
+
+## Control-Aware Tokenization for Video World Models of Physical Interaction
+
+- [arXiv 2612.28335](https://arxiv.org/abs/2612.28335) · v1 · [Latest entry](../daily/2026-12-18.md#arxiv-2612.28335)
+- Coverage history: [2026-12-18 (v1, new)](../daily/2026-12-18.md#arxiv-2612.28335)
+
+Studies how predictive training changes a video tokenizer for physical interaction.
+
+## PianoDream: Sample-Efficient Dexterous Piano Playing through Differentiable World Models
+
+- [arXiv 2612.28310](https://arxiv.org/abs/2612.28310) · v1 · [Latest entry](../daily/2026-12-18.md#arxiv-2612.28310)
+- Coverage history: [2026-12-18 (v1, new)](../daily/2026-12-18.md#arxiv-2612.28310)
+
+Uses a differentiable world model for sample-efficient dexterous piano learning.
+
+## Gae-WAM: Aligning Visual and Action Predictions through Geometric Action Effects
+
+- [arXiv 2612.28177](https://arxiv.org/abs/2612.28177) · v1 · [Latest entry](../daily/2026-12-18.md#arxiv-2612.28177)
+- Coverage history: [2026-12-18 (v1, new)](../daily/2026-12-18.md#arxiv-2612.28177)
+
+Aligns visual predictions and action predictions through shared geometric effects.
+
+## GoWAM: World Action Models with Subgoal Imagination
+
+- [arXiv 2612.28160](https://arxiv.org/abs/2612.28160) · v1 · [Latest entry](../daily/2026-12-18.md#arxiv-2612.28160)
+- Coverage history: [2026-12-18 (v1, new)](../daily/2026-12-18.md#arxiv-2612.28160)
+
+Imagines intermediate goals inside a world-action policy.
+
+## Multiple Shooting for Gradient-Based Planning with World Models
+
+- [arXiv 2612.27954](https://arxiv.org/abs/2612.27954) · v1 · [Latest entry](../daily/2026-12-18.md#arxiv-2612.27954)
+- Coverage history: [2026-12-18 (v1, new)](../daily/2026-12-18.md#arxiv-2612.27954)
+
+Uses multiple shooting to optimize plans through a learned world model.
+
+## Amortizing Both Levels of Hierarchical JEPA Planning with Learned Macro-Action Proposals and Action Decoders
+
+- [arXiv 2612.27272](https://arxiv.org/abs/2612.27272) · v1 · [Latest entry](../daily/2026-12-18.md#arxiv-2612.27272)
+- Coverage history: [2026-12-18 (v1, new)](../daily/2026-12-18.md#arxiv-2612.27272)
+
+Learns both macro-action proposals and action decoders for hierarchical latent planning.
+
+## EtherWM: Large Video Models for Minute-Long Robot World Modeling
+
+- [arXiv 2612.26939](https://arxiv.org/abs/2612.26939) · v2 · [Latest entry](../daily/2026-12-18.md#arxiv-2612.26939)
+- Coverage history: [2026-12-17 (v1, new)](../daily/2026-12-17.md#arxiv-2612.26939) · [2026-12-18 (v2, revised)](../daily/2026-12-18.md#arxiv-2612.26939)
+
+v2 adds WorldOracle-Long and compares it with WorldOracle-Core on AgiBot G2.
 
 ## Cardea: Learning How Much Robot Policies Should Rely on Imagination
 
@@ -17,13 +143,6 @@ Learns a state-dependent gate on how strongly actions attend to imagined futures
 - Coverage history: [2026-12-17 (v1, new)](../daily/2026-12-17.md#arxiv-2612.27170)
 
 Fine-tunes iterative WAM action denoisers into one-pass predictors with a direct L1 loss.
-
-## EtherWM: Large Video Models for Minute-Long Robot World Modeling
-
-- [arXiv 2612.26939](https://arxiv.org/abs/2612.26939) · v1 · [Latest entry](../daily/2026-12-17.md#arxiv-2612.26939)
-- Coverage history: [2026-12-17 (v1, new)](../daily/2026-12-17.md#arxiv-2612.26939)
-
-Adds learned transition corrections to long-horizon robot video generation.
 
 ## Sampling-based Model Predictive Control over Latent World Models for Interaction-Aware Planning
 
@@ -2894,13 +3013,6 @@ Self-Building Labs combines agent-generated digital twins, instrument interfaces
 - Coverage history: [2026-11-16 (v2, revised)](../daily/2026-11-16.md#arxiv-2610.03713)
 
 Organizes retention and revision in continual world models by how quickly environmental ground truth changes, distinguishing correct revision of stale knowledge from catastrophic forgetting.
-
-## EgoX: Egocentric Cross-Embodiment Manipulation with Embodiment Dreaming
-
-- [arXiv 2611.16728](https://arxiv.org/abs/2611.16728) · v1 · [Latest entry](../daily/2026-11-13.md#arxiv-2611.16728)
-- Coverage history: [2026-11-13 (v1, new)](../daily/2026-11-13.md#arxiv-2611.16728)
-
-Embodiment-specific tokenizers and action experts surround a shared trunk trained to predict latent future observations.
 
 ## Rethinking Actions: Continuity-Aware Priors for World-Model Planning
 

@@ -2,7 +2,63 @@
 
 [English](vla.md) | [简体中文](vla.zh-CN.md) | [All topics](README.md)
 
-560 unique papers. These are navigation summaries; consult the daily entries for full metrics, caveats, and code status.
+568 unique papers. These are navigation summaries; consult the daily entries for full metrics, caveats, and code status.
+
+## DirectAct: Action Experts Can Just Predict the Action Chunk without Denoising
+
+- [arXiv 2612.29037](https://arxiv.org/abs/2612.29037) · v1 · [Latest entry](../daily/2026-12-18.md#arxiv-2612.29037)
+- Coverage history: [2026-12-18 (v1, new)](../daily/2026-12-18.md#arxiv-2612.29037)
+
+Replaces iterative action denoising with direct chunk prediction.
+
+## SOFT-VLA: Vision-Language-Action Policy for Proprioception-free Soft Robot Control and Continual Manipulation
+
+- [arXiv 2612.28667](https://arxiv.org/abs/2612.28667) · v1 · [Latest entry](../daily/2026-12-18.md#arxiv-2612.28667)
+- Coverage history: [2026-12-18 (v1, new)](../daily/2026-12-18.md#arxiv-2612.28667)
+
+Uses a VLA with demonstration replay to control a soft robot without proprioceptive input.
+
+## Graph2Act-VLA: Enhancing Long-Horizon Manipulation with Object-Centric Graph Representations of Stage Goals
+
+- [arXiv 2612.28606](https://arxiv.org/abs/2612.28606) · v1 · [Latest entry](../daily/2026-12-18.md#arxiv-2612.28606)
+- Coverage history: [2026-12-18 (v1, new)](../daily/2026-12-18.md#arxiv-2612.28606)
+
+Represents intermediate goals as object-centric graphs for long-horizon VLA execution.
+
+## Ego2Robot: Generating Object-Centric Robot Demonstrations from Egocentric Videos with Astra
+
+- [arXiv 2612.28251](https://arxiv.org/abs/2612.28251) · v1 · [Latest entry](../daily/2026-12-18.md#arxiv-2612.28251)
+- Coverage history: [2026-12-18 (v1, new)](../daily/2026-12-18.md#arxiv-2612.28251)
+
+Converts egocentric demonstration videos into object-centric robot motion with an agent.
+
+## Outcome or Process? Rethinking Supervision for Flow-Matching VLA Policies
+
+- [arXiv 2612.27871](https://arxiv.org/abs/2612.27871) · v1 · [Latest entry](../daily/2026-12-18.md#arxiv-2612.27871)
+- Coverage history: [2026-12-18 (v1, new)](../daily/2026-12-18.md#arxiv-2612.27871)
+
+Compares teaching a flow policy with final chunks versus velocity targets on solver states.
+
+## Improving Generalist Policies via Contrastive Flow at Test-Time
+
+- [arXiv 2612.27445](https://arxiv.org/abs/2612.27445) · v1 · [Latest entry](../daily/2026-12-18.md#arxiv-2612.27445)
+- Coverage history: [2026-12-18 (v1, new)](../daily/2026-12-18.md#arxiv-2612.27445)
+
+Uses contrastive flow to refine a generalist policy at test time without changing weights.
+
+## "Subtask Is All You Need" (and some more): A Subtask-Conditioned Control DiT for Robot Manipulation on VLABench
+
+- [arXiv 2612.20742](https://arxiv.org/abs/2612.20742) · v2 · [Latest entry](../daily/2026-12-18.md#arxiv-2612.20742)
+- Coverage history: [2026-12-18 (v2, revised)](../daily/2026-12-18.md#arxiv-2612.20742)
+
+v2 expands the full VLABench evaluation and adds a planner replacement using the same perception and controller.
+
+## Latent Bridge: Feature Delta Prediction for Efficient Dual-System Vision-Language-Action Model Inference
+
+- [arXiv 2605.02739](https://arxiv.org/abs/2605.02739) · v2 · [Latest entry](../daily/2026-12-18.md#arxiv-2605.02739)
+- Coverage history: [2026-12-18 (v2, revised)](../daily/2026-12-18.md#arxiv-2605.02739)
+
+The revision expands baseline-porting details and documents the physical Piper setup for the bridge.
 
 ## Learn Your Geometry: Camera Geometry-Aware Multi-View Transformers for View-Robust Robot Imitation Policies
 

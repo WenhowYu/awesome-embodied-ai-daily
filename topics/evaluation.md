@@ -2,7 +2,42 @@
 
 [English](evaluation.md) | [简体中文](evaluation.zh-CN.md) | [All topics](README.md)
 
-850 unique papers. These are navigation summaries; consult the daily entries for full metrics, caveats, and code status.
+854 unique papers. These are navigation summaries; consult the daily entries for full metrics, caveats, and code status.
+
+## What Your Policy Cannot See: Robot Data Curation via Observability Estimation
+
+- [arXiv 2612.29411](https://arxiv.org/abs/2612.29411) · v1 · [Latest entry](../daily/2026-12-18.md#arxiv-2612.29411)
+- Coverage history: [2026-12-18 (v1, new)](../daily/2026-12-18.md#arxiv-2612.29411)
+
+Scores whether demonstrations contain observations sufficient for predicting actions.
+
+## ForceLab: A Benchmark for Exploring Force Integration in Contact-Rich Manipulation
+
+- [arXiv 2612.28978](https://arxiv.org/abs/2612.28978) · v1 · [Latest entry](../daily/2026-12-18.md#arxiv-2612.28978)
+- Coverage history: [2026-12-18 (v1, new)](../daily/2026-12-18.md#arxiv-2612.28978)
+
+Benchmarks the use of force observations in contact-rich manipulation.
+
+## LotusTea-Bench: Benchmarking Interaction-Induced State Memory in Video World Models
+
+- [arXiv 2612.28941](https://arxiv.org/abs/2612.28941) · v1 · [Latest entry](../daily/2026-12-18.md#arxiv-2612.28941)
+- Coverage history: [2026-12-18 (v1, new)](../daily/2026-12-18.md#arxiv-2612.28941)
+
+Tests whether video world models preserve changes caused by a past interaction.
+
+## COOK-E: Beyond Solo Tasks, Towards Human-Robot Collaboration in Long-Horizon Kitchen Tasks
+
+- [arXiv 2612.27404](https://arxiv.org/abs/2612.27404) · v1 · [Latest entry](../daily/2026-12-18.md#arxiv-2612.27404)
+- Coverage history: [2026-12-18 (v1, new)](../daily/2026-12-18.md#arxiv-2612.27404)
+
+Benchmarks human–robot collaboration in long kitchen tasks.
+
+## ToyBlocks: A Simulation Framework for Scalable, Controlled Experiments in Robot Manipulation
+
+- [arXiv 2612.27334](https://arxiv.org/abs/2612.27334) · v1 · [Latest entry](../daily/2026-12-18.md#arxiv-2612.27334)
+- Coverage history: [2026-12-18 (v1, new)](../daily/2026-12-18.md#arxiv-2612.27334)
+
+Provides controlled block tasks to separate planning, perception and execution failures.
 
 ## MOSAIC: Benchmarking Late-Bound Robotic Manipulation
 
@@ -3412,13 +3447,6 @@ RACE ranks checkpoints from held-out successful trajectories using calibrated de
 - Coverage history: [2026-11-05 (v1, new)](../daily/2026-11-05.md#arxiv-2611.05567)
 
 Five controlled suites isolate spatial, instance, category and subtask generalization; includes bimanual BiMESA.
-
-## HexaShell: A Universal Harness for Robot Coding Agents in Simulation and the Real World
-
-- [arXiv 2610.23479](https://arxiv.org/abs/2610.23479) · v3 · [Latest entry](../daily/2026-11-05.md#arxiv-2610.23479)
-- Coverage history: [2026-10-21 (v2, substantive-revision)](../daily/2026-10-21.md#arxiv-2610.23479) · [2026-11-05 (v3, revised)](../daily/2026-11-05.md#arxiv-2610.23479)
-
-Shared 14-tool robot harness separates SAM3 segmentation and geometric localization from optional short task skills and thin embodiment adapters.
 
 ## AutoDex: An Automated Real-World System for Dexterous Grasping Data Collection
 

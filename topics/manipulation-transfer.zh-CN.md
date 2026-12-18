@@ -2,7 +2,63 @@
 
 [English](manipulation-transfer.md) | [简体中文](manipulation-transfer.zh-CN.md) | [所有主题](README.zh-CN.md)
 
-814 篇独立论文。以下为导航摘要；完整数值、实验限制与代码状态见每日归档。
+820 篇独立论文。以下为导航摘要；完整数值、实验限制与代码状态见每日归档。
+
+## Metamorphysics: A GPU Physics Engine for Real2Sim2Real Robotics
+
+- [arXiv 2612.29337](https://arxiv.org/abs/2612.29337) · v1 · [最新归档](../daily/2026-12-18.zh-CN.md#arxiv-2612.29337)
+- 收录历史: [2026-12-18 (v1, new)](../daily/2026-12-18.zh-CN.md#arxiv-2612.29337)
+
+通过分阶段调节仿真保真度节省机器人训练算力。
+
+## WISP: Dexterous Manipulation Policies from Scratch via Weight Space Programming
+
+- [arXiv 2612.29333](https://arxiv.org/abs/2612.29333) · v1 · [最新归档](../daily/2026-12-18.zh-CN.md#arxiv-2612.29333)
+- 收录历史: [2026-12-18 (v1, new)](../daily/2026-12-18.zh-CN.md#arxiv-2612.29333)
+
+用少量任务回合直接生成策略权重。
+
+## Unsupervised Discovery of Kinematics-Regularized Action Abstractions for Robotic Manipulation
+
+- [arXiv 2612.28315](https://arxiv.org/abs/2612.28315) · v1 · [最新归档](../daily/2026-12-18.zh-CN.md#arxiv-2612.28315)
+- 收录历史: [2026-12-18 (v1, new)](../daily/2026-12-18.zh-CN.md#arxiv-2612.28315)
+
+在运动学约束下无监督发现可复用动作技能。
+
+## Act, Observe, Evolve: Dynamics-Grounded Real2Sim2Real for Adaptive Deformable Manipulation
+
+- [arXiv 2612.28265](https://arxiv.org/abs/2612.28265) · v1 · [最新归档](../daily/2026-12-18.zh-CN.md#arxiv-2612.28265)
+- 收录历史: [2026-12-18 (v1, new)](../daily/2026-12-18.zh-CN.md#arxiv-2612.28265)
+
+用实验反馈校准可变形物体仿真，再将修改后的行为迁回真机。
+
+## Acoustic-Video Perception for Robot Manipulation with Occluded Contact Dynamics
+
+- [arXiv 2612.28126](https://arxiv.org/abs/2612.28126) · v1 · [最新归档](../daily/2026-12-18.zh-CN.md#arxiv-2612.28126)
+- 收录历史: [2026-12-18 (v1, new)](../daily/2026-12-18.zh-CN.md#arxiv-2612.28126)
+
+利用声学视频处理接触部分被遮挡的操作。
+
+## Time-Aligned Sim-Real Co-Training and Guarded Execution for Dual-Arm Manipulation
+
+- [arXiv 2612.27965](https://arxiv.org/abs/2612.27965) · v1 · [最新归档](../daily/2026-12-18.zh-CN.md#arxiv-2612.27965)
+- 收录历史: [2026-12-18 (v1, new)](../daily/2026-12-18.zh-CN.md#arxiv-2612.27965)
+
+按时间对齐仿真与真机数据，并对双臂 VLA 执行做防护。
+
+## Touch to Trust: Checking Vision-Language Claims by Touch Before Acting in Glovebox Waste Sorting
+
+- [arXiv 2612.27750](https://arxiv.org/abs/2612.27750) · v1 · [最新归档](../daily/2026-12-18.zh-CN.md#arxiv-2612.27750)
+- 收录历史: [2026-12-18 (v1, new)](../daily/2026-12-18.zh-CN.md#arxiv-2612.27750)
+
+在分拣执行前用触觉核对不确定的视觉语言判断。
+
+## EgoX: Egocentric Cross-Embodiment Manipulation with Embodiment Dreaming
+
+- [arXiv 2611.16728](https://arxiv.org/abs/2611.16728) · v3 · [最新归档](../daily/2026-12-18.zh-CN.md#arxiv-2611.16728)
+- 收录历史: [2026-11-13 (v1, new)](../daily/2026-11-13.zh-CN.md#arxiv-2611.16728) · [2026-12-18 (v3, revised)](../daily/2026-12-18.zh-CN.md#arxiv-2611.16728)
+
+修订新增两项仿真厨房任务的负迁移消融，并明确逐本体定义分布外评测。
 
 ## MonoCatch: Learning to Intercept and Secure Thrown Objects with a Dexterous Hand
 
@@ -2083,13 +2139,6 @@ InneR 使邻近状态的策略雅可比共享不敏感方向，而非惩罚所�
 
 编码代理在修订真机程序时按需请求示教、选择性调用仿真，随后每个任务冻结一个程序。
 
-## EgoX: Egocentric Cross-Embodiment Manipulation with Embodiment Dreaming
-
-- [arXiv 2611.16728](https://arxiv.org/abs/2611.16728) · v1 · [最新归档](../daily/2026-11-13.zh-CN.md#arxiv-2611.16728)
-- 收录历史: [2026-11-13 (v1, new)](../daily/2026-11-13.zh-CN.md#arxiv-2611.16728)
-
-本体专用分词器与动作专家围绕共享主干，训练时预测未来观测潜变量。
-
 ## Rethinking Actions: Continuity-Aware Priors for World-Model Planning
 
 - [arXiv 2611.16645](https://arxiv.org/abs/2611.16645) · v1 · [最新归档](../daily/2026-11-13.zh-CN.md#arxiv-2611.16645)
@@ -3510,13 +3559,6 @@ LIFE整合持续机器人感知、记忆和行动；本次修订更新RoboBeats�
 - 收录历史: [2026-11-03 (v1, new)](../daily/2026-11-03.zh-CN.md#arxiv-2611.00177) · [2026-11-05 (v2, revised)](../daily/2026-11-05.zh-CN.md#arxiv-2611.00177)
 
 AuroraWorld用结构化4D建模将外视角机器人视频转换为第一视角训练数据；v2实质修改评测呈现与基线协议。
-
-## HexaShell: A Universal Harness for Robot Coding Agents in Simulation and the Real World
-
-- [arXiv 2610.23479](https://arxiv.org/abs/2610.23479) · v3 · [最新归档](../daily/2026-11-05.zh-CN.md#arxiv-2610.23479)
-- 收录历史: [2026-10-21 (v2, substantive-revision)](../daily/2026-10-21.zh-CN.md#arxiv-2610.23479) · [2026-11-05 (v3, revised)](../daily/2026-11-05.zh-CN.md#arxiv-2610.23479)
-
-共享14工具机器人框架，将SAM3分割与几何定位、可选短文本任务技能和薄本体适配器分开。
 
 ## Reverse to Advance: Teleoperation-Cost Effective Hard Policy Learning from Reversed Easy Tasks
 

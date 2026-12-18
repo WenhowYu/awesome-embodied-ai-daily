@@ -2,7 +2,49 @@
 
 [English](rl-adaptation.md) | [简体中文](rl-adaptation.zh-CN.md) | [所有主题](README.zh-CN.md)
 
-502 篇独立论文。以下为导航摘要；完整数值、实验限制与代码状态见每日归档。
+508 篇独立论文。以下为导航摘要；完整数值、实验限制与代码状态见每日归档。
+
+## Flow Policy Optimization with Steerable Editing
+
+- [arXiv 2612.29330](https://arxiv.org/abs/2612.29330) · v1 · [最新归档](../daily/2026-12-18.zh-CN.md#arxiv-2612.29330)
+- 收录历史: [2026-12-18 (v1, new)](../daily/2026-12-18.zh-CN.md#arxiv-2612.29330)
+
+学习对冻结策略的生成动作做可调编辑。
+
+## DexLoop: A Scalable, Generalizable, Asynchronous Learning System for Real-World Robot Post-Training
+
+- [arXiv 2612.29272](https://arxiv.org/abs/2612.29272) · v1 · [最新归档](../daily/2026-12-18.zh-CN.md#arxiv-2612.29272)
+- 收录历史: [2026-12-18 (v1, new)](../daily/2026-12-18.zh-CN.md#arxiv-2612.29272)
+
+采用人工接管与共享训练，异步开展真机后训练。
+
+## URA: Universal Real-World Adaptation for Humanoid Motion Tracking in Minutes
+
+- [arXiv 2612.29055](https://arxiv.org/abs/2612.29055) · v1 · [最新归档](../daily/2026-12-18.zh-CN.md#arxiv-2612.29055)
+- 收录历史: [2026-12-18 (v1, new)](../daily/2026-12-18.zh-CN.md#arxiv-2612.29055)
+
+用短时真机经验适配人形动作跟踪。
+
+## Steer, Refine, and Select: Adapting Generative Policies for Robot Manipulation via Online RL
+
+- [arXiv 2612.28005](https://arxiv.org/abs/2612.28005) · v1 · [最新归档](../daily/2026-12-18.zh-CN.md#arxiv-2612.28005)
+- 收录历史: [2026-12-18 (v1, new)](../daily/2026-12-18.zh-CN.md#arxiv-2612.28005)
+
+调整预训练生成式策略，并在原始与细化提案间选择。
+
+## End-to-End Test-Time Training for Object Navigation
+
+- [arXiv 2612.27496](https://arxiv.org/abs/2612.27496) · v1 · [最新归档](../daily/2026-12-18.zh-CN.md#arxiv-2612.27496)
+- 收录历史: [2026-12-18 (v1, new)](../daily/2026-12-18.zh-CN.md#arxiv-2612.27496)
+
+将测试时训练用于视觉导航，部署策略权重保持冻结。
+
+## Large Language Models Can Edit Robot Policies in Weight Space
+
+- [arXiv 2612.14417](https://arxiv.org/abs/2612.14417) · v2 · [最新归档](../daily/2026-12-18.zh-CN.md#arxiv-2612.14417)
+- 收录历史: [2026-12-18 (v2, revised)](../daily/2026-12-18.zh-CN.md#arxiv-2612.14417)
+
+v2 新增 Unitree Go2 真机试验，并分析直接权重编辑的范围。
 
 ## TrustIntervene: Certified Interventions via World Modeling for Real-Robot Agentic Reinforcement Learning
 

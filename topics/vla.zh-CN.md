@@ -2,7 +2,63 @@
 
 [English](vla.md) | [简体中文](vla.zh-CN.md) | [所有主题](README.zh-CN.md)
 
-560 篇独立论文。以下为导航摘要；完整数值、实验限制与代码状态见每日归档。
+568 篇独立论文。以下为导航摘要；完整数值、实验限制与代码状态见每日归档。
+
+## DirectAct: Action Experts Can Just Predict the Action Chunk without Denoising
+
+- [arXiv 2612.29037](https://arxiv.org/abs/2612.29037) · v1 · [最新归档](../daily/2026-12-18.zh-CN.md#arxiv-2612.29037)
+- 收录历史: [2026-12-18 (v1, new)](../daily/2026-12-18.zh-CN.md#arxiv-2612.29037)
+
+用直接预测动作块替代迭代去噪。
+
+## SOFT-VLA: Vision-Language-Action Policy for Proprioception-free Soft Robot Control and Continual Manipulation
+
+- [arXiv 2612.28667](https://arxiv.org/abs/2612.28667) · v1 · [最新归档](../daily/2026-12-18.zh-CN.md#arxiv-2612.28667)
+- 收录历史: [2026-12-18 (v1, new)](../daily/2026-12-18.zh-CN.md#arxiv-2612.28667)
+
+让 VLA 结合示范回放，在不输入本体感知的条件下控制软体机器人。
+
+## Graph2Act-VLA: Enhancing Long-Horizon Manipulation with Object-Centric Graph Representations of Stage Goals
+
+- [arXiv 2612.28606](https://arxiv.org/abs/2612.28606) · v1 · [最新归档](../daily/2026-12-18.zh-CN.md#arxiv-2612.28606)
+- 收录历史: [2026-12-18 (v1, new)](../daily/2026-12-18.zh-CN.md#arxiv-2612.28606)
+
+用物体中心图表示阶段目标，指导长时 VLA 执行。
+
+## Ego2Robot: Generating Object-Centric Robot Demonstrations from Egocentric Videos with Astra
+
+- [arXiv 2612.28251](https://arxiv.org/abs/2612.28251) · v1 · [最新归档](../daily/2026-12-18.zh-CN.md#arxiv-2612.28251)
+- 收录历史: [2026-12-18 (v1, new)](../daily/2026-12-18.zh-CN.md#arxiv-2612.28251)
+
+用代理将第一视角示范视频转成物体中心的机器人运动。
+
+## Outcome or Process? Rethinking Supervision for Flow-Matching VLA Policies
+
+- [arXiv 2612.27871](https://arxiv.org/abs/2612.27871) · v1 · [最新归档](../daily/2026-12-18.zh-CN.md#arxiv-2612.27871)
+- 收录历史: [2026-12-18 (v1, new)](../daily/2026-12-18.zh-CN.md#arxiv-2612.27871)
+
+比较用最终动作块和求解器中间状态的速度目标监督流策略。
+
+## Improving Generalist Policies via Contrastive Flow at Test-Time
+
+- [arXiv 2612.27445](https://arxiv.org/abs/2612.27445) · v1 · [最新归档](../daily/2026-12-18.zh-CN.md#arxiv-2612.27445)
+- 收录历史: [2026-12-18 (v1, new)](../daily/2026-12-18.zh-CN.md#arxiv-2612.27445)
+
+在测试时利用对比流调整通用策略，而不改权重。
+
+## "Subtask Is All You Need" (and some more): A Subtask-Conditioned Control DiT for Robot Manipulation on VLABench
+
+- [arXiv 2612.20742](https://arxiv.org/abs/2612.20742) · v2 · [最新归档](../daily/2026-12-18.zh-CN.md#arxiv-2612.20742)
+- 收录历史: [2026-12-18 (v2, revised)](../daily/2026-12-18.zh-CN.md#arxiv-2612.20742)
+
+v2 扩展完整 VLABench 评测，并在相同感知与控制器下补充规划器替换。
+
+## Latent Bridge: Feature Delta Prediction for Efficient Dual-System Vision-Language-Action Model Inference
+
+- [arXiv 2605.02739](https://arxiv.org/abs/2605.02739) · v2 · [最新归档](../daily/2026-12-18.zh-CN.md#arxiv-2605.02739)
+- 收录历史: [2026-12-18 (v2, revised)](../daily/2026-12-18.zh-CN.md#arxiv-2605.02739)
+
+修订扩展基线移植说明，并详细说明桥接在 Piper 真机上的设置。
 
 ## Learn Your Geometry: Camera Geometry-Aware Multi-View Transformers for View-Robust Robot Imitation Policies
 

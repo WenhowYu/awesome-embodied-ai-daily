@@ -2,7 +2,42 @@
 
 [English](evaluation.md) | [简体中文](evaluation.zh-CN.md) | [所有主题](README.zh-CN.md)
 
-850 篇独立论文。以下为导航摘要；完整数值、实验限制与代码状态见每日归档。
+854 篇独立论文。以下为导航摘要；完整数值、实验限制与代码状态见每日归档。
+
+## What Your Policy Cannot See: Robot Data Curation via Observability Estimation
+
+- [arXiv 2612.29411](https://arxiv.org/abs/2612.29411) · v1 · [最新归档](../daily/2026-12-18.zh-CN.md#arxiv-2612.29411)
+- 收录历史: [2026-12-18 (v1, new)](../daily/2026-12-18.zh-CN.md#arxiv-2612.29411)
+
+评估示范中可见证据是否足以预测动作，用于筛选数据。
+
+## ForceLab: A Benchmark for Exploring Force Integration in Contact-Rich Manipulation
+
+- [arXiv 2612.28978](https://arxiv.org/abs/2612.28978) · v1 · [最新归档](../daily/2026-12-18.zh-CN.md#arxiv-2612.28978)
+- 收录历史: [2026-12-18 (v1, new)](../daily/2026-12-18.zh-CN.md#arxiv-2612.28978)
+
+评测力觉观测在多接触操作中的作用。
+
+## LotusTea-Bench: Benchmarking Interaction-Induced State Memory in Video World Models
+
+- [arXiv 2612.28941](https://arxiv.org/abs/2612.28941) · v1 · [最新归档](../daily/2026-12-18.zh-CN.md#arxiv-2612.28941)
+- 收录历史: [2026-12-18 (v1, new)](../daily/2026-12-18.zh-CN.md#arxiv-2612.28941)
+
+检验视频世界模型是否记得此前交互造成的状态变化。
+
+## COOK-E: Beyond Solo Tasks, Towards Human-Robot Collaboration in Long-Horizon Kitchen Tasks
+
+- [arXiv 2612.27404](https://arxiv.org/abs/2612.27404) · v1 · [最新归档](../daily/2026-12-18.zh-CN.md#arxiv-2612.27404)
+- 收录历史: [2026-12-18 (v1, new)](../daily/2026-12-18.zh-CN.md#arxiv-2612.27404)
+
+评测长时厨房任务中的人机协作。
+
+## ToyBlocks: A Simulation Framework for Scalable, Controlled Experiments in Robot Manipulation
+
+- [arXiv 2612.27334](https://arxiv.org/abs/2612.27334) · v1 · [最新归档](../daily/2026-12-18.zh-CN.md#arxiv-2612.27334)
+- 收录历史: [2026-12-18 (v1, new)](../daily/2026-12-18.zh-CN.md#arxiv-2612.27334)
+
+用可控积木任务区分规划、感知和执行失败。
 
 ## MOSAIC: Benchmarking Late-Bound Robotic Manipulation
 
@@ -3412,13 +3447,6 @@ RACE利用成功验证轨迹、校准动作偏差及累乘评分选择检查点�
 - 收录历史: [2026-11-05 (v1, new)](../daily/2026-11-05.zh-CN.md#arxiv-2611.05567)
 
 五组受控评测分离空间、实例、类别和子任务泛化，并包含双臂BiMESA。
-
-## HexaShell: A Universal Harness for Robot Coding Agents in Simulation and the Real World
-
-- [arXiv 2610.23479](https://arxiv.org/abs/2610.23479) · v3 · [最新归档](../daily/2026-11-05.zh-CN.md#arxiv-2610.23479)
-- 收录历史: [2026-10-21 (v2, substantive-revision)](../daily/2026-10-21.zh-CN.md#arxiv-2610.23479) · [2026-11-05 (v3, revised)](../daily/2026-11-05.zh-CN.md#arxiv-2610.23479)
-
-共享14工具机器人框架，将SAM3分割与几何定位、可选短文本任务技能和薄本体适配器分开。
 
 ## AutoDex: An Automated Real-World System for Dexterous Grasping Data Collection
 

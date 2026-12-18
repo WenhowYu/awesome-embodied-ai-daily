@@ -2,7 +2,91 @@
 
 [English](memory-skills.md) | [简体中文](memory-skills.zh-CN.md) | [All topics](README.md)
 
-700 unique papers. These are navigation summaries; consult the daily entries for full metrics, caveats, and code status.
+711 unique papers. These are navigation summaries; consult the daily entries for full metrics, caveats, and code status.
+
+## EgoCraft: A Recipe for Turning Human Experience into Robot Skills
+
+- [arXiv 2612.29351](https://arxiv.org/abs/2612.29351) · v1 · [Latest entry](../daily/2026-12-18.md#arxiv-2612.29351)
+- Coverage history: [2026-12-18 (v1, new)](../daily/2026-12-18.md#arxiv-2612.29351)
+
+Studies how visual prediction and action grounding affect learning robot skills from human egocentric data.
+
+## HERON-WorldRUA-Preview: Agentic Robots That Understand Their World Instead of Memorizing Tasks
+
+- [arXiv 2612.29099](https://arxiv.org/abs/2612.29099) · v1 · [Latest entry](../daily/2026-12-18.md#arxiv-2612.29099)
+- Coverage history: [2026-12-18 (v1, new)](../daily/2026-12-18.md#arxiv-2612.29099)
+
+Builds an episode-local geometric scene model and uses it to reject invalid moves before control dispatch, separately from wrist feedback and reflexes.
+
+## PEAR-Go: Learning to Use Robots Efficiently
+
+- [arXiv 2612.29072](https://arxiv.org/abs/2612.29072) · v1 · [Latest entry](../daily/2026-12-18.md#arxiv-2612.29072)
+- Coverage history: [2026-12-18 (v1, new)](../daily/2026-12-18.md#arxiv-2612.29072)
+
+Reduces inference context by dropping completed-subtask traces and improves training efficiency.
+
+## Native-RUA: Learning to Use Robots Beyond Action Policies
+
+- [arXiv 2612.28879](https://arxiv.org/abs/2612.28879) · v1 · [Latest entry](../daily/2026-12-18.md#arxiv-2612.28879)
+- Coverage history: [2026-12-18 (v1, new)](../daily/2026-12-18.md#arxiv-2612.28879)
+
+Trains a robot-use model over observation and tool feedback rather than only continuous action chunks.
+
+## GrimoDex: How Far Can Robot-Use Agents Reach in Cross-Embodiment Dexterous Manipulation?
+
+- [arXiv 2612.28344](https://arxiv.org/abs/2612.28344) · v1 · [Latest entry](../daily/2026-12-18.md#arxiv-2612.28344)
+- Coverage history: [2026-12-18 (v1, new)](../daily/2026-12-18.md#arxiv-2612.28344)
+
+Tests reusable agent-generated programs across dexterous arm–hand configurations.
+
+## SuperServo: How Can Precise System 0 Empower System 2 for Robotics?
+
+- [arXiv 2612.28275](https://arxiv.org/abs/2612.28275) · v1 · [Latest entry](../daily/2026-12-18.md#arxiv-2612.28275)
+- Coverage history: [2026-12-18 (v1, new)](../daily/2026-12-18.md#arxiv-2612.28275)
+
+Pairs precise low-level servoing with higher-level robot reasoning.
+
+## ST-ICL: Spatiotemporal In-Context Learning from Demonstrations for Robotic Manipulation
+
+- [arXiv 2612.28200](https://arxiv.org/abs/2612.28200) · v1 · [Latest entry](../daily/2026-12-18.md#arxiv-2612.28200)
+- Coverage history: [2026-12-18 (v1, new)](../daily/2026-12-18.md#arxiv-2612.28200)
+
+Conditions manipulation on spatial and temporal patterns from demonstrations at inference.
+
+## Stop Going Back and Forth: Closed-Loop Global Spatial Memory for Lifelong Object Navigation
+
+- [arXiv 2612.28129](https://arxiv.org/abs/2612.28129) · v1 · [Latest entry](../daily/2026-12-18.md#arxiv-2612.28129)
+- Coverage history: [2026-12-18 (v1, new)](../daily/2026-12-18.md#arxiv-2612.28129)
+
+Uses persistent spatial memory and loop correction to reduce oscillation in lifelong navigation.
+
+## ATHENA: A Task-agnostic Harness for Embodied Navigation Agents
+
+- [arXiv 2612.27944](https://arxiv.org/abs/2612.27944) · v1 · [Latest entry](../daily/2026-12-18.md#arxiv-2612.27944)
+- Coverage history: [2026-12-18 (v1, new)](../daily/2026-12-18.md#arxiv-2612.27944)
+
+Tests a minimal shared navigation harness with controlled protocol changes.
+
+## Lessons, Not Gradients: Experience-Driven Learning for Robotic Agents
+
+- [arXiv 2612.27860](https://arxiv.org/abs/2612.27860) · v1 · [Latest entry](../daily/2026-12-18.md#arxiv-2612.27860)
+- Coverage history: [2026-12-18 (v1, new)](../daily/2026-12-18.md#arxiv-2612.27860)
+
+Updates natural-language experience from videos and interactions while keeping the policy model frozen.
+
+## Scaling Unattended Evolution of Robot-Use Agents in the Real World
+
+- [arXiv 2612.27471](https://arxiv.org/abs/2612.27471) · v1 · [Latest entry](../daily/2026-12-18.md#arxiv-2612.27471)
+- Coverage history: [2026-12-18 (v1, new)](../daily/2026-12-18.md#arxiv-2612.27471)
+
+Lets a fleet of robot agents develop reusable skills and tools from unattended practice.
+
+## HexaShell: A Universal Harness for Robot Coding Agents in Simulation and the Real World
+
+- [arXiv 2610.23479](https://arxiv.org/abs/2610.23479) · v4 · [Latest entry](../daily/2026-12-18.md#arxiv-2610.23479)
+- Coverage history: [2026-10-21 (v2, substantive-revision)](../daily/2026-10-21.md#arxiv-2610.23479) · [2026-11-05 (v3, revised)](../daily/2026-11-05.md#arxiv-2610.23479) · [2026-12-18 (v4, revised)](../daily/2026-12-18.md#arxiv-2610.23479)
+
+The revision expands cross-platform evaluation and examines geometry tools with paired ablations.
 
 ## Act to See: Evolving Articulated Memory for Vision-Language Manipulation
 
@@ -3104,13 +3188,6 @@ STARE combines scene text and visual semantics for free-form object retrieval, u
 - Coverage history: [2026-11-03 (v1, new)](../daily/2026-11-03.md#arxiv-2611.00180) · [2026-11-05 (v2, revised)](../daily/2026-11-05.md#arxiv-2611.00180)
 
 LIFE integrates continuous robot perception, memory and action; this revision corrects the RoboBeats memory evaluation and comparator provenance.
-
-## HexaShell: A Universal Harness for Robot Coding Agents in Simulation and the Real World
-
-- [arXiv 2610.23479](https://arxiv.org/abs/2610.23479) · v3 · [Latest entry](../daily/2026-11-05.md#arxiv-2610.23479)
-- Coverage history: [2026-10-21 (v2, substantive-revision)](../daily/2026-10-21.md#arxiv-2610.23479) · [2026-11-05 (v3, revised)](../daily/2026-11-05.md#arxiv-2610.23479)
-
-Shared 14-tool robot harness separates SAM3 segmentation and geometric localization from optional short task skills and thin embodiment adapters.
 
 ## Reverse to Advance: Teleoperation-Cost Effective Hard Policy Learning from Reversed Easy Tasks
 

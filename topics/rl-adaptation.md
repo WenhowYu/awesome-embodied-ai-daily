@@ -2,7 +2,49 @@
 
 [English](rl-adaptation.md) | [简体中文](rl-adaptation.zh-CN.md) | [All topics](README.md)
 
-502 unique papers. These are navigation summaries; consult the daily entries for full metrics, caveats, and code status.
+508 unique papers. These are navigation summaries; consult the daily entries for full metrics, caveats, and code status.
+
+## Flow Policy Optimization with Steerable Editing
+
+- [arXiv 2612.29330](https://arxiv.org/abs/2612.29330) · v1 · [Latest entry](../daily/2026-12-18.md#arxiv-2612.29330)
+- Coverage history: [2026-12-18 (v1, new)](../daily/2026-12-18.md#arxiv-2612.29330)
+
+Learns a steerable edit to the action generation of a frozen policy.
+
+## DexLoop: A Scalable, Generalizable, Asynchronous Learning System for Real-World Robot Post-Training
+
+- [arXiv 2612.29272](https://arxiv.org/abs/2612.29272) · v1 · [Latest entry](../daily/2026-12-18.md#arxiv-2612.29272)
+- Coverage history: [2026-12-18 (v1, new)](../daily/2026-12-18.md#arxiv-2612.29272)
+
+Runs asynchronous robot post-training with human intervention and shared cloud learning.
+
+## URA: Universal Real-World Adaptation for Humanoid Motion Tracking in Minutes
+
+- [arXiv 2612.29055](https://arxiv.org/abs/2612.29055) · v1 · [Latest entry](../daily/2026-12-18.md#arxiv-2612.29055)
+- Coverage history: [2026-12-18 (v1, new)](../daily/2026-12-18.md#arxiv-2612.29055)
+
+Adapts humanoid motion tracking from a small amount of physical experience.
+
+## Steer, Refine, and Select: Adapting Generative Policies for Robot Manipulation via Online RL
+
+- [arXiv 2612.28005](https://arxiv.org/abs/2612.28005) · v1 · [Latest entry](../daily/2026-12-18.md#arxiv-2612.28005)
+- Coverage history: [2026-12-18 (v1, new)](../daily/2026-12-18.md#arxiv-2612.28005)
+
+Steers a pretrained generative policy and selects between its original and refined proposals.
+
+## End-to-End Test-Time Training for Object Navigation
+
+- [arXiv 2612.27496](https://arxiv.org/abs/2612.27496) · v1 · [Latest entry](../daily/2026-12-18.md#arxiv-2612.27496)
+- Coverage history: [2026-12-18 (v1, new)](../daily/2026-12-18.md#arxiv-2612.27496)
+
+Applies test-time training to visual navigation with frozen deployed policy weights.
+
+## Large Language Models Can Edit Robot Policies in Weight Space
+
+- [arXiv 2612.14417](https://arxiv.org/abs/2612.14417) · v2 · [Latest entry](../daily/2026-12-18.md#arxiv-2612.14417)
+- Coverage history: [2026-12-18 (v2, revised)](../daily/2026-12-18.md#arxiv-2612.14417)
+
+v2 adds Unitree Go2 hardware tests and examines the scope of direct weight edits.
 
 ## TrustIntervene: Certified Interventions via World Modeling for Real-Robot Agentic Reinforcement Learning
 

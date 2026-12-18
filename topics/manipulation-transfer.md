@@ -2,7 +2,63 @@
 
 [English](manipulation-transfer.md) | [简体中文](manipulation-transfer.zh-CN.md) | [All topics](README.md)
 
-814 unique papers. These are navigation summaries; consult the daily entries for full metrics, caveats, and code status.
+820 unique papers. These are navigation summaries; consult the daily entries for full metrics, caveats, and code status.
+
+## Metamorphysics: A GPU Physics Engine for Real2Sim2Real Robotics
+
+- [arXiv 2612.29337](https://arxiv.org/abs/2612.29337) · v1 · [Latest entry](../daily/2026-12-18.md#arxiv-2612.29337)
+- Coverage history: [2026-12-18 (v1, new)](../daily/2026-12-18.md#arxiv-2612.29337)
+
+Uses a staged simulation fidelity curriculum to reduce robot-training compute.
+
+## WISP: Dexterous Manipulation Policies from Scratch via Weight Space Programming
+
+- [arXiv 2612.29333](https://arxiv.org/abs/2612.29333) · v1 · [Latest entry](../daily/2026-12-18.md#arxiv-2612.29333)
+- Coverage history: [2026-12-18 (v1, new)](../daily/2026-12-18.md#arxiv-2612.29333)
+
+Programs policies by generating weights with few task rollouts.
+
+## Unsupervised Discovery of Kinematics-Regularized Action Abstractions for Robotic Manipulation
+
+- [arXiv 2612.28315](https://arxiv.org/abs/2612.28315) · v1 · [Latest entry](../daily/2026-12-18.md#arxiv-2612.28315)
+- Coverage history: [2026-12-18 (v1, new)](../daily/2026-12-18.md#arxiv-2612.28315)
+
+Discovers reusable actions under kinematic regularization without named skill supervision.
+
+## Act, Observe, Evolve: Dynamics-Grounded Real2Sim2Real for Adaptive Deformable Manipulation
+
+- [arXiv 2612.28265](https://arxiv.org/abs/2612.28265) · v1 · [Latest entry](../daily/2026-12-18.md#arxiv-2612.28265)
+- Coverage history: [2026-12-18 (v1, new)](../daily/2026-12-18.md#arxiv-2612.28265)
+
+Updates a deformable-object simulator using experimental feedback then transfers revised behavior back to hardware.
+
+## Acoustic-Video Perception for Robot Manipulation with Occluded Contact Dynamics
+
+- [arXiv 2612.28126](https://arxiv.org/abs/2612.28126) · v1 · [Latest entry](../daily/2026-12-18.md#arxiv-2612.28126)
+- Coverage history: [2026-12-18 (v1, new)](../daily/2026-12-18.md#arxiv-2612.28126)
+
+Uses acoustic video for manipulation with partly occluded contact.
+
+## Time-Aligned Sim-Real Co-Training and Guarded Execution for Dual-Arm Manipulation
+
+- [arXiv 2612.27965](https://arxiv.org/abs/2612.27965) · v1 · [Latest entry](../daily/2026-12-18.md#arxiv-2612.27965)
+- Coverage history: [2026-12-18 (v1, new)](../daily/2026-12-18.md#arxiv-2612.27965)
+
+Aligns simulator and physical data in time and guards the execution layer of dual-arm VLA.
+
+## Touch to Trust: Checking Vision-Language Claims by Touch Before Acting in Glovebox Waste Sorting
+
+- [arXiv 2612.27750](https://arxiv.org/abs/2612.27750) · v1 · [Latest entry](../daily/2026-12-18.md#arxiv-2612.27750)
+- Coverage history: [2026-12-18 (v1, new)](../daily/2026-12-18.md#arxiv-2612.27750)
+
+Uses touch to check uncertain vision-language claims before sorting actions.
+
+## EgoX: Egocentric Cross-Embodiment Manipulation with Embodiment Dreaming
+
+- [arXiv 2611.16728](https://arxiv.org/abs/2611.16728) · v3 · [Latest entry](../daily/2026-12-18.md#arxiv-2611.16728)
+- Coverage history: [2026-11-13 (v1, new)](../daily/2026-11-13.md#arxiv-2611.16728) · [2026-12-18 (v3, revised)](../daily/2026-12-18.md#arxiv-2611.16728)
+
+The revision adds negative-transfer ablations on two simulated kitchen tasks and clarifies the per-embodiment OOD protocol.
 
 ## MonoCatch: Learning to Intercept and Secure Thrown Objects with a Dexterous Hand
 
@@ -2083,13 +2139,6 @@ Releases metric environments and human behavior recordings for real-to-sim conve
 
 A coding agent requests demonstrations and uses simulation selectively while revising real-robot programs, then freezes one program per task.
 
-## EgoX: Egocentric Cross-Embodiment Manipulation with Embodiment Dreaming
-
-- [arXiv 2611.16728](https://arxiv.org/abs/2611.16728) · v1 · [Latest entry](../daily/2026-11-13.md#arxiv-2611.16728)
-- Coverage history: [2026-11-13 (v1, new)](../daily/2026-11-13.md#arxiv-2611.16728)
-
-Embodiment-specific tokenizers and action experts surround a shared trunk trained to predict latent future observations.
-
 ## Rethinking Actions: Continuity-Aware Priors for World-Model Planning
 
 - [arXiv 2611.16645](https://arxiv.org/abs/2611.16645) · v1 · [Latest entry](../daily/2026-11-13.md#arxiv-2611.16645)
@@ -3510,13 +3559,6 @@ LIFE integrates continuous robot perception, memory and action; this revision co
 - Coverage history: [2026-11-03 (v1, new)](../daily/2026-11-03.md#arxiv-2611.00177) · [2026-11-05 (v2, revised)](../daily/2026-11-05.md#arxiv-2611.00177)
 
 AuroraWorld converts exocentric robot video into egocentric training views using structured4D modeling; v2 materially changes the evaluation presentation and baseline protocol.
-
-## HexaShell: A Universal Harness for Robot Coding Agents in Simulation and the Real World
-
-- [arXiv 2610.23479](https://arxiv.org/abs/2610.23479) · v3 · [Latest entry](../daily/2026-11-05.md#arxiv-2610.23479)
-- Coverage history: [2026-10-21 (v2, substantive-revision)](../daily/2026-10-21.md#arxiv-2610.23479) · [2026-11-05 (v3, revised)](../daily/2026-11-05.md#arxiv-2610.23479)
-
-Shared 14-tool robot harness separates SAM3 segmentation and geometric localization from optional short task skills and thin embodiment adapters.
 
 ## Reverse to Advance: Teleoperation-Cost Effective Hard Policy Learning from Reversed Easy Tasks
 

@@ -2,7 +2,133 @@
 
 [English](world-models.md) | [简体中文](world-models.zh-CN.md) | [所有主题](README.zh-CN.md)
 
-689 篇独立论文。以下为导航摘要；完整数值、实验限制与代码状态见每日归档。
+705 篇独立论文。以下为导航摘要；完整数值、实验限制与代码状态见每日归档。
+
+## MEO-WM: Multi-view Efficiency-Oriented World Model for Better Zero-Shot Robotic Planning
+
+- [arXiv 2612.29441](https://arxiv.org/abs/2612.29441) · v1 · [最新归档](../daily/2026-12-18.zh-CN.md#arxiv-2612.29441)
+- 收录历史: [2026-12-18 (v1, new)](../daily/2026-12-18.zh-CN.md#arxiv-2612.29441)
+
+在多视角潜空间规划中调整各视角对目标函数的贡献。
+
+## WAMology: What Matters in World Action Modeling
+
+- [arXiv 2612.29375](https://arxiv.org/abs/2612.29375) · v1 · [最新归档](../daily/2026-12-18.zh-CN.md#arxiv-2612.29375)
+- 收录历史: [2026-12-18 (v1, new)](../daily/2026-12-18.zh-CN.md#arxiv-2612.29375)
+
+系统比较 WAM 架构、视觉监督目标与序列设计。
+
+## SwiftWAM: Rolling Multi-Horizon Latent World-Action Models from Scratch for Real-Time Manipulation
+
+- [arXiv 2612.29342](https://arxiv.org/abs/2612.29342) · v1 · [最新归档](../daily/2026-12-18.zh-CN.md#arxiv-2612.29342)
+- 收录历史: [2026-12-18 (v1, new)](../daily/2026-12-18.zh-CN.md#arxiv-2612.29342)
+
+用滚动多视距潜变量预测实现异步 WAM 控制。
+
+## Imitative Autonomous Play for Robotic World Model Data Collection
+
+- [arXiv 2612.29261](https://arxiv.org/abs/2612.29261) · v1 · [最新归档](../daily/2026-12-18.zh-CN.md#arxiv-2612.29261)
+- 收录历史: [2026-12-18 (v1, new)](../daily/2026-12-18.zh-CN.md#arxiv-2612.29261)
+
+用少量遥操作探索数据训练自主探索策略，为世界模型采集数据。
+
+## DualWM: Feature-Space Planning and Video Generation from a Single Diffusion Network
+
+- [arXiv 2612.29191](https://arxiv.org/abs/2612.29191) · v1 · [最新归档](../daily/2026-12-18.zh-CN.md#arxiv-2612.29191)
+- 收录历史: [2026-12-18 (v1, new)](../daily/2026-12-18.zh-CN.md#arxiv-2612.29191)
+
+用一个扩散网络同时支持潜空间运动规划和视频生成。
+
+## Spec-WAM: Efficient World-Action Models with Feedback-Grounded Speculative Inference
+
+- [arXiv 2612.29141](https://arxiv.org/abs/2612.29141) · v1 · [最新归档](../daily/2026-12-18.zh-CN.md#arxiv-2612.29141)
+- 收录历史: [2026-12-18 (v1, new)](../daily/2026-12-18.zh-CN.md#arxiv-2612.29141)
+
+先起草下一动作块，再用实际反馈判断能否复用。
+
+## SpikeWAM: Spiking World-Action Model for Efficient Closed-Loop Planning
+
+- [arXiv 2612.28804](https://arxiv.org/abs/2612.28804) · v1 · [最新归档](../daily/2026-12-18.zh-CN.md#arxiv-2612.28804)
+- 收录历史: [2026-12-18 (v1, new)](../daily/2026-12-18.zh-CN.md#arxiv-2612.28804)
+
+用事件驱动的脉冲预测降低闭环规划开销。
+
+## RoboForcing: Streaming Action-Conditioned World Models across Embodiments
+
+- [arXiv 2612.28590](https://arxiv.org/abs/2612.28590) · v1 · [最新归档](../daily/2026-12-18.zh-CN.md#arxiv-2612.28590)
+- 收录历史: [2026-12-18 (v1, new)](../daily/2026-12-18.zh-CN.md#arxiv-2612.28590)
+
+跨本体蒸馏由动作控制的流式视频生成器。
+
+## A$^2$-JEPA: From Continuation to Consequences, Learning Action Dynamics in JEPA World Models
+
+- [arXiv 2612.28528](https://arxiv.org/abs/2612.28528) · v1 · [最新归档](../daily/2026-12-18.zh-CN.md#arxiv-2612.28528)
+- 收录历史: [2026-12-18 (v1, new)](../daily/2026-12-18.zh-CN.md#arxiv-2612.28528)
+
+用逆动力学及动作变化让 JEPA 预测对动作更敏感。
+
+## CoWM: Budget-Adaptive Latent Planning with Action-Coherent World Model
+
+- [arXiv 2612.28519](https://arxiv.org/abs/2612.28519) · v1 · [最新归档](../daily/2026-12-18.zh-CN.md#arxiv-2612.28519)
+- 收录历史: [2026-12-18 (v1, new)](../daily/2026-12-18.zh-CN.md#arxiv-2612.28519)
+
+无需重新训练，按计算预算调节潜空间规划开销。
+
+## GAF-WAM: Geometry-Aligned Features for Direct Geometric Conditioning within the Action Expert in World Action Models
+
+- [arXiv 2612.28387](https://arxiv.org/abs/2612.28387) · v1 · [最新归档](../daily/2026-12-18.zh-CN.md#arxiv-2612.28387)
+- 收录历史: [2026-12-18 (v1, new)](../daily/2026-12-18.zh-CN.md#arxiv-2612.28387)
+
+让动作专家直接使用几何锚点和预测动作效果。
+
+## Control-Aware Tokenization for Video World Models of Physical Interaction
+
+- [arXiv 2612.28335](https://arxiv.org/abs/2612.28335) · v1 · [最新归档](../daily/2026-12-18.zh-CN.md#arxiv-2612.28335)
+- 收录历史: [2026-12-18 (v1, new)](../daily/2026-12-18.zh-CN.md#arxiv-2612.28335)
+
+研究预测训练如何改变物理交互视频的 tokenizer。
+
+## PianoDream: Sample-Efficient Dexterous Piano Playing through Differentiable World Models
+
+- [arXiv 2612.28310](https://arxiv.org/abs/2612.28310) · v1 · [最新归档](../daily/2026-12-18.zh-CN.md#arxiv-2612.28310)
+- 收录历史: [2026-12-18 (v1, new)](../daily/2026-12-18.zh-CN.md#arxiv-2612.28310)
+
+用可微世界模型提高灵巧手弹琴策略的样本效率。
+
+## Gae-WAM: Aligning Visual and Action Predictions through Geometric Action Effects
+
+- [arXiv 2612.28177](https://arxiv.org/abs/2612.28177) · v1 · [最新归档](../daily/2026-12-18.zh-CN.md#arxiv-2612.28177)
+- 收录历史: [2026-12-18 (v1, new)](../daily/2026-12-18.zh-CN.md#arxiv-2612.28177)
+
+通过共享几何动作效果对齐视觉预测和动作预测。
+
+## GoWAM: World Action Models with Subgoal Imagination
+
+- [arXiv 2612.28160](https://arxiv.org/abs/2612.28160) · v1 · [最新归档](../daily/2026-12-18.zh-CN.md#arxiv-2612.28160)
+- 收录历史: [2026-12-18 (v1, new)](../daily/2026-12-18.zh-CN.md#arxiv-2612.28160)
+
+在世界动作策略内想象中间目标。
+
+## Multiple Shooting for Gradient-Based Planning with World Models
+
+- [arXiv 2612.27954](https://arxiv.org/abs/2612.27954) · v1 · [最新归档](../daily/2026-12-18.zh-CN.md#arxiv-2612.27954)
+- 收录历史: [2026-12-18 (v1, new)](../daily/2026-12-18.zh-CN.md#arxiv-2612.27954)
+
+用多重打靶优化穿过学习式世界模型的规划轨迹。
+
+## Amortizing Both Levels of Hierarchical JEPA Planning with Learned Macro-Action Proposals and Action Decoders
+
+- [arXiv 2612.27272](https://arxiv.org/abs/2612.27272) · v1 · [最新归档](../daily/2026-12-18.zh-CN.md#arxiv-2612.27272)
+- 收录历史: [2026-12-18 (v1, new)](../daily/2026-12-18.zh-CN.md#arxiv-2612.27272)
+
+为层次潜空间规划同时学习宏动作提案与动作解码。
+
+## EtherWM: Large Video Models for Minute-Long Robot World Modeling
+
+- [arXiv 2612.26939](https://arxiv.org/abs/2612.26939) · v2 · [最新归档](../daily/2026-12-18.zh-CN.md#arxiv-2612.26939)
+- 收录历史: [2026-12-17 (v1, new)](../daily/2026-12-17.zh-CN.md#arxiv-2612.26939) · [2026-12-18 (v2, revised)](../daily/2026-12-18.zh-CN.md#arxiv-2612.26939)
+
+v2 新增 WorldOracle-Long，并在 AgiBot G2 上与 WorldOracle-Core 并列比较。
 
 ## Cardea: Learning How Much Robot Policies Should Rely on Imagination
 
@@ -17,13 +143,6 @@
 - 收录历史: [2026-12-17 (v1, new)](../daily/2026-12-17.zh-CN.md#arxiv-2612.27170)
 
 用直接 L1 损失将 WAM 迭代动作去噪微调成单步预测。
-
-## EtherWM: Large Video Models for Minute-Long Robot World Modeling
-
-- [arXiv 2612.26939](https://arxiv.org/abs/2612.26939) · v1 · [最新归档](../daily/2026-12-17.zh-CN.md#arxiv-2612.26939)
-- 收录历史: [2026-12-17 (v1, new)](../daily/2026-12-17.zh-CN.md#arxiv-2612.26939)
-
-在长时机器人视频生成中引入学习式状态转移修正。
 
 ## Sampling-based Model Predictive Control over Latent World Models for Interaction-Aware Planning
 
@@ -2894,13 +3013,6 @@ Self-Building Labs结合代理生成数字孪生、设备接口和操作流程�
 - 收录历史: [2026-11-16 (v2, revised)](../daily/2026-11-16.zh-CN.md#arxiv-2610.03713)
 
 按环境真值变化的时间尺度组织持续适应世界模型的保留与更新，将正确淘汰过时知识与灾难性遗忘区分。
-
-## EgoX: Egocentric Cross-Embodiment Manipulation with Embodiment Dreaming
-
-- [arXiv 2611.16728](https://arxiv.org/abs/2611.16728) · v1 · [最新归档](../daily/2026-11-13.zh-CN.md#arxiv-2611.16728)
-- 收录历史: [2026-11-13 (v1, new)](../daily/2026-11-13.zh-CN.md#arxiv-2611.16728)
-
-本体专用分词器与动作专家围绕共享主干，训练时预测未来观测潜变量。
 
 ## Rethinking Actions: Continuity-Aware Priors for World-Model Planning
 

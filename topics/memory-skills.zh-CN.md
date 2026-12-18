@@ -2,7 +2,91 @@
 
 [English](memory-skills.md) | [简体中文](memory-skills.zh-CN.md) | [所有主题](README.zh-CN.md)
 
-700 篇独立论文。以下为导航摘要；完整数值、实验限制与代码状态见每日归档。
+711 篇独立论文。以下为导航摘要；完整数值、实验限制与代码状态见每日归档。
+
+## EgoCraft: A Recipe for Turning Human Experience into Robot Skills
+
+- [arXiv 2612.29351](https://arxiv.org/abs/2612.29351) · v1 · [最新归档](../daily/2026-12-18.zh-CN.md#arxiv-2612.29351)
+- 收录历史: [2026-12-18 (v1, new)](../daily/2026-12-18.zh-CN.md#arxiv-2612.29351)
+
+研究视觉预测与动作对齐如何影响从人类第一视角数据学习机器人技能。
+
+## HERON-WorldRUA-Preview: Agentic Robots That Understand Their World Instead of Memorizing Tasks
+
+- [arXiv 2612.29099](https://arxiv.org/abs/2612.29099) · v1 · [最新归档](../daily/2026-12-18.zh-CN.md#arxiv-2612.29099)
+- 收录历史: [2026-12-18 (v1, new)](../daily/2026-12-18.zh-CN.md#arxiv-2612.29099)
+
+建立回合内几何场景模型，下发控制前拒绝无效动作，与执行中的腕部反馈和反射分开。
+
+## PEAR-Go: Learning to Use Robots Efficiently
+
+- [arXiv 2612.29072](https://arxiv.org/abs/2612.29072) · v1 · [最新归档](../daily/2026-12-18.zh-CN.md#arxiv-2612.29072)
+- 收录历史: [2026-12-18 (v1, new)](../daily/2026-12-18.zh-CN.md#arxiv-2612.29072)
+
+通过移除已完成子任务的推理和画面缩短上下文，并提高训练效率。
+
+## Native-RUA: Learning to Use Robots Beyond Action Policies
+
+- [arXiv 2612.28879](https://arxiv.org/abs/2612.28879) · v1 · [最新归档](../daily/2026-12-18.zh-CN.md#arxiv-2612.28879)
+- 收录历史: [2026-12-18 (v1, new)](../daily/2026-12-18.zh-CN.md#arxiv-2612.28879)
+
+用观测与工具反馈训练机器人代理，而非只学习输出连续动作块。
+
+## GrimoDex: How Far Can Robot-Use Agents Reach in Cross-Embodiment Dexterous Manipulation?
+
+- [arXiv 2612.28344](https://arxiv.org/abs/2612.28344) · v1 · [最新归档](../daily/2026-12-18.zh-CN.md#arxiv-2612.28344)
+- 收录历史: [2026-12-18 (v1, new)](../daily/2026-12-18.zh-CN.md#arxiv-2612.28344)
+
+评测代理生成的可复用程序能否迁移到不同机械臂和灵巧手组合。
+
+## SuperServo: How Can Precise System 0 Empower System 2 for Robotics?
+
+- [arXiv 2612.28275](https://arxiv.org/abs/2612.28275) · v1 · [最新归档](../daily/2026-12-18.zh-CN.md#arxiv-2612.28275)
+- 收录历史: [2026-12-18 (v1, new)](../daily/2026-12-18.zh-CN.md#arxiv-2612.28275)
+
+将精确的底层伺服接入高层机器人推理。
+
+## ST-ICL: Spatiotemporal In-Context Learning from Demonstrations for Robotic Manipulation
+
+- [arXiv 2612.28200](https://arxiv.org/abs/2612.28200) · v1 · [最新归档](../daily/2026-12-18.zh-CN.md#arxiv-2612.28200)
+- 收录历史: [2026-12-18 (v1, new)](../daily/2026-12-18.zh-CN.md#arxiv-2612.28200)
+
+推理时利用示范的时空线索指导操作。
+
+## Stop Going Back and Forth: Closed-Loop Global Spatial Memory for Lifelong Object Navigation
+
+- [arXiv 2612.28129](https://arxiv.org/abs/2612.28129) · v1 · [最新归档](../daily/2026-12-18.zh-CN.md#arxiv-2612.28129)
+- 收录历史: [2026-12-18 (v1, new)](../daily/2026-12-18.zh-CN.md#arxiv-2612.28129)
+
+用持久空间记忆与闭环修正减少长期导航中的来回摇摆。
+
+## ATHENA: A Task-agnostic Harness for Embodied Navigation Agents
+
+- [arXiv 2612.27944](https://arxiv.org/abs/2612.27944) · v1 · [最新归档](../daily/2026-12-18.zh-CN.md#arxiv-2612.27944)
+- 收录历史: [2026-12-18 (v1, new)](../daily/2026-12-18.zh-CN.md#arxiv-2612.27944)
+
+用统一的精简导航框架考察不同评测配置。
+
+## Lessons, Not Gradients: Experience-Driven Learning for Robotic Agents
+
+- [arXiv 2612.27860](https://arxiv.org/abs/2612.27860) · v1 · [最新归档](../daily/2026-12-18.zh-CN.md#arxiv-2612.27860)
+- 收录历史: [2026-12-18 (v1, new)](../daily/2026-12-18.zh-CN.md#arxiv-2612.27860)
+
+让代理从视频和交互中更新文字经验，不更新模型权重。
+
+## Scaling Unattended Evolution of Robot-Use Agents in the Real World
+
+- [arXiv 2612.27471](https://arxiv.org/abs/2612.27471) · v1 · [最新归档](../daily/2026-12-18.zh-CN.md#arxiv-2612.27471)
+- 收录历史: [2026-12-18 (v1, new)](../daily/2026-12-18.zh-CN.md#arxiv-2612.27471)
+
+让一组机器人代理在无人值守练习中沉淀可复用技能和工具。
+
+## HexaShell: A Universal Harness for Robot Coding Agents in Simulation and the Real World
+
+- [arXiv 2610.23479](https://arxiv.org/abs/2610.23479) · v4 · [最新归档](../daily/2026-12-18.zh-CN.md#arxiv-2610.23479)
+- 收录历史: [2026-10-21 (v2, substantive-revision)](../daily/2026-10-21.zh-CN.md#arxiv-2610.23479) · [2026-11-05 (v3, revised)](../daily/2026-11-05.zh-CN.md#arxiv-2610.23479) · [2026-12-18 (v4, revised)](../daily/2026-12-18.zh-CN.md#arxiv-2610.23479)
+
+修订扩展跨平台评测，并用配对消融检查几何工具。
 
 ## Act to See: Evolving Articulated Memory for Vision-Language Manipulation
 
@@ -3104,13 +3188,6 @@ STARE结合场景文字与视觉语义进行自由文本物体检索，采用跨
 - 收录历史: [2026-11-03 (v1, new)](../daily/2026-11-03.zh-CN.md#arxiv-2611.00180) · [2026-11-05 (v2, revised)](../daily/2026-11-05.zh-CN.md#arxiv-2611.00180)
 
 LIFE整合持续机器人感知、记忆和行动；本次修订更新RoboBeats记忆评测与基线来源。
-
-## HexaShell: A Universal Harness for Robot Coding Agents in Simulation and the Real World
-
-- [arXiv 2610.23479](https://arxiv.org/abs/2610.23479) · v3 · [最新归档](../daily/2026-11-05.zh-CN.md#arxiv-2610.23479)
-- 收录历史: [2026-10-21 (v2, substantive-revision)](../daily/2026-10-21.zh-CN.md#arxiv-2610.23479) · [2026-11-05 (v3, revised)](../daily/2026-11-05.zh-CN.md#arxiv-2610.23479)
-
-共享14工具机器人框架，将SAM3分割与几何定位、可选短文本任务技能和薄本体适配器分开。
 
 ## Reverse to Advance: Teleoperation-Cost Effective Hard Policy Learning from Reversed Easy Tasks
 
