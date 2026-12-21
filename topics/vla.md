@@ -2,7 +2,49 @@
 
 [English](vla.md) | [简体中文](vla.zh-CN.md) | [All topics](README.md)
 
-568 unique papers. These are navigation summaries; consult the daily entries for full metrics, caveats, and code status.
+574 unique papers. These are navigation summaries; consult the daily entries for full metrics, caveats, and code status.
+
+## Flow-GRO: A Conditioned-Source Action Head for Flow-Matching Vision-Language-Action Models
+
+- [arXiv 2612.30686](https://arxiv.org/abs/2612.30686) · v1 · [Latest entry](../daily/2026-12-21.md#arxiv-2612.30686)
+- Coverage history: [2026-12-21 (v1, new)](../daily/2026-12-21.md#arxiv-2612.30686)
+
+Flow-GRO trains a context-dependent flow source by ranking candidate starts on their terminal action errors.
+
+## RoLT: Robot Learning with Text
+
+- [arXiv 2612.30082](https://arxiv.org/abs/2612.30082) · v1 · [Latest entry](../daily/2026-12-21.md#arxiv-2612.30082)
+- Coverage history: [2026-12-21 (v1, new)](../daily/2026-12-21.md#arxiv-2612.30082)
+
+RoLT makes robot actions textual by compressing trajectories and conditioning the VLM on two visual time steps.
+
+## EventVLA: Where Actions Meet the World
+
+- [arXiv 2612.29910](https://arxiv.org/abs/2612.29910) · v1 · [Latest entry](../daily/2026-12-21.md#arxiv-2612.29910)
+- Coverage history: [2026-12-21 (v1, new)](../daily/2026-12-21.md#arxiv-2612.29910)
+
+EventVLA uses the next demonstrated gripper event to supervise a spatial prediction head that is removed at inference.
+
+## DexPrism: Decoupling Demonstration Futures into Latent Anticipation and Flow Correction for Dexterous VLAs
+
+- [arXiv 2612.29869](https://arxiv.org/abs/2612.29869) · v1 · [Latest entry](../daily/2026-12-21.md#arxiv-2612.29869)
+- Coverage history: [2026-12-21 (v1, new)](../daily/2026-12-21.md#arxiv-2612.29869)
+
+DexPrism splits future demonstration information into latent anticipation and flow-based correction for dexterous VLAs.
+
+## Reasoning as a Distribution: Generative Plan Latents for Vision-Language-Action Models
+
+- [arXiv 2610.28166](https://arxiv.org/abs/2610.28166) · v3 · [Latest entry](../daily/2026-12-21.md#arxiv-2610.28166)
+- Coverage history: [2026-12-21 (v3, revised)](../daily/2026-12-21.md#arxiv-2610.28166)
+
+v3 adds a controlled causal test of plan redundancy and clarifies separate simulated and physical executor configurations.
+
+## Latency-Tolerant Cloud-Edge Collaborative Vision-Language-Action Models via Emergent Representational Specialization
+
+- [arXiv 2608.00569](https://arxiv.org/abs/2608.00569) · v4 · [Latest entry](../daily/2026-12-21.md#arxiv-2608.00569)
+- Coverage history: [2026-12-21 (v4, revised)](../daily/2026-12-21.md#arxiv-2608.00569)
+
+v4 expands shared-delay comparisons and separates hidden-state drift from downstream transmission of stale features.
 
 ## DirectAct: Action Experts Can Just Predict the Action Chunk without Denoising
 

@@ -2,7 +2,119 @@
 
 [English](memory-skills.md) | [简体中文](memory-skills.zh-CN.md) | [所有主题](README.zh-CN.md)
 
-711 篇独立论文。以下为导航摘要；完整数值、实验限制与代码状态见每日归档。
+725 篇独立论文。以下为导航摘要；完整数值、实验限制与代码状态见每日归档。
+
+## AuroRUA: Training VLMs into Open-Source Robot-Use Agents with Reflective Fine-Tuning
+
+- [arXiv 2612.31345](https://arxiv.org/abs/2612.31345) · v1 · [最新归档](../daily/2026-12-21.zh-CN.md#arxiv-2612.31345)
+- 收录历史: [2026-12-21 (v1, new)](../daily/2026-12-21.zh-CN.md#arxiv-2612.31345)
+
+AuroRUA 恢复经审计的失败状态，并用反思引导的成功回放微调机器人使用 VLM。
+
+## From Episodic to Continual Robot-Use Agents for Long-Horizon Mobile Manipulation
+
+- [arXiv 2612.31068](https://arxiv.org/abs/2612.31068) · v1 · [最新归档](../daily/2026-12-21.zh-CN.md#arxiv-2612.31068)
+- 收录历史: [2026-12-21 (v1, new)](../daily/2026-12-21.zh-CN.md#arxiv-2612.31068)
+
+移动操作的持续运行时跨顺序任务共享世界状态与有证据支持的记忆。
+
+## The Teachable Robot: Tactile process memory and structure transfer expertise via a sense of success
+
+- [arXiv 2612.30564](https://arxiv.org/abs/2612.30564) · v1 · [最新归档](../daily/2026-12-21.zh-CN.md#arxiv-2612.30564)
+- 收录历史: [2026-12-21 (v1, new)](../daily/2026-12-21.zh-CN.md#arxiv-2612.30564)
+
+该方法在固定流程图中，用学到的物理完成信号驱动接触丰富流程中的技能复用。
+
+## ReCo: Reactivating and Consolidating Skill Engrams for Continual Vision-Language-Action Learning
+
+- [arXiv 2612.30528](https://arxiv.org/abs/2612.30528) · v1 · [最新归档](../daily/2026-12-21.zh-CN.md#arxiv-2612.30528)
+- 收录历史: [2026-12-21 (v1, new)](../daily/2026-12-21.zh-CN.md#arxiv-2612.30528)
+
+ReCo 稀疏激活新旧隐藏单元并折叠成标准适配器，无需保存旧数据。
+
+## CrossMemVLA: Anchor-Event Memory Coupling for Vision-Language-Action Models
+
+- [arXiv 2612.30283](https://arxiv.org/abs/2612.30283) · v1 · [最新归档](../daily/2026-12-21.zh-CN.md#arxiv-2612.30283)
+- 收录历史: [2026-12-21 (v1, new)](../daily/2026-12-21.zh-CN.md#arxiv-2612.30283)
+
+CrossMemVLA 将视觉关键帧检索与事件状态追踪耦合，为动作生成提供条件。
+
+## Code as Policies via Geometry-Conditioned Branching and Evolution
+
+- [arXiv 2612.30258](https://arxiv.org/abs/2612.30258) · v1 · [最新归档](../daily/2026-12-21.zh-CN.md#arxiv-2612.30258)
+- 收录历史: [2026-12-21 (v1, new)](../daily/2026-12-21.zh-CN.md#arxiv-2612.30258)
+
+LOGIC 对可交互几何提出分支假设，随后用执行反馈改进程序和搜索空间。
+
+## LSM-VLM: Combining Long- and Short-Term Memory with a World Model for 3D Spatial Reasoning
+
+- [arXiv 2612.30223](https://arxiv.org/abs/2612.30223) · v1 · [最新归档](../daily/2026-12-21.zh-CN.md#arxiv-2612.30223)
+- 收录历史: [2026-12-21 (v1, new)](../daily/2026-12-21.zh-CN.md#arxiv-2612.30223)
+
+LSM-VLM 结合持久场景图和局部地图，复用真实视角以减少生成调用。
+
+## Etak: General Embodied Navigation with Evolving Associative Memory and Agentic Harness
+
+- [arXiv 2612.30218](https://arxiv.org/abs/2612.30218) · v1 · [最新归档](../daily/2026-12-21.zh-CN.md#arxiv-2612.30218)
+- 收录历史: [2026-12-21 (v1, new)](../daily/2026-12-21.zh-CN.md#arxiv-2612.30218)
+
+Etak 在免训练的运行框架中组合现成 VLM、导航模型与持续更新的关联记忆。
+
+## WorldWalker: Embodied Navigation as a Subtask for General-Purpose Agents
+
+- [arXiv 2612.30215](https://arxiv.org/abs/2612.30215) · v1 · [最新归档](../daily/2026-12-21.zh-CN.md#arxiv-2612.30215)
+- 收录历史: [2026-12-21 (v1, new)](../daily/2026-12-21.zh-CN.md#arxiv-2612.30215)
+
+WorldWalker 用闭环强化学习和蒸馏，将导航训练为通用代理的子任务。
+
+## AstraBrain-Agent: Real-Time Agentic Robotics for Concurrent Human Interaction and Standing Roles
+
+- [arXiv 2612.30173](https://arxiv.org/abs/2612.30173) · v1 · [最新归档](../daily/2026-12-21.zh-CN.md#arxiv-2612.30173)
+- 收录历史: [2026-12-21 (v1, new)](../daily/2026-12-21.zh-CN.md#arxiv-2612.30173)
+
+AstraBrain-Agent 采用双速运行时、输出归属、事件记忆和异步角色管理。
+
+## LociNav: Pose-Indexed Visual Caching and Retrieval for Iterative Object-Goal Navigation
+
+- [arXiv 2612.30051](https://arxiv.org/abs/2612.30051) · v1 · [最新归档](../daily/2026-12-21.zh-CN.md#arxiv-2612.30051)
+- 收录历史: [2026-12-21 (v1, new)](../daily/2026-12-21.zh-CN.md#arxiv-2612.30051)
+
+LociNav 在同一场景的目标改变时，按位姿和朝向检索缓存视觉特征。
+
+## R$^2$SI: Recursive Robot Self-Improvement for Generalizable Embodied Agents
+
+- [arXiv 2612.11024](https://arxiv.org/abs/2612.11024) · v2 · [最新归档](../daily/2026-12-21.zh-CN.md#arxiv-2612.11024)
+- 收录历史: [2026-12-08 (v1, new)](../daily/2026-12-08.zh-CN.md#arxiv-2612.11024) · [2026-12-21 (v2, revised)](../daily/2026-12-21.zh-CN.md#arxiv-2612.11024)
+
+v2 明确 46 种变体共享经验的设置，并加入检索示教和始终加载文本指导的分组消融。
+
+## DiMuRe: Diagnosis-Guided Multilevel Recovery for Robotic Task Execution
+
+- [arXiv 2611.04226](https://arxiv.org/abs/2611.04226) · v2 · [最新归档](../daily/2026-12-21.zh-CN.md#arxiv-2611.04226)
+- 收录历史: [2026-11-04 (v1, new)](../daily/2026-11-04.zh-CN.md#arxiv-2611.04226) · [2026-12-21 (v2, revised)](../daily/2026-12-21.zh-CN.md#arxiv-2611.04226)
+
+v2 重做诊断和恢复层级，并加入 Encore 真机及扩展仿真配对实验。
+
+## Retriever: Composing the Perception-Reasoning-Action Loop for Long-Horizon Manipulation
+
+- [arXiv 2607.17213](https://arxiv.org/abs/2607.17213) · v3 · [最新归档](../daily/2026-12-21.zh-CN.md#arxiv-2607.17213)
+- 收录历史: [2026-12-21 (v3, revised)](../daily/2026-12-21.zh-CN.md#arxiv-2607.17213)
+
+v3 扩展运行时显式流同步的说明，并用同一图中替换组件组织系统消融。
+
+## HiREx: Hierarchical Retrieval and Active Observation over Visual Memory for Embodied Exploration and Reasoning
+
+- [arXiv 2606.24068](https://arxiv.org/abs/2606.24068) · v2 · [最新归档](../daily/2026-12-21.zh-CN.md#arxiv-2606.24068)
+- 收录历史: [2026-12-21 (v2, revised)](../daily/2026-12-21.zh-CN.md#arxiv-2606.24068)
+
+v2 扩展匹配记忆与检索对照，比较检索触发探索与始终开放探索选项。
+
+## SeedPolicy: Horizon Scaling via Self-Evolving Diffusion Policy for Robot Manipulation
+
+- [arXiv 2603.05117](https://arxiv.org/abs/2603.05117) · v5 · [最新归档](../daily/2026-12-21.zh-CN.md#arxiv-2603.05117)
+- 收录历史: [2026-12-21 (v5, revised)](../daily/2026-12-21.zh-CN.md#arxiv-2603.05117)
+
+v5 增加同骨干记忆对照、更长任务，以及将循环机制迁移到 VLA 的实验。
 
 ## EgoCraft: A Recipe for Turning Human Experience into Robot Skills
 
@@ -626,13 +738,6 @@ WorldScape Policy 2.0 新增 Shell Game 记忆消融，比较短期记忆、长�
 - 收录历史: [2026-12-08 (v1, new)](../daily/2026-12-08.zh-CN.md#arxiv-2612.11705)
 
 ContactForge 为多个示教特定策略训练共享可微接触世界模型，再用想象轨迹优化各策略。
-
-## R$^2$SI: Recursive Robot Self-Improvement for Generalizable Embodied Agents
-
-- [arXiv 2612.11024](https://arxiv.org/abs/2612.11024) · v1 · [最新归档](../daily/2026-12-08.zh-CN.md#arxiv-2612.11024)
-- 收录历史: [2026-12-08 (v1, new)](../daily/2026-12-08.zh-CN.md#arxiv-2612.11024)
-
-R²SI 冻结模型权重，用递归智能体依据回合记录修改共享指令、工具和执行设置。
 
 ## W-MoE: Predictive World-Model-Grounded Routing for Residual Flow Skill Experts
 
@@ -3230,13 +3335,6 @@ ARPG按依赖关系构建MDP并局部验证，再模块化实现模拟器。
 - 收录历史: [2026-11-04 (v1, new)](../daily/2026-11-04.zh-CN.md#arxiv-2611.04867)
 
 提出 GroupAssistBench，区分事实回忆与利用分散或冲突的群组记忆开展开放式协助的能力。
-
-## DiMuRe: Diagnosis-Guided Multilevel Recovery for Robotic Task Execution
-
-- [arXiv 2611.04226](https://arxiv.org/abs/2611.04226) · v1 · [最新归档](../daily/2026-11-04.zh-CN.md#arxiv-2611.04226)
-- 收录历史: [2026-11-04 (v1, new)](../daily/2026-11-04.zh-CN.md#arxiv-2611.04226)
-
-根据失败诊断选择程序复用、预定义技能或受限VLA抓取。
 
 ## FEIJOA: Task-Driven Grounding and Execution for Mobile Manipulation
 

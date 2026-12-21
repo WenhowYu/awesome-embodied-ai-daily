@@ -2,7 +2,98 @@
 
 [English](manipulation-transfer.md) | [简体中文](manipulation-transfer.zh-CN.md) | [所有主题](README.zh-CN.md)
 
-820 篇独立论文。以下为导航摘要；完整数值、实验限制与代码状态见每日归档。
+833 篇独立论文。以下为导航摘要；完整数值、实验限制与代码状态见每日归档。
+
+## Mimic-Free Humanoid Loco-Manipulation via Agentic Reset Synthesis
+
+- [arXiv 2612.31359](https://arxiv.org/abs/2612.31359) · v1 · [最新归档](../daily/2026-12-21.zh-CN.md#arxiv-2612.31359)
+- 收录历史: [2026-12-21 (v1, new)](../daily/2026-12-21.zh-CN.md#arxiv-2612.31359)
+
+ResetBot 合成保留控制器历史的有效接触中间重置状态，在无需任务专用参考动作的条件下训练。
+
+## GFC: Geometry-First Corruption for Generative Imitation Learning
+
+- [arXiv 2612.31145](https://arxiv.org/abs/2612.31145) · v1 · [最新归档](../daily/2026-12-21.zh-CN.md#arxiv-2612.31145)
+- 收录历史: [2026-12-21 (v1, new)](../daily/2026-12-21.zh-CN.md#arxiv-2612.31145)
+
+GFC 在学习到的几何中扰动整条轨迹，而不是为各动作坐标独立采样。
+
+## Force-Aware Keypoint Policies: Visuo-Tactile Generalization for Tool-Use
+
+- [arXiv 2612.30865](https://arxiv.org/abs/2612.30865) · v1 · [最新归档](../daily/2026-12-21.zh-CN.md#arxiv-2612.30865)
+- 收录历史: [2026-12-21 (v1, new)](../daily/2026-12-21.zh-CN.md#arxiv-2612.30865)
+
+Force-Aware Keypoint Policies 融合关键点与反馈，将工具技能迁移到不同几何和柔顺性。
+
+## Grounding Partner Intent in Physical Outcomes for Cooperative Robot Support
+
+- [arXiv 2612.30770](https://arxiv.org/abs/2612.30770) · v1 · [最新归档](../daily/2026-12-21.zh-CN.md#arxiv-2612.30770)
+- 收录历史: [2026-12-21 (v1, new)](../daily/2026-12-21.zh-CN.md#arxiv-2612.30770)
+
+CoCoA 根据搭档意图和观测到的物理结果选择支撑动作，无需两机器人联合训练。
+
+## UniHand2Rob: Contact-Guided Cross-Morphology Latent Space for Unified Hand-to-Robot Dexterous Manipulation
+
+- [arXiv 2612.30212](https://arxiv.org/abs/2612.30212) · v1 · [最新归档](../daily/2026-12-21.zh-CN.md#arxiv-2612.30212)
+- 收录历史: [2026-12-21 (v1, new)](../daily/2026-12-21.zh-CN.md#arxiv-2612.30212)
+
+UniHand2Rob 将共用的物体运动与接触表示和各手型关节实现解耦。
+
+## DexSkydive: Real-Time Computer-Use Agents Steer In-Hand Manipulation through a Curve Dynamics Model
+
+- [arXiv 2612.30130](https://arxiv.org/abs/2612.30130) · v1 · [最新归档](../daily/2026-12-21.zh-CN.md#arxiv-2612.30130)
+- 收录历史: [2026-12-21 (v1, new)](../daily/2026-12-21.zh-CN.md#arxiv-2612.30130)
+
+DexSkydive 提供紧凑的动力学曲线接口，让代理控制手内操作。
+
+## TacFRS: Plug-in Flow Reversal for High-Frequency Tactile Revision of VLA Models
+
+- [arXiv 2612.30045](https://arxiv.org/abs/2612.30045) · v1 · [最新归档](../daily/2026-12-21.zh-CN.md#arxiv-2612.30045)
+- 收录历史: [2026-12-21 (v1, new)](../daily/2026-12-21.zh-CN.md#arxiv-2612.30045)
+
+TacFRS 对冻结视觉策略的动作块进行高频触觉修正。
+
+## InterHarness: Agentic Synthesis of Diverse Dexterous Humanoid Loco-Manipulation
+
+- [arXiv 2612.29980](https://arxiv.org/abs/2612.29980) · v1 · [最新归档](../daily/2026-12-21.zh-CN.md#arxiv-2612.29980)
+- 收录历史: [2026-12-21 (v1, new)](../daily/2026-12-21.zh-CN.md#arxiv-2612.29980)
+
+InterHarness 累积可复用程序和可执行检查，生成适配机器人本体的全身示教。
+
+## GeoFirst: Learning World-Consistent Geometry for Robust Robot Manipulation
+
+- [arXiv 2612.29886](https://arxiv.org/abs/2612.29886) · v1 · [最新归档](../daily/2026-12-21.zh-CN.md#arxiv-2612.29886)
+- 收录历史: [2026-12-21 (v1, new)](../daily/2026-12-21.zh-CN.md#arxiv-2612.29886)
+
+GC-WAM 以跨视角一致的度量深度取代 RGB 视频，作为主要未来监督。
+
+## PrefNBV: Learning Next-Best-View Policy from Vision-Language Model Preferences for Robotic Grasping
+
+- [arXiv 2612.29877](https://arxiv.org/abs/2612.29877) · v1 · [最新归档](../daily/2026-12-21.zh-CN.md#arxiv-2612.29877)
+- 收录历史: [2026-12-21 (v1, new)](../daily/2026-12-21.zh-CN.md#arxiv-2612.29877)
+
+PrefNBV 用离线 VLM 偏好学习面向抓取的下一视角选择。
+
+## SAM-FoundationX: An Open-Source, End-to-End Perception Pipeline for Millimetre-Accurate Zero-Shot 6-DoF Pose Estimation
+
+- [arXiv 2612.29622](https://arxiv.org/abs/2612.29622) · v1 · [最新归档](../daily/2026-12-21.zh-CN.md#arxiv-2612.29622)
+- 收录历史: [2026-12-21 (v1, new)](../daily/2026-12-21.zh-CN.md#arxiv-2612.29622)
+
+SAM-FoundationX 在机器人感知流程中结合分割与基于 CAD 的位姿估计。
+
+## ShadowMimic: Frozen Proprioceptive Dynamics for Humanoid Motion Tracking and Structured Hardware Adaptation
+
+- [arXiv 2612.29589](https://arxiv.org/abs/2612.29589) · v1 · [最新归档](../daily/2026-12-21.zh-CN.md#arxiv-2612.29589)
+- 收录历史: [2026-12-21 (v1, new)](../daily/2026-12-21.zh-CN.md#arxiv-2612.29589)
+
+ShadowMimic 用冻结的本体动力学模型辨识硬件偏差，并适配人形跟踪策略。
+
+## Hyper-Dynamic Robot Manipulation
+
+- [arXiv 2612.29536](https://arxiv.org/abs/2612.29536) · v1 · [最新归档](../daily/2026-12-21.zh-CN.md#arxiv-2612.29536)
+- 收录历史: [2026-12-21 (v1, new)](../daily/2026-12-21.zh-CN.md#arxiv-2612.29536)
+
+ExoDyn 将外部物体或协作者的动力学与机器人响应策略分开学习。
 
 ## Metamorphysics: A GPU Physics Engine for Real2Sim2Real Robotics
 

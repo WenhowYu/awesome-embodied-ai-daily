@@ -2,7 +2,63 @@
 
 [English](rl-adaptation.md) | [简体中文](rl-adaptation.zh-CN.md) | [所有主题](README.zh-CN.md)
 
-508 篇独立论文。以下为导航摘要；完整数值、实验限制与代码状态见每日归档。
+516 篇独立论文。以下为导航摘要；完整数值、实验限制与代码状态见每日归档。
+
+## ManiCycle: Closing the Loop on Policy Self-Improvement with Weight Editing
+
+- [arXiv 2612.30834](https://arxiv.org/abs/2612.30834) · v1 · [最新归档](../daily/2026-12-21.zh-CN.md#arxiv-2612.30834)
+- 收录历史: [2026-12-21 (v1, new)](../daily/2026-12-21.zh-CN.md#arxiv-2612.30834)
+
+ManiCycle 在已配置的工作站中，由代理采数据并编辑权重，闭环改进策略。
+
+## DS-GRPO: Noise-Space Adaptation of Diffusion Policies with Action-Space Verification
+
+- [arXiv 2612.30695](https://arxiv.org/abs/2612.30695) · v1 · [最新归档](../daily/2026-12-21.zh-CN.md#arxiv-2612.30695)
+- 收录历史: [2026-12-21 (v1, new)](../daily/2026-12-21.zh-CN.md#arxiv-2612.30695)
+
+DS-GRPO 通过输入噪声适配冻结扩散策略，并在动作空间评价采样结果。
+
+## CrossTTT: Cross-Embodiment Adaptation via Task-Agnostic Test-Time Training
+
+- [arXiv 2612.30624](https://arxiv.org/abs/2612.30624) · v1 · [最新归档](../daily/2026-12-21.zh-CN.md#arxiv-2612.30624)
+- 收录历史: [2026-12-21 (v1, new)](../daily/2026-12-21.zh-CN.md#arxiv-2612.30624)
+
+CrossTTT 用任务无关的运动日志适配本体表示，其余策略参数冻结。
+
+## Learning from Last-Mile Failures in Fine-Grained Robotic Manipulation
+
+- [arXiv 2612.30370](https://arxiv.org/abs/2612.30370) · v1 · [最新归档](../daily/2026-12-21.zh-CN.md#arxiv-2612.30370)
+- 收录历史: [2026-12-21 (v1, new)](../daily/2026-12-21.zh-CN.md#arxiv-2612.30370)
+
+CALM 对成功和失败动作分布做对比学习，纠正接触附近的末段误差。
+
+## Factored Q-Chunking
+
+- [arXiv 2612.30343](https://arxiv.org/abs/2612.30343) · v1 · [最新归档](../daily/2026-12-21.zh-CN.md#arxiv-2612.30343)
+- 收录历史: [2026-12-21 (v1, new)](../daily/2026-12-21.zh-CN.md#arxiv-2612.30343)
+
+Factored Q-Chunking 固定慢速关节动作并重规划快速关节，各 critic 只评分实际执行的部分。
+
+## One Advantage, Many Denoising Steps: Credit Assignment in Flow-VLA Reinforcement Learning
+
+- [arXiv 2612.30083](https://arxiv.org/abs/2612.30083) · v1 · [最新归档](../daily/2026-12-21.zh-CN.md#arxiv-2612.30083)
+- 收录历史: [2026-12-21 (v1, new)](../daily/2026-12-21.zh-CN.md#arxiv-2612.30083)
+
+该研究将动作块级 RL 优势分配到流去噪步骤，比较学习式与固定信用分配。
+
+## DiPA-WM: Diffusion Policy Adaptation with Continual World Modeling
+
+- [arXiv 2612.29789](https://arxiv.org/abs/2612.29789) · v1 · [最新归档](../daily/2026-12-21.zh-CN.md#arxiv-2612.29789)
+- 收录历史: [2026-12-21 (v1, new)](../daily/2026-12-21.zh-CN.md#arxiv-2612.29789)
+
+DiPA-WM 在离线到在线强化学习中持续联合适配世界模型与扩散策略。
+
+## Targeted Reinforcement Learning via Agentic Programmatic Exploration
+
+- [arXiv 2612.29497](https://arxiv.org/abs/2612.29497) · v1 · [最新归档](../daily/2026-12-21.zh-CN.md#arxiv-2612.29497)
+- 收录历史: [2026-12-21 (v1, new)](../daily/2026-12-21.zh-CN.md#arxiv-2612.29497)
+
+EdgeRunner 先试验程序化技能，再把强化学习分配给尚未解决的子问题。
 
 ## Flow Policy Optimization with Steerable Editing
 

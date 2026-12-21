@@ -2,7 +2,161 @@
 
 [English](world-models.md) | [简体中文](world-models.zh-CN.md) | [All topics](README.md)
 
-705 unique papers. These are navigation summaries; consult the daily entries for full metrics, caveats, and code status.
+727 unique papers. These are navigation summaries; consult the daily entries for full metrics, caveats, and code status.
+
+## Designing JEPAs for Control: Spectral Geometry and Controllable Affine Dynamics
+
+- [arXiv 2612.31136](https://arxiv.org/abs/2612.31136) · v1 · [Latest entry](../daily/2026-12-21.md#arxiv-2612.31136)
+- Coverage history: [2026-12-21 (v1, new)](../daily/2026-12-21.md#arxiv-2612.31136)
+
+This work studies how visual latent geometry and controllable affine dynamics shape JEPA planning.
+
+## ExecWorld: Sim-Ready World Modeling from Embodied Videos via Task-Execution Feedback
+
+- [arXiv 2612.31059](https://arxiv.org/abs/2612.31059) · v1 · [Latest entry](../daily/2026-12-21.md#arxiv-2612.31059)
+- Coverage history: [2026-12-21 (v1, new)](../daily/2026-12-21.md#arxiv-2612.31059)
+
+ExecWorld refines generated simulation environments using feedback from demonstrated and probing tasks.
+
+## Propagation-Aware Roll-in Training for Long-Horizon World Model Prediction
+
+- [arXiv 2612.30937](https://arxiv.org/abs/2612.30937) · v1 · [Latest entry](../daily/2026-12-21.md#arxiv-2612.30937)
+- Coverage history: [2026-12-21 (v1, new)](../daily/2026-12-21.md#arxiv-2612.30937)
+
+Roll-in training exposes a world model to states reached by its own prediction errors before further prediction.
+
+## Res-JEPA: Residual Prediction for Latent World Modeling
+
+- [arXiv 2612.30832](https://arxiv.org/abs/2612.30832) · v1 · [Latest entry](../daily/2026-12-21.md#arxiv-2612.30832)
+- Coverage history: [2026-12-21 (v1, new)](../daily/2026-12-21.md#arxiv-2612.30832)
+
+Res-JEPA predicts changes in latent state instead of reconstructing the full future representation.
+
+## Do World-Action Models Need Dense World Context? Progressive Sparse Forcing for Action DiTs
+
+- [arXiv 2612.30683](https://arxiv.org/abs/2612.30683) · v1 · [Latest entry](../daily/2026-12-21.md#arxiv-2612.30683)
+- Coverage history: [2026-12-21 (v1, new)](../daily/2026-12-21.md#arxiv-2612.30683)
+
+Progressive Sparse Forcing gradually limits the world features available to the action DiT during training.
+
+## Can Action-Free Vision Mislead World-Action Models?
+
+- [arXiv 2612.30659](https://arxiv.org/abs/2612.30659) · v1 · [Latest entry](../daily/2026-12-21.md#arxiv-2612.30659)
+- Coverage history: [2026-12-21 (v1, new)](../daily/2026-12-21.md#arxiv-2612.30659)
+
+The study separates predictive and control failures when world-action models learn from action-free video.
+
+## Solis: Streaming Unified World Models for Robotic Interaction
+
+- [arXiv 2612.30630](https://arxiv.org/abs/2612.30630) · v1 · [Latest entry](../daily/2026-12-21.md#arxiv-2612.30630)
+- Coverage history: [2026-12-21 (v1, new)](../daily/2026-12-21.md#arxiv-2612.30630)
+
+Solis jointly models observations, actions and progress values with rolling diffusion updated by new observations.
+
+## TacMimic: Tactile-Aware World Model Is All You Need for Dexterous Hand-Object Tracking Control
+
+- [arXiv 2612.30622](https://arxiv.org/abs/2612.30622) · v1 · [Latest entry](../daily/2026-12-21.md#arxiv-2612.30622)
+- Coverage history: [2026-12-21 (v1, new)](../daily/2026-12-21.md#arxiv-2612.30622)
+
+TacMimic learns a differentiable hand-object world model using tactile signals only during training.
+
+## NaviWAM: Coupled World-Action Prediction for Embodied Navigation
+
+- [arXiv 2612.30565](https://arxiv.org/abs/2612.30565) · v1 · [Latest entry](../daily/2026-12-21.md#arxiv-2612.30565)
+- Coverage history: [2026-12-21 (v1, new)](../daily/2026-12-21.md#arxiv-2612.30565)
+
+NaviWAM shares parameters between navigation trajectories and next-frame features, only executing its policy branch at deployment.
+
+## ForceWorld: A Force World Simulator with Visual and Force Feedback
+
+- [arXiv 2612.30334](https://arxiv.org/abs/2612.30334) · v1 · [Latest entry](../daily/2026-12-21.md#arxiv-2612.30334)
+- Coverage history: [2026-12-21 (v1, new)](../daily/2026-12-21.md#arxiv-2612.30334)
+
+ForceWorld jointly predicts video and external joint torque for closed-loop virtual execution.
+
+## STANCE: Contact-Routed World Models for Differentiable Humanoid Control
+
+- [arXiv 2612.30257](https://arxiv.org/abs/2612.30257) · v1 · [Latest entry](../daily/2026-12-21.md#arxiv-2612.30257)
+- Coverage history: [2026-12-21 (v1, new)](../daily/2026-12-21.md#arxiv-2612.30257)
+
+STANCE routes contact dynamics through a structured differentiable model to improve humanoid control and adaptation.
+
+## Dexterous In-Hand Reorientation via Proprioceptive World Action Model
+
+- [arXiv 2612.30207](https://arxiv.org/abs/2612.30207) · v1 · [Latest entry](../daily/2026-12-21.md#arxiv-2612.30207)
+- Coverage history: [2026-12-21 (v1, new)](../daily/2026-12-21.md#arxiv-2612.30207)
+
+PWAM couples proprioceptive object-orientation prediction and action generation for multi-axis in-hand reorientation.
+
+## Memento: Separating the Object from the Moment in Deformable Digital Twins
+
+- [arXiv 2612.29875](https://arxiv.org/abs/2612.29875) · v1 · [Latest entry](../daily/2026-12-21.md#arxiv-2612.29875)
+- Coverage history: [2026-12-21 (v1, new)](../daily/2026-12-21.md#arxiv-2612.29875)
+
+Memento separates object-invariant material from interaction-specific rest shape and contacts in a deformable digital twin.
+
+## Drift-WAM: Tailoring Video and Action Objectives for One-Step World-Action Models
+
+- [arXiv 2612.29867](https://arxiv.org/abs/2612.29867) · v1 · [Latest entry](../daily/2026-12-21.md#arxiv-2612.29867)
+- Coverage history: [2026-12-21 (v1, new)](../daily/2026-12-21.md#arxiv-2612.29867)
+
+Drift-WAM trains one-step video features against true future features and uses component-wise drifting losses for actions without a multi-step teacher.
+
+## JEPath: a world model for first-person navigation
+
+- [arXiv 2612.29746](https://arxiv.org/abs/2612.29746) · v1 · [Latest entry](../daily/2026-12-21.md#arxiv-2612.29746)
+- Coverage history: [2026-12-21 (v1, new)](../daily/2026-12-21.md#arxiv-2612.29746)
+
+JEPath trains a first-person JEPA world model for goal-image navigation under partial observability.
+
+## Action-coordinate world models for precise control from offline data
+
+- [arXiv 2612.29612](https://arxiv.org/abs/2612.29612) · v1 · [Latest entry](../daily/2026-12-21.md#arxiv-2612.29612)
+- Coverage history: [2026-12-21 (v1, new)](../daily/2026-12-21.md#arxiv-2612.29612)
+
+Action-coordinate world models learn representations in which action effects support precise goal reaching from offline data.
+
+## STAGE-WAM: Hierarchical Generative Replay for Continual Robot Learning with World Action Models
+
+- [arXiv 2612.29539](https://arxiv.org/abs/2612.29539) · v1 · [Latest entry](../daily/2026-12-21.md#arxiv-2612.29539)
+- Coverage history: [2026-12-21 (v1, new)](../daily/2026-12-21.md#arxiv-2612.29539)
+
+STAGE-WAM rehearses old skills using generated stage anchors and short rollouts from a frozen model rather than stored episodes.
+
+## Post-training World Models for Control
+
+- [arXiv 2612.29520](https://arxiv.org/abs/2612.29520) · v1 · [Latest entry](../daily/2026-12-21.md#arxiv-2612.29520)
+- Coverage history: [2026-12-21 (v1, new)](../daily/2026-12-21.md#arxiv-2612.29520)
+
+The authors post-train JEPA world models directly for downstream control rather than merely for predictive accuracy.
+
+## PhysSelf: Robots Recursively Refine Their Physical Self-Knowledge Through Self-World Reasoning
+
+- [arXiv 2612.14455](https://arxiv.org/abs/2612.14455) · v4 · [Latest entry](../daily/2026-12-21.md#arxiv-2612.14455)
+- Coverage history: [2026-12-21 (v4, revised)](../daily/2026-12-21.md#arxiv-2612.14455)
+
+v4 expands validation of load updates and separates measured state from the action that consumes it.
+
+## SplineWAM: Adaptive Action Horizons for World Action Models via B-Spline Representations
+
+- [arXiv 2609.39873](https://arxiv.org/abs/2609.39873) · v2 · [Latest entry](../daily/2026-12-21.md#arxiv-2609.39873)
+- Coverage history: [2026-12-21 (v2, revised)](../daily/2026-12-21.md#arxiv-2609.39873)
+
+v2 adds JP-RTC for asynchronous spline execution plus failure-conditioned knot-density analysis.
+
+## Honeycomb: Constant-Size Scene Memory Representation for Video World Models
+
+- [arXiv 2609.37690](https://arxiv.org/abs/2609.37690) · v3 · [Latest entry](../daily/2026-12-21.md#arxiv-2609.37690)
+- Coverage history: [2026-12-21 (v3, revised)](../daily/2026-12-21.md#arxiv-2609.37690)
+
+v3 adds equal-generator comparisons of memory representations and retention after repeated writes.
+
+## WAM4D: Fast 4D World Action Model via Spatial Register Tokens
+
+- [arXiv 2606.14048](https://arxiv.org/abs/2606.14048) · v4 · [Latest entry](../daily/2026-12-21.md#arxiv-2606.14048)
+- Coverage history: [2026-12-21 (v4, revised)](../daily/2026-12-21.md#arxiv-2606.14048)
+
+v4 expands matched geometry-versus-RGB comparisons and formalizes which tokens the action queries can access.
 
 ## MEO-WM: Multi-view Efficiency-Oriented World Model for Better Zero-Shot Robotic Planning
 

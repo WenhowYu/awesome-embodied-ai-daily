@@ -2,7 +2,119 @@
 
 [English](memory-skills.md) | [简体中文](memory-skills.zh-CN.md) | [All topics](README.md)
 
-711 unique papers. These are navigation summaries; consult the daily entries for full metrics, caveats, and code status.
+725 unique papers. These are navigation summaries; consult the daily entries for full metrics, caveats, and code status.
+
+## AuroRUA: Training VLMs into Open-Source Robot-Use Agents with Reflective Fine-Tuning
+
+- [arXiv 2612.31345](https://arxiv.org/abs/2612.31345) · v1 · [Latest entry](../daily/2026-12-21.md#arxiv-2612.31345)
+- Coverage history: [2026-12-21 (v1, new)](../daily/2026-12-21.md#arxiv-2612.31345)
+
+AuroRUA restores the audited failure state and fine-tunes a robot-use VLM on successful reflection-guided replays.
+
+## From Episodic to Continual Robot-Use Agents for Long-Horizon Mobile Manipulation
+
+- [arXiv 2612.31068](https://arxiv.org/abs/2612.31068) · v1 · [Latest entry](../daily/2026-12-21.md#arxiv-2612.31068)
+- Coverage history: [2026-12-21 (v1, new)](../daily/2026-12-21.md#arxiv-2612.31068)
+
+A persistent mobile manipulation runtime shares world state and keeps evidence-backed memories across sequential tasks.
+
+## The Teachable Robot: Tactile process memory and structure transfer expertise via a sense of success
+
+- [arXiv 2612.30564](https://arxiv.org/abs/2612.30564) · v1 · [Latest entry](../daily/2026-12-21.md#arxiv-2612.30564)
+- Coverage history: [2026-12-21 (v1, new)](../daily/2026-12-21.md#arxiv-2612.30564)
+
+The Teachable Robot ties reusable contact-rich process skills to learned physical completion signals in a fixed process graph.
+
+## ReCo: Reactivating and Consolidating Skill Engrams for Continual Vision-Language-Action Learning
+
+- [arXiv 2612.30528](https://arxiv.org/abs/2612.30528) · v1 · [Latest entry](../daily/2026-12-21.md#arxiv-2612.30528)
+- Coverage history: [2026-12-21 (v1, new)](../daily/2026-12-21.md#arxiv-2612.30528)
+
+ReCo reactivates a sparse set of old and new hidden units and folds them into a standard adapter without storing previous data.
+
+## CrossMemVLA: Anchor-Event Memory Coupling for Vision-Language-Action Models
+
+- [arXiv 2612.30283](https://arxiv.org/abs/2612.30283) · v1 · [Latest entry](../daily/2026-12-21.md#arxiv-2612.30283)
+- Coverage history: [2026-12-21 (v1, new)](../daily/2026-12-21.md#arxiv-2612.30283)
+
+CrossMemVLA couples retrieval of visual keyframes with event-state tracking to guide action generation.
+
+## Code as Policies via Geometry-Conditioned Branching and Evolution
+
+- [arXiv 2612.30258](https://arxiv.org/abs/2612.30258) · v1 · [Latest entry](../daily/2026-12-21.md#arxiv-2612.30258)
+- Coverage history: [2026-12-21 (v1, new)](../daily/2026-12-21.md#arxiv-2612.30258)
+
+LOGIC branches over interaction geometry, then refines generated programs and search spaces with execution feedback.
+
+## LSM-VLM: Combining Long- and Short-Term Memory with a World Model for 3D Spatial Reasoning
+
+- [arXiv 2612.30223](https://arxiv.org/abs/2612.30223) · v1 · [Latest entry](../daily/2026-12-21.md#arxiv-2612.30223)
+- Coverage history: [2026-12-21 (v1, new)](../daily/2026-12-21.md#arxiv-2612.30223)
+
+LSM-VLM combines persistent scene-graph memory with a local map and reuses real views to limit rendering calls.
+
+## Etak: General Embodied Navigation with Evolving Associative Memory and Agentic Harness
+
+- [arXiv 2612.30218](https://arxiv.org/abs/2612.30218) · v1 · [Latest entry](../daily/2026-12-21.md#arxiv-2612.30218)
+- Coverage history: [2026-12-21 (v1, new)](../daily/2026-12-21.md#arxiv-2612.30218)
+
+Etak combines an off-the-shelf VLM and navigation model with evolving associative memory in a training-free harness.
+
+## WorldWalker: Embodied Navigation as a Subtask for General-Purpose Agents
+
+- [arXiv 2612.30215](https://arxiv.org/abs/2612.30215) · v1 · [Latest entry](../daily/2026-12-21.md#arxiv-2612.30215)
+- Coverage history: [2026-12-21 (v1, new)](../daily/2026-12-21.md#arxiv-2612.30215)
+
+WorldWalker trains navigation as a subtask of a general-purpose agent using closed-loop RL and distillation.
+
+## AstraBrain-Agent: Real-Time Agentic Robotics for Concurrent Human Interaction and Standing Roles
+
+- [arXiv 2612.30173](https://arxiv.org/abs/2612.30173) · v1 · [Latest entry](../daily/2026-12-21.md#arxiv-2612.30173)
+- Coverage history: [2026-12-21 (v1, new)](../daily/2026-12-21.md#arxiv-2612.30173)
+
+AstraBrain-Agent uses a dual-rate runtime with causal ownership, event-backed memory and asynchronous role management.
+
+## LociNav: Pose-Indexed Visual Caching and Retrieval for Iterative Object-Goal Navigation
+
+- [arXiv 2612.30051](https://arxiv.org/abs/2612.30051) · v1 · [Latest entry](../daily/2026-12-21.md#arxiv-2612.30051)
+- Coverage history: [2026-12-21 (v1, new)](../daily/2026-12-21.md#arxiv-2612.30051)
+
+LociNav retrieves cached visual features by pose and viewing direction when goals change within a scene.
+
+## R$^2$SI: Recursive Robot Self-Improvement for Generalizable Embodied Agents
+
+- [arXiv 2612.11024](https://arxiv.org/abs/2612.11024) · v2 · [Latest entry](../daily/2026-12-21.md#arxiv-2612.11024)
+- Coverage history: [2026-12-08 (v1, new)](../daily/2026-12-08.md#arxiv-2612.11024) · [2026-12-21 (v2, revised)](../daily/2026-12-21.md#arxiv-2612.11024)
+
+v2 clarifies shared experience reuse across 46 variants, with grouped ablations for retrieved demonstrations and always-loaded text guidance.
+
+## DiMuRe: Diagnosis-Guided Multilevel Recovery for Robotic Task Execution
+
+- [arXiv 2611.04226](https://arxiv.org/abs/2611.04226) · v2 · [Latest entry](../daily/2026-12-21.md#arxiv-2611.04226)
+- Coverage history: [2026-11-04 (v1, new)](../daily/2026-11-04.md#arxiv-2611.04226) · [2026-12-21 (v2, revised)](../daily/2026-12-21.md#arxiv-2611.04226)
+
+v2 reworks diagnosis and recovery levels and adds an Encore physical experiment plus expanded matched simulation comparisons.
+
+## Retriever: Composing the Perception-Reasoning-Action Loop for Long-Horizon Manipulation
+
+- [arXiv 2607.17213](https://arxiv.org/abs/2607.17213) · v3 · [Latest entry](../daily/2026-12-21.md#arxiv-2607.17213)
+- Coverage history: [2026-12-21 (v3, revised)](../daily/2026-12-21.md#arxiv-2607.17213)
+
+v3 expands the runtime's explicit stream synchronization and recasts system ablations as component swaps within one graph.
+
+## HiREx: Hierarchical Retrieval and Active Observation over Visual Memory for Embodied Exploration and Reasoning
+
+- [arXiv 2606.24068](https://arxiv.org/abs/2606.24068) · v2 · [Latest entry](../daily/2026-12-21.md#arxiv-2606.24068)
+- Coverage history: [2026-12-21 (v2, revised)](../daily/2026-12-21.md#arxiv-2606.24068)
+
+v2 expands matched memory and retrieval comparisons, including retrieval-triggered versus always-on exploration options.
+
+## SeedPolicy: Horizon Scaling via Self-Evolving Diffusion Policy for Robot Manipulation
+
+- [arXiv 2603.05117](https://arxiv.org/abs/2603.05117) · v5 · [Latest entry](../daily/2026-12-21.md#arxiv-2603.05117)
+- Coverage history: [2026-12-21 (v5, revised)](../daily/2026-12-21.md#arxiv-2603.05117)
+
+v5 adds same-backbone memory variants, longer tasks and a transfer of the recurrent mechanism into a VLA.
 
 ## EgoCraft: A Recipe for Turning Human Experience into Robot Skills
 
@@ -626,13 +738,6 @@ WorldScape Policy 2.0 adds a controlled Shell Game comparison of short-term and 
 - Coverage history: [2026-12-08 (v1, new)](../daily/2026-12-08.md#arxiv-2612.11705)
 
 ContactForge trains one differentiable contact-centric model across different demonstration-specific policies and optimizes each policy through imagined trajectories.
-
-## R$^2$SI: Recursive Robot Self-Improvement for Generalizable Embodied Agents
-
-- [arXiv 2612.11024](https://arxiv.org/abs/2612.11024) · v1 · [Latest entry](../daily/2026-12-08.md#arxiv-2612.11024)
-- Coverage history: [2026-12-08 (v1, new)](../daily/2026-12-08.md#arxiv-2612.11024)
-
-R²SI keeps model weights fixed while a recursion agent revises shared instructions, tools, and execution settings based on episode records.
 
 ## W-MoE: Predictive World-Model-Grounded Routing for Residual Flow Skill Experts
 
@@ -3230,13 +3335,6 @@ Multiview action-conditioned simulator with fast-video/slow-memory post-training
 - Coverage history: [2026-11-04 (v1, new)](../daily/2026-11-04.md#arxiv-2611.04867)
 
 Introduces GroupAssistBench to distinguish factual recall from open-ended assistance using distributed or conflicting group memories.
-
-## DiMuRe: Diagnosis-Guided Multilevel Recovery for Robotic Task Execution
-
-- [arXiv 2611.04226](https://arxiv.org/abs/2611.04226) · v1 · [Latest entry](../daily/2026-11-04.md#arxiv-2611.04226)
-- Coverage history: [2026-11-04 (v1, new)](../daily/2026-11-04.md#arxiv-2611.04226)
-
-Selects program reuse, predefined skills or bounded VLA grasping based on failure diagnosis.
 
 ## FEIJOA: Task-Driven Grounding and Execution for Mobile Manipulation
 

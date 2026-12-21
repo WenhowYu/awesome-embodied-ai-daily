@@ -2,7 +2,49 @@
 
 [English](vla.md) | [简体中文](vla.zh-CN.md) | [所有主题](README.zh-CN.md)
 
-568 篇独立论文。以下为导航摘要；完整数值、实验限制与代码状态见每日归档。
+574 篇独立论文。以下为导航摘要；完整数值、实验限制与代码状态见每日归档。
+
+## Flow-GRO: A Conditioned-Source Action Head for Flow-Matching Vision-Language-Action Models
+
+- [arXiv 2612.30686](https://arxiv.org/abs/2612.30686) · v1 · [最新归档](../daily/2026-12-21.zh-CN.md#arxiv-2612.30686)
+- 收录历史: [2026-12-21 (v1, new)](../daily/2026-12-21.zh-CN.md#arxiv-2612.30686)
+
+Flow-GRO 按终端动作误差排序起点候选，以训练依赖上下文的流模型源分布。
+
+## RoLT: Robot Learning with Text
+
+- [arXiv 2612.30082](https://arxiv.org/abs/2612.30082) · v1 · [最新归档](../daily/2026-12-21.zh-CN.md#arxiv-2612.30082)
+- 收录历史: [2026-12-21 (v1, new)](../daily/2026-12-21.zh-CN.md#arxiv-2612.30082)
+
+RoLT 压缩轨迹，将动作文本化，并给 VLM 输入两个时刻的视觉信息。
+
+## EventVLA: Where Actions Meet the World
+
+- [arXiv 2612.29910](https://arxiv.org/abs/2612.29910) · v1 · [最新归档](../daily/2026-12-21.zh-CN.md#arxiv-2612.29910)
+- 收录历史: [2026-12-21 (v1, new)](../daily/2026-12-21.zh-CN.md#arxiv-2612.29910)
+
+EventVLA 用下一次示教夹爪事件监督空间预测头，推理时移除该头。
+
+## DexPrism: Decoupling Demonstration Futures into Latent Anticipation and Flow Correction for Dexterous VLAs
+
+- [arXiv 2612.29869](https://arxiv.org/abs/2612.29869) · v1 · [最新归档](../daily/2026-12-21.zh-CN.md#arxiv-2612.29869)
+- 收录历史: [2026-12-21 (v1, new)](../daily/2026-12-21.zh-CN.md#arxiv-2612.29869)
+
+DexPrism 将示教未来分为潜在预判和流式纠正，用于灵巧操作 VLA。
+
+## Reasoning as a Distribution: Generative Plan Latents for Vision-Language-Action Models
+
+- [arXiv 2610.28166](https://arxiv.org/abs/2610.28166) · v3 · [最新归档](../daily/2026-12-21.zh-CN.md#arxiv-2610.28166)
+- 收录历史: [2026-12-21 (v3, revised)](../daily/2026-12-21.zh-CN.md#arxiv-2610.28166)
+
+v3 增加计划冗余的因果控制实验，并明确仿真与真机执行器是不同配置。
+
+## Latency-Tolerant Cloud-Edge Collaborative Vision-Language-Action Models via Emergent Representational Specialization
+
+- [arXiv 2608.00569](https://arxiv.org/abs/2608.00569) · v4 · [最新归档](../daily/2026-12-21.zh-CN.md#arxiv-2608.00569)
+- 收录历史: [2026-12-21 (v4, revised)](../daily/2026-12-21.zh-CN.md#arxiv-2608.00569)
+
+v4 扩展共同延迟条件的比较，并区分隐藏状态漂移与陈旧特征向动作传递的程度。
 
 ## DirectAct: Action Experts Can Just Predict the Action Chunk without Denoising
 

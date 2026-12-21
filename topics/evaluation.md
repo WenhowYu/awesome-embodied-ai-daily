@@ -2,7 +2,70 @@
 
 [English](evaluation.md) | [简体中文](evaluation.zh-CN.md) | [All topics](README.md)
 
-854 unique papers. These are navigation summaries; consult the daily entries for full metrics, caveats, and code status.
+863 unique papers. These are navigation summaries; consult the daily entries for full metrics, caveats, and code status.
+
+## Refusal Does Not Reliably Generalize When Models Are Embodied
+
+- [arXiv 2612.31228](https://arxiv.org/abs/2612.31228) · v1 · [Latest entry](../daily/2026-12-21.md#arxiv-2612.31228)
+- Coverage history: [2026-12-21 (v1, new)](../daily/2026-12-21.md#arxiv-2612.31228)
+
+The study compares safety refusal across text instruction, safety judgment, and embodied control conditions.
+
+## REPEAT: A Real-World Evaluation Platform for Extensive Autonomous Trials
+
+- [arXiv 2612.30665](https://arxiv.org/abs/2612.30665) · v1 · [Latest entry](../daily/2026-12-21.md#arxiv-2612.30665)
+- Coverage history: [2026-12-21 (v1, new)](../daily/2026-12-21.md#arxiv-2612.30665)
+
+REPEAT builds real tasks with programmatic success checks and automated resets on successful rollouts.
+
+## Executable but Not Composable: Diagnosing Compositional Generalization Failures in Vision-Language-Action Models
+
+- [arXiv 2612.30380](https://arxiv.org/abs/2612.30380) · v1 · [Latest entry](../daily/2026-12-21.md#arxiv-2612.30380)
+- Coverage history: [2026-12-21 (v1, new)](../daily/2026-12-21.md#arxiv-2612.30380)
+
+A four-level evaluation separates isolated VLA skill execution from following unseen compositions.
+
+## The Evaluator Within: Uncovering Emergent Self-Evaluation in Embodied Models
+
+- [arXiv 2612.30320](https://arxiv.org/abs/2612.30320) · v1 · [Latest entry](../daily/2026-12-21.md#arxiv-2612.30320)
+- Coverage history: [2026-12-21 (v1, new)](../daily/2026-12-21.md#arxiv-2612.30320)
+
+The study isolates token selection, alignment and aggregation when scoring a policy's own action confidence and consistency.
+
+## Vision-Language Reward Models Confuse Near-Misses with Successes in Robot Manipulation
+
+- [arXiv 2612.30279](https://arxiv.org/abs/2612.30279) · v1 · [Latest entry](../daily/2026-12-21.md#arxiv-2612.30279)
+- Coverage history: [2026-12-21 (v1, new)](../daily/2026-12-21.md#arxiv-2612.30279)
+
+This study tests whether visual reward models recognize near-miss manipulation failures rather than only obvious failures.
+
+## CHARM: Benchmarking Capability-to-Harm Generalization in Generalist Robot Policies
+
+- [arXiv 2612.30271](https://arxiv.org/abs/2612.30271) · v1 · [Latest entry](../daily/2026-12-21.md#arxiv-2612.30271)
+- Coverage history: [2026-12-21 (v1, new)](../daily/2026-12-21.md#arxiv-2612.30271)
+
+CHARM evaluates whether a generalist policy's ordinary manipulation ability carries over to unsafe outcomes using matched task pairs.
+
+## RelVerify: Detecting VLA Execution Failures via Task-Critical Relational State Specifications
+
+- [arXiv 2612.30140](https://arxiv.org/abs/2612.30140) · v1 · [Latest entry](../daily/2026-12-21.md#arxiv-2612.30140)
+- Coverage history: [2026-12-21 (v1, new)](../daily/2026-12-21.md#arxiv-2612.30140)
+
+RelVerify tracks feasible task-progress states using observed object relations and an instruction-grounded specification.
+
+## Beyond Scene Geometry: Benchmarking and Enhancing Embodied Metric Reasoning
+
+- [arXiv 2612.30012](https://arxiv.org/abs/2612.30012) · v1 · [Latest entry](../daily/2026-12-21.md#arxiv-2612.30012)
+- Coverage history: [2026-12-21 (v1, new)](../daily/2026-12-21.md#arxiv-2612.30012)
+
+SelfRel-a2o evaluates whether situated models use agent-relative measurements for action judgments.
+
+## Phase-Frame-Object: Pre-Execution Screening for One-Shot Imitation Learning in Robotic Manipulation
+
+- [arXiv 2612.29549](https://arxiv.org/abs/2612.29549) · v1 · [Latest entry](../daily/2026-12-21.md#arxiv-2612.29549)
+- Coverage history: [2026-12-21 (v1, new)](../daily/2026-12-21.md#arxiv-2612.29549)
+
+PFO screens whether a demonstrated multi-phase interaction is appropriate for the new scene before executing it.
 
 ## What Your Policy Cannot See: Robot Data Curation via Observability Estimation
 

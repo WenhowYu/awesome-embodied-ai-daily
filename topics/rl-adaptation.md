@@ -2,7 +2,63 @@
 
 [English](rl-adaptation.md) | [简体中文](rl-adaptation.zh-CN.md) | [All topics](README.md)
 
-508 unique papers. These are navigation summaries; consult the daily entries for full metrics, caveats, and code status.
+516 unique papers. These are navigation summaries; consult the daily entries for full metrics, caveats, and code status.
+
+## ManiCycle: Closing the Loop on Policy Self-Improvement with Weight Editing
+
+- [arXiv 2612.30834](https://arxiv.org/abs/2612.30834) · v1 · [Latest entry](../daily/2026-12-21.md#arxiv-2612.30834)
+- Coverage history: [2026-12-21 (v1, new)](../daily/2026-12-21.md#arxiv-2612.30834)
+
+ManiCycle closes a configured workstation's policy improvement loop with agent-collected data and weight editing.
+
+## DS-GRPO: Noise-Space Adaptation of Diffusion Policies with Action-Space Verification
+
+- [arXiv 2612.30695](https://arxiv.org/abs/2612.30695) · v1 · [Latest entry](../daily/2026-12-21.md#arxiv-2612.30695)
+- Coverage history: [2026-12-21 (v1, new)](../daily/2026-12-21.md#arxiv-2612.30695)
+
+DS-GRPO adapts a frozen diffusion policy through its input noise, judging sampled results in action space.
+
+## CrossTTT: Cross-Embodiment Adaptation via Task-Agnostic Test-Time Training
+
+- [arXiv 2612.30624](https://arxiv.org/abs/2612.30624) · v1 · [Latest entry](../daily/2026-12-21.md#arxiv-2612.30624)
+- Coverage history: [2026-12-21 (v1, new)](../daily/2026-12-21.md#arxiv-2612.30624)
+
+CrossTTT adapts an embodiment representation from task-agnostic motion logs while freezing the rest of the policy.
+
+## Learning from Last-Mile Failures in Fine-Grained Robotic Manipulation
+
+- [arXiv 2612.30370](https://arxiv.org/abs/2612.30370) · v1 · [Latest entry](../daily/2026-12-21.md#arxiv-2612.30370)
+- Coverage history: [2026-12-21 (v1, new)](../daily/2026-12-21.md#arxiv-2612.30370)
+
+CALM learns contrasting success and failure action distributions to correct errors near the moment of contact.
+
+## Factored Q-Chunking
+
+- [arXiv 2612.30343](https://arxiv.org/abs/2612.30343) · v1 · [Latest entry](../daily/2026-12-21.md#arxiv-2612.30343)
+- Coverage history: [2026-12-21 (v1, new)](../daily/2026-12-21.md#arxiv-2612.30343)
+
+Factored Q-Chunking replans fast joints while committing slow joints and scores only the executed portion of each action.
+
+## One Advantage, Many Denoising Steps: Credit Assignment in Flow-VLA Reinforcement Learning
+
+- [arXiv 2612.30083](https://arxiv.org/abs/2612.30083) · v1 · [Latest entry](../daily/2026-12-21.md#arxiv-2612.30083)
+- Coverage history: [2026-12-21 (v1, new)](../daily/2026-12-21.md#arxiv-2612.30083)
+
+This study allocates a chunk-level RL advantage to individual flow denoising steps and compares learned with fixed credit schedules.
+
+## DiPA-WM: Diffusion Policy Adaptation with Continual World Modeling
+
+- [arXiv 2612.29789](https://arxiv.org/abs/2612.29789) · v1 · [Latest entry](../daily/2026-12-21.md#arxiv-2612.29789)
+- Coverage history: [2026-12-21 (v1, new)](../daily/2026-12-21.md#arxiv-2612.29789)
+
+DiPA-WM periodically adapts a world model and diffusion policy together during offline-to-online RL.
+
+## Targeted Reinforcement Learning via Agentic Programmatic Exploration
+
+- [arXiv 2612.29497](https://arxiv.org/abs/2612.29497) · v1 · [Latest entry](../daily/2026-12-21.md#arxiv-2612.29497)
+- Coverage history: [2026-12-21 (v1, new)](../daily/2026-12-21.md#arxiv-2612.29497)
+
+EdgeRunner probes programmatic skills before committing reinforcement learning to unresolved subproblems.
 
 ## Flow Policy Optimization with Steerable Editing
 

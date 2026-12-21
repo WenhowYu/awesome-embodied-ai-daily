@@ -2,7 +2,70 @@
 
 [English](evaluation.md) | [简体中文](evaluation.zh-CN.md) | [所有主题](README.zh-CN.md)
 
-854 篇独立论文。以下为导航摘要；完整数值、实验限制与代码状态见每日归档。
+863 篇独立论文。以下为导航摘要；完整数值、实验限制与代码状态见每日归档。
+
+## Refusal Does Not Reliably Generalize When Models Are Embodied
+
+- [arXiv 2612.31228](https://arxiv.org/abs/2612.31228) · v1 · [最新归档](../daily/2026-12-21.zh-CN.md#arxiv-2612.31228)
+- 收录历史: [2026-12-21 (v1, new)](../daily/2026-12-21.zh-CN.md#arxiv-2612.31228)
+
+研究对比文本指令、安全判断与具身控制条件下的安全拒止。
+
+## REPEAT: A Real-World Evaluation Platform for Extensive Autonomous Trials
+
+- [arXiv 2612.30665](https://arxiv.org/abs/2612.30665) · v1 · [最新归档](../daily/2026-12-21.zh-CN.md#arxiv-2612.30665)
+- 收录历史: [2026-12-21 (v1, new)](../daily/2026-12-21.zh-CN.md#arxiv-2612.30665)
+
+REPEAT 搭建带程序化成功判定、成功回合可自动重置的真机任务。
+
+## Executable but Not Composable: Diagnosing Compositional Generalization Failures in Vision-Language-Action Models
+
+- [arXiv 2612.30380](https://arxiv.org/abs/2612.30380) · v1 · [最新归档](../daily/2026-12-21.zh-CN.md#arxiv-2612.30380)
+- 收录历史: [2026-12-21 (v1, new)](../daily/2026-12-21.zh-CN.md#arxiv-2612.30380)
+
+四级评测区分 VLA 单独执行技能与遵循未见组合的能力。
+
+## The Evaluator Within: Uncovering Emergent Self-Evaluation in Embodied Models
+
+- [arXiv 2612.30320](https://arxiv.org/abs/2612.30320) · v1 · [最新归档](../daily/2026-12-21.zh-CN.md#arxiv-2612.30320)
+- 收录历史: [2026-12-21 (v1, new)](../daily/2026-12-21.zh-CN.md#arxiv-2612.30320)
+
+该研究分离了策略自评时的 token 选择、动作对齐和时间聚合，利用动作信心与一致性。
+
+## Vision-Language Reward Models Confuse Near-Misses with Successes in Robot Manipulation
+
+- [arXiv 2612.30279](https://arxiv.org/abs/2612.30279) · v1 · [最新归档](../daily/2026-12-21.zh-CN.md#arxiv-2612.30279)
+- 收录历史: [2026-12-21 (v1, new)](../daily/2026-12-21.zh-CN.md#arxiv-2612.30279)
+
+此研究检验视觉奖励模型能否识别接近成功但未达标的操作失败，而不是只识别明显失败。
+
+## CHARM: Benchmarking Capability-to-Harm Generalization in Generalist Robot Policies
+
+- [arXiv 2612.30271](https://arxiv.org/abs/2612.30271) · v1 · [最新归档](../daily/2026-12-21.zh-CN.md#arxiv-2612.30271)
+- 收录历史: [2026-12-21 (v1, new)](../daily/2026-12-21.zh-CN.md#arxiv-2612.30271)
+
+CHARM 用配对任务评估通用策略的普通操作能力是否泛化到不安全结果。
+
+## RelVerify: Detecting VLA Execution Failures via Task-Critical Relational State Specifications
+
+- [arXiv 2612.30140](https://arxiv.org/abs/2612.30140) · v1 · [最新归档](../daily/2026-12-21.zh-CN.md#arxiv-2612.30140)
+- 收录历史: [2026-12-21 (v1, new)](../daily/2026-12-21.zh-CN.md#arxiv-2612.30140)
+
+RelVerify 用观测到的物体关系和指令约束跟踪可能的任务进度。
+
+## Beyond Scene Geometry: Benchmarking and Enhancing Embodied Metric Reasoning
+
+- [arXiv 2612.30012](https://arxiv.org/abs/2612.30012) · v1 · [最新归档](../daily/2026-12-21.zh-CN.md#arxiv-2612.30012)
+- 收录历史: [2026-12-21 (v1, new)](../daily/2026-12-21.zh-CN.md#arxiv-2612.30012)
+
+SelfRel-a2o 评估场景理解模型是否利用相对于代理的测量做动作判断。
+
+## Phase-Frame-Object: Pre-Execution Screening for One-Shot Imitation Learning in Robotic Manipulation
+
+- [arXiv 2612.29549](https://arxiv.org/abs/2612.29549) · v1 · [最新归档](../daily/2026-12-21.zh-CN.md#arxiv-2612.29549)
+- 收录历史: [2026-12-21 (v1, new)](../daily/2026-12-21.zh-CN.md#arxiv-2612.29549)
+
+PFO 在执行前筛查示教中的多阶段交互是否适合新场景。
 
 ## What Your Policy Cannot See: Robot Data Curation via Observability Estimation
 

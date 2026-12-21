@@ -2,7 +2,98 @@
 
 [English](manipulation-transfer.md) | [简体中文](manipulation-transfer.zh-CN.md) | [All topics](README.md)
 
-820 unique papers. These are navigation summaries; consult the daily entries for full metrics, caveats, and code status.
+833 unique papers. These are navigation summaries; consult the daily entries for full metrics, caveats, and code status.
+
+## Mimic-Free Humanoid Loco-Manipulation via Agentic Reset Synthesis
+
+- [arXiv 2612.31359](https://arxiv.org/abs/2612.31359) · v1 · [Latest entry](../daily/2026-12-21.md#arxiv-2612.31359)
+- Coverage history: [2026-12-21 (v1, new)](../daily/2026-12-21.md#arxiv-2612.31359)
+
+ResetBot synthesizes contact-valid intermediate resets preserving controller history, then trains without task-specific motion references.
+
+## GFC: Geometry-First Corruption for Generative Imitation Learning
+
+- [arXiv 2612.31145](https://arxiv.org/abs/2612.31145) · v1 · [Latest entry](../daily/2026-12-21.md#arxiv-2612.31145)
+- Coverage history: [2026-12-21 (v1, new)](../daily/2026-12-21.md#arxiv-2612.31145)
+
+GFC corrupts whole trajectories in a learned geometry instead of sampling each action coordinate independently.
+
+## Force-Aware Keypoint Policies: Visuo-Tactile Generalization for Tool-Use
+
+- [arXiv 2612.30865](https://arxiv.org/abs/2612.30865) · v1 · [Latest entry](../daily/2026-12-21.md#arxiv-2612.30865)
+- Coverage history: [2026-12-21 (v1, new)](../daily/2026-12-21.md#arxiv-2612.30865)
+
+Force-Aware Keypoint Policies combine keypoints and feedback to transfer tool-use skills across compliance and geometry changes.
+
+## Grounding Partner Intent in Physical Outcomes for Cooperative Robot Support
+
+- [arXiv 2612.30770](https://arxiv.org/abs/2612.30770) · v1 · [Latest entry](../daily/2026-12-21.md#arxiv-2612.30770)
+- Coverage history: [2026-12-21 (v1, new)](../daily/2026-12-21.md#arxiv-2612.30770)
+
+CoCoA uses a partner's intent and observed physical outcome to select object support motions without jointly training two robots.
+
+## UniHand2Rob: Contact-Guided Cross-Morphology Latent Space for Unified Hand-to-Robot Dexterous Manipulation
+
+- [arXiv 2612.30212](https://arxiv.org/abs/2612.30212) · v1 · [Latest entry](../daily/2026-12-21.md#arxiv-2612.30212)
+- Coverage history: [2026-12-21 (v1, new)](../daily/2026-12-21.md#arxiv-2612.30212)
+
+UniHand2Rob separates shared object motion and contacts from each hand's joint realization.
+
+## DexSkydive: Real-Time Computer-Use Agents Steer In-Hand Manipulation through a Curve Dynamics Model
+
+- [arXiv 2612.30130](https://arxiv.org/abs/2612.30130) · v1 · [Latest entry](../daily/2026-12-21.md#arxiv-2612.30130)
+- Coverage history: [2026-12-21 (v1, new)](../daily/2026-12-21.md#arxiv-2612.30130)
+
+DexSkydive exposes a compact dynamics-curve interface for agent-directed in-hand manipulation.
+
+## TacFRS: Plug-in Flow Reversal for High-Frequency Tactile Revision of VLA Models
+
+- [arXiv 2612.30045](https://arxiv.org/abs/2612.30045) · v1 · [Latest entry](../daily/2026-12-21.md#arxiv-2612.30045)
+- Coverage history: [2026-12-21 (v1, new)](../daily/2026-12-21.md#arxiv-2612.30045)
+
+TacFRS adds high-frequency tactile revisions to action chunks from frozen visual policies.
+
+## InterHarness: Agentic Synthesis of Diverse Dexterous Humanoid Loco-Manipulation
+
+- [arXiv 2612.29980](https://arxiv.org/abs/2612.29980) · v1 · [Latest entry](../daily/2026-12-21.md#arxiv-2612.29980)
+- Coverage history: [2026-12-21 (v1, new)](../daily/2026-12-21.md#arxiv-2612.29980)
+
+InterHarness generates embodiment-native whole-body demonstrations by accumulating reusable programs and executable checks.
+
+## GeoFirst: Learning World-Consistent Geometry for Robust Robot Manipulation
+
+- [arXiv 2612.29886](https://arxiv.org/abs/2612.29886) · v1 · [Latest entry](../daily/2026-12-21.md#arxiv-2612.29886)
+- Coverage history: [2026-12-21 (v1, new)](../daily/2026-12-21.md#arxiv-2612.29886)
+
+GC-WAM makes cross-view consistent metric depth the main future supervision instead of RGB video.
+
+## PrefNBV: Learning Next-Best-View Policy from Vision-Language Model Preferences for Robotic Grasping
+
+- [arXiv 2612.29877](https://arxiv.org/abs/2612.29877) · v1 · [Latest entry](../daily/2026-12-21.md#arxiv-2612.29877)
+- Coverage history: [2026-12-21 (v1, new)](../daily/2026-12-21.md#arxiv-2612.29877)
+
+PrefNBV learns grasp-oriented next-view selection from offline VLM preferences.
+
+## SAM-FoundationX: An Open-Source, End-to-End Perception Pipeline for Millimetre-Accurate Zero-Shot 6-DoF Pose Estimation
+
+- [arXiv 2612.29622](https://arxiv.org/abs/2612.29622) · v1 · [Latest entry](../daily/2026-12-21.md#arxiv-2612.29622)
+- Coverage history: [2026-12-21 (v1, new)](../daily/2026-12-21.md#arxiv-2612.29622)
+
+SAM-FoundationX combines segmentation and CAD-based pose estimation in a robot perception pipeline.
+
+## ShadowMimic: Frozen Proprioceptive Dynamics for Humanoid Motion Tracking and Structured Hardware Adaptation
+
+- [arXiv 2612.29589](https://arxiv.org/abs/2612.29589) · v1 · [Latest entry](../daily/2026-12-21.md#arxiv-2612.29589)
+- Coverage history: [2026-12-21 (v1, new)](../daily/2026-12-21.md#arxiv-2612.29589)
+
+ShadowMimic uses a frozen proprioceptive dynamics model to identify hardware deviations and adapt a humanoid tracker.
+
+## Hyper-Dynamic Robot Manipulation
+
+- [arXiv 2612.29536](https://arxiv.org/abs/2612.29536) · v1 · [Latest entry](../daily/2026-12-21.md#arxiv-2612.29536)
+- Coverage history: [2026-12-21 (v1, new)](../daily/2026-12-21.md#arxiv-2612.29536)
+
+ExoDyn learns external object or partner dynamics separately from the robot's response policy.
 
 ## Metamorphysics: A GPU Physics Engine for Real2Sim2Real Robotics
 
