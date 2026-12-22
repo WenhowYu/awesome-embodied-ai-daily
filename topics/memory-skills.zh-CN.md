@@ -2,7 +2,189 @@
 
 [English](memory-skills.md) | [简体中文](memory-skills.zh-CN.md) | [所有主题](README.zh-CN.md)
 
-725 篇独立论文。以下为导航摘要；完整数值、实验限制与代码状态见每日归档。
+748 篇独立论文。以下为导航摘要；完整数值、实验限制与代码状态见每日归档。
+
+## Do as SIMON Says: Agentic Self-Improving Motion Synthesis for Humanoid Robots
+
+- [arXiv 2612.35514](https://arxiv.org/abs/2612.35514) · v1 · [最新归档](../daily/2026-12-22.zh-CN.md#arxiv-2612.35514)
+- 收录历史: [2026-12-22 (v1, new)](../daily/2026-12-22.zh-CN.md#arxiv-2612.35514)
+
+SIMON 用编码代理迭代合成与改进全身动作。
+
+## Adaptability-Aware Task and Motion Planning for Reliable Execution under Uncertainty
+
+- [arXiv 2612.35510](https://arxiv.org/abs/2612.35510) · v1 · [最新归档](../daily/2026-12-22.zh-CN.md#arxiv-2612.35510)
+- 收录历史: [2026-12-22 (v1, new)](../daily/2026-12-22.zh-CN.md#arxiv-2612.35510)
+
+规划器评估候选任务与运动计划面对观测条件修复的可适应性。
+
+## Autonomous Agentic Learning of Manipulation Skills from a Single Teleoperation Demonstration
+
+- [arXiv 2612.35284](https://arxiv.org/abs/2612.35284) · v1 · [最新归档](../daily/2026-12-22.zh-CN.md#arxiv-2612.35284)
+- 收录历史: [2026-12-22 (v1, new)](../daily/2026-12-22.zh-CN.md#arxiv-2612.35284)
+
+AALS-1T 用一条遥操作示例作为代理自主技能学习的种子。
+
+## Datum: A Simple yet Surprisingly Strong Baseline for Native Robot-Use Agents
+
+- [arXiv 2612.35146](https://arxiv.org/abs/2612.35146) · v1 · [最新归档](../daily/2026-12-22.zh-CN.md#arxiv-2612.35146)
+- 收录历史: [2026-12-22 (v1, new)](../daily/2026-12-22.zh-CN.md#arxiv-2612.35146)
+
+Datum 通过监督经验及后续在线强化学习构建原生机器人使用代理。
+
+## PARIS: A Physical Agent-in-the-Loop Recursive Improvement System for High-Precision Robotic Manipulation
+
+- [arXiv 2612.34830](https://arxiv.org/abs/2612.34830) · v1 · [最新归档](../daily/2026-12-22.zh-CN.md#arxiv-2612.34830)
+- 收录历史: [2026-12-22 (v1, new)](../daily/2026-12-22.zh-CN.md#arxiv-2612.34830)
+
+PARIS 用物理代理反馈训练精密操作残差策略。
+
+## LiveRUA: Towards Real-Time, Physically Interactive Robot-Use Agents
+
+- [arXiv 2612.34811](https://arxiv.org/abs/2612.34811) · v1 · [最新归档](../daily/2026-12-22.zh-CN.md#arxiv-2612.34811)
+- 收录历史: [2026-12-22 (v1, new)](../daily/2026-12-22.zh-CN.md#arxiv-2612.34811)
+
+LiveRUA 将实时中断处理与较慢的机器人使用决策分离。
+
+## Unisis: AI Agent for Embodied Intelligence that Enables Simulation, Rendering, Synthesis, Learning, Validation, and Deployment
+
+- [arXiv 2612.34431](https://arxiv.org/abs/2612.34431) · v1 · [最新归档](../daily/2026-12-22.zh-CN.md#arxiv-2612.34431)
+- 收录历史: [2026-12-22 (v1, new)](../daily/2026-12-22.zh-CN.md#arxiv-2612.34431)
+
+Unisis 为机器人编码代理提供仿真、合成、学习和验证接口。
+
+## TreeHarness: Verified Task-Decomposed Search Trees for Experience Retrieval and a Causal Data Engine toward Recursive Self-Improvement
+
+- [arXiv 2612.34417](https://arxiv.org/abs/2612.34417) · v1 · [最新归档](../daily/2026-12-22.zh-CN.md#arxiv-2612.34417)
+- 收录历史: [2026-12-22 (v1, new)](../daily/2026-12-22.zh-CN.md#arxiv-2612.34417)
+
+TreeHarness 组合已验证的任务级搜索树，从任务分解经验学习。
+
+## A Recursive Self-Improving Harness for Training-Free Generalist Navigation
+
+- [arXiv 2612.34244](https://arxiv.org/abs/2612.34244) · v1 · [最新归档](../daily/2026-12-22.zh-CN.md#arxiv-2612.34244)
+- 收录历史: [2026-12-22 (v1, new)](../daily/2026-12-22.zh-CN.md#arxiv-2612.34244)
+
+RING-Nav 从执行经验更新导航 harness，不改变模型参数。
+
+## Same Policy, Better View: Uncertainty-Guided Viewpoint Search for Manipulation Recovery
+
+- [arXiv 2612.34207](https://arxiv.org/abs/2612.34207) · v1 · [最新归档](../daily/2026-12-22.zh-CN.md#arxiv-2612.34207)
+- 收录历史: [2026-12-22 (v1, new)](../daily/2026-12-22.zh-CN.md#arxiv-2612.34207)
+
+UGVS 在动作前搜索更好视角，操作策略保持不变。
+
+## WeaveMem: Scalable Streaming Memory with Interval Dynamics
+
+- [arXiv 2612.34096](https://arxiv.org/abs/2612.34096) · v1 · [最新归档](../daily/2026-12-22.zh-CN.md#arxiv-2612.34096)
+- 收录历史: [2026-12-22 (v1, new)](../daily/2026-12-22.zh-CN.md#arxiv-2612.34096)
+
+WeaveMem 用流式区间视觉记忆支持长期 VLA 控制。
+
+## Where Thought Meets the World: Anatomy of Embodied Agent Harnesses
+
+- [arXiv 2612.33998](https://arxiv.org/abs/2612.33998) · v1 · [最新归档](../daily/2026-12-22.zh-CN.md#arxiv-2612.33998)
+- 收录历史: [2026-12-22 (v1, new)](../daily/2026-12-22.zh-CN.md#arxiv-2612.33998)
+
+本综述分析具身代理 harness 的感知、决策、执行和反馈接口。
+
+## EmbodiMind: Advancing Physical Intelligence with Dense Learning through Bidirectional Self-Improvement
+
+- [arXiv 2612.33875](https://arxiv.org/abs/2612.33875) · v1 · [最新归档](../daily/2026-12-22.zh-CN.md#arxiv-2612.33875)
+- 收录历史: [2026-12-22 (v1, new)](../daily/2026-12-22.zh-CN.md#arxiv-2612.33875)
+
+EmbodiMind 根据仿真经验联合改进机器人代理与稠密进度评估。
+
+## Scaling Robotic Problem Solving Agents through RL in Programmable Physical Worlds
+
+- [arXiv 2612.33800](https://arxiv.org/abs/2612.33800) · v1 · [最新归档](../daily/2026-12-22.zh-CN.md#arxiv-2612.33800)
+- 收录历史: [2026-12-22 (v1, new)](../daily/2026-12-22.zh-CN.md#arxiv-2612.33800)
+
+PRIME 在可编程物理世界中用强化学习训练机器人问题求解代理。
+
+## An Empirical Study of Nonparametric Replay for Few-Shot Robot Manipulation
+
+- [arXiv 2612.33305](https://arxiv.org/abs/2612.33305) · v1 · [最新归档](../daily/2026-12-22.zh-CN.md#arxiv-2612.33305)
+- 收录历史: [2026-12-22 (v1, new)](../daily/2026-12-22.zh-CN.md#arxiv-2612.33305)
+
+非参数回放根据像素相似性检索动作，无需拟合编码器。
+
+## Free-RUA: Training-Free Robotic Manipulation via Action-Conditioned 3D Grounding
+
+- [arXiv 2612.32974](https://arxiv.org/abs/2612.32974) · v1 · [最新归档](../daily/2026-12-22.zh-CN.md#arxiv-2612.32974)
+- 收录历史: [2026-12-22 (v1, new)](../daily/2026-12-22.zh-CN.md#arxiv-2612.32974)
+
+Free-RUA 无需策略训练，按动作在 3D 中定位目标点并利用执行反馈。
+
+## InfiniRUA: Asynchronous Context Compaction for Continuous Robot Use
+
+- [arXiv 2612.32891](https://arxiv.org/abs/2612.32891) · v1 · [最新归档](../daily/2026-12-22.zh-CN.md#arxiv-2612.32891)
+- 收录历史: [2026-12-22 (v1, new)](../daily/2026-12-22.zh-CN.md#arxiv-2612.32891)
+
+InfiniRUA 通过分层历史异步压缩持续机器人使用上下文。
+
+## NeSyKC: Neurosymbolic Knowledge Compilation For Lifelong Learning Embodied Agents
+
+- [arXiv 2612.32773](https://arxiv.org/abs/2612.32773) · v1 · [最新归档](../daily/2026-12-22.zh-CN.md#arxiv-2612.32773)
+- 收录历史: [2026-12-22 (v1, new)](../daily/2026-12-22.zh-CN.md#arxiv-2612.32773)
+
+NeSyKC 将经验编译成持久规则和可复用程序。
+
+## WBC-Agent: Scaling Self-Improving Agents for Humanoid Whole-Body Control
+
+- [arXiv 2612.32725](https://arxiv.org/abs/2612.32725) · v1 · [最新归档](../daily/2026-12-22.zh-CN.md#arxiv-2612.32725)
+- 收录历史: [2026-12-22 (v1, new)](../daily/2026-12-22.zh-CN.md#arxiv-2612.32725)
+
+WBC-Agent 自主迭代全身技能程序和复用模块。
+
+## EvoDex: Unlocking Complex Dexterous Manipulation with Self-Evolving Agents
+
+- [arXiv 2612.32395](https://arxiv.org/abs/2612.32395) · v1 · [最新归档](../daily/2026-12-22.zh-CN.md#arxiv-2612.32395)
+- 收录历史: [2026-12-22 (v1, new)](../daily/2026-12-22.zh-CN.md#arxiv-2612.32395)
+
+EvoDex 通过自进化代理与物理执行反馈积累灵巧技能。
+
+## MXI-RoboICL: Geometry-Aware Embodied In-Context Learning
+
+- [arXiv 2612.31854](https://arxiv.org/abs/2612.31854) · v1 · [最新归档](../daily/2026-12-22.zh-CN.md#arxiv-2612.31854)
+- 收录历史: [2026-12-22 (v1, new)](../daily/2026-12-22.zh-CN.md#arxiv-2612.31854)
+
+MXI-RoboICL 将示教几何压缩为可移植的上下文规格。
+
+## StreamRUA: Full-Duplex Streaming Robot-Use Agents
+
+- [arXiv 2612.26902](https://arxiv.org/abs/2612.26902) · v2 · [最新归档](../daily/2026-12-22.zh-CN.md#arxiv-2612.26902)
+- 收录历史: [2026-12-17 (v1, new)](../daily/2026-12-17.zh-CN.md#arxiv-2612.26902) · [2026-12-22 (v2, revised)](../daily/2026-12-22.zh-CN.md#arxiv-2612.26902)
+
+v2 扩展实时流式执行及扰动分析，明确并行执行和规则检查。
+
+## XR-Harness: Unified Embodiment Primitives for Physical Foundation Models
+
+- [arXiv 2612.26417](https://arxiv.org/abs/2612.26417) · v2 · [最新归档](../daily/2026-12-22.zh-CN.md#arxiv-2612.26417)
+- 收录历史: [2026-12-17 (v1, new)](../daily/2026-12-17.zh-CN.md#arxiv-2612.26417) · [2026-12-22 (v2, revised)](../daily/2026-12-22.zh-CN.md#arxiv-2612.26417)
+
+v2 使用相同 XR-Harness 增加 GPT-6.3-Astra 结果。
+
+## Thinker-RSI: A Self-Improving Agentic Harness for Humanoid Robot
+
+- [arXiv 2612.18668](https://arxiv.org/abs/2612.18668) · v4 · [最新归档](../daily/2026-12-22.zh-CN.md#arxiv-2612.18668)
+- 收录历史: [2026-12-14 (v1, new)](../daily/2026-12-14.zh-CN.md#arxiv-2612.18668) · [2026-12-22 (v4, revised)](../daily/2026-12-22.zh-CN.md#arxiv-2612.18668)
+
+v4 扩展人形 harness 的审查、参考执行及相关比较。
+
+## Efficient Adaptation of Vision-Language-Action Models via Explicit Skill Memory
+
+- [arXiv 2609.39794](https://arxiv.org/abs/2609.39794) · v2 · [最新归档](../daily/2026-12-22.zh-CN.md#arxiv-2609.39794)
+- 收录历史: [2026-12-22 (v2, revised)](../daily/2026-12-22.zh-CN.md#arxiv-2609.39794)
+
+v2 大幅重组显式技能记忆及跨域 Bridge-and-Adapt 评估。
+
+## HINT: Efficient Agent-Policy Coordination with Grounded Intent Steering for Robotic Manipulation
+
+- [arXiv 2609.02653](https://arxiv.org/abs/2609.02653) · v4 · [最新归档](../daily/2026-12-22.zh-CN.md#arxiv-2609.02653)
+- 收录历史: [2026-12-22 (v4, revised)](../daily/2026-12-22.zh-CN.md#arxiv-2609.02653)
+
+v4 将 HINT 大幅修订为慢快意图管理、具身引导及事件监测。
 
 ## AuroRUA: Training VLMs into Open-Source Robot-Use Agents with Reflective Fine-Tuning
 
@@ -207,13 +389,6 @@ v5 增加同骨干记忆对照、更长任务，以及将循环机制迁移到 V
 
 将持续更新的 URDF 与进度和交互结果一起保存，用于操作关节物体。
 
-## StreamRUA: Full-Duplex Streaming Robot-Use Agents
-
-- [arXiv 2612.26902](https://arxiv.org/abs/2612.26902) · v1 · [最新归档](../daily/2026-12-17.zh-CN.md#arxiv-2612.26902)
-- 收录历史: [2026-12-17 (v1, new)](../daily/2026-12-17.zh-CN.md#arxiv-2612.26902)
-
-流式生成指令，在下发前用实时三维跟踪与机器人状态重新检查缓冲命令。
-
 ## Can Astra Guide a VLA to Solve RoboMME? A Self-Evolving Harness for Memory-Dependent Manipulation
 
 - [arXiv 2612.26742](https://arxiv.org/abs/2612.26742) · v1 · [最新归档](../daily/2026-12-17.zh-CN.md#arxiv-2612.26742)
@@ -227,13 +402,6 @@ Astra 为 GroundSG 分配控制步数与复核触发条件，更新监督经验�
 - 收录历史: [2026-12-17 (v1, new)](../daily/2026-12-17.zh-CN.md#arxiv-2612.26639)
 
 把长时任务表示为由可参数化执行技能构成的嵌套状态图。
-
-## XR-Harness: Unified Embodiment Primitives for Physical Foundation Models
-
-- [arXiv 2612.26417](https://arxiv.org/abs/2612.26417) · v1 · [最新归档](../daily/2026-12-17.zh-CN.md#arxiv-2612.26417)
-- 收录历史: [2026-12-17 (v1, new)](../daily/2026-12-17.zh-CN.md#arxiv-2612.26417)
-
-用统一具身原语串起推理、控制、验证和可撤回干预。
 
 ## EventGate: Hand-Object Interaction-Weighted Event Gating for Proactive Robotic Assistance
 
@@ -430,13 +598,6 @@ PLAMI 将子任务交给冻结 VLA，读取结构化执行证据，再选择性�
 - 收录历史: [2026-12-14 (v1, new)](../daily/2026-12-14.zh-CN.md#arxiv-2612.18693)
 
 随视频流维护持续存在的三维对象及其历史，再按问题检索时空证据供冻结多模态模型回答。
-
-## Thinker-RSI: A Self-Improving Agentic Harness for Humanoid Robot
-
-- [arXiv 2612.18668](https://arxiv.org/abs/2612.18668) · v1 · [最新归档](../daily/2026-12-14.zh-CN.md#arxiv-2612.18668)
-- 收录历史: [2026-12-14 (v1, new)](../daily/2026-12-14.zh-CN.md#arxiv-2612.18668)
-
-组合推理、异构技能与实时控制，分别维护执行框架的经验迭代和底层策略更新。
 
 ## CoGrow: Agentic Co-Evolution for Mastering Long-Horizon Tasks
 

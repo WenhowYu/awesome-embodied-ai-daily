@@ -2,7 +2,98 @@
 
 [English](rl-adaptation.md) | [简体中文](rl-adaptation.zh-CN.md) | [All topics](README.md)
 
-516 unique papers. These are navigation summaries; consult the daily entries for full metrics, caveats, and code status.
+529 unique papers. These are navigation summaries; consult the daily entries for full metrics, caveats, and code status.
+
+## Action Error Is Not Consequence: Closed-Loop Memory Allocation for Vision-Language-Action Policies
+
+- [arXiv 2612.35054](https://arxiv.org/abs/2612.35054) · v1 · [Latest entry](../daily/2026-12-22.md#arxiv-2612.35054)
+- Coverage history: [2026-12-22 (v1, new)](../daily/2026-12-22.md#arxiv-2612.35054)
+
+The study allocates memory precision by the closed-loop consequence of cue errors instead of open-loop action prediction error.
+
+## PILOT: Parallel Domain Critics for Efficient Online Multitask Reinforcement Learning across Robots
+
+- [arXiv 2612.34892](https://arxiv.org/abs/2612.34892) · v1 · [Latest entry](../daily/2026-12-22.md#arxiv-2612.34892)
+- Coverage history: [2026-12-22 (v1, new)](../daily/2026-12-22.md#arxiv-2612.34892)
+
+PILOT uses parallel domain critics to reduce heterogeneous multitask reinforcement-learning interference.
+
+## HATSUNE: Human-Reset-Aware Temporally Local Residual Policy for Online VLA Adaptation
+
+- [arXiv 2612.34118](https://arxiv.org/abs/2612.34118) · v1 · [Latest entry](../daily/2026-12-22.md#arxiv-2612.34118)
+- Coverage history: [2026-12-22 (v1, new)](../daily/2026-12-22.md#arxiv-2612.34118)
+
+HATSUNE learns focused residual corrections with autonomous local repetitions between human resets.
+
+## Twin-DAgger: Synergizing Digital Twins and Human Corrections for Efficient Robot Manipulation
+
+- [arXiv 2612.33920](https://arxiv.org/abs/2612.33920) · v1 · [Latest entry](../daily/2026-12-22.md#arxiv-2612.33920)
+- Coverage history: [2026-12-22 (v1, new)](../daily/2026-12-22.md#arxiv-2612.33920)
+
+Twin-DAgger collects failure-focused corrections using digital twins and human intervention.
+
+## Vision-Language Judges Prevent Reward Hacking in Robot Manipulation RL
+
+- [arXiv 2612.33811](https://arxiv.org/abs/2612.33811) · v1 · [Latest entry](../daily/2026-12-22.md#arxiv-2612.33811)
+- Coverage history: [2026-12-22 (v1, new)](../daily/2026-12-22.md#arxiv-2612.33811)
+
+Vision-language judges supervise reward validity during robot-policy reinforcement learning.
+
+## Train Harder, Transfer Easier: Hidden Force-Regime Coverage in Contact-Rich Bimanual Extraction
+
+- [arXiv 2612.32913](https://arxiv.org/abs/2612.32913) · v1 · [Latest entry](../daily/2026-12-22.md#arxiv-2612.32913)
+- Coverage history: [2026-12-22 (v1, new)](../daily/2026-12-22.md#arxiv-2612.32913)
+
+This study varies hidden physical resistance rather than visual diversity to examine contact-rich transfer.
+
+## Think Slow, Act Fast: Distilling Slow Frontier Agents for Dynamic Manipulation
+
+- [arXiv 2612.32909](https://arxiv.org/abs/2612.32909) · v1 · [Latest entry](../daily/2026-12-22.md#arxiv-2612.32909)
+- Coverage history: [2026-12-22 (v1, new)](../daily/2026-12-22.md#arxiv-2612.32909)
+
+TSAF distills deliberative agent rollouts into a latency-aware policy for dynamic tasks.
+
+## Targeted Trajectory Repair for Failure-Aware Demonstration Augmentation
+
+- [arXiv 2612.32777](https://arxiv.org/abs/2612.32777) · v1 · [Latest entry](../daily/2026-12-22.md#arxiv-2612.32777)
+- Coverage history: [2026-12-22 (v1, new)](../daily/2026-12-22.md#arxiv-2612.32777)
+
+TTR repairs localized failed trajectories, verifies successful repairs, then retrains with weighted demonstrations.
+
+## PACEM: A Policy-Aware Coverage Expansion Method for Iterative Self-Augmentation of Humanoid Motion Libraries
+
+- [arXiv 2612.32191](https://arxiv.org/abs/2612.32191) · v1 · [Latest entry](../daily/2026-12-22.md#arxiv-2612.32191)
+- Coverage history: [2026-12-22 (v1, new)](../daily/2026-12-22.md#arxiv-2612.32191)
+
+PACEM selects feasible challenging humanoid motions for iterative library enlargement.
+
+## Preserving Plasticity in Continual Robot Learning from Pixels with Stiefel-Constrained Optimization
+
+- [arXiv 2612.31800](https://arxiv.org/abs/2612.31800) · v1 · [Latest entry](../daily/2026-12-22.md#arxiv-2612.31800)
+- Coverage history: [2026-12-22 (v1, new)](../daily/2026-12-22.md#arxiv-2612.31800)
+
+Gram-Skewon preserves pretrained weight Gram matrices during continual learning.
+
+## Understanding Learnable Structure in Robot Learning with Epiplexity
+
+- [arXiv 2612.31631](https://arxiv.org/abs/2612.31631) · v1 · [Latest entry](../daily/2026-12-22.md#arxiv-2612.31631)
+- Coverage history: [2026-12-22 (v1, new)](../daily/2026-12-22.md#arxiv-2612.31631)
+
+Epiplexity is used to characterize what structure in robot data can be learned under finite compute.
+
+## NEEDLEWORK: Offline Rewriting of Robot Data with Verified Local Stitches
+
+- [arXiv 2610.02339](https://arxiv.org/abs/2610.02339) · v2 · [Latest entry](../daily/2026-12-22.md#arxiv-2610.02339)
+- Coverage history: [2026-12-22 (v2, revised)](../daily/2026-12-22.md#arxiv-2610.02339)
+
+v2 expands the distinction between useful and physically feasible local trajectory stitches.
+
+## SOLE-R1: Video-Language Reasoning as the Sole Reward for On-Robot Reinforcement Learning
+
+- [arXiv 2603.28730](https://arxiv.org/abs/2603.28730) · v3 · [Latest entry](../daily/2026-12-22.md#arxiv-2603.28730)
+- Coverage history: [2026-12-22 (v3, revised)](../daily/2026-12-22.md#arxiv-2603.28730)
+
+v3 expands evaluation of learned video rewards as the sole signal for zero-shot online RL.
 
 ## ManiCycle: Closing the Loop on Policy Self-Improvement with Weight Editing
 

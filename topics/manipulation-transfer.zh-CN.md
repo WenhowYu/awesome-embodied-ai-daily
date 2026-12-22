@@ -2,7 +2,84 @@
 
 [English](manipulation-transfer.md) | [简体中文](manipulation-transfer.zh-CN.md) | [所有主题](README.zh-CN.md)
 
-833 篇独立论文。以下为导航摘要；完整数值、实验限制与代码状态见每日归档。
+844 篇独立论文。以下为导航摘要；完整数值、实验限制与代码状态见每日归档。
+
+## EgoWhale: High-Throughput Ego2Robot Data Synthesis
+
+- [arXiv 2612.35170](https://arxiv.org/abs/2612.35170) · v1 · [最新归档](../daily/2026-12-22.zh-CN.md#arxiv-2612.35170)
+- 收录历史: [2026-12-22 (v1, new)](../daily/2026-12-22.zh-CN.md#arxiv-2612.35170)
+
+EgoWhale 并行执行第一视角至机器人数据合成。
+
+## A Cross-Embodiment Agent for Humanoid Loco-Manipulation
+
+- [arXiv 2612.35138](https://arxiv.org/abs/2612.35138) · v1 · [最新归档](../daily/2026-12-22.zh-CN.md#arxiv-2612.35138)
+- 收录历史: [2026-12-22 (v1, new)](../daily/2026-12-22.zh-CN.md#arxiv-2612.35138)
+
+同一代理协调仿真轮式与双足本体的移动及操作。
+
+## MirrorMan: Closing the Loop from Monocular Video to Real-Time Humanoid Imitation
+
+- [arXiv 2612.34555](https://arxiv.org/abs/2612.34555) · v1 · [最新归档](../daily/2026-12-22.zh-CN.md#arxiv-2612.34555)
+- 收录历史: [2026-12-22 (v1, new)](../daily/2026-12-22.zh-CN.md#arxiv-2612.34555)
+
+MirrorMan 将单目模仿与人形跟踪器反馈结合。
+
+## Demo2Eval: From a Single Demonstration to Faithful Real-World Robot Policy Evaluation
+
+- [arXiv 2612.33436](https://arxiv.org/abs/2612.33436) · v1 · [最新归档](../daily/2026-12-22.zh-CN.md#arxiv-2612.33436)
+- 收录历史: [2026-12-22 (v1, new)](../daily/2026-12-22.zh-CN.md#arxiv-2612.33436)
+
+Demo2Eval 从一条实体示教重建评估环境和执行动力学。
+
+## RITE: Reference Interrupts for Time-Critical Evasion in Humanoids
+
+- [arXiv 2612.33269](https://arxiv.org/abs/2612.33269) · v1 · [最新归档](../daily/2026-12-22.zh-CN.md#arxiv-2612.33269)
+- 收录历史: [2026-12-22 (v1, new)](../daily/2026-12-22.zh-CN.md#arxiv-2612.33269)
+
+RITE 研究人形在限时条件下中断当前运动以避免接触。
+
+## Movens-Live: Humanoid Full-Duplex Interaction with Concurrent Speech and Whole-Body Motion
+
+- [arXiv 2612.33213](https://arxiv.org/abs/2612.33213) · v1 · [最新归档](../daily/2026-12-22.zh-CN.md#arxiv-2612.33213)
+- 收录历史: [2026-12-22 (v1, new)](../daily/2026-12-22.zh-CN.md#arxiv-2612.33213)
+
+Movens-Live 协调人机交互中的并行语音、感知及全身运动。
+
+## Sense What You Can't See: Learning Whole-Body Representations for Collision-Aware Manipulation
+
+- [arXiv 2612.32543](https://arxiv.org/abs/2612.32543) · v1 · [最新归档](../daily/2026-12-22.zh-CN.md#arxiv-2612.32543)
+- 收录历史: [2026-12-22 (v1, new)](../daily/2026-12-22.zh-CN.md#arxiv-2612.32543)
+
+策略融合全臂近距离传感器观测与本体位置，感知相机视野外的碰撞风险。
+
+## MiroHOI: From Multi-View Human-Object Interaction to Cross-Embodiment Robot Learning
+
+- [arXiv 2612.32280](https://arxiv.org/abs/2612.32280) · v1 · [最新归档](../daily/2026-12-22.zh-CN.md#arxiv-2612.32280)
+- 收录历史: [2026-12-22 (v1, new)](../daily/2026-12-22.zh-CN.md#arxiv-2612.32280)
+
+MiroHOI 从多视角人类示教重建手、人体运动和物体交互。
+
+## CodeMotion: Agentic, Teleop-Free Humanoid Loco-Manipulation Data Generation with Human Motion Priors
+
+- [arXiv 2612.32134](https://arxiv.org/abs/2612.32134) · v1 · [最新归档](../daily/2026-12-22.zh-CN.md#arxiv-2612.32134)
+- 收录历史: [2026-12-22 (v1, new)](../daily/2026-12-22.zh-CN.md#arxiv-2612.32134)
+
+CodeMotion 用人类动作先验合成程序，生成全身操作训练轨迹。
+
+## Ego-LAM: Learning Action-Grounded Latent Actions from Egocentric Human Videos for Robot Manipulation
+
+- [arXiv 2612.32128](https://arxiv.org/abs/2612.32128) · v1 · [最新归档](../daily/2026-12-22.zh-CN.md#arxiv-2612.32128)
+- 收录历史: [2026-12-22 (v1, new)](../daily/2026-12-22.zh-CN.md#arxiv-2612.32128)
+
+Ego-LAM 利用机器人动作信息对齐第一视角人类视频的潜在运动。
+
+## Scaling Embodiments for Robot Manipulation
+
+- [arXiv 2612.31577](https://arxiv.org/abs/2612.31577) · v1 · [最新归档](../daily/2026-12-22.zh-CN.md#arxiv-2612.31577)
+- 收录历史: [2026-12-22 (v1, new)](../daily/2026-12-22.zh-CN.md#arxiv-2612.31577)
+
+CORES 将显式本体描述作为策略条件，并扩大仿真形态多样性。
 
 ## Mimic-Free Humanoid Loco-Manipulation via Agentic Reset Synthesis
 

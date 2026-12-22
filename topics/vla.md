@@ -2,7 +2,154 @@
 
 [English](vla.md) | [简体中文](vla.zh-CN.md) | [All topics](README.md)
 
-574 unique papers. These are navigation summaries; consult the daily entries for full metrics, caveats, and code status.
+595 unique papers. These are navigation summaries; consult the daily entries for full metrics, caveats, and code status.
+
+## DexWLA: Scaling Embodied Foundation Models for Agentic Dexterous Manipulation
+
+- [arXiv 2612.35449](https://arxiv.org/abs/2612.35449) · v1 · [Latest entry](../daily/2026-12-22.md#arxiv-2612.35449)
+- Coverage history: [2026-12-22 (v1, new)](../daily/2026-12-22.md#arxiv-2612.35449)
+
+DexWLA integrates dexterous low-level interaction with an agentic system for interruption and task orchestration.
+
+## When Visual Signals Fade: Detecting Failures in Vision-Language-Action Models
+
+- [arXiv 2612.35168](https://arxiv.org/abs/2612.35168) · v1 · [Latest entry](../daily/2026-12-22.md#arxiv-2612.35168)
+- Coverage history: [2026-12-22 (v1, new)](../daily/2026-12-22.md#arxiv-2612.35168)
+
+VSD detects execution failure from reduced visual influence on VLA action queries.
+
+## Self-Fulfilling Views: Robot Policies Act Where They Look, Not on What They See
+
+- [arXiv 2612.35085](https://arxiv.org/abs/2612.35085) · v1 · [Latest entry](../daily/2026-12-22.md#arxiv-2612.35085)
+- Coverage history: [2026-12-22 (v1, new)](../daily/2026-12-22.md#arxiv-2612.35085)
+
+The study tests whether a robot policy follows its own viewing choices rather than updated visual evidence.
+
+## DyFlow: Learning Motion-aware Representations for Vision-Language-Action Flow Policies
+
+- [arXiv 2612.35065](https://arxiv.org/abs/2612.35065) · v1 · [Latest entry](../daily/2026-12-22.md#arxiv-2612.35065)
+- Coverage history: [2026-12-22 (v1, new)](../daily/2026-12-22.md#arxiv-2612.35065)
+
+DyFlow learns motion-aware representations for flow-based VLA action generation.
+
+## QH Align: Pre-Adaptation Selection of Vision Language Action Models via First-Step Noise-Representation Alignment
+
+- [arXiv 2612.34418](https://arxiv.org/abs/2612.34418) · v1 · [Latest entry](../daily/2026-12-22.md#arxiv-2612.34418)
+- Coverage history: [2026-12-22 (v1, new)](../daily/2026-12-22.md#arxiv-2612.34418)
+
+QH Align ranks pretrained VLA bases before adaptation using early noise-representation alignment.
+
+## AfterImage: Object-Grounded Attention for Vision-Language-Action Policies
+
+- [arXiv 2612.34384](https://arxiv.org/abs/2612.34384) · v1 · [Latest entry](../daily/2026-12-22.md#arxiv-2612.34384)
+- Coverage history: [2026-12-22 (v1, new)](../daily/2026-12-22.md#arxiv-2612.34384)
+
+AfterImage reallocates visual attention toward relevant objects without increasing the overall attention budget.
+
+## StateVLA: Persistent 3D State Learning for Geometry-Grounded Vision-Language-Action Models
+
+- [arXiv 2612.34336](https://arxiv.org/abs/2612.34336) · v1 · [Latest entry](../daily/2026-12-22.md#arxiv-2612.34336)
+- Coverage history: [2026-12-22 (v1, new)](../daily/2026-12-22.md#arxiv-2612.34336)
+
+StateVLA maintains a persistent 3D state representation for geometry-grounded control.
+
+## No Single Recipe: Agentic Configuration Selection for Post-Training Vision-Language-Action Policies
+
+- [arXiv 2612.33472](https://arxiv.org/abs/2612.33472) · v1 · [Latest entry](../daily/2026-12-22.md#arxiv-2612.33472)
+- Coverage history: [2026-12-22 (v1, new)](../daily/2026-12-22.md#arxiv-2612.33472)
+
+CHEF selects task-specific adaptation configurations using an agent and short probes.
+
+## WeavePace: Multiscale Wavelet Flow for Adaptive Action Pacing in Vision-Language-Action Models
+
+- [arXiv 2612.33332](https://arxiv.org/abs/2612.33332) · v1 · [Latest entry](../daily/2026-12-22.md#arxiv-2612.33332)
+- Coverage history: [2026-12-22 (v1, new)](../daily/2026-12-22.md#arxiv-2612.33332)
+
+WeavePace refines action timing and multiscale action components during flow generation.
+
+## MatVLA: Material Knowledge to Action in Vision-Language-Action Models
+
+- [arXiv 2612.33271](https://arxiv.org/abs/2612.33271) · v1 · [Latest entry](../daily/2026-12-22.md#arxiv-2612.33271)
+- Coverage history: [2026-12-22 (v1, new)](../daily/2026-12-22.md#arxiv-2612.33271)
+
+MatVLA turns estimated material properties into action constraints for an unchanged policy.
+
+## NoteVLA: Vision Language Models That Take Notes for Non-Markovian Manipulation Tasks
+
+- [arXiv 2612.33253](https://arxiv.org/abs/2612.33253) · v1 · [Latest entry](../daily/2026-12-22.md#arxiv-2612.33253)
+- Coverage history: [2026-12-22 (v1, new)](../daily/2026-12-22.md#arxiv-2612.33253)
+
+NoteVLA uses structured language notes and short-horizon object histories, with optional test-time note correction.
+
+## Intent-Aware Selective Correction for Frozen Vision-Language-Action Policies
+
+- [arXiv 2612.32977](https://arxiv.org/abs/2612.32977) · v1 · [Latest entry](../daily/2026-12-22.md#arxiv-2612.32977)
+- Coverage history: [2026-12-22 (v1, new)](../daily/2026-12-22.md#arxiv-2612.32977)
+
+Intent-aware correction selectively modifies a frozen VLA when observations and task intent indicate a mismatch.
+
+## TARGET-VLA: Mask-Guided Visual Retrieval for Robotic Manipulation
+
+- [arXiv 2612.32937](https://arxiv.org/abs/2612.32937) · v1 · [Latest entry](../daily/2026-12-22.md#arxiv-2612.32937)
+- Coverage history: [2026-12-22 (v1, new)](../daily/2026-12-22.md#arxiv-2612.32937)
+
+TARGET-VLA retrieves task-relevant visual evidence using mask-guided queries.
+
+## A2-VLA: Ambiguity-Awareness for Vision-Language-Action Policies
+
+- [arXiv 2612.32655](https://arxiv.org/abs/2612.32655) · v1 · [Latest entry](../daily/2026-12-22.md#arxiv-2612.32655)
+- Coverage history: [2026-12-22 (v1, new)](../daily/2026-12-22.md#arxiv-2612.32655)
+
+A2-VLA conditions manipulation on inferred ambiguity without task-specific VLA fine-tuning.
+
+## Counterfactual Recoverability of Frozen Vision-Language-Action Policies under Delayed Language Instructions
+
+- [arXiv 2612.32650](https://arxiv.org/abs/2612.32650) · v1 · [Latest entry](../daily/2026-12-22.md#arxiv-2612.32650)
+- Coverage history: [2026-12-22 (v1, new)](../daily/2026-12-22.md#arxiv-2612.32650)
+
+Counterfactual action chunks test whether a frozen VLA can act on late-arriving language under deadline constraints.
+
+## Instruction Following or Behavior Selection? An Empirical Study of $π_{0.5}$ on LIBERO
+
+- [arXiv 2612.32277](https://arxiv.org/abs/2612.32277) · v1 · [Latest entry](../daily/2026-12-22.md#arxiv-2612.32277)
+- Coverage history: [2026-12-22 (v1, new)](../daily/2026-12-22.md#arxiv-2612.32277)
+
+The study changes instructions and scenes during execution to distinguish language following from visually driven behavior selection.
+
+## ShiftBack: Coordinated Spatial and Visual Correction for Imitation-Learned Robot Manipulation
+
+- [arXiv 2612.32225](https://arxiv.org/abs/2612.32225) · v1 · [Latest entry](../daily/2026-12-22.md#arxiv-2612.32225)
+- Coverage history: [2026-12-22 (v1, new)](../daily/2026-12-22.md#arxiv-2612.32225)
+
+ShiftBack coordinates spatial and visual corrections to reuse imitation policies in shifted layouts.
+
+## Which Embodied Reasoning Fields Matter? An Intervention-Guided Compact Textual Interface for VLAs
+
+- [arXiv 2612.32213](https://arxiv.org/abs/2612.32213) · v1 · [Latest entry](../daily/2026-12-22.md#arxiv-2612.32213)
+- Coverage history: [2026-12-22 (v1, new)](../daily/2026-12-22.md#arxiv-2612.32213)
+
+SparseSpec uses intervention-selected textual reasoning fields and verifies reused phrases with current observations.
+
+## Same Objective, Different Moments: Residual-Guided Temporal Resampling for VLA Continuation
+
+- [arXiv 2612.32184](https://arxiv.org/abs/2612.32184) · v1 · [Latest entry](../daily/2026-12-22.md#arxiv-2612.32184)
+- Coverage history: [2026-12-22 (v1, new)](../daily/2026-12-22.md#arxiv-2612.32184)
+
+ReTime reallocates continuation training toward temporal regions with high prediction residuals.
+
+## Canonical Observation Pretraining for Visuomotor Control
+
+- [arXiv 2612.31736](https://arxiv.org/abs/2612.31736) · v1 · [Latest entry](../daily/2026-12-22.md#arxiv-2612.31736)
+- Coverage history: [2026-12-22 (v1, new)](../daily/2026-12-22.md#arxiv-2612.31736)
+
+Canonical observation pretraining learns viewpoint-stable visual features for control.
+
+## Empowering Vision-Language-Action Models to Respond to Visual Evidence
+
+- [arXiv 2601.16667](https://arxiv.org/abs/2601.16667) · v4 · [Latest entry](../daily/2026-12-22.md#arxiv-2601.16667)
+- Coverage history: [2026-12-22 (v4, revised)](../daily/2026-12-22.md#arxiv-2601.16667)
+
+v4 expands the experimental protocol and visual-evidence intervention analyses.
 
 ## Flow-GRO: A Conditioned-Source Action Head for Flow-Matching Vision-Language-Action Models
 

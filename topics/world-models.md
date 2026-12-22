@@ -2,7 +2,161 @@
 
 [English](world-models.md) | [简体中文](world-models.zh-CN.md) | [All topics](README.md)
 
-727 unique papers. These are navigation summaries; consult the daily entries for full metrics, caveats, and code status.
+749 unique papers. These are navigation summaries; consult the daily entries for full metrics, caveats, and code status.
+
+## CPAR: Current-Anchored Future Prediction with Progressive Action Refinement for World Action Models
+
+- [arXiv 2612.35237](https://arxiv.org/abs/2612.35237) · v1 · [Latest entry](../daily/2026-12-22.md#arxiv-2612.35237)
+- Coverage history: [2026-12-22 (v1, new)](../daily/2026-12-22.md#arxiv-2612.35237)
+
+CPAR anchors future features in current observations and progressively refines action generation.
+
+## DR-JEPA: Dead Reckoning with JEPA World Models for Long-Horizon Manipulation under Unreliable Vision
+
+- [arXiv 2612.35193](https://arxiv.org/abs/2612.35193) · v1 · [Latest entry](../daily/2026-12-22.md#arxiv-2612.35193)
+- Coverage history: [2026-12-22 (v1, new)](../daily/2026-12-22.md#arxiv-2612.35193)
+
+DR-JEPA uses latent dead reckoning and visual updates for control under intermittent observations.
+
+## REARVIEW: A Memory-Augmented World-Action Model with Key-Moment Lookahead for Humanoid Whole-Body Manipulation
+
+- [arXiv 2612.35153](https://arxiv.org/abs/2612.35153) · v1 · [Latest entry](../daily/2026-12-22.md#arxiv-2612.35153)
+- Coverage history: [2026-12-22 (v1, new)](../daily/2026-12-22.md#arxiv-2612.35153)
+
+REARVIEW combines memory with asynchronous key-moment future prediction for humanoid manipulation.
+
+## FoCo-WAM: Force-Enhanced Counterfactual World Action Models for LLM-Based Robot Agents
+
+- [arXiv 2612.34891](https://arxiv.org/abs/2612.34891) · v1 · [Latest entry](../daily/2026-12-22.md#arxiv-2612.34891)
+- Coverage history: [2026-12-22 (v1, new)](../daily/2026-12-22.md#arxiv-2612.34891)
+
+FoCo-WAM predicts forces as well as visual consequences of agent-proposed candidate actions.
+
+## Third-Person Imitation without Paired Data via Grounded Subtasks and a Stage-Level World Model
+
+- [arXiv 2612.34746](https://arxiv.org/abs/2612.34746) · v1 · [Latest entry](../daily/2026-12-22.md#arxiv-2612.34746)
+- Coverage history: [2026-12-22 (v1, new)](../daily/2026-12-22.md#arxiv-2612.34746)
+
+SSB-WM imitates third-person demonstrations through grounded subtasks and stage-level world prediction.
+
+## PLATO: A Unified World-State Representation for VLA Perception and Prediction
+
+- [arXiv 2612.34276](https://arxiv.org/abs/2612.34276) · v1 · [Latest entry](../daily/2026-12-22.md#arxiv-2612.34276)
+- Coverage history: [2026-12-22 (v1, new)](../daily/2026-12-22.md#arxiv-2612.34276)
+
+PLATO trains a unified world-state representation from explicit physical state inputs and targets.
+
+## Rehearsal: Scalable World Model-Based Reinforcement Learning for Embodied Intelligence
+
+- [arXiv 2612.34257](https://arxiv.org/abs/2612.34257) · v1 · [Latest entry](../daily/2026-12-22.md#arxiv-2612.34257)
+- Coverage history: [2026-12-22 (v1, new)](../daily/2026-12-22.md#arxiv-2612.34257)
+
+Rehearsal scales imagined rollouts for world-model-based robot policy improvement.
+
+## Distilling World Understanding from Video Generators for Robot Control
+
+- [arXiv 2612.34092](https://arxiv.org/abs/2612.34092) · v1 · [Latest entry](../daily/2026-12-22.md#arxiv-2612.34092)
+- Coverage history: [2026-12-22 (v1, new)](../daily/2026-12-22.md#arxiv-2612.34092)
+
+KRUG distills world features from a video generator using the same action queries for teacher and student.
+
+## CoSiT: Construct, Simulate, and Transfer for Real-to-Sim-to-Real Robot Manipulation
+
+- [arXiv 2612.34071](https://arxiv.org/abs/2612.34071) · v1 · [Latest entry](../daily/2026-12-22.md#arxiv-2612.34071)
+- Coverage history: [2026-12-22 (v1, new)](../daily/2026-12-22.md#arxiv-2612.34071)
+
+CoSiT creates simulation trials from real observations and transfers experience records back to a fixed agent.
+
+## Boosting Compositional Generalization in VLAs with World Understanding from JEPA
+
+- [arXiv 2612.33834](https://arxiv.org/abs/2612.33834) · v1 · [Latest entry](../daily/2026-12-22.md#arxiv-2612.33834)
+- Coverage history: [2026-12-22 (v1, new)](../daily/2026-12-22.md#arxiv-2612.33834)
+
+JEPA features directly condition the VLA action expert to support compositional control.
+
+## Democritus: Hierarchical Semantic Post-Training for World-Action Models
+
+- [arXiv 2612.33364](https://arxiv.org/abs/2612.33364) · v1 · [Latest entry](../daily/2026-12-22.md#arxiv-2612.33364)
+- Coverage history: [2026-12-22 (v1, new)](../daily/2026-12-22.md#arxiv-2612.33364)
+
+Democritus applies hierarchical semantic post-training to an existing world-action model.
+
+## CLEAR: Combining Scene Changes and Action Trajectories for Robot Control
+
+- [arXiv 2612.33052](https://arxiv.org/abs/2612.33052) · v1 · [Latest entry](../daily/2026-12-22.md#arxiv-2612.33052)
+- Coverage history: [2026-12-22 (v1, new)](../daily/2026-12-22.md#arxiv-2612.33052)
+
+CLEAR couples predicted scene changes with explicit action trajectories.
+
+## ChangeJEPA: Learning and Planning in the Space of Changes
+
+- [arXiv 2612.32781](https://arxiv.org/abs/2612.32781) · v1 · [Latest entry](../daily/2026-12-22.md#arxiv-2612.32781)
+- Coverage history: [2026-12-22 (v1, new)](../daily/2026-12-22.md#arxiv-2612.32781)
+
+ChangeJEPA models task-relevant image changes rather than complete future states.
+
+## How World Models Misjudge Actions: A Case Study of LeWM
+
+- [arXiv 2612.32755](https://arxiv.org/abs/2612.32755) · v1 · [Latest entry](../daily/2026-12-22.md#arxiv-2612.32755)
+- Coverage history: [2026-12-22 (v1, new)](../daily/2026-12-22.md#arxiv-2612.32755)
+
+The authors isolate endpoint scoring and other planner errors in LeWM instead of assuming the learned model is the entire bottleneck.
+
+## SlotWorld: A Fast Object-Centric World Model for Robot Learning
+
+- [arXiv 2612.32619](https://arxiv.org/abs/2612.32619) · v1 · [Latest entry](../daily/2026-12-22.md#arxiv-2612.32619)
+- Coverage history: [2026-12-22 (v1, new)](../daily/2026-12-22.md#arxiv-2612.32619)
+
+SlotWorld represents objects as slots for efficient dynamics rollout and imagined RL.
+
+## Act by Drawing: Robot Actions as Pixels for World Action Models
+
+- [arXiv 2612.32223](https://arxiv.org/abs/2612.32223) · v1 · [Latest entry](../daily/2026-12-22.md#arxiv-2612.32223)
+- Coverage history: [2026-12-22 (v1, new)](../daily/2026-12-22.md#arxiv-2612.32223)
+
+This WAM encodes actions as rendered panels to exploit video-generator representations.
+
+## I Feel How You See: A Dynamics Model for Predicting Forces and Kinematics for High-Touch Robotic Manipulation
+
+- [arXiv 2612.31969](https://arxiv.org/abs/2612.31969) · v1 · [Latest entry](../daily/2026-12-22.md#arxiv-2612.31969)
+- Coverage history: [2026-12-22 (v1, new)](../daily/2026-12-22.md#arxiv-2612.31969)
+
+The dynamics model predicts interaction forces and kinematics jointly from visual inputs.
+
+## Demystifying Cross-Domain Policy Adaptation with World Models
+
+- [arXiv 2612.31964](https://arxiv.org/abs/2612.31964) · v1 · [Latest entry](../daily/2026-12-22.md#arxiv-2612.31964)
+- Coverage history: [2026-12-22 (v1, new)](../daily/2026-12-22.md#arxiv-2612.31964)
+
+DomainADEPT uses world models during cross-domain policy adaptation.
+
+## CadenceKV: Efficient Long-Horizon Robotic World Modeling via Predictive KV Cache Offloading
+
+- [arXiv 2612.31771](https://arxiv.org/abs/2612.31771) · v1 · [Latest entry](../daily/2026-12-22.md#arxiv-2612.31771)
+- Coverage history: [2026-12-22 (v1, new)](../daily/2026-12-22.md#arxiv-2612.31771)
+
+CadenceKV offloads history keys and values using predictive scheduling.
+
+## Learning Action-Conditioned World Model through Point Trajectory Forecasting
+
+- [arXiv 2612.31674](https://arxiv.org/abs/2612.31674) · v1 · [Latest entry](../daily/2026-12-22.md#arxiv-2612.31674)
+- Coverage history: [2026-12-22 (v1, new)](../daily/2026-12-22.md#arxiv-2612.31674)
+
+This model predicts point trajectories to generate action-conditioned world observations.
+
+## AcrossWAM2.0: A Compact Adapter-Based Predictive Interface for Robot Policies
+
+- [arXiv 2612.31402](https://arxiv.org/abs/2612.31402) · v1 · [Latest entry](../daily/2026-12-22.md#arxiv-2612.31402)
+- Coverage history: [2026-12-22 (v1, new)](../daily/2026-12-22.md#arxiv-2612.31402)
+
+A compact adapter predicts policy features with residual or direct targets.
+
+## Latent Action as Intention Enables Efficient Future Imagination for World Action Models
+
+- [arXiv 2608.24882](https://arxiv.org/abs/2608.24882) · v3 · [Latest entry](../daily/2026-12-22.md#arxiv-2608.24882)
+- Coverage history: [2026-12-22 (v3, revised)](../daily/2026-12-22.md#arxiv-2608.24882)
+
+v3 expands intention-token learning and matched Fast-WAM comparisons.
 
 ## Designing JEPAs for Control: Spectral Geometry and Controllable Affine Dynamics
 

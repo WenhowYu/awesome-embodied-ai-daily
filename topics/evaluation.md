@@ -2,7 +2,84 @@
 
 [English](evaluation.md) | [简体中文](evaluation.zh-CN.md) | [All topics](README.md)
 
-863 unique papers. These are navigation summaries; consult the daily entries for full metrics, caveats, and code status.
+872 unique papers. These are navigation summaries; consult the daily entries for full metrics, caveats, and code status.
+
+## RoboVIF: Do Robots Follow What They Are Shown?
+
+- [arXiv 2612.35352](https://arxiv.org/abs/2612.35352) · v1 · [Latest entry](../daily/2026-12-22.md#arxiv-2612.35352)
+- Coverage history: [2026-12-22 (v1, new)](../daily/2026-12-22.md#arxiv-2612.35352)
+
+RoboVIF tests whether robot policies follow visual instructions rather than relying on scene cues.
+
+## SafeRobo: Real-World Data for Training Generalist Robots in Safe Manipulation
+
+- [arXiv 2612.35137](https://arxiv.org/abs/2612.35137) · v1 · [Latest entry](../daily/2026-12-22.md#arxiv-2612.35137)
+- Coverage history: [2026-12-22 (v1, new)](../daily/2026-12-22.md#arxiv-2612.35137)
+
+SafeRobo builds real-world manipulation safety data for downstream adaptation.
+
+## When Does Looking Help? Measuring Visuomotor Policies Against a Blind Floor
+
+- [arXiv 2612.34519](https://arxiv.org/abs/2612.34519) · v1 · [Latest entry](../daily/2026-12-22.md#arxiv-2612.34519)
+- Coverage history: [2026-12-22 (v1, new)](../daily/2026-12-22.md#arxiv-2612.34519)
+
+The study proposes a vision-free floor to test whether visual robustness actually aids control.
+
+## DRIBench: A Benchmark for Distributed Robot Interaction in Manipulation
+
+- [arXiv 2612.34176](https://arxiv.org/abs/2612.34176) · v1 · [Latest entry](../daily/2026-12-22.md#arxiv-2612.34176)
+- Coverage history: [2026-12-22 (v1, new)](../daily/2026-12-22.md#arxiv-2612.34176)
+
+DRIBench studies distributed robot interaction in a shared workspace rather than centralized assignment.
+
+## EmbodiGrade: Benchmarking Embodied Generalization from Lab Skills to Real-World Works
+
+- [arXiv 2612.34004](https://arxiv.org/abs/2612.34004) · v1 · [Latest entry](../daily/2026-12-22.md#arxiv-2612.34004)
+- Coverage history: [2026-12-22 (v1, new)](../daily/2026-12-22.md#arxiv-2612.34004)
+
+EmbodiGrade tests dimensions of generalization across lab skills and physical tasks.
+
+## Embodied Studio: Benchmarking Robot-Use Agents with Agent-Driven Task Generation
+
+- [arXiv 2612.33569](https://arxiv.org/abs/2612.33569) · v1 · [Latest entry](../daily/2026-12-22.md#arxiv-2612.33569)
+- Coverage history: [2026-12-22 (v1, new)](../daily/2026-12-22.md#arxiv-2612.33569)
+
+Embodied Studio generates diverse tasks and evaluates robot-use agents with a growing benchmark.
+
+## Hidden Solver Dependencies in LLM-Generated Manipulation Controllers
+
+- [arXiv 2612.32182](https://arxiv.org/abs/2612.32182) · v1 · [Latest entry](../daily/2026-12-22.md#arxiv-2612.32182)
+- Coverage history: [2026-12-22 (v1, new)](../daily/2026-12-22.md#arxiv-2612.32182)
+
+The study replaces individual IK replies to trace hidden dependencies in generated robot-control programs.
+
+## RUABench: A Real-Time Dynamic Manipulation Benchmark for Robot-Use Agents
+
+- [arXiv 2612.25287](https://arxiv.org/abs/2612.25287) · v2 · [Latest entry](../daily/2026-12-22.md#arxiv-2612.25287)
+- Coverage history: [2026-12-17 (v1, new)](../daily/2026-12-17.md#arxiv-2612.25287) · [2026-12-22 (v2, revised)](../daily/2026-12-22.md#arxiv-2612.25287)
+
+v2 expands RUABench with Astra 6.3 evaluation and additional protocol analysis.
+
+## Smoke Before Fire: Sequential VLA Failure Detection for Timely Robot-Use Agent Intervention
+
+- [arXiv 2612.24820](https://arxiv.org/abs/2612.24820) · v2 · [Latest entry](../daily/2026-12-22.md#arxiv-2612.24820)
+- Coverage history: [2026-12-16 (v1, new)](../daily/2026-12-16.md#arxiv-2612.24820) · [2026-12-22 (v2, revised)](../daily/2026-12-22.md#arxiv-2612.24820)
+
+v2 adds a strictly shared-budget closed-loop monitor and RUA takeover comparison.
+
+## RobotValues: Evaluating Household Robots When Human Values Conflict
+
+- [arXiv 2606.03312](https://arxiv.org/abs/2606.03312) · v3 · [Latest entry](../daily/2026-12-22.md#arxiv-2606.03312)
+- Coverage history: [2026-12-22 (v3, revised)](../daily/2026-12-22.md#arxiv-2606.03312)
+
+v3 expands context/persona sampling and value-taxonomy analysis, including pairwise value preference modeling.
+
+## RoboSafe: Safeguarding Embodied Agents via Executable Safety Logic
+
+- [arXiv 2512.21220](https://arxiv.org/abs/2512.21220) · v3 · [Latest entry](../daily/2026-12-22.md#arxiv-2512.21220)
+- Coverage history: [2026-12-22 (v3, revised)](../daily/2026-12-22.md#arxiv-2512.21220)
+
+v3 expands the safety-memory and executable logic framework with contextual and temporal evaluation.
 
 ## Refusal Does Not Reliably Generalize When Models Are Embodied
 
@@ -158,13 +235,6 @@ Compares clutter retrieval methods with explicit collision and drop constraints.
 
 Tests physical-agent judgment, foresight and execution under related tasks and shifts.
 
-## RUABench: A Real-Time Dynamic Manipulation Benchmark for Robot-Use Agents
-
-- [arXiv 2612.25287](https://arxiv.org/abs/2612.25287) · v1 · [Latest entry](../daily/2026-12-17.md#arxiv-2612.25287)
-- Coverage history: [2026-12-17 (v1, new)](../daily/2026-12-17.md#arxiv-2612.25287)
-
-Benchmarks robot-use agents while scenes continue evolving during inference.
-
 ## WBI-Arena: Benchmarking Humanoid Whole-Body Intelligence in Physical Interaction
 
 - [arXiv 2607.06052](https://arxiv.org/abs/2607.06052) · v2 · [Latest entry](../daily/2026-12-17.md#arxiv-2607.06052)
@@ -178,13 +248,6 @@ v2 redesigns the benchmark around force replay and goal-driven closed-loop inter
 - Coverage history: [2026-12-16 (v1, new)](../daily/2026-12-16.md#arxiv-2612.25122)
 
 RoboRSIBench separates feedback-enabled practice from blind exams with frozen experience. The exam requires an agent-declared done and a hidden physical check.
-
-## Smoke Before Fire: Sequential VLA Failure Detection for Timely Robot-Use Agent Intervention
-
-- [arXiv 2612.24820](https://arxiv.org/abs/2612.24820) · v1 · [Latest entry](../daily/2026-12-16.md#arxiv-2612.24820)
-- Coverage history: [2026-12-16 (v1, new)](../daily/2026-12-16.md#arxiv-2612.24820)
-
-ReSET accumulates persistent anomalies in ordered action chunks and resets after transient anomalies before calling a recovery agent.
 
 ## Done or Gone Wrong, at a Glance: An Online Judge for Closed-Loop Embodied Agents
 

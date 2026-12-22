@@ -2,7 +2,84 @@
 
 [English](manipulation-transfer.md) | [简体中文](manipulation-transfer.zh-CN.md) | [All topics](README.md)
 
-833 unique papers. These are navigation summaries; consult the daily entries for full metrics, caveats, and code status.
+844 unique papers. These are navigation summaries; consult the daily entries for full metrics, caveats, and code status.
+
+## EgoWhale: High-Throughput Ego2Robot Data Synthesis
+
+- [arXiv 2612.35170](https://arxiv.org/abs/2612.35170) · v1 · [Latest entry](../daily/2026-12-22.md#arxiv-2612.35170)
+- Coverage history: [2026-12-22 (v1, new)](../daily/2026-12-22.md#arxiv-2612.35170)
+
+EgoWhale parallelizes egocentric-to-robot data synthesis across episodes.
+
+## A Cross-Embodiment Agent for Humanoid Loco-Manipulation
+
+- [arXiv 2612.35138](https://arxiv.org/abs/2612.35138) · v1 · [Latest entry](../daily/2026-12-22.md#arxiv-2612.35138)
+- Coverage history: [2026-12-22 (v1, new)](../daily/2026-12-22.md#arxiv-2612.35138)
+
+A common agent coordinates locomotion and manipulation across simulated wheeled and bipedal embodiments.
+
+## MirrorMan: Closing the Loop from Monocular Video to Real-Time Humanoid Imitation
+
+- [arXiv 2612.34555](https://arxiv.org/abs/2612.34555) · v1 · [Latest entry](../daily/2026-12-22.md#arxiv-2612.34555)
+- Coverage history: [2026-12-22 (v1, new)](../daily/2026-12-22.md#arxiv-2612.34555)
+
+MirrorMan integrates monocular imitation with feedback from the humanoid tracker.
+
+## Demo2Eval: From a Single Demonstration to Faithful Real-World Robot Policy Evaluation
+
+- [arXiv 2612.33436](https://arxiv.org/abs/2612.33436) · v1 · [Latest entry](../daily/2026-12-22.md#arxiv-2612.33436)
+- Coverage history: [2026-12-22 (v1, new)](../daily/2026-12-22.md#arxiv-2612.33436)
+
+Demo2Eval reconstructs evaluation environments and execution dynamics from one physical demonstration.
+
+## RITE: Reference Interrupts for Time-Critical Evasion in Humanoids
+
+- [arXiv 2612.33269](https://arxiv.org/abs/2612.33269) · v1 · [Latest entry](../daily/2026-12-22.md#arxiv-2612.33269)
+- Coverage history: [2026-12-22 (v1, new)](../daily/2026-12-22.md#arxiv-2612.33269)
+
+RITE studies time-limited interruption of ongoing humanoid motion to avoid contact.
+
+## Movens-Live: Humanoid Full-Duplex Interaction with Concurrent Speech and Whole-Body Motion
+
+- [arXiv 2612.33213](https://arxiv.org/abs/2612.33213) · v1 · [Latest entry](../daily/2026-12-22.md#arxiv-2612.33213)
+- Coverage history: [2026-12-22 (v1, new)](../daily/2026-12-22.md#arxiv-2612.33213)
+
+Movens-Live coordinates concurrent speech, perception and whole-body motion during human interaction.
+
+## Sense What You Can't See: Learning Whole-Body Representations for Collision-Aware Manipulation
+
+- [arXiv 2612.32543](https://arxiv.org/abs/2612.32543) · v1 · [Latest entry](../daily/2026-12-22.md#arxiv-2612.32543)
+- Coverage history: [2026-12-22 (v1, new)](../daily/2026-12-22.md#arxiv-2612.32543)
+
+The policy embeds whole-arm proximity observations with body-site information to detect contact risk outside camera views.
+
+## MiroHOI: From Multi-View Human-Object Interaction to Cross-Embodiment Robot Learning
+
+- [arXiv 2612.32280](https://arxiv.org/abs/2612.32280) · v1 · [Latest entry](../daily/2026-12-22.md#arxiv-2612.32280)
+- Coverage history: [2026-12-22 (v1, new)](../daily/2026-12-22.md#arxiv-2612.32280)
+
+MiroHOI reconstructs hands, human motion and object interactions from multi-view human demonstrations.
+
+## CodeMotion: Agentic, Teleop-Free Humanoid Loco-Manipulation Data Generation with Human Motion Priors
+
+- [arXiv 2612.32134](https://arxiv.org/abs/2612.32134) · v1 · [Latest entry](../daily/2026-12-22.md#arxiv-2612.32134)
+- Coverage history: [2026-12-22 (v1, new)](../daily/2026-12-22.md#arxiv-2612.32134)
+
+CodeMotion generates humanoid training trajectories by synthesizing programs with human-motion priors.
+
+## Ego-LAM: Learning Action-Grounded Latent Actions from Egocentric Human Videos for Robot Manipulation
+
+- [arXiv 2612.32128](https://arxiv.org/abs/2612.32128) · v1 · [Latest entry](../daily/2026-12-22.md#arxiv-2612.32128)
+- Coverage history: [2026-12-22 (v1, new)](../daily/2026-12-22.md#arxiv-2612.32128)
+
+Ego-LAM grounds latent motion from egocentric human video with robot action information.
+
+## Scaling Embodiments for Robot Manipulation
+
+- [arXiv 2612.31577](https://arxiv.org/abs/2612.31577) · v1 · [Latest entry](../daily/2026-12-22.md#arxiv-2612.31577)
+- Coverage history: [2026-12-22 (v1, new)](../daily/2026-12-22.md#arxiv-2612.31577)
+
+CORES conditions a policy on explicit embodiment descriptions and scales simulated morphology diversity.
 
 ## Mimic-Free Humanoid Loco-Manipulation via Agentic Reset Synthesis
 

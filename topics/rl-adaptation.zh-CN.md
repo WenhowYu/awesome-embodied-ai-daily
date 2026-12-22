@@ -2,7 +2,98 @@
 
 [English](rl-adaptation.md) | [简体中文](rl-adaptation.zh-CN.md) | [所有主题](README.zh-CN.md)
 
-516 篇独立论文。以下为导航摘要；完整数值、实验限制与代码状态见每日归档。
+529 篇独立论文。以下为导航摘要；完整数值、实验限制与代码状态见每日归档。
+
+## Action Error Is Not Consequence: Closed-Loop Memory Allocation for Vision-Language-Action Policies
+
+- [arXiv 2612.35054](https://arxiv.org/abs/2612.35054) · v1 · [最新归档](../daily/2026-12-22.zh-CN.md#arxiv-2612.35054)
+- 收录历史: [2026-12-22 (v1, new)](../daily/2026-12-22.zh-CN.md#arxiv-2612.35054)
+
+研究按线索错误的闭环后果而不是开环动作预测误差分配记忆精度。
+
+## PILOT: Parallel Domain Critics for Efficient Online Multitask Reinforcement Learning across Robots
+
+- [arXiv 2612.34892](https://arxiv.org/abs/2612.34892) · v1 · [最新归档](../daily/2026-12-22.zh-CN.md#arxiv-2612.34892)
+- 收录历史: [2026-12-22 (v1, new)](../daily/2026-12-22.zh-CN.md#arxiv-2612.34892)
+
+PILOT 用并行领域 critic 降低异构多任务强化学习干扰。
+
+## HATSUNE: Human-Reset-Aware Temporally Local Residual Policy for Online VLA Adaptation
+
+- [arXiv 2612.34118](https://arxiv.org/abs/2612.34118) · v1 · [最新归档](../daily/2026-12-22.zh-CN.md#arxiv-2612.34118)
+- 收录历史: [2026-12-22 (v1, new)](../daily/2026-12-22.zh-CN.md#arxiv-2612.34118)
+
+HATSUNE 学习局部残差修正，在人工重置间自主重复练习。
+
+## Twin-DAgger: Synergizing Digital Twins and Human Corrections for Efficient Robot Manipulation
+
+- [arXiv 2612.33920](https://arxiv.org/abs/2612.33920) · v1 · [最新归档](../daily/2026-12-22.zh-CN.md#arxiv-2612.33920)
+- 收录历史: [2026-12-22 (v1, new)](../daily/2026-12-22.zh-CN.md#arxiv-2612.33920)
+
+Twin-DAgger 借助数字孪生与人工干预采集聚焦失败的纠正数据。
+
+## Vision-Language Judges Prevent Reward Hacking in Robot Manipulation RL
+
+- [arXiv 2612.33811](https://arxiv.org/abs/2612.33811) · v1 · [最新归档](../daily/2026-12-22.zh-CN.md#arxiv-2612.33811)
+- 收录历史: [2026-12-22 (v1, new)](../daily/2026-12-22.zh-CN.md#arxiv-2612.33811)
+
+视觉语言裁判在机器人策略强化学习中监督奖励有效性。
+
+## Train Harder, Transfer Easier: Hidden Force-Regime Coverage in Contact-Rich Bimanual Extraction
+
+- [arXiv 2612.32913](https://arxiv.org/abs/2612.32913) · v1 · [最新归档](../daily/2026-12-22.zh-CN.md#arxiv-2612.32913)
+- 收录历史: [2026-12-22 (v1, new)](../daily/2026-12-22.zh-CN.md#arxiv-2612.32913)
+
+研究改变隐含物理阻力而非视觉多样性，考察接触丰富操作迁移。
+
+## Think Slow, Act Fast: Distilling Slow Frontier Agents for Dynamic Manipulation
+
+- [arXiv 2612.32909](https://arxiv.org/abs/2612.32909) · v1 · [最新归档](../daily/2026-12-22.zh-CN.md#arxiv-2612.32909)
+- 收录历史: [2026-12-22 (v1, new)](../daily/2026-12-22.zh-CN.md#arxiv-2612.32909)
+
+TSAF 将慢速代理回合蒸馏成时延感知动态任务策略。
+
+## Targeted Trajectory Repair for Failure-Aware Demonstration Augmentation
+
+- [arXiv 2612.32777](https://arxiv.org/abs/2612.32777) · v1 · [最新归档](../daily/2026-12-22.zh-CN.md#arxiv-2612.32777)
+- 收录历史: [2026-12-22 (v1, new)](../daily/2026-12-22.zh-CN.md#arxiv-2612.32777)
+
+TTR 修复局部失败轨迹、核验成功修复，再用加权示教重训。
+
+## PACEM: A Policy-Aware Coverage Expansion Method for Iterative Self-Augmentation of Humanoid Motion Libraries
+
+- [arXiv 2612.32191](https://arxiv.org/abs/2612.32191) · v1 · [最新归档](../daily/2026-12-22.zh-CN.md#arxiv-2612.32191)
+- 收录历史: [2026-12-22 (v1, new)](../daily/2026-12-22.zh-CN.md#arxiv-2612.32191)
+
+PACEM 选择可行且有挑战的全身动作，迭代扩大动作库。
+
+## Preserving Plasticity in Continual Robot Learning from Pixels with Stiefel-Constrained Optimization
+
+- [arXiv 2612.31800](https://arxiv.org/abs/2612.31800) · v1 · [最新归档](../daily/2026-12-22.zh-CN.md#arxiv-2612.31800)
+- 收录历史: [2026-12-22 (v1, new)](../daily/2026-12-22.zh-CN.md#arxiv-2612.31800)
+
+Gram-Skewon 在持续学习中保留预训练权重 Gram 矩阵。
+
+## Understanding Learnable Structure in Robot Learning with Epiplexity
+
+- [arXiv 2612.31631](https://arxiv.org/abs/2612.31631) · v1 · [最新归档](../daily/2026-12-22.zh-CN.md#arxiv-2612.31631)
+- 收录历史: [2026-12-22 (v1, new)](../daily/2026-12-22.zh-CN.md#arxiv-2612.31631)
+
+以 epiplexity 描述机器人数据中有限算力可学到的结构。
+
+## NEEDLEWORK: Offline Rewriting of Robot Data with Verified Local Stitches
+
+- [arXiv 2610.02339](https://arxiv.org/abs/2610.02339) · v2 · [最新归档](../daily/2026-12-22.zh-CN.md#arxiv-2610.02339)
+- 收录历史: [2026-12-22 (v2, revised)](../daily/2026-12-22.zh-CN.md#arxiv-2610.02339)
+
+v2 扩展局部轨迹拼接有用性与物理可行性的区分。
+
+## SOLE-R1: Video-Language Reasoning as the Sole Reward for On-Robot Reinforcement Learning
+
+- [arXiv 2603.28730](https://arxiv.org/abs/2603.28730) · v3 · [最新归档](../daily/2026-12-22.zh-CN.md#arxiv-2603.28730)
+- 收录历史: [2026-12-22 (v3, revised)](../daily/2026-12-22.zh-CN.md#arxiv-2603.28730)
+
+v3 扩展以视频学习奖励作为唯一信号的零样本在线强化学习评测。
 
 ## ManiCycle: Closing the Loop on Policy Self-Improvement with Weight Editing
 

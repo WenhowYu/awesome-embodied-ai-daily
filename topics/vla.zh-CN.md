@@ -2,7 +2,154 @@
 
 [English](vla.md) | [简体中文](vla.zh-CN.md) | [所有主题](README.zh-CN.md)
 
-574 篇独立论文。以下为导航摘要；完整数值、实验限制与代码状态见每日归档。
+595 篇独立论文。以下为导航摘要；完整数值、实验限制与代码状态见每日归档。
+
+## DexWLA: Scaling Embodied Foundation Models for Agentic Dexterous Manipulation
+
+- [arXiv 2612.35449](https://arxiv.org/abs/2612.35449) · v1 · [最新归档](../daily/2026-12-22.zh-CN.md#arxiv-2612.35449)
+- 收录历史: [2026-12-22 (v1, new)](../daily/2026-12-22.zh-CN.md#arxiv-2612.35449)
+
+DexWLA 将灵巧低层交互与处理中断及任务编排的代理系统结合。
+
+## When Visual Signals Fade: Detecting Failures in Vision-Language-Action Models
+
+- [arXiv 2612.35168](https://arxiv.org/abs/2612.35168) · v1 · [最新归档](../daily/2026-12-22.zh-CN.md#arxiv-2612.35168)
+- 收录历史: [2026-12-22 (v1, new)](../daily/2026-12-22.zh-CN.md#arxiv-2612.35168)
+
+VSD 从视觉对 VLA 动作查询的影响减弱检测执行失败。
+
+## Self-Fulfilling Views: Robot Policies Act Where They Look, Not on What They See
+
+- [arXiv 2612.35085](https://arxiv.org/abs/2612.35085) · v1 · [最新归档](../daily/2026-12-22.zh-CN.md#arxiv-2612.35085)
+- 收录历史: [2026-12-22 (v1, new)](../daily/2026-12-22.zh-CN.md#arxiv-2612.35085)
+
+研究测试机器人策略是否依赖自身视角选择而不是更新视觉证据。
+
+## DyFlow: Learning Motion-aware Representations for Vision-Language-Action Flow Policies
+
+- [arXiv 2612.35065](https://arxiv.org/abs/2612.35065) · v1 · [最新归档](../daily/2026-12-22.zh-CN.md#arxiv-2612.35065)
+- 收录历史: [2026-12-22 (v1, new)](../daily/2026-12-22.zh-CN.md#arxiv-2612.35065)
+
+DyFlow 为流式 VLA 动作生成学习运动感知表示。
+
+## QH Align: Pre-Adaptation Selection of Vision Language Action Models via First-Step Noise-Representation Alignment
+
+- [arXiv 2612.34418](https://arxiv.org/abs/2612.34418) · v1 · [最新归档](../daily/2026-12-22.zh-CN.md#arxiv-2612.34418)
+- 收录历史: [2026-12-22 (v1, new)](../daily/2026-12-22.zh-CN.md#arxiv-2612.34418)
+
+QH Align 用早期噪声表征对齐在适配前排序预训练 VLA 骨干。
+
+## AfterImage: Object-Grounded Attention for Vision-Language-Action Policies
+
+- [arXiv 2612.34384](https://arxiv.org/abs/2612.34384) · v1 · [最新归档](../daily/2026-12-22.zh-CN.md#arxiv-2612.34384)
+- 收录历史: [2026-12-22 (v1, new)](../daily/2026-12-22.zh-CN.md#arxiv-2612.34384)
+
+AfterImage 将视觉注意分配给相关物体，不增加总体注意预算。
+
+## StateVLA: Persistent 3D State Learning for Geometry-Grounded Vision-Language-Action Models
+
+- [arXiv 2612.34336](https://arxiv.org/abs/2612.34336) · v1 · [最新归档](../daily/2026-12-22.zh-CN.md#arxiv-2612.34336)
+- 收录历史: [2026-12-22 (v1, new)](../daily/2026-12-22.zh-CN.md#arxiv-2612.34336)
+
+StateVLA 维护持久 3D 状态表征，为控制提供几何依据。
+
+## No Single Recipe: Agentic Configuration Selection for Post-Training Vision-Language-Action Policies
+
+- [arXiv 2612.33472](https://arxiv.org/abs/2612.33472) · v1 · [最新归档](../daily/2026-12-22.zh-CN.md#arxiv-2612.33472)
+- 收录历史: [2026-12-22 (v1, new)](../daily/2026-12-22.zh-CN.md#arxiv-2612.33472)
+
+CHEF 用代理和短探测选择任务专用适配配置。
+
+## WeavePace: Multiscale Wavelet Flow for Adaptive Action Pacing in Vision-Language-Action Models
+
+- [arXiv 2612.33332](https://arxiv.org/abs/2612.33332) · v1 · [最新归档](../daily/2026-12-22.zh-CN.md#arxiv-2612.33332)
+- 收录历史: [2026-12-22 (v1, new)](../daily/2026-12-22.zh-CN.md#arxiv-2612.33332)
+
+WeavePace 在流生成过程中调整动作节奏与多尺度动作分量。
+
+## MatVLA: Material Knowledge to Action in Vision-Language-Action Models
+
+- [arXiv 2612.33271](https://arxiv.org/abs/2612.33271) · v1 · [最新归档](../daily/2026-12-22.zh-CN.md#arxiv-2612.33271)
+- 收录历史: [2026-12-22 (v1, new)](../daily/2026-12-22.zh-CN.md#arxiv-2612.33271)
+
+MatVLA 将估计出的材料属性转为不改变策略本体的动作约束。
+
+## NoteVLA: Vision Language Models That Take Notes for Non-Markovian Manipulation Tasks
+
+- [arXiv 2612.33253](https://arxiv.org/abs/2612.33253) · v1 · [最新归档](../daily/2026-12-22.zh-CN.md#arxiv-2612.33253)
+- 收录历史: [2026-12-22 (v1, new)](../daily/2026-12-22.zh-CN.md#arxiv-2612.33253)
+
+NoteVLA 使用结构化语言笔记与短历史物体轨迹，并可在测试时纠正笔记。
+
+## Intent-Aware Selective Correction for Frozen Vision-Language-Action Policies
+
+- [arXiv 2612.32977](https://arxiv.org/abs/2612.32977) · v1 · [最新归档](../daily/2026-12-22.zh-CN.md#arxiv-2612.32977)
+- 收录历史: [2026-12-22 (v1, new)](../daily/2026-12-22.zh-CN.md#arxiv-2612.32977)
+
+意图感知纠正仅在观测和任务意图不匹配时修改冻结 VLA。
+
+## TARGET-VLA: Mask-Guided Visual Retrieval for Robotic Manipulation
+
+- [arXiv 2612.32937](https://arxiv.org/abs/2612.32937) · v1 · [最新归档](../daily/2026-12-22.zh-CN.md#arxiv-2612.32937)
+- 收录历史: [2026-12-22 (v1, new)](../daily/2026-12-22.zh-CN.md#arxiv-2612.32937)
+
+TARGET-VLA 用掩码引导查询检索任务相关视觉证据。
+
+## A2-VLA: Ambiguity-Awareness for Vision-Language-Action Policies
+
+- [arXiv 2612.32655](https://arxiv.org/abs/2612.32655) · v1 · [最新归档](../daily/2026-12-22.zh-CN.md#arxiv-2612.32655)
+- 收录历史: [2026-12-22 (v1, new)](../daily/2026-12-22.zh-CN.md#arxiv-2612.32655)
+
+A2-VLA 在无需任务专用 VLA 微调时，将推断出的歧义纳入操作。
+
+## Counterfactual Recoverability of Frozen Vision-Language-Action Policies under Delayed Language Instructions
+
+- [arXiv 2612.32650](https://arxiv.org/abs/2612.32650) · v1 · [最新归档](../daily/2026-12-22.zh-CN.md#arxiv-2612.32650)
+- 收录历史: [2026-12-22 (v1, new)](../daily/2026-12-22.zh-CN.md#arxiv-2612.32650)
+
+用反事实动作块测试冻结 VLA 能否在时限内响应迟到语言。
+
+## Instruction Following or Behavior Selection? An Empirical Study of $π_{0.5}$ on LIBERO
+
+- [arXiv 2612.32277](https://arxiv.org/abs/2612.32277) · v1 · [最新归档](../daily/2026-12-22.zh-CN.md#arxiv-2612.32277)
+- 收录历史: [2026-12-22 (v1, new)](../daily/2026-12-22.zh-CN.md#arxiv-2612.32277)
+
+研究在执行中改变指令和场景，区分语言遵循与视觉驱动的行为选择。
+
+## ShiftBack: Coordinated Spatial and Visual Correction for Imitation-Learned Robot Manipulation
+
+- [arXiv 2612.32225](https://arxiv.org/abs/2612.32225) · v1 · [最新归档](../daily/2026-12-22.zh-CN.md#arxiv-2612.32225)
+- 收录历史: [2026-12-22 (v1, new)](../daily/2026-12-22.zh-CN.md#arxiv-2612.32225)
+
+ShiftBack 协调空间与视觉校正，在变化布局中复用模仿策略。
+
+## Which Embodied Reasoning Fields Matter? An Intervention-Guided Compact Textual Interface for VLAs
+
+- [arXiv 2612.32213](https://arxiv.org/abs/2612.32213) · v1 · [最新归档](../daily/2026-12-22.zh-CN.md#arxiv-2612.32213)
+- 收录历史: [2026-12-22 (v1, new)](../daily/2026-12-22.zh-CN.md#arxiv-2612.32213)
+
+SparseSpec 用干预实验选出文本推理字段，并用当前观测验证复用语句。
+
+## Same Objective, Different Moments: Residual-Guided Temporal Resampling for VLA Continuation
+
+- [arXiv 2612.32184](https://arxiv.org/abs/2612.32184) · v1 · [最新归档](../daily/2026-12-22.zh-CN.md#arxiv-2612.32184)
+- 收录历史: [2026-12-22 (v1, new)](../daily/2026-12-22.zh-CN.md#arxiv-2612.32184)
+
+ReTime 将继续训练重新分配给预测残差较高的时间段。
+
+## Canonical Observation Pretraining for Visuomotor Control
+
+- [arXiv 2612.31736](https://arxiv.org/abs/2612.31736) · v1 · [最新归档](../daily/2026-12-22.zh-CN.md#arxiv-2612.31736)
+- 收录历史: [2026-12-22 (v1, new)](../daily/2026-12-22.zh-CN.md#arxiv-2612.31736)
+
+标准化观测预训练为控制学习视角稳定特征。
+
+## Empowering Vision-Language-Action Models to Respond to Visual Evidence
+
+- [arXiv 2601.16667](https://arxiv.org/abs/2601.16667) · v4 · [最新归档](../daily/2026-12-22.zh-CN.md#arxiv-2601.16667)
+- 收录历史: [2026-12-22 (v4, revised)](../daily/2026-12-22.zh-CN.md#arxiv-2601.16667)
+
+v4 扩充实验协议与视觉证据干预分析。
 
 ## Flow-GRO: A Conditioned-Source Action Head for Flow-Matching Vision-Language-Action Models
 

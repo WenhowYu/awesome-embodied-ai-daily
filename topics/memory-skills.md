@@ -2,7 +2,189 @@
 
 [English](memory-skills.md) | [简体中文](memory-skills.zh-CN.md) | [All topics](README.md)
 
-725 unique papers. These are navigation summaries; consult the daily entries for full metrics, caveats, and code status.
+748 unique papers. These are navigation summaries; consult the daily entries for full metrics, caveats, and code status.
+
+## Do as SIMON Says: Agentic Self-Improving Motion Synthesis for Humanoid Robots
+
+- [arXiv 2612.35514](https://arxiv.org/abs/2612.35514) · v1 · [Latest entry](../daily/2026-12-22.md#arxiv-2612.35514)
+- Coverage history: [2026-12-22 (v1, new)](../daily/2026-12-22.md#arxiv-2612.35514)
+
+SIMON uses coding-agent iteration for humanoid motion synthesis and refinement.
+
+## Adaptability-Aware Task and Motion Planning for Reliable Execution under Uncertainty
+
+- [arXiv 2612.35510](https://arxiv.org/abs/2612.35510) · v1 · [Latest entry](../daily/2026-12-22.md#arxiv-2612.35510)
+- Coverage history: [2026-12-22 (v1, new)](../daily/2026-12-22.md#arxiv-2612.35510)
+
+The planner estimates how adaptable a candidate task-and-motion plan is to observation-conditioned repairs.
+
+## Autonomous Agentic Learning of Manipulation Skills from a Single Teleoperation Demonstration
+
+- [arXiv 2612.35284](https://arxiv.org/abs/2612.35284) · v1 · [Latest entry](../daily/2026-12-22.md#arxiv-2612.35284)
+- Coverage history: [2026-12-22 (v1, new)](../daily/2026-12-22.md#arxiv-2612.35284)
+
+AALS-1T uses one teleoperated example as a seed for autonomous agentic skill learning.
+
+## Datum: A Simple yet Surprisingly Strong Baseline for Native Robot-Use Agents
+
+- [arXiv 2612.35146](https://arxiv.org/abs/2612.35146) · v1 · [Latest entry](../daily/2026-12-22.md#arxiv-2612.35146)
+- Coverage history: [2026-12-22 (v1, new)](../daily/2026-12-22.md#arxiv-2612.35146)
+
+Datum builds a native robot-use agent using supervised experience and subsequent online reinforcement learning.
+
+## PARIS: A Physical Agent-in-the-Loop Recursive Improvement System for High-Precision Robotic Manipulation
+
+- [arXiv 2612.34830](https://arxiv.org/abs/2612.34830) · v1 · [Latest entry](../daily/2026-12-22.md#arxiv-2612.34830)
+- Coverage history: [2026-12-22 (v1, new)](../daily/2026-12-22.md#arxiv-2612.34830)
+
+PARIS uses physical agent feedback to train residual policies for precision manipulation.
+
+## LiveRUA: Towards Real-Time, Physically Interactive Robot-Use Agents
+
+- [arXiv 2612.34811](https://arxiv.org/abs/2612.34811) · v1 · [Latest entry](../daily/2026-12-22.md#arxiv-2612.34811)
+- Coverage history: [2026-12-22 (v1, new)](../daily/2026-12-22.md#arxiv-2612.34811)
+
+LiveRUA separates real-time interruption handling from slower robot-use deliberation.
+
+## Unisis: AI Agent for Embodied Intelligence that Enables Simulation, Rendering, Synthesis, Learning, Validation, and Deployment
+
+- [arXiv 2612.34431](https://arxiv.org/abs/2612.34431) · v1 · [Latest entry](../daily/2026-12-22.md#arxiv-2612.34431)
+- Coverage history: [2026-12-22 (v1, new)](../daily/2026-12-22.md#arxiv-2612.34431)
+
+Unisis provides simulation, synthesis, learning and validation interfaces for robotics coding agents.
+
+## TreeHarness: Verified Task-Decomposed Search Trees for Experience Retrieval and a Causal Data Engine toward Recursive Self-Improvement
+
+- [arXiv 2612.34417](https://arxiv.org/abs/2612.34417) · v1 · [Latest entry](../daily/2026-12-22.md#arxiv-2612.34417)
+- Coverage history: [2026-12-22 (v1, new)](../daily/2026-12-22.md#arxiv-2612.34417)
+
+TreeHarness composes verified task-level search trees and learns from task-decomposed experience.
+
+## A Recursive Self-Improving Harness for Training-Free Generalist Navigation
+
+- [arXiv 2612.34244](https://arxiv.org/abs/2612.34244) · v1 · [Latest entry](../daily/2026-12-22.md#arxiv-2612.34244)
+- Coverage history: [2026-12-22 (v1, new)](../daily/2026-12-22.md#arxiv-2612.34244)
+
+RING-Nav updates a navigation harness from execution experience without changing model parameters.
+
+## Same Policy, Better View: Uncertainty-Guided Viewpoint Search for Manipulation Recovery
+
+- [arXiv 2612.34207](https://arxiv.org/abs/2612.34207) · v1 · [Latest entry](../daily/2026-12-22.md#arxiv-2612.34207)
+- Coverage history: [2026-12-22 (v1, new)](../daily/2026-12-22.md#arxiv-2612.34207)
+
+UGVS searches for a better viewpoint before acting with the same unchanged manipulation policy.
+
+## WeaveMem: Scalable Streaming Memory with Interval Dynamics
+
+- [arXiv 2612.34096](https://arxiv.org/abs/2612.34096) · v1 · [Latest entry](../daily/2026-12-22.md#arxiv-2612.34096)
+- Coverage history: [2026-12-22 (v1, new)](../daily/2026-12-22.md#arxiv-2612.34096)
+
+WeaveMem maintains streaming interval-based visual memory for long-horizon VLA control.
+
+## Where Thought Meets the World: Anatomy of Embodied Agent Harnesses
+
+- [arXiv 2612.33998](https://arxiv.org/abs/2612.33998) · v1 · [Latest entry](../daily/2026-12-22.md#arxiv-2612.33998)
+- Coverage history: [2026-12-22 (v1, new)](../daily/2026-12-22.md#arxiv-2612.33998)
+
+This survey analyzes embodied agent harnesses as perception, decision, execution and feedback interfaces.
+
+## EmbodiMind: Advancing Physical Intelligence with Dense Learning through Bidirectional Self-Improvement
+
+- [arXiv 2612.33875](https://arxiv.org/abs/2612.33875) · v1 · [Latest entry](../daily/2026-12-22.md#arxiv-2612.33875)
+- Coverage history: [2026-12-22 (v1, new)](../daily/2026-12-22.md#arxiv-2612.33875)
+
+EmbodiMind jointly improves a robot agent and dense progress judgments from its simulated experience.
+
+## Scaling Robotic Problem Solving Agents through RL in Programmable Physical Worlds
+
+- [arXiv 2612.33800](https://arxiv.org/abs/2612.33800) · v1 · [Latest entry](../daily/2026-12-22.md#arxiv-2612.33800)
+- Coverage history: [2026-12-22 (v1, new)](../daily/2026-12-22.md#arxiv-2612.33800)
+
+PRIME trains robot problem-solving agents by reinforcement learning in programmable physical worlds.
+
+## An Empirical Study of Nonparametric Replay for Few-Shot Robot Manipulation
+
+- [arXiv 2612.33305](https://arxiv.org/abs/2612.33305) · v1 · [Latest entry](../daily/2026-12-22.md#arxiv-2612.33305)
+- Coverage history: [2026-12-22 (v1, new)](../daily/2026-12-22.md#arxiv-2612.33305)
+
+Nonparametric replay retrieves actions based on pixel similarity without fitting an encoder.
+
+## Free-RUA: Training-Free Robotic Manipulation via Action-Conditioned 3D Grounding
+
+- [arXiv 2612.32974](https://arxiv.org/abs/2612.32974) · v1 · [Latest entry](../daily/2026-12-22.md#arxiv-2612.32974)
+- Coverage history: [2026-12-22 (v1, new)](../daily/2026-12-22.md#arxiv-2612.32974)
+
+Free-RUA grounds action-conditioned points in 3D and uses execution feedback without policy training.
+
+## InfiniRUA: Asynchronous Context Compaction for Continuous Robot Use
+
+- [arXiv 2612.32891](https://arxiv.org/abs/2612.32891) · v1 · [Latest entry](../daily/2026-12-22.md#arxiv-2612.32891)
+- Coverage history: [2026-12-22 (v1, new)](../daily/2026-12-22.md#arxiv-2612.32891)
+
+InfiniRUA compresses long-running robot-use context asynchronously with hierarchical history.
+
+## NeSyKC: Neurosymbolic Knowledge Compilation For Lifelong Learning Embodied Agents
+
+- [arXiv 2612.32773](https://arxiv.org/abs/2612.32773) · v1 · [Latest entry](../daily/2026-12-22.md#arxiv-2612.32773)
+- Coverage history: [2026-12-22 (v1, new)](../daily/2026-12-22.md#arxiv-2612.32773)
+
+NeSyKC compiles learned experience into persistent rules and reusable procedures.
+
+## WBC-Agent: Scaling Self-Improving Agents for Humanoid Whole-Body Control
+
+- [arXiv 2612.32725](https://arxiv.org/abs/2612.32725) · v1 · [Latest entry](../daily/2026-12-22.md#arxiv-2612.32725)
+- Coverage history: [2026-12-22 (v1, new)](../daily/2026-12-22.md#arxiv-2612.32725)
+
+WBC-Agent iterates whole-body skill programs and reusable modules autonomously.
+
+## EvoDex: Unlocking Complex Dexterous Manipulation with Self-Evolving Agents
+
+- [arXiv 2612.32395](https://arxiv.org/abs/2612.32395) · v1 · [Latest entry](../daily/2026-12-22.md#arxiv-2612.32395)
+- Coverage history: [2026-12-22 (v1, new)](../daily/2026-12-22.md#arxiv-2612.32395)
+
+EvoDex grows dexterous skills through self-evolving agents and physical execution feedback.
+
+## MXI-RoboICL: Geometry-Aware Embodied In-Context Learning
+
+- [arXiv 2612.31854](https://arxiv.org/abs/2612.31854) · v1 · [Latest entry](../daily/2026-12-22.md#arxiv-2612.31854)
+- Coverage history: [2026-12-22 (v1, new)](../daily/2026-12-22.md#arxiv-2612.31854)
+
+MXI-RoboICL compresses demonstration geometry into a portable in-context specification.
+
+## StreamRUA: Full-Duplex Streaming Robot-Use Agents
+
+- [arXiv 2612.26902](https://arxiv.org/abs/2612.26902) · v2 · [Latest entry](../daily/2026-12-22.md#arxiv-2612.26902)
+- Coverage history: [2026-12-17 (v1, new)](../daily/2026-12-17.md#arxiv-2612.26902) · [2026-12-22 (v2, revised)](../daily/2026-12-22.md#arxiv-2612.26902)
+
+v2 expands real-time streaming and disturbance analysis, with explicit overlap and rule checks.
+
+## XR-Harness: Unified Embodiment Primitives for Physical Foundation Models
+
+- [arXiv 2612.26417](https://arxiv.org/abs/2612.26417) · v2 · [Latest entry](../daily/2026-12-22.md#arxiv-2612.26417)
+- Coverage history: [2026-12-17 (v1, new)](../daily/2026-12-17.md#arxiv-2612.26417) · [2026-12-22 (v2, revised)](../daily/2026-12-22.md#arxiv-2612.26417)
+
+v2 adds GPT-6.3-Astra results using the same XR-Harness stack.
+
+## Thinker-RSI: A Self-Improving Agentic Harness for Humanoid Robot
+
+- [arXiv 2612.18668](https://arxiv.org/abs/2612.18668) · v4 · [Latest entry](../daily/2026-12-22.md#arxiv-2612.18668)
+- Coverage history: [2026-12-14 (v1, new)](../daily/2026-12-14.md#arxiv-2612.18668) · [2026-12-22 (v4, revised)](../daily/2026-12-22.md#arxiv-2612.18668)
+
+v4 expands the humanoid harness's review and reference-execution framework and related comparisons.
+
+## Efficient Adaptation of Vision-Language-Action Models via Explicit Skill Memory
+
+- [arXiv 2609.39794](https://arxiv.org/abs/2609.39794) · v2 · [Latest entry](../daily/2026-12-22.md#arxiv-2609.39794)
+- Coverage history: [2026-12-22 (v2, revised)](../daily/2026-12-22.md#arxiv-2609.39794)
+
+v2 substantially reorganizes explicit skill memory and cross-domain Bridge-and-Adapt evaluation.
+
+## HINT: Efficient Agent-Policy Coordination with Grounded Intent Steering for Robotic Manipulation
+
+- [arXiv 2609.02653](https://arxiv.org/abs/2609.02653) · v4 · [Latest entry](../daily/2026-12-22.md#arxiv-2609.02653)
+- Coverage history: [2026-12-22 (v4, revised)](../daily/2026-12-22.md#arxiv-2609.02653)
+
+v4 substantially revises HINT into slow-fast intent management and grounded steering with event-driven monitoring.
 
 ## AuroRUA: Training VLMs into Open-Source Robot-Use Agents with Reflective Fine-Tuning
 
@@ -207,13 +389,6 @@ The revision expands cross-platform evaluation and examines geometry tools with 
 
 Maintains an evolving URDF alongside progress and interaction outcomes for articulated objects.
 
-## StreamRUA: Full-Duplex Streaming Robot-Use Agents
-
-- [arXiv 2612.26902](https://arxiv.org/abs/2612.26902) · v1 · [Latest entry](../daily/2026-12-17.md#arxiv-2612.26902)
-- Coverage history: [2026-12-17 (v1, new)](../daily/2026-12-17.md#arxiv-2612.26902)
-
-Revalidates streamed queued commands against live 3D tracks and state before dispatch.
-
 ## Can Astra Guide a VLA to Solve RoboMME? A Self-Evolving Harness for Memory-Dependent Manipulation
 
 - [arXiv 2612.26742](https://arxiv.org/abs/2612.26742) · v1 · [Latest entry](../daily/2026-12-17.md#arxiv-2612.26742)
@@ -227,13 +402,6 @@ Uses Astra to allocate GroundSG control steps and trigger reviews, updating supe
 - Coverage history: [2026-12-17 (v1, new)](../daily/2026-12-17.md#arxiv-2612.26639)
 
 Represents long workflows as nested statecharts built from parameterized executable skills.
-
-## XR-Harness: Unified Embodiment Primitives for Physical Foundation Models
-
-- [arXiv 2612.26417](https://arxiv.org/abs/2612.26417) · v1 · [Latest entry](../daily/2026-12-17.md#arxiv-2612.26417)
-- Coverage history: [2026-12-17 (v1, new)](../daily/2026-12-17.md#arxiv-2612.26417)
-
-Uses shared embodiment primitives for reasoning, control, verification and reversible intervention.
 
 ## EventGate: Hand-Object Interaction-Weighted Event Gating for Proactive Robotic Assistance
 
@@ -430,13 +598,6 @@ PLAMI sends subtasks to a frozen VLA, reviews structured execution evidence and 
 - Coverage history: [2026-12-14 (v1, new)](../daily/2026-12-14.md#arxiv-2612.18693)
 
 Maintains persistent 3D objects and history from incoming video and retrieves question-specific spatial and temporal evidence for a frozen MLLM.
-
-## Thinker-RSI: A Self-Improving Agentic Harness for Humanoid Robot
-
-- [arXiv 2612.18668](https://arxiv.org/abs/2612.18668) · v1 · [Latest entry](../daily/2026-12-14.md#arxiv-2612.18668)
-- Coverage history: [2026-12-14 (v1, new)](../daily/2026-12-14.md#arxiv-2612.18668)
-
-Combines reasoning, heterogeneous skills and real-time control; separates harness-level experience updates from policy updates.
 
 ## CoGrow: Agentic Co-Evolution for Mastering Long-Horizon Tasks
 

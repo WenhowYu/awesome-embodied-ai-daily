@@ -2,7 +2,84 @@
 
 [English](evaluation.md) | [简体中文](evaluation.zh-CN.md) | [所有主题](README.zh-CN.md)
 
-863 篇独立论文。以下为导航摘要；完整数值、实验限制与代码状态见每日归档。
+872 篇独立论文。以下为导航摘要；完整数值、实验限制与代码状态见每日归档。
+
+## RoboVIF: Do Robots Follow What They Are Shown?
+
+- [arXiv 2612.35352](https://arxiv.org/abs/2612.35352) · v1 · [最新归档](../daily/2026-12-22.zh-CN.md#arxiv-2612.35352)
+- 收录历史: [2026-12-22 (v1, new)](../daily/2026-12-22.zh-CN.md#arxiv-2612.35352)
+
+RoboVIF 测试策略是否遵循视觉指令而不是依赖场景线索。
+
+## SafeRobo: Real-World Data for Training Generalist Robots in Safe Manipulation
+
+- [arXiv 2612.35137](https://arxiv.org/abs/2612.35137) · v1 · [最新归档](../daily/2026-12-22.zh-CN.md#arxiv-2612.35137)
+- 收录历史: [2026-12-22 (v1, new)](../daily/2026-12-22.zh-CN.md#arxiv-2612.35137)
+
+SafeRobo 构建真实操作安全数据用于后续适配。
+
+## When Does Looking Help? Measuring Visuomotor Policies Against a Blind Floor
+
+- [arXiv 2612.34519](https://arxiv.org/abs/2612.34519) · v1 · [最新归档](../daily/2026-12-22.zh-CN.md#arxiv-2612.34519)
+- 收录历史: [2026-12-22 (v1, new)](../daily/2026-12-22.zh-CN.md#arxiv-2612.34519)
+
+研究提出无视觉基线，检验视觉鲁棒性是否真正有助于控制。
+
+## DRIBench: A Benchmark for Distributed Robot Interaction in Manipulation
+
+- [arXiv 2612.34176](https://arxiv.org/abs/2612.34176) · v1 · [最新归档](../daily/2026-12-22.zh-CN.md#arxiv-2612.34176)
+- 收录历史: [2026-12-22 (v1, new)](../daily/2026-12-22.zh-CN.md#arxiv-2612.34176)
+
+DRIBench 研究共享工作区的分布式机器人交互，而非集中分配。
+
+## EmbodiGrade: Benchmarking Embodied Generalization from Lab Skills to Real-World Works
+
+- [arXiv 2612.34004](https://arxiv.org/abs/2612.34004) · v1 · [最新归档](../daily/2026-12-22.zh-CN.md#arxiv-2612.34004)
+- 收录历史: [2026-12-22 (v1, new)](../daily/2026-12-22.zh-CN.md#arxiv-2612.34004)
+
+EmbodiGrade 测试实验室技能与实体任务间的泛化维度。
+
+## Embodied Studio: Benchmarking Robot-Use Agents with Agent-Driven Task Generation
+
+- [arXiv 2612.33569](https://arxiv.org/abs/2612.33569) · v1 · [最新归档](../daily/2026-12-22.zh-CN.md#arxiv-2612.33569)
+- 收录历史: [2026-12-22 (v1, new)](../daily/2026-12-22.zh-CN.md#arxiv-2612.33569)
+
+Embodied Studio 生成多样任务，使用可扩展基准评测机器人使用代理。
+
+## Hidden Solver Dependencies in LLM-Generated Manipulation Controllers
+
+- [arXiv 2612.32182](https://arxiv.org/abs/2612.32182) · v1 · [最新归档](../daily/2026-12-22.zh-CN.md#arxiv-2612.32182)
+- 收录历史: [2026-12-22 (v1, new)](../daily/2026-12-22.zh-CN.md#arxiv-2612.32182)
+
+研究通过替换单个 IK 回复追踪生成控制程序的隐性依赖。
+
+## RUABench: A Real-Time Dynamic Manipulation Benchmark for Robot-Use Agents
+
+- [arXiv 2612.25287](https://arxiv.org/abs/2612.25287) · v2 · [最新归档](../daily/2026-12-22.zh-CN.md#arxiv-2612.25287)
+- 收录历史: [2026-12-17 (v1, new)](../daily/2026-12-17.zh-CN.md#arxiv-2612.25287) · [2026-12-22 (v2, revised)](../daily/2026-12-22.zh-CN.md#arxiv-2612.25287)
+
+v2 扩展 RUABench，加入 Astra 6.3 评估与进一步协议分析。
+
+## Smoke Before Fire: Sequential VLA Failure Detection for Timely Robot-Use Agent Intervention
+
+- [arXiv 2612.24820](https://arxiv.org/abs/2612.24820) · v2 · [最新归档](../daily/2026-12-22.zh-CN.md#arxiv-2612.24820)
+- 收录历史: [2026-12-16 (v1, new)](../daily/2026-12-16.zh-CN.md#arxiv-2612.24820) · [2026-12-22 (v2, revised)](../daily/2026-12-22.zh-CN.md#arxiv-2612.24820)
+
+v2 增加严格共享预算的闭环监测器与 RUA 接管对照。
+
+## RobotValues: Evaluating Household Robots When Human Values Conflict
+
+- [arXiv 2606.03312](https://arxiv.org/abs/2606.03312) · v3 · [最新归档](../daily/2026-12-22.zh-CN.md#arxiv-2606.03312)
+- 收录历史: [2026-12-22 (v3, revised)](../daily/2026-12-22.zh-CN.md#arxiv-2606.03312)
+
+v3 扩展上下文、人物采样及价值分类分析，包含成对价值偏好建模。
+
+## RoboSafe: Safeguarding Embodied Agents via Executable Safety Logic
+
+- [arXiv 2512.21220](https://arxiv.org/abs/2512.21220) · v3 · [最新归档](../daily/2026-12-22.zh-CN.md#arxiv-2512.21220)
+- 收录历史: [2026-12-22 (v3, revised)](../daily/2026-12-22.zh-CN.md#arxiv-2512.21220)
+
+v3 扩展安全记忆与可执行逻辑框架，包含上下文与时序评测。
 
 ## Refusal Does Not Reliably Generalize When Models Are Embodied
 
@@ -158,13 +235,6 @@ PFO 在执行前筛查示教中的多阶段交互是否适合新场景。
 
 用关联的任务与分布变化评测物理代理的判断、预见和执行。
 
-## RUABench: A Real-Time Dynamic Manipulation Benchmark for Robot-Use Agents
-
-- [arXiv 2612.25287](https://arxiv.org/abs/2612.25287) · v1 · [最新归档](../daily/2026-12-17.zh-CN.md#arxiv-2612.25287)
-- 收录历史: [2026-12-17 (v1, new)](../daily/2026-12-17.zh-CN.md#arxiv-2612.25287)
-
-在推理期间场景仍持续变化，评测具身代理能否及时闭环。
-
 ## WBI-Arena: Benchmarking Humanoid Whole-Body Intelligence in Physical Interaction
 
 - [arXiv 2607.06052](https://arxiv.org/abs/2607.06052) · v2 · [最新归档](../daily/2026-12-17.zh-CN.md#arxiv-2607.06052)
@@ -178,13 +248,6 @@ v2 重设评测框架，将力反馈回放与任务驱动闭环交互并列。
 - 收录历史: [2026-12-16 (v1, new)](../daily/2026-12-16.zh-CN.md#arxiv-2612.25122)
 
 RoboRSIBench 将可获反馈的练习和冻结经验的盲测分开；考试要求代理自行报告完成，再由不可见的物理检查验收。
-
-## Smoke Before Fire: Sequential VLA Failure Detection for Timely Robot-Use Agent Intervention
-
-- [arXiv 2612.24820](https://arxiv.org/abs/2612.24820) · v1 · [最新归档](../daily/2026-12-16.zh-CN.md#arxiv-2612.24820)
-- 收录历史: [2026-12-16 (v1, new)](../daily/2026-12-16.zh-CN.md#arxiv-2612.24820)
-
-ReSET 累积有序动作块中持续异常的证据，短暂异常后可重置，报警再调用恢复代理。
 
 ## Done or Gone Wrong, at a Glance: An Online Judge for Closed-Loop Embodied Agents
 
