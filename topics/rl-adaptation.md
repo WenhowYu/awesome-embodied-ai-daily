@@ -2,7 +2,49 @@
 
 [English](rl-adaptation.md) | [简体中文](rl-adaptation.zh-CN.md) | [All topics](README.md)
 
-529 unique papers. These are navigation summaries; consult the daily entries for full metrics, caveats, and code status.
+534 unique papers. These are navigation summaries; consult the daily entries for full metrics, caveats, and code status.
+
+## ForceSteer: Force-Guided Noise and Compliance Steering for Real-World VLA Reinforcement Learning
+
+- [arXiv 2612.37085](https://arxiv.org/abs/2612.37085) · v1 · [Latest entry](../daily/2026-12-23.md#arxiv-2612.37085)
+- Coverage history: [2026-12-23 (v1, new)](../daily/2026-12-23.md#arxiv-2612.37085)
+
+Steers VLA action noise with force history, autoregressively partitions latent noise and adds high-rate force-adaptive compliance.
+
+## Grasp2Use: Human-Guided Grasp Scoring for Reinforcement Learning in Functional Tool Manipulation
+
+- [arXiv 2612.36388](https://arxiv.org/abs/2612.36388) · v1 · [Latest entry](../daily/2026-12-23.md#arxiv-2612.36388)
+- Coverage history: [2026-12-23 (v1, new)](../daily/2026-12-23.md#arxiv-2612.36388)
+
+Trains a frozen reference-informed grasp scorer using human contact geometry and learned residuals as an RL reward plug-in.
+
+## Same Rankings, Different Learning Outcomes: Evaluating Visual Rewards for Robot Learning
+
+- [arXiv 2612.36350](https://arxiv.org/abs/2612.36350) · v1 · [Latest entry](../daily/2026-12-23.md#arxiv-2612.36350)
+- Coverage history: [2026-12-23 (v1, new)](../daily/2026-12-23.md#arxiv-2612.36350)
+
+Tests whether offline reward-model ordering and temporal metrics predict downstream RL using controlled reward transformations.
+
+## Noise-conditioned Q-Adjoint Anchoring
+
+- [arXiv 2612.35966](https://arxiv.org/abs/2612.35966) · v1 · [Latest entry](../daily/2026-12-23.md#arxiv-2612.35966)
+- Coverage history: [2026-12-23 (v1, new)](../daily/2026-12-23.md#arxiv-2612.35966)
+
+Propagates critic gradients along straight flow trajectories and learns noise-conditioned optimistic short-horizon value chunks for efficient offline-to-online RL.
+
+## ShadowMimic: Frozen Proprioceptive Dynamics for Humanoid Motion Tracking and Structured Hardware Adaptation
+
+- [arXiv 2612.29589](https://arxiv.org/abs/2612.29589) · v2 · [Latest entry](../daily/2026-12-23.md#arxiv-2612.29589)
+- Coverage history: [2026-12-21 (v1, new)](../daily/2026-12-21.md#arxiv-2612.29589) · [2026-12-23 (v2, revised)](../daily/2026-12-23.md#arxiv-2612.29589)
+
+v2 adds matched-log and budget specificity controls comparing surrogate structures and out-of-family actuator/inertia/friction recovery boundaries.
+
+## GORDON: Graph-based Object-centric Rewards for Decomposition of Long-Horizon Manipulation
+
+- [arXiv 2608.03753](https://arxiv.org/abs/2608.03753) · v2 · [Latest entry](../daily/2026-12-23.md#arxiv-2608.03753)
+- Coverage history: [2026-12-23 (v2, revised)](../daily/2026-12-23.md#arxiv-2608.03753)
+
+v2 expands the object-graph reward analysis and decoder description and comparison with privileged and learned-reward baselines.
 
 ## Action Error Is Not Consequence: Closed-Loop Memory Allocation for Vision-Language-Action Policies
 
@@ -234,13 +276,6 @@ Runs on-policy self-distillation on unlabeled multimodal streams at test time.
 - Coverage history: [2026-12-17 (v1, new)](../daily/2026-12-17.md#arxiv-2612.25728)
 
 Conditions the prior of a one-pass CVAE action head on observations, then refines via residual policy learning.
-
-## Separating Benign Micro-Slip from Grasp Failure: Cross-Gripper FiLM Tactile-Wrist Fusion and Cost-Aware Reflex Control under Stribeck Contact
-
-- [arXiv 2612.25707](https://arxiv.org/abs/2612.25707) · v1 · [Latest entry](../daily/2026-12-17.md#arxiv-2612.25707)
-- Coverage history: [2026-12-17 (v1, new)](../daily/2026-12-17.md#arxiv-2612.25707)
-
-Combines fingertip and wrist evidence to distinguish harmless slip from grip failure.
 
 ## Waymark: Milestone Rewards for Long-Horizon Vision-Language-Action Policies
 

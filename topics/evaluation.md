@@ -2,7 +2,35 @@
 
 [English](evaluation.md) | [简体中文](evaluation.zh-CN.md) | [All topics](README.md)
 
-872 unique papers. These are navigation summaries; consult the daily entries for full metrics, caveats, and code status.
+875 unique papers. These are navigation summaries; consult the daily entries for full metrics, caveats, and code status.
+
+## ReCASE: Cross-Embodiment Evaluation of Robot Execution Quality
+
+- [arXiv 2612.36861](https://arxiv.org/abs/2612.36861) · v1 · [Latest entry](../daily/2026-12-23.md#arxiv-2612.36861)
+- Coverage history: [2026-12-23 (v1, new)](../daily/2026-12-23.md#arxiv-2612.36861)
+
+Uses reference video, interaction-centric features and stage alignment to evaluate execution quality across embodiments.
+
+## Successful, but Lucky: Policy-Free Physical Health Checks and Repair for Robot Demonstrations
+
+- [arXiv 2612.36489](https://arxiv.org/abs/2612.36489) · v1 · [Latest entry](../daily/2026-12-23.md#arxiv-2612.36489)
+- Coverage history: [2026-12-23 (v1, new)](../daily/2026-12-23.md#arxiv-2612.36489)
+
+Stress-tests demonstrations under physical perturbations and uses source lineage to find robust replacements before imitation training.
+
+## Separating Benign Micro-Slip from Grasp Failure: Cross-Gripper FiLM Tactile-Wrist Fusion and Cost-Aware Reflex Control under Stribeck Contact
+
+- [arXiv 2612.25707](https://arxiv.org/abs/2612.25707) · v2 · [Latest entry](../daily/2026-12-23.md#arxiv-2612.25707)
+- Coverage history: [2026-12-17 (v1, new)](../daily/2026-12-17.md#arxiv-2612.25707) · [2026-12-23 (v2, revised)](../daily/2026-12-23.md#arxiv-2612.25707)
+
+v2 adds a de-collinearized multi-seed benchmark, conformal realized false-positive analysis, paired detection and 3D transfer.
+
+## CoHuB: A Simulation Benchmark for Multi-Humanoid Collaboration
+
+- [arXiv 2609.34782](https://arxiv.org/abs/2609.34782) · v2 · [Latest entry](../daily/2026-12-23.md#arxiv-2609.34782)
+- Coverage history: [2026-12-23 (v2, revised)](../daily/2026-12-23.md#arxiv-2609.34782)
+
+v2 adds collaboration and partner-condition analysis, including wider placement ranges, frozen or late-start partners and agent identifiers.
 
 ## RoboVIF: Do Robots Follow What They Are Shown?
 
@@ -920,13 +948,6 @@ Profiles quantization and deployment changes at component, request and whole-epi
 - Coverage history: [2026-11-30 (v1, new)](../daily/2026-11-30.md#arxiv-2611.36128)
 
 Uses proximity sensing and a reactive diffusion-policy wrapper to avoid obstacles and resume motion.
-
-## Boundary Fragility in Chunked Robot Manipulation and Post-Training
-
-- [arXiv 2611.35684](https://arxiv.org/abs/2611.35684) · v1 · [Latest entry](../daily/2026-11-30.md#arxiv-2611.35684)
-- Coverage history: [2026-11-30 (v1, new)](../daily/2026-11-30.md#arxiv-2611.35684)
-
-Identifies action-chunk boundaries where imitation averages alternate routes and RL collapses early retry choices.
 
 ## Counterfactual Debugging the World Model Transfer Gap
 

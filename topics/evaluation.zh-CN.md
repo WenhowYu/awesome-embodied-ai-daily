@@ -2,7 +2,35 @@
 
 [English](evaluation.md) | [简体中文](evaluation.zh-CN.md) | [所有主题](README.zh-CN.md)
 
-872 篇独立论文。以下为导航摘要；完整数值、实验限制与代码状态见每日归档。
+875 篇独立论文。以下为导航摘要；完整数值、实验限制与代码状态见每日归档。
+
+## ReCASE: Cross-Embodiment Evaluation of Robot Execution Quality
+
+- [arXiv 2612.36861](https://arxiv.org/abs/2612.36861) · v1 · [最新归档](../daily/2026-12-23.zh-CN.md#arxiv-2612.36861)
+- 收录历史: [2026-12-23 (v1, new)](../daily/2026-12-23.zh-CN.md#arxiv-2612.36861)
+
+利用参考视频、交互中心特征与阶段对齐跨本体评估执行质量。
+
+## Successful, but Lucky: Policy-Free Physical Health Checks and Repair for Robot Demonstrations
+
+- [arXiv 2612.36489](https://arxiv.org/abs/2612.36489) · v1 · [最新归档](../daily/2026-12-23.zh-CN.md#arxiv-2612.36489)
+- 收录历史: [2026-12-23 (v1, new)](../daily/2026-12-23.zh-CN.md#arxiv-2612.36489)
+
+在质量摩擦等物理扰动下压力测试示教，以数据来源谱系寻找稳健替代，再训练模仿策略。
+
+## Separating Benign Micro-Slip from Grasp Failure: Cross-Gripper FiLM Tactile-Wrist Fusion and Cost-Aware Reflex Control under Stribeck Contact
+
+- [arXiv 2612.25707](https://arxiv.org/abs/2612.25707) · v2 · [最新归档](../daily/2026-12-23.zh-CN.md#arxiv-2612.25707)
+- 收录历史: [2026-12-17 (v1, new)](../daily/2026-12-17.zh-CN.md#arxiv-2612.25707) · [2026-12-23 (v2, revised)](../daily/2026-12-23.zh-CN.md#arxiv-2612.25707)
+
+v2 增加去共线多种子基准、保形实际误报率分析、配对检测及三维迁移。
+
+## CoHuB: A Simulation Benchmark for Multi-Humanoid Collaboration
+
+- [arXiv 2609.34782](https://arxiv.org/abs/2609.34782) · v2 · [最新归档](../daily/2026-12-23.zh-CN.md#arxiv-2609.34782)
+- 收录历史: [2026-12-23 (v2, revised)](../daily/2026-12-23.zh-CN.md#arxiv-2609.34782)
+
+v2 加入协作与伙伴条件分析，包括更宽摆放范围、冻结或延迟启动伙伴及 agent ID。
 
 ## RoboVIF: Do Robots Follow What They Are Shown?
 
@@ -920,13 +948,6 @@ v2 说明如何从微调影响中拆开归一化变化，并更明确适应对�
 - 收录历史: [2026-11-30 (v1, new)](../daily/2026-11-30.zh-CN.md#arxiv-2611.36128)
 
 用近距传感和扩散策略外层的反应逻辑避障并恢复执行。
-
-## Boundary Fragility in Chunked Robot Manipulation and Post-Training
-
-- [arXiv 2611.35684](https://arxiv.org/abs/2611.35684) · v1 · [最新归档](../daily/2026-11-30.zh-CN.md#arxiv-2611.35684)
-- 收录历史: [2026-11-30 (v1, new)](../daily/2026-11-30.zh-CN.md#arxiv-2611.35684)
-
-区分动作 chunk 的两类分岔问题：模仿平均化和 RL 压缩重试的开头选择。
 
 ## Counterfactual Debugging the World Model Transfer Gap
 

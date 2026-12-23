@@ -2,7 +2,84 @@
 
 [English](manipulation-transfer.md) | [简体中文](manipulation-transfer.zh-CN.md) | [All topics](README.md)
 
-844 unique papers. These are navigation summaries; consult the daily entries for full metrics, caveats, and code status.
+854 unique papers. These are navigation summaries; consult the daily entries for full metrics, caveats, and code status.
+
+## Keep-In-Touch (KIT): Preserving Task-Critical Contact in Humanoid Loco-Manipulation Using Generated Human Video
+
+- [arXiv 2612.37691](https://arxiv.org/abs/2612.37691) · v1 · [Latest entry](../daily/2026-12-23.md#arxiv-2612.37691)
+- Coverage history: [2026-12-23 (v1, new)](../daily/2026-12-23.md#arxiv-2612.37691)
+
+Preserves body-object-floor contacts from generated human video during reconstruction, retargeting and differentiable-world-model policy learning.
+
+## PER: Learning Active Perception for Bimanual Manipulation via Role and Viewpoint Prediction
+
+- [arXiv 2612.37531](https://arxiv.org/abs/2612.37531) · v1 · [Latest entry](../daily/2026-12-23.md#arxiv-2612.37531)
+- Coverage history: [2026-12-23 (v1, new)](../daily/2026-12-23.md#arxiv-2612.37531)
+
+Predicts each arm's manipulation or sensing role and relative viewpoint, then conditions joint bimanual trajectories on those predictions.
+
+## Ego4Wrist: What the Wrist Sees from Egocentric Videos
+
+- [arXiv 2612.37306](https://arxiv.org/abs/2612.37306) · v1 · [Latest entry](../daily/2026-12-23.md#arxiv-2612.37306)
+- Coverage history: [2026-12-23 (v1, new)](../daily/2026-12-23.md#arxiv-2612.37306)
+
+Synthesizes wrist-camera video from head-mounted video with reconstructed geometry, hand interaction cues and geometry-aware positional encoding.
+
+## Touch-AoE: Joint Tactile and Geometric Modeling of Egocentric Hand Manipulation
+
+- [arXiv 2612.37032](https://arxiv.org/abs/2612.37032) · v1 · [Latest entry](../daily/2026-12-23.md#arxiv-2612.37032)
+- Coverage history: [2026-12-23 (v1, new)](../daily/2026-12-23.md#arxiv-2612.37032)
+
+Defines a common hand mesh pose, contact and tactile-response interface and learns joint predictions from four egocentric RGB frames.
+
+## CAFT: Unified Tactile Encoding with Contact-Anchored Force over Time
+
+- [arXiv 2612.36765](https://arxiv.org/abs/2612.36765) · v1 · [Latest entry](../daily/2026-12-23.md#arxiv-2612.36765)
+- Coverage history: [2026-12-23 (v1, new)](../daily/2026-12-23.md#arxiv-2612.36765)
+
+Encodes heterogeneous calibrated tactile signals and sensing-site geometry into temporally ordered tactile tokens with a shared encoder.
+
+## HingeTrace: Learning Transferable 3D Motion Guidance for Articulated Object Manipulation
+
+- [arXiv 2612.36514](https://arxiv.org/abs/2612.36514) · v1 · [Latest entry](../daily/2026-12-23.md#arxiv-2612.36514)
+- Coverage history: [2026-12-23 (v1, new)](../daily/2026-12-23.md#arxiv-2612.36514)
+
+Predicts hinged object part 3D keypoint trajectories from language, RGB and geometry using real-photo/simulation hybrid training data.
+
+## Raiden: Multi-Modal Data Collection and Digital-Twin Policy Evaluation for Bimanual YAMs
+
+- [arXiv 2612.36361](https://arxiv.org/abs/2612.36361) · v1 · [Latest entry](../daily/2026-12-23.md#arxiv-2612.36361)
+- Coverage history: [2026-12-23 (v1, new)](../daily/2026-12-23.md#arxiv-2612.36361)
+
+Releases bimanual YAM collection/evaluation and calibrated digital twins sharing the same initial conditions and evaluation pipeline.
+
+## 4DTac: Imagining Touch from Visual Geometry for Contact-Rich Manipulation
+
+- [arXiv 2612.36281](https://arxiv.org/abs/2612.36281) · v1 · [Latest entry](../daily/2026-12-23.md#arxiv-2612.36281)
+- Coverage history: [2026-12-23 (v1, new)](../daily/2026-12-23.md#arxiv-2612.36281)
+
+Renders imagined tactile observations from visual geometry to guide visuomotor policies without physical tactile sensors.
+
+## DexDual: Coordination-Aware and Contact-Guided Action Generation for High-DoF Bimanual Dexterous Manipulation
+
+- [arXiv 2612.36161](https://arxiv.org/abs/2612.36161) · v1 · [Latest entry](../daily/2026-12-23.md#arxiv-2612.36161)
+- Coverage history: [2026-12-23 (v1, new)](../daily/2026-12-23.md#arxiv-2612.36161)
+
+Encodes inter-hand collaboration patterns and per-finger contact-dependent loss weights and denoising schedules for dexterous bimanual action.
+
+## FOVI-Dex: Foveation enables efficient perceptive learning of dexterous manipulation in simulation
+
+- [arXiv 2612.35975](https://arxiv.org/abs/2612.35975) · v1 · [Latest entry](../daily/2026-12-23.md#arxiv-2612.35975)
+- Coverage history: [2026-12-23 (v1, new)](../daily/2026-12-23.md#arxiv-2612.35975)
+
+Combines foveated ray tracing and learned active perception for demonstration-free dexterous target grasping.
+
+## Scaling by Structure: The Champion Solution to the 2026 BEHAVIOR Challenge
+
+- [arXiv 2612.35965](https://arxiv.org/abs/2612.35965) · v1 · [Latest entry](../daily/2026-12-23.md#arxiv-2612.35965)
+- Coverage history: [2026-12-23 (v1, new)](../daily/2026-12-23.md#arxiv-2612.35965)
+
+Uses hierarchical physical recursive improvement: frozen VLM iteratively refines code pipelines from task feedback and routes between pipelines and VLA policies.
 
 ## EgoWhale: High-Throughput Ego2Robot Data Synthesis
 
@@ -157,13 +234,6 @@ PrefNBV learns grasp-oriented next-view selection from offline VLM preferences.
 - Coverage history: [2026-12-21 (v1, new)](../daily/2026-12-21.md#arxiv-2612.29622)
 
 SAM-FoundationX combines segmentation and CAD-based pose estimation in a robot perception pipeline.
-
-## ShadowMimic: Frozen Proprioceptive Dynamics for Humanoid Motion Tracking and Structured Hardware Adaptation
-
-- [arXiv 2612.29589](https://arxiv.org/abs/2612.29589) · v1 · [Latest entry](../daily/2026-12-21.md#arxiv-2612.29589)
-- Coverage history: [2026-12-21 (v1, new)](../daily/2026-12-21.md#arxiv-2612.29589)
-
-ShadowMimic uses a frozen proprioceptive dynamics model to identify hardware deviations and adapt a humanoid tracker.
 
 ## Hyper-Dynamic Robot Manipulation
 

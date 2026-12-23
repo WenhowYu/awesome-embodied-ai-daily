@@ -2,7 +2,49 @@
 
 [English](rl-adaptation.md) | [简体中文](rl-adaptation.zh-CN.md) | [所有主题](README.zh-CN.md)
 
-529 篇独立论文。以下为导航摘要；完整数值、实验限制与代码状态见每日归档。
+534 篇独立论文。以下为导航摘要；完整数值、实验限制与代码状态见每日归档。
+
+## ForceSteer: Force-Guided Noise and Compliance Steering for Real-World VLA Reinforcement Learning
+
+- [arXiv 2612.37085](https://arxiv.org/abs/2612.37085) · v1 · [最新归档](../daily/2026-12-23.zh-CN.md#arxiv-2612.37085)
+- 收录历史: [2026-12-23 (v1, new)](../daily/2026-12-23.zh-CN.md#arxiv-2612.37085)
+
+利用力历史引导 VLA 动作噪声，自回归划分潜噪声，并加入高频力自适应柔顺控制。
+
+## Grasp2Use: Human-Guided Grasp Scoring for Reinforcement Learning in Functional Tool Manipulation
+
+- [arXiv 2612.36388](https://arxiv.org/abs/2612.36388) · v1 · [最新归档](../daily/2026-12-23.zh-CN.md#arxiv-2612.36388)
+- 收录历史: [2026-12-23 (v1, new)](../daily/2026-12-23.zh-CN.md#arxiv-2612.36388)
+
+以人类参考接触几何及学习残差训练冻结抓握评分器，插入 RL 奖励。
+
+## Same Rankings, Different Learning Outcomes: Evaluating Visual Rewards for Robot Learning
+
+- [arXiv 2612.36350](https://arxiv.org/abs/2612.36350) · v1 · [最新归档](../daily/2026-12-23.zh-CN.md#arxiv-2612.36350)
+- 收录历史: [2026-12-23 (v1, new)](../daily/2026-12-23.zh-CN.md#arxiv-2612.36350)
+
+利用受控奖励变换检验离线奖励模型排序和时间指标能否预测下游 RL。
+
+## Noise-conditioned Q-Adjoint Anchoring
+
+- [arXiv 2612.35966](https://arxiv.org/abs/2612.35966) · v1 · [最新归档](../daily/2026-12-23.zh-CN.md#arxiv-2612.35966)
+- 收录历史: [2026-12-23 (v1, new)](../daily/2026-12-23.zh-CN.md#arxiv-2612.35966)
+
+沿直流轨迹传播 critic 梯度，并学习噪声条件乐观短视野价值块，提高离线到在线 RL 效率。
+
+## ShadowMimic: Frozen Proprioceptive Dynamics for Humanoid Motion Tracking and Structured Hardware Adaptation
+
+- [arXiv 2612.29589](https://arxiv.org/abs/2612.29589) · v2 · [最新归档](../daily/2026-12-23.zh-CN.md#arxiv-2612.29589)
+- 收录历史: [2026-12-21 (v1, new)](../daily/2026-12-21.zh-CN.md#arxiv-2612.29589) · [2026-12-23 (v2, revised)](../daily/2026-12-23.zh-CN.md#arxiv-2612.29589)
+
+v2 新增同日志同预算代理结构特异性对照，以及域外执行器、惯量和摩擦恢复边界。
+
+## GORDON: Graph-based Object-centric Rewards for Decomposition of Long-Horizon Manipulation
+
+- [arXiv 2608.03753](https://arxiv.org/abs/2608.03753) · v2 · [最新归档](../daily/2026-12-23.zh-CN.md#arxiv-2608.03753)
+- 收录历史: [2026-12-23 (v2, revised)](../daily/2026-12-23.zh-CN.md#arxiv-2608.03753)
+
+v2 扩展物体图奖励分析、解码器描述以及与特权及学习奖励的比较。
 
 ## Action Error Is Not Consequence: Closed-Loop Memory Allocation for Vision-Language-Action Policies
 
@@ -234,13 +276,6 @@ v2 新增 Unitree Go2 真机试验，并分析直接权重编辑的范围。
 - 收录历史: [2026-12-17 (v1, new)](../daily/2026-12-17.zh-CN.md#arxiv-2612.25728)
 
 让单步 CVAE 动作头的先验由观测决定，再训练残差策略。
-
-## Separating Benign Micro-Slip from Grasp Failure: Cross-Gripper FiLM Tactile-Wrist Fusion and Cost-Aware Reflex Control under Stribeck Contact
-
-- [arXiv 2612.25707](https://arxiv.org/abs/2612.25707) · v1 · [最新归档](../daily/2026-12-17.zh-CN.md#arxiv-2612.25707)
-- 收录历史: [2026-12-17 (v1, new)](../daily/2026-12-17.zh-CN.md#arxiv-2612.25707)
-
-联合指尖触觉和腕部信号，区分无害微滑与抓握失败。
 
 ## Waymark: Milestone Rewards for Long-Horizon Vision-Language-Action Policies
 

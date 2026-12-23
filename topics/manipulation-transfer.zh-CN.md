@@ -2,7 +2,84 @@
 
 [English](manipulation-transfer.md) | [简体中文](manipulation-transfer.zh-CN.md) | [所有主题](README.zh-CN.md)
 
-844 篇独立论文。以下为导航摘要；完整数值、实验限制与代码状态见每日归档。
+854 篇独立论文。以下为导航摘要；完整数值、实验限制与代码状态见每日归档。
+
+## Keep-In-Touch (KIT): Preserving Task-Critical Contact in Humanoid Loco-Manipulation Using Generated Human Video
+
+- [arXiv 2612.37691](https://arxiv.org/abs/2612.37691) · v1 · [最新归档](../daily/2026-12-23.zh-CN.md#arxiv-2612.37691)
+- 收录历史: [2026-12-23 (v1, new)](../daily/2026-12-23.zh-CN.md#arxiv-2612.37691)
+
+在生成的人体视频重建、重定向及可微世界模型策略学习中保留人体—物体—地面接触。
+
+## PER: Learning Active Perception for Bimanual Manipulation via Role and Viewpoint Prediction
+
+- [arXiv 2612.37531](https://arxiv.org/abs/2612.37531) · v1 · [最新归档](../daily/2026-12-23.zh-CN.md#arxiv-2612.37531)
+- 收录历史: [2026-12-23 (v1, new)](../daily/2026-12-23.zh-CN.md#arxiv-2612.37531)
+
+预测双臂操作/感知角色及相对视角，再据此生成双臂联合轨迹。
+
+## Ego4Wrist: What the Wrist Sees from Egocentric Videos
+
+- [arXiv 2612.37306](https://arxiv.org/abs/2612.37306) · v1 · [最新归档](../daily/2026-12-23.zh-CN.md#arxiv-2612.37306)
+- 收录历史: [2026-12-23 (v1, new)](../daily/2026-12-23.zh-CN.md#arxiv-2612.37306)
+
+结合重建几何、手物交互线索与几何位置编码，从头戴视频合成腕部相机视频。
+
+## Touch-AoE: Joint Tactile and Geometric Modeling of Egocentric Hand Manipulation
+
+- [arXiv 2612.37032](https://arxiv.org/abs/2612.37032) · v1 · [最新归档](../daily/2026-12-23.zh-CN.md#arxiv-2612.37032)
+- 收录历史: [2026-12-23 (v1, new)](../daily/2026-12-23.zh-CN.md#arxiv-2612.37032)
+
+定义统一手部网格位姿、接触与触觉响应接口，从四帧第一视角 RGB 联合预测。
+
+## CAFT: Unified Tactile Encoding with Contact-Anchored Force over Time
+
+- [arXiv 2612.36765](https://arxiv.org/abs/2612.36765) · v1 · [最新归档](../daily/2026-12-23.zh-CN.md#arxiv-2612.36765)
+- 收录历史: [2026-12-23 (v1, new)](../daily/2026-12-23.zh-CN.md#arxiv-2612.36765)
+
+以共享编码器将异构校准触觉及感测位置几何编码成时间触觉 token。
+
+## HingeTrace: Learning Transferable 3D Motion Guidance for Articulated Object Manipulation
+
+- [arXiv 2612.36514](https://arxiv.org/abs/2612.36514) · v1 · [最新归档](../daily/2026-12-23.zh-CN.md#arxiv-2612.36514)
+- 收录历史: [2026-12-23 (v1, new)](../daily/2026-12-23.zh-CN.md#arxiv-2612.36514)
+
+以真实照片和仿真混合训练数据，从语言、RGB 与几何预测铰链部件三维关键点轨迹。
+
+## Raiden: Multi-Modal Data Collection and Digital-Twin Policy Evaluation for Bimanual YAMs
+
+- [arXiv 2612.36361](https://arxiv.org/abs/2612.36361) · v1 · [最新归档](../daily/2026-12-23.zh-CN.md#arxiv-2612.36361)
+- 收录历史: [2026-12-23 (v1, new)](../daily/2026-12-23.zh-CN.md#arxiv-2612.36361)
+
+提供双臂 YAM 数据采集评估与校准数字孪生，现实和仿真共用初始条件与评估流程。
+
+## 4DTac: Imagining Touch from Visual Geometry for Contact-Rich Manipulation
+
+- [arXiv 2612.36281](https://arxiv.org/abs/2612.36281) · v1 · [最新归档](../daily/2026-12-23.zh-CN.md#arxiv-2612.36281)
+- 收录历史: [2026-12-23 (v1, new)](../daily/2026-12-23.zh-CN.md#arxiv-2612.36281)
+
+从视觉几何渲染想象触觉观测，为无实体触觉传感器的视觉运动策略提供条件。
+
+## DexDual: Coordination-Aware and Contact-Guided Action Generation for High-DoF Bimanual Dexterous Manipulation
+
+- [arXiv 2612.36161](https://arxiv.org/abs/2612.36161) · v1 · [最新归档](../daily/2026-12-23.zh-CN.md#arxiv-2612.36161)
+- 收录历史: [2026-12-23 (v1, new)](../daily/2026-12-23.zh-CN.md#arxiv-2612.36161)
+
+编码双手协作模式，并依据各手指接触概率调节损失权重与去噪进度。
+
+## FOVI-Dex: Foveation enables efficient perceptive learning of dexterous manipulation in simulation
+
+- [arXiv 2612.35975](https://arxiv.org/abs/2612.35975) · v1 · [最新归档](../daily/2026-12-23.zh-CN.md#arxiv-2612.35975)
+- 收录历史: [2026-12-23 (v1, new)](../daily/2026-12-23.zh-CN.md#arxiv-2612.35975)
+
+结合中心凹光线追踪及学习式主动感知，无示教训练灵巧目标抓取。
+
+## Scaling by Structure: The Champion Solution to the 2026 BEHAVIOR Challenge
+
+- [arXiv 2612.35965](https://arxiv.org/abs/2612.35965) · v1 · [最新归档](../daily/2026-12-23.zh-CN.md#arxiv-2612.35965)
+- 收录历史: [2026-12-23 (v1, new)](../daily/2026-12-23.zh-CN.md#arxiv-2612.35965)
+
+以分层物理递归自改进实现冻结 VLM 根据任务反馈迭代代码管线并在管线和 VLA 策略间路由。
 
 ## EgoWhale: High-Throughput Ego2Robot Data Synthesis
 
@@ -157,13 +234,6 @@ PrefNBV 用离线 VLM 偏好学习面向抓取的下一视角选择。
 - 收录历史: [2026-12-21 (v1, new)](../daily/2026-12-21.zh-CN.md#arxiv-2612.29622)
 
 SAM-FoundationX 在机器人感知流程中结合分割与基于 CAD 的位姿估计。
-
-## ShadowMimic: Frozen Proprioceptive Dynamics for Humanoid Motion Tracking and Structured Hardware Adaptation
-
-- [arXiv 2612.29589](https://arxiv.org/abs/2612.29589) · v1 · [最新归档](../daily/2026-12-21.zh-CN.md#arxiv-2612.29589)
-- 收录历史: [2026-12-21 (v1, new)](../daily/2026-12-21.zh-CN.md#arxiv-2612.29589)
-
-ShadowMimic 用冻结的本体动力学模型辨识硬件偏差，并适配人形跟踪策略。
 
 ## Hyper-Dynamic Robot Manipulation
 

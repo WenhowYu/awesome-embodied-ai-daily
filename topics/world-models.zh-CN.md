@@ -2,7 +2,140 @@
 
 [English](world-models.md) | [简体中文](world-models.zh-CN.md) | [所有主题](README.zh-CN.md)
 
-749 篇独立论文。以下为导航摘要；完整数值、实验限制与代码状态见每日归档。
+767 篇独立论文。以下为导航摘要；完整数值、实验限制与代码状态见每日归档。
+
+## EgoUniVerse: Unified Egocentric World Modeling via Video-Like Embodied Representations
+
+- [arXiv 2612.37754](https://arxiv.org/abs/2612.37754) · v1 · [最新归档](../daily/2026-12-23.zh-CN.md#arxiv-2612.37754)
+- 收录历史: [2026-12-23 (v1, new)](../daily/2026-12-23.zh-CN.md#arxiv-2612.37754)
+
+以类视频位姿图联合生成或估计第一视角视频、米制相机轨迹与重力对齐全身运动。
+
+## Out of View, Still in Motion: Dynamic Entity Re-entry in Video World Models
+
+- [arXiv 2612.37707](https://arxiv.org/abs/2612.37707) · v1 · [最新归档](../daily/2026-12-23.zh-CN.md#arxiv-2612.37707)
+- 收录历史: [2026-12-23 (v1, new)](../daily/2026-12-23.zh-CN.md#arxiv-2612.37707)
+
+区分再出现、身份一致性和时间稳定性，以潜空间注意力定位进行区域加权训练与推理再加噪。
+
+## RAP: Resolution-Aware World-Model Planning via Error-Guided Early Stopping
+
+- [arXiv 2612.37619](https://arxiv.org/abs/2612.37619) · v1 · [最新归档](../daily/2026-12-23.zh-CN.md#arxiv-2612.37619)
+- 收录历史: [2026-12-23 (v1, new)](../daily/2026-12-23.zh-CN.md#arxiv-2612.37619)
+
+利用校准的预测误差分辨率，在预计收益不足时停止世界模型搜索，并核查执行进度。
+
+## Decouple to Plan, Recouple to Control: Long Horizon Goal Reaching using a World Model
+
+- [arXiv 2612.37544](https://arxiv.org/abs/2612.37544) · v1 · [最新归档](../daily/2026-12-23.zh-CN.md#arxiv-2612.37544)
+- 收录历史: [2026-12-23 (v1, new)](../daily/2026-12-23.zh-CN.md#arxiv-2612.37544)
+
+将无动作训练的观测路径扩散规划器与冻结世界模型 MPC 结合，用路径分歧及可达差距选择前视范围。
+
+## Roll-JEPA: Compressing the World Without Losing Control
+
+- [arXiv 2612.37438](https://arxiv.org/abs/2612.37438) · v1 · [最新归档](../daily/2026-12-23.zh-CN.md#arxiv-2612.37438)
+- 收录历史: [2026-12-23 (v1, new)](../daily/2026-12-23.zh-CN.md#arxiv-2612.37438)
+
+通过动作条件分段潜变量预测与动作监督压缩控制相关特征，不使用独立目标网络。
+
+## When World Models Stall: Execution-Conditioned Planning in Latent Space
+
+- [arXiv 2612.37206](https://arxiv.org/abs/2612.37206) · v1 · [最新归档](../daily/2026-12-23.zh-CN.md#arxiv-2612.37206)
+- 收录历史: [2026-12-23 (v1, new)](../daily/2026-12-23.zh-CN.md#arxiv-2612.37206)
+
+记忆停滞状态并调整本体目标分量权重，无需新增可学习参数即可修改潜空间规划目标。
+
+## JEPA Dots 2: Toward General Physical Intelligence
+
+- [arXiv 2612.36972](https://arxiv.org/abs/2612.36972) · v1 · [最新归档](../daily/2026-12-23.zh-CN.md#arxiv-2612.36972)
+- 收录历史: [2026-12-23 (v1, new)](../daily/2026-12-23.zh-CN.md#arxiv-2612.36972)
+
+将物理动态与任务意图分离，通过指令跨视角查询操作物体与目标位置。
+
+## WhereMoves: Informative and Efficient Point Trajectory WAMs by Anticipating Where Motion Will Occur
+
+- [arXiv 2612.36837](https://arxiv.org/abs/2612.36837) · v1 · [最新归档](../daily/2026-12-23.zh-CN.md#arxiv-2612.36837)
+- 收录历史: [2026-12-23 (v1, new)](../daily/2026-12-23.zh-CN.md#arxiv-2612.36837)
+
+先学习有信息量的运动像素及冗余分组，再预测代表点轨迹并传播。
+
+## World Representation Policy: Predictive World Modeling for Scalable Robot Learning Beyond Visual Reconstruction
+
+- [arXiv 2612.36783](https://arxiv.org/abs/2612.36783) · v1 · [最新归档](../daily/2026-12-23.zh-CN.md#arxiv-2612.36783)
+- 收录历史: [2026-12-23 (v1, new)](../daily/2026-12-23.zh-CN.md#arxiv-2612.36783)
+
+统一 WAM 预测语义、时空与几何表示，而非重建像素。
+
+## Mira-Action: Canonical Visual Action Maps for Robotic World Models
+
+- [arXiv 2612.36781](https://arxiv.org/abs/2612.36781) · v1 · [最新归档](../daily/2026-12-23.zh-CN.md#arxiv-2612.36781)
+- 收录历史: [2026-12-23 (v1, new)](../daily/2026-12-23.zh-CN.md#arxiv-2612.36781)
+
+将像素对齐的机器人表面规范坐标同时用作世界模型条件与动作预测目标，再按本体解码。
+
+## Learning a Spatial Memory Codec for Video World Models
+
+- [arXiv 2612.36761](https://arxiv.org/abs/2612.36761) · v1 · [最新归档](../daily/2026-12-23.zh-CN.md#arxiv-2612.36761)
+- 收录历史: [2026-12-23 (v1, new)](../daily/2026-12-23.zh-CN.md#arxiv-2612.36761)
+
+将历史视频块压缩成学习式记忆条目，通过位姿索引路标检索固定数量条目。
+
+## HA-WAM: Hierarchical and Asymmetric Representation Supervision for V-JEPA World-Action Models
+
+- [arXiv 2612.36753](https://arxiv.org/abs/2612.36753) · v1 · [最新归档](../daily/2026-12-23.zh-CN.md#arxiv-2612.36753)
+- 收录历史: [2026-12-23 (v1, new)](../daily/2026-12-23.zh-CN.md#arxiv-2612.36753)
+
+在原生 V-JEPA WAM 训练时为浅层头部视角加入 VAE、为中层腕部视角加入 DINO 监督，并做相机 dropout。
+
+## Not All Rollouts Teach: Contrast and Consensus in Online RL for Video World Models
+
+- [arXiv 2612.36557](https://arxiv.org/abs/2612.36557) · v1 · [最新归档](../daily/2026-12-23.zh-CN.md#arxiv-2612.36557)
+- 收录历史: [2026-12-23 (v1, new)](../daily/2026-12-23.zh-CN.md#arxiv-2612.36557)
+
+通过反向噪声配对生成对照视频未来，过滤转移正确性与视觉奖励优势符号冲突的更新。
+
+## State-Readout Decoupling for Latent World Models
+
+- [arXiv 2612.36436](https://arxiv.org/abs/2612.36436) · v1 · [最新归档](../daily/2026-12-23.zh-CN.md#arxiv-2612.36436)
+- 收录历史: [2026-12-23 (v1, new)](../daily/2026-12-23.zh-CN.md#arxiv-2612.36436)
+
+使用循环隐状态轨迹预测多步未来，独立读出潜变量，避免将读出误差直接输入下一步。
+
+## Visual Memory as Evidence: Persistent Task-State Reasoning in World-Action Models
+
+- [arXiv 2612.36341](https://arxiv.org/abs/2612.36341) · v1 · [最新归档](../daily/2026-12-23.zh-CN.md#arxiv-2612.36341)
+- 收录历史: [2026-12-23 (v1, new)](../daily/2026-12-23.zh-CN.md#arxiv-2612.36341)
+
+把采样视觉 KV 记忆与指令相关的循环任务状态推理器结合，用于动作生成。
+
+## Scaling Reinforcement Learning in World Models for Generalist Embodied Agents
+
+- [arXiv 2612.35592](https://arxiv.org/abs/2612.35592) · v1 · [最新归档](../daily/2026-12-23.zh-CN.md#arxiv-2612.35592)
+- 收录历史: [2026-12-23 (v1, new)](../daily/2026-12-23.zh-CN.md#arxiv-2612.35592)
+
+微调 Omni 进行多视角动作条件预测，利用真实视频与场景编辑构建任务池，并以 VLM 奖励和 PPO 优化 VLA。
+
+## PianoDream: Sample-Efficient Dexterous Piano Playing through Differentiable World Models
+
+- [arXiv 2612.28310](https://arxiv.org/abs/2612.28310) · v2 · [最新归档](../daily/2026-12-23.zh-CN.md#arxiv-2612.28310)
+- 收录历史: [2026-12-18 (v1, new)](../daily/2026-12-18.zh-CN.md#arxiv-2612.28310) · [2026-12-23 (v2, revised)](../daily/2026-12-23.zh-CN.md#arxiv-2612.28310)
+
+v2 扩充有限视野策略梯度误差分析与单曲、多曲钢琴任务比较。
+
+## UniWorld: Stateful Depth-Conditioned Rendering and Synchronized Continuation for Visual World Models
+
+- [arXiv 2610.32381](https://arxiv.org/abs/2610.32381) · v5 · [最新归档](../daily/2026-12-23.zh-CN.md#arxiv-2610.32381)
+- 收录历史: [2026-12-23 (v5, revised)](../daily/2026-12-23.zh-CN.md#arxiv-2610.32381)
+
+v5 扩展实时深度流渲染与同步续帧，在动作改变未来窗口时保持已输出帧。
+
+## EndoWAM: A Grounded World-Action Model for Generalizable Endoscopic Navigation
+
+- [arXiv 2608.01221](https://arxiv.org/abs/2608.01221) · v4 · [最新归档](../daily/2026-12-23.zh-CN.md#arxiv-2608.01221)
+- 收录历史: [2026-12-23 (v4, revised)](../daily/2026-12-23.zh-CN.md#arxiv-2608.01221)
+
+v4 扩充轨迹误差、评估协议与恢复局限，明确 Cosmos Policy 及 GR00T-N1.7 的对齐适配。
 
 ## CPAR: Current-Anchored Future Prediction with Progressive Action Refinement for World Action Models
 
@@ -395,13 +528,6 @@ v4 扩展几何与 RGB 的匹配对照，并明确动作查询能访问哪些 to
 - 收录历史: [2026-12-18 (v1, new)](../daily/2026-12-18.zh-CN.md#arxiv-2612.28335)
 
 研究预测训练如何改变物理交互视频的 tokenizer。
-
-## PianoDream: Sample-Efficient Dexterous Piano Playing through Differentiable World Models
-
-- [arXiv 2612.28310](https://arxiv.org/abs/2612.28310) · v1 · [最新归档](../daily/2026-12-18.zh-CN.md#arxiv-2612.28310)
-- 收录历史: [2026-12-18 (v1, new)](../daily/2026-12-18.zh-CN.md#arxiv-2612.28310)
-
-用可微世界模型提高灵巧手弹琴策略的样本效率。
 
 ## Gae-WAM: Aligning Visual and Action Predictions through Geometric Action Effects
 

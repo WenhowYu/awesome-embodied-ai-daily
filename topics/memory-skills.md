@@ -2,7 +2,154 @@
 
 [English](memory-skills.md) | [简体中文](memory-skills.zh-CN.md) | [All topics](README.md)
 
-748 unique papers. These are navigation summaries; consult the daily entries for full metrics, caveats, and code status.
+767 unique papers. These are navigation summaries; consult the daily entries for full metrics, caveats, and code status.
+
+## Speak, Plan, Switch: A Benchmark and Interactive Agent Harness for Acting on Evolving User Intent
+
+- [arXiv 2612.37610](https://arxiv.org/abs/2612.37610) · v1 · [Latest entry](../daily/2026-12-23.md#arxiv-2612.37610)
+- Coverage history: [2026-12-23 (v1, new)](../daily/2026-12-23.md#arxiv-2612.37610)
+
+Talk2Switch evaluates non-reset goal changes and speech, with SHINE agents sharing timestamped scene memory and a failure-refined VLA data pipeline.
+
+## Body-of-Thought: Benchmarking Agentic Programming with Whole-body Physical Reasoning
+
+- [arXiv 2612.37604](https://arxiv.org/abs/2612.37604) · v1 · [Latest entry](../daily/2026-12-23.md#arxiv-2612.37604)
+- Coverage history: [2026-12-23 (v1, new)](../daily/2026-12-23.md#arxiv-2612.37604)
+
+Benchmarks coding agents on whole-body physical constraints and deploys a ROS2 G1 loop that uses hardware feedback for simulation and code revision.
+
+## RUA-Arena: Benchmarking Recursive Self-Improvement for Robot-Use Agents
+
+- [arXiv 2612.37516](https://arxiv.org/abs/2612.37516) · v1 · [Latest entry](../daily/2026-12-23.md#arxiv-2612.37516)
+- Coverage history: [2026-12-23 (v1, new)](../daily/2026-12-23.md#arxiv-2612.37516)
+
+Benchmarks robot-agent recursive improvement with practice, frozen harness and held-out transfer across rules, language, environments and embodiments.
+
+## AgenDexGrasp: Universal Dexterous Grasping with Agent-Learned Skills
+
+- [arXiv 2612.37328](https://arxiv.org/abs/2612.37328) · v1 · [Latest entry](../daily/2026-12-23.md#arxiv-2612.37328)
+- Coverage history: [2026-12-23 (v1, new)](../daily/2026-12-23.md#arxiv-2612.37328)
+
+Uses an iterative coding agent to build geometry-conditioned closed-loop grasp code across tasks and embodiments.
+
+## Self-Improving Skills from Failure: Learning to Recover, Remember, and Evolve
+
+- [arXiv 2612.37318](https://arxiv.org/abs/2612.37318) · v1 · [Latest entry](../daily/2026-12-23.md#arxiv-2612.37318)
+- Coverage history: [2026-12-23 (v1, new)](../daily/2026-12-23.md#arxiv-2612.37318)
+
+Uses recovery records to revise skill selection descriptions and execution procedures and separately train selection, reflection and action credit.
+
+## StreamingRUA: Physical Choices Are All You Need for Streaming Robot-Use Agents
+
+- [arXiv 2612.37232](https://arxiv.org/abs/2612.37232) · v1 · [Latest entry](../daily/2026-12-23.md#arxiv-2612.37232)
+- Coverage history: [2026-12-23 (v1, new)](../daily/2026-12-23.md#arxiv-2612.37232)
+
+Models which future requests remain physically achievable while an LLM is still deciding and chooses motions that preserve feasible alternatives.
+
+## Physical intelligence through interaction and unified belief-grounded reasoning
+
+- [arXiv 2612.37187](https://arxiv.org/abs/2612.37187) · v1 · [Latest entry](../daily/2026-12-23.md#arxiv-2612.37187)
+- Coverage history: [2026-12-23 (v1, new)](../daily/2026-12-23.md#arxiv-2612.37187)
+
+Updates physical beliefs from action consequences to adapt decisions across changing objects and materials.
+
+## TouchICL: Efficient and Evolving Tactile In-Context Learning for Contact-Rich Robot Manipulation
+
+- [arXiv 2612.37035](https://arxiv.org/abs/2612.37035) · v1 · [Latest entry](../daily/2026-12-23.md#arxiv-2612.37035)
+- Coverage history: [2026-12-23 (v1, new)](../daily/2026-12-23.md#arxiv-2612.37035)
+
+Segments tactile demonstrations at contact transitions, adapts reasoning granularity and combines local tactile interruption with an evolving skill library.
+
+## Situating Memory for Embodied Navigation
+
+- [arXiv 2612.37020](https://arxiv.org/abs/2612.37020) · v1 · [Latest entry](../daily/2026-12-23.md#arxiv-2612.37020)
+- Coverage history: [2026-12-23 (v1, new)](../daily/2026-12-23.md#arxiv-2612.37020)
+
+Diagnoses whether navigation failures derive from missing knowledge or situating existing memory, motivating route skeleton memory.
+
+## VSAP: Visual Servoing as Policies -- Agentic Design for Real-Time Manipulation
+
+- [arXiv 2612.36946](https://arxiv.org/abs/2612.36946) · v1 · [Latest entry](../daily/2026-12-23.md#arxiv-2612.36946)
+- Coverage history: [2026-12-23 (v1, new)](../daily/2026-12-23.md#arxiv-2612.36946)
+
+Compiles visual features, reference geometry, limits and phase logic offline into a task spec executed by fixed MPC with a disturbance observer.
+
+## Beyond Initial Skills: Contrast-Guided Skill Evolution for Robust Learning in LLM Agents
+
+- [arXiv 2612.36903](https://arxiv.org/abs/2612.36903) · v1 · [Latest entry](../daily/2026-12-23.md#arxiv-2612.36903)
+- Coverage history: [2026-12-23 (v1, new)](../daily/2026-12-23.md#arxiv-2612.36903)
+
+Compares skill revision and reconstruction from shared experience using pairwise execution preferences and recombines successful procedures.
+
+## CoMeBench: A Contract-Structured Benchmark for Memory-Dependent Humanoid Loco-Manipulation
+
+- [arXiv 2612.36576](https://arxiv.org/abs/2612.36576) · v1 · [Latest entry](../daily/2026-12-23.md#arxiv-2612.36576)
+- Coverage history: [2026-12-23 (v1, new)](../daily/2026-12-23.md#arxiv-2612.36576)
+
+Defines skill contracts and hierarchical task graphs, with teleoperation data and annotated history-dependent decisions for humanoid evaluation.
+
+## TempoPlan: Programmatic Task Planning with Online Scene Adaptation for Laboratory Robotics
+
+- [arXiv 2612.36513](https://arxiv.org/abs/2612.36513) · v1 · [Latest entry](../daily/2026-12-23.md#arxiv-2612.36513)
+- Coverage history: [2026-12-23 (v1, new)](../daily/2026-12-23.md#arxiv-2612.36513)
+
+Refines simulation-grounded programs with a coding agent, freezes on verified deadline-compliant first success, and executes with smaller models and fresh targets.
+
+## ForceDuplex: Full-Duplex Force-Aware Robot Agents that Listen, Feel and Revise While Acting
+
+- [arXiv 2612.36391](https://arxiv.org/abs/2612.36391) · v1 · [Latest entry](../daily/2026-12-23.md#arxiv-2612.36391)
+- Coverage history: [2026-12-23 (v1, new)](../daily/2026-12-23.md#arxiv-2612.36391)
+
+Uses revocable leased commands, concurrent language/contact context updates, a force-conditioned pointer head and local contact-solver certificates.
+
+## MemSeek: Learning Whole-Body Search and Spatial-Memory Recall for Humanoid VLAs
+
+- [arXiv 2612.36166](https://arxiv.org/abs/2612.36166) · v1 · [Latest entry](../daily/2026-12-23.md#arxiv-2612.36166)
+- Coverage history: [2026-12-23 (v1, new)](../daily/2026-12-23.md#arxiv-2612.36166)
+
+Gates current-image active search and map-anchored memory return within a whole-body VLA trained from 60 hours of demonstration.
+
+## HomeBody: A Humanoid That Explores, Remembers, and Acts on Its Own
+
+- [arXiv 2612.36163](https://arxiv.org/abs/2612.36163) · v1 · [Latest entry](../daily/2026-12-23.md#arxiv-2612.36163)
+- Coverage history: [2026-12-23 (v1, new)](../daily/2026-12-23.md#arxiv-2612.36163)
+
+Builds a humanoid platform around autonomous exploration, spatial and semantic context, reusable skills and frontier VLM feedback.
+
+## LongRua-Mech: Agency Above, Accountability Below for Compositional Robot-Use Agents
+
+- [arXiv 2612.36158](https://arxiv.org/abs/2612.36158) · v1 · [Latest entry](../daily/2026-12-23.md#arxiv-2612.36158)
+- Coverage history: [2026-12-23 (v1, new)](../daily/2026-12-23.md#arxiv-2612.36158)
+
+Separates free episode-local program composition from a versioned custody ledger, three-valued evidence, configurable release admission and a local contact servo.
+
+## Pace Your Tokens: Efficient Embodied Search in Open-world Indoor Scenes
+
+- [arXiv 2612.35894](https://arxiv.org/abs/2612.35894) · v1 · [Latest entry](../daily/2026-12-23.md#arxiv-2612.35894)
+- Coverage history: [2026-12-23 (v1, new)](../daily/2026-12-23.md#arxiv-2612.35894)
+
+Makes persistent scene memory both the agent's evidence store and a selectively retrieved interface to a VLM that chooses when to reason again.
+
+## Etak: General Embodied Navigation with Evolving Associative Memory and Agentic Harness
+
+- [arXiv 2612.30218](https://arxiv.org/abs/2612.30218) · v2 · [Latest entry](../daily/2026-12-23.md#arxiv-2612.30218)
+- Coverage history: [2026-12-21 (v1, new)](../daily/2026-12-21.md#arxiv-2612.30218) · [2026-12-23 (v2, revised)](../daily/2026-12-23.md#arxiv-2612.30218)
+
+v2 updates Etak results and clarifies memory-free harness comparisons and the weaker reasoner setting.
+
+## What Can a VLA Learn from the Agent That Calls It? Task-Level Experience Distillation for Embodied Navigation
+
+- [arXiv 2611.16246](https://arxiv.org/abs/2611.16246) · v5 · [Latest entry](../daily/2026-12-23.md#arxiv-2611.16246)
+- Coverage history: [2026-11-13 (v1, new)](../daily/2026-11-13.md#arxiv-2611.16246) · [2026-11-17 (v2, revised)](../daily/2026-11-17.md#arxiv-2611.16246) · [2026-11-24 (v4, revised)](../daily/2026-11-24.md#arxiv-2611.16246) · [2026-12-23 (v5, revised)](../daily/2026-12-23.md#arxiv-2611.16246)
+
+v5 expands both training-round ablations and transfer analysis of reaching, stopping and recovery in distilled navigation policies.
+
+## From Reflection to Co-Evolution: Self-Evolving Agents with Locally Verified Memory
+
+- [arXiv 2611.10382](https://arxiv.org/abs/2611.10382) · v5 · [Latest entry](../daily/2026-12-23.md#arxiv-2611.10382)
+- Coverage history: [2026-12-23 (v5, revised)](../daily/2026-12-23.md#arxiv-2611.10382)
+
+v5 adds admission ablations and task-family controls such as random retention, localizer-top and rejected-only replay.
 
 ## Do as SIMON Says: Agentic Self-Improving Motion Synthesis for Humanoid Robots
 
@@ -234,13 +381,6 @@ LOGIC branches over interaction geometry, then refines generated programs and se
 - Coverage history: [2026-12-21 (v1, new)](../daily/2026-12-21.md#arxiv-2612.30223)
 
 LSM-VLM combines persistent scene-graph memory with a local map and reuses real views to limit rendering calls.
-
-## Etak: General Embodied Navigation with Evolving Associative Memory and Agentic Harness
-
-- [arXiv 2612.30218](https://arxiv.org/abs/2612.30218) · v1 · [Latest entry](../daily/2026-12-21.md#arxiv-2612.30218)
-- Coverage history: [2026-12-21 (v1, new)](../daily/2026-12-21.md#arxiv-2612.30218)
-
-Etak combines an off-the-shelf VLM and navigation model with evolving associative memory in a training-free harness.
 
 ## WorldWalker: Embodied Navigation as a Subtask for General-Purpose Agents
 
@@ -2068,13 +2208,6 @@ ENGRAM merges compatible latent observations with reliability weights and reads 
 - Coverage history: [2026-11-19 (v1, new)](../daily/2026-11-19.md#arxiv-2611.23731) · [2026-11-24 (v2, revised)](../daily/2026-11-24.md#arxiv-2611.23731)
 
 v2 adds detailed supplement on memory-task construction and matched baselines, tables with counts for 24 trials per real task (96 total) already represented by Fig. 6, plus inference/solver-step reporting. Do not count the hardware trials themselves as new.
-
-## What Can a VLA Learn from the Agent That Calls It? Task-Level Experience Distillation for Embodied Navigation
-
-- [arXiv 2611.16246](https://arxiv.org/abs/2611.16246) · v4 · [Latest entry](../daily/2026-11-24.md#arxiv-2611.16246)
-- Coverage history: [2026-11-13 (v1, new)](../daily/2026-11-13.md#arxiv-2611.16246) · [2026-11-17 (v2, revised)](../daily/2026-11-17.md#arxiv-2611.16246) · [2026-11-24 (v4, revised)](../daily/2026-11-24.md#arxiv-2611.16246)
-
-v4 adds a discrete-action Uni-NaVid adaptation and matched REVERIE-CE val-unseen test (3,189 episodes): success 21.6% to 30.9%, SPL 9.3% to 18.9%. This is a simulator navigation extension, not hardware transfer.
 
 ## WorldCrafter: Consistent Video World Model with Implicit 3D-aware Memory
 

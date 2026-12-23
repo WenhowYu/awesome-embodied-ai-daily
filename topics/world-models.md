@@ -2,7 +2,140 @@
 
 [English](world-models.md) | [简体中文](world-models.zh-CN.md) | [All topics](README.md)
 
-749 unique papers. These are navigation summaries; consult the daily entries for full metrics, caveats, and code status.
+767 unique papers. These are navigation summaries; consult the daily entries for full metrics, caveats, and code status.
+
+## EgoUniVerse: Unified Egocentric World Modeling via Video-Like Embodied Representations
+
+- [arXiv 2612.37754](https://arxiv.org/abs/2612.37754) · v1 · [Latest entry](../daily/2026-12-23.md#arxiv-2612.37754)
+- Coverage history: [2026-12-23 (v1, new)](../daily/2026-12-23.md#arxiv-2612.37754)
+
+Jointly generates or estimates egocentric video, metric camera trajectory and gravity-aligned full-body motion through video-like pose maps.
+
+## Out of View, Still in Motion: Dynamic Entity Re-entry in Video World Models
+
+- [arXiv 2612.37707](https://arxiv.org/abs/2612.37707) · v1 · [Latest entry](../daily/2026-12-23.md#arxiv-2612.37707)
+- Coverage history: [2026-12-23 (v1, new)](../daily/2026-12-23.md#arxiv-2612.37707)
+
+Separates reappearance, identity recovery and temporal stability; uses latent attention localization for region-weighted training and inference re-noising.
+
+## RAP: Resolution-Aware World-Model Planning via Error-Guided Early Stopping
+
+- [arXiv 2612.37619](https://arxiv.org/abs/2612.37619) · v1 · [Latest entry](../daily/2026-12-23.md#arxiv-2612.37619)
+- Coverage history: [2026-12-23 (v1, new)](../daily/2026-12-23.md#arxiv-2612.37619)
+
+Stops world-model search when estimated gains fall below calibrated prediction-error resolution, with an execution-progress check.
+
+## Decouple to Plan, Recouple to Control: Long Horizon Goal Reaching using a World Model
+
+- [arXiv 2612.37544](https://arxiv.org/abs/2612.37544) · v1 · [Latest entry](../daily/2026-12-23.md#arxiv-2612.37544)
+- Coverage history: [2026-12-23 (v1, new)](../daily/2026-12-23.md#arxiv-2612.37544)
+
+Combines an action-free observation-path diffusion planner with frozen-world-model MPC, using path disagreement and locally achievable gaps to choose lookahead.
+
+## Roll-JEPA: Compressing the World Without Losing Control
+
+- [arXiv 2612.37438](https://arxiv.org/abs/2612.37438) · v1 · [Latest entry](../daily/2026-12-23.md#arxiv-2612.37438)
+- Coverage history: [2026-12-23 (v1, new)](../daily/2026-12-23.md#arxiv-2612.37438)
+
+Uses action-conditioned successive latent prediction and action supervision to compress control-relevant features without a separate target network.
+
+## When World Models Stall: Execution-Conditioned Planning in Latent Space
+
+- [arXiv 2612.37206](https://arxiv.org/abs/2612.37206) · v1 · [Latest entry](../daily/2026-12-23.md#arxiv-2612.37206)
+- Coverage history: [2026-12-23 (v1, new)](../daily/2026-12-23.md#arxiv-2612.37206)
+
+Uses stalled-state history and proprioceptive goal weights to change the latent planner objective without adding learned parameters.
+
+## JEPA Dots 2: Toward General Physical Intelligence
+
+- [arXiv 2612.36972](https://arxiv.org/abs/2612.36972) · v1 · [Latest entry](../daily/2026-12-23.md#arxiv-2612.36972)
+- Coverage history: [2026-12-23 (v1, new)](../daily/2026-12-23.md#arxiv-2612.36972)
+
+Separates physical dynamics and task intent in latent prediction, querying object and destination across views with the instruction.
+
+## WhereMoves: Informative and Efficient Point Trajectory WAMs by Anticipating Where Motion Will Occur
+
+- [arXiv 2612.36837](https://arxiv.org/abs/2612.36837) · v1 · [Latest entry](../daily/2026-12-23.md#arxiv-2612.36837)
+- Coverage history: [2026-12-23 (v1, new)](../daily/2026-12-23.md#arxiv-2612.36837)
+
+Learns informative motion pixels and groups redundant pixels before point-track forecasting, propagating representative trajectories to group members.
+
+## World Representation Policy: Predictive World Modeling for Scalable Robot Learning Beyond Visual Reconstruction
+
+- [arXiv 2612.36783](https://arxiv.org/abs/2612.36783) · v1 · [Latest entry](../daily/2026-12-23.md#arxiv-2612.36783)
+- Coverage history: [2026-12-23 (v1, new)](../daily/2026-12-23.md#arxiv-2612.36783)
+
+Predicts future semantic, spatiotemporal and geometric representations rather than reconstructing pixels in a unified WAM.
+
+## Mira-Action: Canonical Visual Action Maps for Robotic World Models
+
+- [arXiv 2612.36781](https://arxiv.org/abs/2612.36781) · v1 · [Latest entry](../daily/2026-12-23.md#arxiv-2612.36781)
+- Coverage history: [2026-12-23 (v1, new)](../daily/2026-12-23.md#arxiv-2612.36781)
+
+Uses canonical pixel-aligned robot surface coordinates as both world-model conditioning and action prediction targets, with embodiment-specific decoding.
+
+## Learning a Spatial Memory Codec for Video World Models
+
+- [arXiv 2612.36761](https://arxiv.org/abs/2612.36761) · v1 · [Latest entry](../daily/2026-12-23.md#arxiv-2612.36761)
+- Coverage history: [2026-12-23 (v1, new)](../daily/2026-12-23.md#arxiv-2612.36761)
+
+Compresses past video chunks into learned memory entries and retrieves a fixed number via pose-indexed landmarks.
+
+## HA-WAM: Hierarchical and Asymmetric Representation Supervision for V-JEPA World-Action Models
+
+- [arXiv 2612.36753](https://arxiv.org/abs/2612.36753) · v1 · [Latest entry](../daily/2026-12-23.md#arxiv-2612.36753)
+- Coverage history: [2026-12-23 (v1, new)](../daily/2026-12-23.md#arxiv-2612.36753)
+
+Adds training-only VAE supervision at shallow head-view blocks, DINO at intermediate wrist-view blocks and camera dropout to native V-JEPA WAM.
+
+## Not All Rollouts Teach: Contrast and Consensus in Online RL for Video World Models
+
+- [arXiv 2612.36557](https://arxiv.org/abs/2612.36557) · v1 · [Latest entry](../daily/2026-12-23.md#arxiv-2612.36557)
+- Coverage history: [2026-12-23 (v1, new)](../daily/2026-12-23.md#arxiv-2612.36557)
+
+Uses antithetic noise to generate contrasting video futures and filters updates whose transition and visual reward advantages disagree.
+
+## State-Readout Decoupling for Latent World Models
+
+- [arXiv 2612.36436](https://arxiv.org/abs/2612.36436) · v1 · [Latest entry](../daily/2026-12-23.md#arxiv-2612.36436)
+- Coverage history: [2026-12-23 (v1, new)](../daily/2026-12-23.md#arxiv-2612.36436)
+
+Uses recurrent hidden-state trajectories for multi-step prediction with separate latent readout, avoiding recursive reuse of readout errors.
+
+## Visual Memory as Evidence: Persistent Task-State Reasoning in World-Action Models
+
+- [arXiv 2612.36341](https://arxiv.org/abs/2612.36341) · v1 · [Latest entry](../daily/2026-12-23.md#arxiv-2612.36341)
+- Coverage history: [2026-12-23 (v1, new)](../daily/2026-12-23.md#arxiv-2612.36341)
+
+Couples a sampled visual KV memory with an instruction-grounded recurrent task-state reasoner that conditions action generation.
+
+## Scaling Reinforcement Learning in World Models for Generalist Embodied Agents
+
+- [arXiv 2612.35592](https://arxiv.org/abs/2612.35592) · v1 · [Latest entry](../daily/2026-12-23.md#arxiv-2612.35592)
+- Coverage history: [2026-12-23 (v1, new)](../daily/2026-12-23.md#arxiv-2612.35592)
+
+Fine-tunes Omni for multiview action-conditioned rollouts, constructs task pools through grounded scene editing and optimizes a VLA with VLM-reward PPO.
+
+## PianoDream: Sample-Efficient Dexterous Piano Playing through Differentiable World Models
+
+- [arXiv 2612.28310](https://arxiv.org/abs/2612.28310) · v2 · [Latest entry](../daily/2026-12-23.md#arxiv-2612.28310)
+- Coverage history: [2026-12-18 (v1, new)](../daily/2026-12-18.md#arxiv-2612.28310) · [2026-12-23 (v2, revised)](../daily/2026-12-23.md#arxiv-2612.28310)
+
+v2 expands finite-horizon policy-gradient error analysis and comparative evaluation on single-piece and multi-piece piano tasks.
+
+## UniWorld: Stateful Depth-Conditioned Rendering and Synchronized Continuation for Visual World Models
+
+- [arXiv 2610.32381](https://arxiv.org/abs/2610.32381) · v5 · [Latest entry](../daily/2026-12-23.md#arxiv-2610.32381)
+- Coverage history: [2026-12-23 (v5, revised)](../daily/2026-12-23.md#arxiv-2610.32381)
+
+v5 extends live depth-stream rendering and synchronized continuation, preserving emitted frames while actions can affect future windows.
+
+## EndoWAM: A Grounded World-Action Model for Generalizable Endoscopic Navigation
+
+- [arXiv 2608.01221](https://arxiv.org/abs/2608.01221) · v4 · [Latest entry](../daily/2026-12-23.md#arxiv-2608.01221)
+- Coverage history: [2026-12-23 (v4, revised)](../daily/2026-12-23.md#arxiv-2608.01221)
+
+v4 expands trajectory-error analysis, evaluation protocol, and recovery limitations, clarifying matched Cosmos Policy and GR00T-N1.7 adaptation.
 
 ## CPAR: Current-Anchored Future Prediction with Progressive Action Refinement for World Action Models
 
@@ -395,13 +528,6 @@ Conditions the action expert directly on geometric anchors and predicted action 
 - Coverage history: [2026-12-18 (v1, new)](../daily/2026-12-18.md#arxiv-2612.28335)
 
 Studies how predictive training changes a video tokenizer for physical interaction.
-
-## PianoDream: Sample-Efficient Dexterous Piano Playing through Differentiable World Models
-
-- [arXiv 2612.28310](https://arxiv.org/abs/2612.28310) · v1 · [Latest entry](../daily/2026-12-18.md#arxiv-2612.28310)
-- Coverage history: [2026-12-18 (v1, new)](../daily/2026-12-18.md#arxiv-2612.28310)
-
-Uses a differentiable world model for sample-efficient dexterous piano learning.
 
 ## Gae-WAM: Aligning Visual and Action Predictions through Geometric Action Effects
 
