@@ -4,6 +4,7 @@
 
 Full dated entries preserve experimental conditions and limitations. Later revisions do not erase earlier records.
 
+- [2026-12-24](2026-12-24.md): 55 new, 14 revised, 0 supplemental
 - [2026-12-23](2026-12-23.md): 63 new, 11 revised, 0 supplemental
 - [2026-12-22](2026-12-22.md): 91 new, 13 revised, 0 supplemental
 - [2026-12-21](2026-12-21.md): 63 new, 11 revised, 0 supplemental

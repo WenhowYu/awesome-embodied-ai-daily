@@ -2,7 +2,105 @@
 
 [English](vla.md) | [简体中文](vla.zh-CN.md) | [All topics](README.md)
 
-607 unique papers. These are navigation summaries; consult the daily entries for full metrics, caveats, and code status.
+621 unique papers. These are navigation summaries; consult the daily entries for full metrics, caveats, and code status.
+
+## Learning to Dynamically Ground Human Demonstrations for In-Context Robot Learning
+
+- [arXiv 2612.39232](https://arxiv.org/abs/2612.39232) · v1 · [Latest entry](../daily/2026-12-24.md#arxiv-2612.39232)
+- Coverage history: [2026-12-24 (v1, new)](../daily/2026-12-24.md#arxiv-2612.39232)
+
+Generates paired human/robot demonstrations with retargeting and progress alignment, then dynamically selects a local reference-video window during execution.
+
+## MARPLE: Large Language Models Are Scalable Robot Policy Learners
+
+- [arXiv 2612.39169](https://arxiv.org/abs/2612.39169) · v1 · [Latest entry](../daily/2026-12-24.md#arxiv-2612.39169)
+- Coverage history: [2026-12-24 (v1, new)](../daily/2026-12-24.md#arxiv-2612.39169)
+
+Learns next-waypoint numerical text jointly with vision-language data and speculatively drafts previous action tokens.
+
+## LatentBFM: A Latent-Predictive Behavioral Foundation Model for Zero-Shot Humanoid Whole-Body Control
+
+- [arXiv 2612.39159](https://arxiv.org/abs/2612.39159) · v1 · [Latest entry](../daily/2026-12-24.md#arxiv-2612.39159)
+- Coverage history: [2026-12-24 (v1, new)](../daily/2026-12-24.md#arxiv-2612.39159)
+
+Uses TD-JEPA for predictive behavioral embeddings with a shared metric to align online training and zero-shot reward readout.
+
+## MARLIN-VLA: Motion-Aware Representation Learning with Intermediate-Layer Networks for Disturbed Docking
+
+- [arXiv 2612.39048](https://arxiv.org/abs/2612.39048) · v1 · [Latest entry](../daily/2026-12-24.md#arxiv-2612.39048)
+- Coverage history: [2026-12-24 (v1, new)](../daily/2026-12-24.md#arxiv-2612.39048)
+
+Adds causal RGB-derived motion maps and intermediate geometry supervision to VLA for docking under disturbance.
+
+## ReCycle: Training Visuomotor Diffusion Policies on Unlabeled Data with Cycle-Consistency
+
+- [arXiv 2612.38769](https://arxiv.org/abs/2612.38769) · v1 · [Latest entry](../daily/2026-12-24.md#arxiv-2612.38769)
+- Coverage history: [2026-12-24 (v1, new)](../daily/2026-12-24.md#arxiv-2612.38769)
+
+Constrains shared policy, forward and inverse diffusion conditionals using action-free cycle consistency, latent mixup and staged weighting.
+
+## Agent-Guided Reinforcement Learning for Robot Policy Improvement
+
+- [arXiv 2612.38679](https://arxiv.org/abs/2612.38679) · v1 · [Latest entry](../daily/2026-12-24.md#arxiv-2612.38679)
+- Coverage history: [2026-12-24 (v1, new)](../daily/2026-12-24.md#arxiv-2612.38679)
+
+Asynchronously diagnoses failed rollouts with a tool-using reasoning agent and adds soft imitation of suggested actions to online RL.
+
+## JevBot: Embodied Decision Models as Efficient Robot-Use Agents
+
+- [arXiv 2612.38446](https://arxiv.org/abs/2612.38446) · v1 · [Latest entry](../daily/2026-12-24.md#arxiv-2612.38446)
+- Coverage history: [2026-12-24 (v1, new)](../daily/2026-12-24.md#arxiv-2612.38446)
+
+Uses a text-free decision model answering eight action-keyframe choices in one forward pass, with planner execution and simulation binary-reward RL after supervised training.
+
+## NUDGE: Efficient Structured Action Correction for Vision-Language-Action Models under Latency
+
+- [arXiv 2612.38437](https://arxiv.org/abs/2612.38437) · v1 · [Latest entry](../daily/2026-12-24.md#arxiv-2612.38437)
+- Coverage history: [2026-12-24 (v1, new)](../daily/2026-12-24.md#arxiv-2612.38437)
+
+Learns bounded per-step corrections to delayed nominal actions from current state, vision and action history without accessing VLA hidden states.
+
+## Transductive Generative Modeling: Learning Robot Policies that can Extend to Unseen Conditions
+
+- [arXiv 2612.38386](https://arxiv.org/abs/2612.38386) · v1 · [Latest entry](../daily/2026-12-24.md#arxiv-2612.38386)
+- Coverage history: [2026-12-24 (v1, new)](../daily/2026-12-24.md#arxiv-2612.38386)
+
+Uses in-support anchor and displacement to bilinearly correct conditional diffusion or flow fields for unseen conditions.
+
+## HIVE: History-Initialized Visuomotor Evolution with a Compact Visual Bottleneck for Robotic Manipulation
+
+- [arXiv 2612.38369](https://arxiv.org/abs/2612.38369) · v1 · [Latest entry](../daily/2026-12-24.md#arxiv-2612.38369)
+- Coverage history: [2026-12-24 (v1, new)](../daily/2026-12-24.md#arxiv-2612.38369)
+
+Initializes joint future action and visual flow from historical action-outcome pairs and compresses DINOv3 visual tokens.
+
+## ResetGuard: Preparing Context Resets Ahead of Demand in On-Device Streaming Vision-Language Navigation
+
+- [arXiv 2612.38133](https://arxiv.org/abs/2612.38133) · v1 · [Latest entry](../daily/2026-12-24.md#arxiv-2612.38133)
+- Coverage history: [2026-12-24 (v1, new)](../daily/2026-12-24.md#arxiv-2612.38133)
+
+Preserves visual features and prepares deterministic future KV reset prefixes in isolated state without retraining.
+
+## VALID: Validation Aware Leaf Influence-weighted Data Mixing for Physical AI Fine-tuning
+
+- [arXiv 2612.38122](https://arxiv.org/abs/2612.38122) · v1 · [Latest entry](../daily/2026-12-24.md#arxiv-2612.38122)
+- Coverage history: [2026-12-24 (v1, new)](../daily/2026-12-24.md#arxiv-2612.38122)
+
+Weights data by fine-grained operational scenario influence, using hierarchical Bayesian sharing and validation-anchored optimization.
+
+## PerturBot: Breaking Shortcut Priors in Vision-Language-Action Models with Perturbative Training
+
+- [arXiv 2610.04616](https://arxiv.org/abs/2610.04616) · v2 · [Latest entry](../daily/2026-12-24.md#arxiv-2610.04616)
+- Coverage history: [2026-12-24 (v2, revised)](../daily/2026-12-24.md#arxiv-2610.04616)
+
+v2 expands controlled component combinations and causal sensitivity metrics for VLA perturbative training.
+
+## DyQ-VLA: Dynamic Quantization and Compensation for VLA models with Runtime Error Awareness
+
+- [arXiv 2603.07904](https://arxiv.org/abs/2603.07904) · v5 · [Latest entry](../daily/2026-12-24.md#arxiv-2603.07904)
+- Coverage history: [2026-12-24 (v5, revised)](../daily/2026-12-24.md#arxiv-2603.07904)
+
+v5 expands runtime error and precision/compensation ablation analysis for closed-loop VLA quantization.
 
 ## Ordered Action Transport for Generative Robot Policies
 

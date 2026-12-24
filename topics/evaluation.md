@@ -2,7 +2,28 @@
 
 [English](evaluation.md) | [简体中文](evaluation.zh-CN.md) | [All topics](README.md)
 
-875 unique papers. These are navigation summaries; consult the daily entries for full metrics, caveats, and code status.
+878 unique papers. These are navigation summaries; consult the daily entries for full metrics, caveats, and code status.
+
+## IFRoboEval: Compositional Evaluation of Fine-Grained Instruction Following in Robotic Manipulation
+
+- [arXiv 2612.38776](https://arxiv.org/abs/2612.38776) · v1 · [Latest entry](../daily/2026-12-24.md#arxiv-2612.38776)
+- Coverage history: [2026-12-24 (v1, new)](../daily/2026-12-24.md#arxiv-2612.38776)
+
+Synthesizes target, terminal-state, event-order and process requirements for single, simultaneous and conditional composition tests.
+
+## DexGauge: Benchmarking Dexterous Manipulation Beyond Task Success
+
+- [arXiv 2612.38303](https://arxiv.org/abs/2612.38303) · v1 · [Latest entry](../daily/2026-12-24.md#arxiv-2612.38303)
+- Coverage history: [2026-12-24 (v1, new)](../daily/2026-12-24.md#arxiv-2612.38303)
+
+DexGauge evaluates independent progress and force/deformation violations, with paired tactile-removal trials to distinguish control mechanisms.
+
+## Knowing When to Stop: Risk-Controlled Internal Stopping for Vision-Language-Action Policies
+
+- [arXiv 2612.19947](https://arxiv.org/abs/2612.19947) · v2 · [Latest entry](../daily/2026-12-24.md#arxiv-2612.19947)
+- Coverage history: [2026-12-24 (v2, revised)](../daily/2026-12-24.md#arxiv-2612.19947)
+
+v2 expands physical-hold supervision, risk-controlled stopping and teacher-anchored termination internalization evaluation.
 
 ## ReCASE: Cross-Embodiment Evaluation of Robot Execution Quality
 

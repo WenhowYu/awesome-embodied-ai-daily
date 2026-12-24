@@ -2,7 +2,98 @@
 
 [English](manipulation-transfer.md) | [简体中文](manipulation-transfer.zh-CN.md) | [All topics](README.md)
 
-854 unique papers. These are navigation summaries; consult the daily entries for full metrics, caveats, and code status.
+867 unique papers. These are navigation summaries; consult the daily entries for full metrics, caveats, and code status.
+
+## Belief in Hand: Purely Tactile Object Reorientation from Unknown Initial Poses
+
+- [arXiv 2612.39744](https://arxiv.org/abs/2612.39744) · v1 · [Latest entry](../daily/2026-12-24.md#arxiv-2612.39744)
+- Coverage history: [2026-12-24 (v1, new)](../daily/2026-12-24.md#arxiv-2612.39744)
+
+Jointly learns tactile particle-belief state estimator and RL control with unknown initial object pose, allowing information-seeking contact.
+
+## TacSpace: Kinematic Hand-Cloud Querying with Spatial Tactile-Geometric Fusion for Contact-Rich Dexterous Manipulation
+
+- [arXiv 2612.39639](https://arxiv.org/abs/2612.39639) · v1 · [Latest entry](../daily/2026-12-24.md#arxiv-2612.39639)
+- Coverage history: [2026-12-24 (v1, new)](../daily/2026-12-24.md#arxiv-2612.39639)
+
+Anchors visual and tactile features at kinematic hand-surface points and fuses them into flow-matching actions.
+
+## PrintTac: Reproducible Tactile Fingertips for Scalable Robot Learning
+
+- [arXiv 2612.39576](https://arxiv.org/abs/2612.39576) · v1 · [Latest entry](../daily/2026-12-24.md#arxiv-2612.39576)
+- Coverage history: [2026-12-24 (v1, new)](../daily/2026-12-24.md#arxiv-2612.39576)
+
+Uses reproducible printed flexures and magnetic sensing for inexpensive tactile fingertips and synchronized mobile UMI data.
+
+## Ego2Dex: Learning Dexterous Manipulation through Shared Human-Robot Hand Latents
+
+- [arXiv 2612.39252](https://arxiv.org/abs/2612.39252) · v1 · [Latest entry](../daily/2026-12-24.md#arxiv-2612.39252)
+- Coverage history: [2026-12-24 (v1, new)](../daily/2026-12-24.md#arxiv-2612.39252)
+
+Learns shared human and robot hand action latents with hand-specific encoders/decoders and predicts future video and relative wrist actions.
+
+## LATCH: Sim-to-Real Visual-Force Learning to Assemble a Terminal into a Connector Housing with Recovery
+
+- [arXiv 2612.38887](https://arxiv.org/abs/2612.38887) · v1 · [Latest entry](../daily/2026-12-24.md#arxiv-2612.38887)
+- Coverage history: [2026-12-24 (v1, new)](../daily/2026-12-24.md#arxiv-2612.38887)
+
+Uses a scripted privileged simulator teacher for nominal and induced-failure insertion, retaining image/force histories and excluding failure-inducing actions from targets.
+
+## CrossFunGrasp: Cross-Embodiment Functional Grasp Synthesis via Coordinated Optimization of Functional Contacts and Grasp Stability
+
+- [arXiv 2612.38805](https://arxiv.org/abs/2612.38805) · v1 · [Latest entry](../daily/2026-12-24.md#arxiv-2612.38805)
+- Coverage history: [2026-12-24 (v1, new)](../daily/2026-12-24.md#arxiv-2612.38805)
+
+Separates operating contacts from supporting grasp contacts and optimizes stability while keeping functional contact alignment.
+
+## Biomimetic Dual-modality Tactile Simulation Bridging Cross-Sensor Tactile Perception
+
+- [arXiv 2612.38778](https://arxiv.org/abs/2612.38778) · v1 · [Latest entry](../daily/2026-12-24.md#arxiv-2612.38778)
+- Coverage history: [2026-12-24 (v1, new)](../daily/2026-12-24.md#arxiv-2612.38778)
+
+Synchronously simulates force and vision tactile signals and trains sparse-force to dense-contact representation super-resolution.
+
+## Exo-UMI: An In-the-Wild Robot Teaching System with Exoskeleton Tracking and the Action-Conditioned Tactile Expert
+
+- [arXiv 2612.38187](https://arxiv.org/abs/2612.38187) · v1 · [Latest entry](../daily/2026-12-24.md#arxiv-2612.38187)
+- Coverage history: [2026-12-24 (v1, new)](../daily/2026-12-24.md#arxiv-2612.38187)
+
+Combines exoskeleton-tracked portable demonstration collection with contact-image sensing and tactile discrepancies to correct undispatched actions.
+
+## Spatially Grounded Affordance Conditioning for Instruction-Guided 6-DoF Grasping
+
+- [arXiv 2612.38184](https://arxiv.org/abs/2612.38184) · v1 · [Latest entry](../daily/2026-12-24.md#arxiv-2612.38184)
+- Coverage history: [2026-12-24 (v1, new)](../daily/2026-12-24.md#arxiv-2612.38184)
+
+Resolves instruction-conditioned affordance with spatial evidence, passes coordinate-free part identity and re-grounds on point cloud for diffusion grasps.
+
+## Litchi: A Multiscale Agentic Simulator for Physical AI
+
+- [arXiv 2612.38163](https://arxiv.org/abs/2612.38163) · v1 · [Latest entry](../daily/2026-12-24.md#arxiv-2612.38163)
+- Coverage history: [2026-12-24 (v1, new)](../daily/2026-12-24.md#arxiv-2612.38163)
+
+Builds a multiscale task-oriented simulator where coding agents construct scenes and reusable solvers verified by human experts.
+
+## Towards Generalist 6-DoF Grasp Quality Estimation via Equivariant Heterogeneous Graph Networks
+
+- [arXiv 2612.38039](https://arxiv.org/abs/2612.38039) · v1 · [Latest entry](../daily/2026-12-24.md#arxiv-2612.38039)
+- Coverage history: [2026-12-24 (v1, new)](../daily/2026-12-24.md#arxiv-2612.38039)
+
+Trains detector-agnostic grasp quality reranking using equivariant heterogeneous graphs of gripper and surface geometry.
+
+## RoboTok: A Scalable Data Engine for Internet Demonstration Video Retrieval and Dexterous Manipulation Learning
+
+- [arXiv 2609.03199](https://arxiv.org/abs/2609.03199) · v3 · [Latest entry](../daily/2026-12-24.md#arxiv-2609.03199)
+- Coverage history: [2026-12-24 (v3, revised)](../daily/2026-12-24.md#arxiv-2609.03199)
+
+v3 expands exact-DTW retrieval evaluation and description of retrieved hand-motion priors for policy training.
+
+## Perfect Demo Makes Poor Teacher: Learning Robust Alignment from Critical Motion Segments
+
+- [arXiv 2606.15587](https://arxiv.org/abs/2606.15587) · v3 · [Latest entry](../daily/2026-12-24.md#arxiv-2606.15587)
+- Coverage history: [2026-12-24 (v3, revised)](../daily/2026-12-24.md#arxiv-2606.15587)
+
+v3 extends comparison of deliberate contact-phase demonstrations and resampling critical segments.
 
 ## Keep-In-Touch (KIT): Preserving Task-Critical Contact in Humanoid Loco-Manipulation Using Generated Human Video
 

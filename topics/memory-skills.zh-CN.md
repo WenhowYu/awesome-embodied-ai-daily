@@ -2,7 +2,147 @@
 
 [English](memory-skills.md) | [简体中文](memory-skills.zh-CN.md) | [所有主题](README.zh-CN.md)
 
-767 篇独立论文。以下为导航摘要；完整数值、实验限制与代码状态见每日归档。
+787 篇独立论文。以下为导航摘要；完整数值、实验限制与代码状态见每日归档。
+
+## SPM-Nav: Persistent Space--Portal Memory for Zero-Shot Object Navigation
+
+- [arXiv 2612.39390](https://arxiv.org/abs/2612.39390) · v1 · [最新归档](../daily/2026-12-24.zh-CN.md#arxiv-2612.39390)
+- 收录历史: [2026-12-24 (v1, new)](../daily/2026-12-24.zh-CN.md#arxiv-2612.39390)
+
+持久空间记忆记录负搜索证据、区域进度及已验证跨区通道。
+
+## OpenXNav: A Generalist Physical Agent for Any Open-World Navigation
+
+- [arXiv 2612.39195](https://arxiv.org/abs/2612.39195) · v1 · [最新归档](../daily/2026-12-24.zh-CN.md#arxiv-2612.39195)
+- 收录历史: [2026-12-24 (v1, new)](../daily/2026-12-24.zh-CN.md#arxiv-2612.39195)
+
+以全景观测和位姿历史、地图及像素目标导航，不预设任务类别。
+
+## Selection, Not Compression: Adaptive Context Management for Embodied Agents in Long-Horizon Manipulation
+
+- [arXiv 2612.39037](https://arxiv.org/abs/2612.39037) · v1 · [最新归档](../daily/2026-12-24.zh-CN.md#arxiv-2612.39037)
+- 收录历史: [2026-12-24 (v1, new)](../daily/2026-12-24.zh-CN.md#arxiv-2612.39037)
+
+不做全轨迹摘要，而选择关键视觉、计划、执行反馈和记忆记录，可用 RL 自适应覆盖阈值。
+
+## RoboWeave: A Probabilistic Neural Skill Graph for Continual Decoupled Manipulation
+
+- [arXiv 2612.38929](https://arxiv.org/abs/2612.38929) · v1 · [最新归档](../daily/2026-12-24.zh-CN.md#arxiv-2612.38929)
+- 收录历史: [2026-12-24 (v1, new)](../daily/2026-12-24.zh-CN.md#arxiv-2612.38929)
+
+使用离线生成技能图、机载边界转移策略及局部核记忆持续路由到冻结阶段专家。
+
+## Fast-CogNav: Efficient Cognitive Process Modeling for Object Goal Navigation with LLMs
+
+- [arXiv 2612.38771](https://arxiv.org/abs/2612.38771) · v1 · [最新归档](../daily/2026-12-24.zh-CN.md#arxiv-2612.38771)
+- 收录历史: [2026-12-24 (v1, new)](../daily/2026-12-24.zh-CN.md#arxiv-2612.38771)
+
+复用三维物体语义及场景图变化，采用异步视觉与置信度路标选择降低 LLM 调用。
+
+## Task and Motion Planning on Scene Graphs for Long-Horizon Object Rearrangement
+
+- [arXiv 2612.38731](https://arxiv.org/abs/2612.38731) · v1 · [最新归档](../daily/2026-12-24.zh-CN.md#arxiv-2612.38731)
+- 收录历史: [2026-12-24 (v1, new)](../daily/2026-12-24.zh-CN.md#arxiv-2612.38731)
+
+以接触图支撑长程任务运动规划，生成可行目标图并细化图编辑距离动作骨架。
+
+## What Makes a Good Harness for Robot-Use Agents?
+
+- [arXiv 2612.38661](https://arxiv.org/abs/2612.38661) · v1 · [最新归档](../daily/2026-12-24.zh-CN.md#arxiv-2612.38661)
+- 收录历史: [2026-12-24 (v1, new)](../daily/2026-12-24.zh-CN.md#arxiv-2612.38661)
+
+Robo-Pi 提供持久 Python、并发局部传感反馈、执行前碰撞核查、文本技能及学习策略工具。
+
+## Not Your Average Joe: Role-Guided Robot Acclimation at Deployment
+
+- [arXiv 2612.38641](https://arxiv.org/abs/2612.38641) · v1 · [最新归档](../daily/2026-12-24.zh-CN.md#arxiv-2612.38641)
+- 收录历史: [2026-12-24 (v1, new)](../daily/2026-12-24.zh-CN.md#arxiv-2612.38641)
+
+从粗粒度角色预测可能决策，指导任务前探索和记忆保留，冻结技能策略。
+
+## Memor: Scaling Flexible Memory Decoding for Spatial Intelligence
+
+- [arXiv 2612.38632](https://arxiv.org/abs/2612.38632) · v1 · [最新归档](../daily/2026-12-24.zh-CN.md#arxiv-2612.38632)
+- 收录历史: [2026-12-24 (v1, new)](../daily/2026-12-24.zh-CN.md#arxiv-2612.38632)
+
+以几何与位姿预训练学习场景记忆底座，通过任务特定查询用于三维、语言与导航解码。
+
+## Memory as Program: Should Agents Run Their Experience Instead of Rereading It?
+
+- [arXiv 2612.38570](https://arxiv.org/abs/2612.38570) · v1 · [最新归档](../daily/2026-12-24.zh-CN.md#arxiv-2612.38570)
+- 收录历史: [2026-12-24 (v1, new)](../daily/2026-12-24.zh-CN.md#arxiv-2612.38570)
+
+将经验变为可执行符号记忆查询、回报估计及准入规则，更新程序状态但固定定义。
+
+## Trace Bilevel Skills: Learning Reusable Agent Skills from Execution Traces
+
+- [arXiv 2612.38377](https://arxiv.org/abs/2612.38377) · v1 · [最新归档](../daily/2026-12-24.zh-CN.md#arxiv-2612.38377)
+- 收录历史: [2026-12-24 (v1, new)](../daily/2026-12-24.zh-CN.md#arxiv-2612.38377)
+
+利用部署反馈筛选轨迹证据，通过双层优化约束复用技能的增删改。
+
+## Vivid Memories: Fine-Grained Trajectory Memory For On-Policy Agent Self-Distillation
+
+- [arXiv 2612.38171](https://arxiv.org/abs/2612.38171) · v1 · [最新归档](../daily/2026-12-24.zh-CN.md#arxiv-2612.38171)
+- 收录历史: [2026-12-24 (v1, new)](../daily/2026-12-24.zh-CN.md#arxiv-2612.38171)
+
+行动前检索成功和失败的轨迹轮次，以离线逐轮判断缩放组相对优势而不翻转符号。
+
+## maPO-Exec: An Execution Ontology for Efficient Multi-Agent Plan Execution and Fault Diagnosis
+
+- [arXiv 2612.38064](https://arxiv.org/abs/2612.38064) · v1 · [最新归档](../daily/2026-12-24.zh-CN.md#arxiv-2612.38064)
+- 收录历史: [2026-12-24 (v1, new)](../daily/2026-12-24.zh-CN.md#arxiv-2612.38064)
+
+将多代理执行记录为图，区分观测、规则推导和模型推断，以同步及故障诊断。
+
+## NavInOne: Joint Capability Learning for Sequential Multi-Object Navigation
+
+- [arXiv 2612.37792](https://arxiv.org/abs/2612.37792) · v1 · [最新归档](../daily/2026-12-24.zh-CN.md#arxiv-2612.37792)
+- 收录历史: [2026-12-24 (v1, new)](../daily/2026-12-24.zh-CN.md#arxiv-2612.37792)
+
+联合监督多模态动作、空间理解、目标组织和完成判断，配合记忆与视觉停止核查。
+
+## KARD: A Systematic Design of Robot-Use Agents for Complex Bimanual Manipulation Tasks
+
+- [arXiv 2612.01893](https://arxiv.org/abs/2612.01893) · v2 · [最新归档](../daily/2026-12-24.zh-CN.md#arxiv-2612.01893)
+- 收录历史: [2026-12-24 (v2, revised)](../daily/2026-12-24.zh-CN.md#arxiv-2612.01893)
+
+v2 增加遵循禁止预制技能规则的 KARD-Uni，将组织者评估与先前练习改进 KARD-RSI 区分。
+
+## When Does a Memory Descendant Need Repair? Structural Lineage vs. Stale State in Persistent Agent Memory
+
+- [arXiv 2611.35443](https://arxiv.org/abs/2611.35443) · v2 · [最新归档](../daily/2026-12-24.zh-CN.md#arxiv-2611.35443)
+- 收录历史: [2026-12-24 (v2, revised)](../daily/2026-12-24.zh-CN.md#arxiv-2611.35443)
+
+v2 扩展推理深度控制及过期衍生记忆来源归因比较。
+
+## DRAM: Delta-rule Recurrent Associative Memory for Robot Manipulation Policies
+
+- [arXiv 2609.32453](https://arxiv.org/abs/2609.32453) · v3 · [最新归档](../daily/2026-12-24.zh-CN.md#arxiv-2609.32453)
+- 收录历史: [2026-12-24 (v3, revised)](../daily/2026-12-24.zh-CN.md#arxiv-2609.32453)
+
+v3 扩充耦合 delta 更新推导，描述独立与共享读写源如何进入策略。
+
+## Measuring How Persistent Memory Changes the Actions and Costs of Language Model Agents That Use Tools
+
+- [arXiv 2609.05441](https://arxiv.org/abs/2609.05441) · v2 · [最新归档](../daily/2026-12-24.zh-CN.md#arxiv-2609.05441)
+- 收录历史: [2026-12-24 (v2, revised)](../daily/2026-12-24.zh-CN.md#arxiv-2609.05441)
+
+v2 扩充 MERIT 至 98,590 工具代理回合，时间/冲突检索、隐式更新层与反事实回放，并修正旧模型回合数量。
+
+## Zeva: In-Context Causal Learning for Generalizable Embodied Manipulation
+
+- [arXiv 2608.30880](https://arxiv.org/abs/2608.30880) · v3 · [最新归档](../daily/2026-12-24.zh-CN.md#arxiv-2608.30880)
+- 收录历史: [2026-12-24 (v3, revised)](../daily/2026-12-24.zh-CN.md#arxiv-2608.30880)
+
+v3 扩充因果交互提取、双时标记忆、重复尝试协议及评估细节。
+
+## C-NAV: Towards Self-Evolving Continual Object Navigation in Open World
+
+- [arXiv 2510.20685](https://arxiv.org/abs/2510.20685) · v5 · [最新归档](../daily/2026-12-24.zh-CN.md#arxiv-2510.20685)
+- 收录历史: [2026-12-24 (v5, revised)](../daily/2026-12-24.zh-CN.md#arxiv-2510.20685)
+
+v5 修正图表、澄清持续导航实验设置并扩充消融。
 
 ## Speak, Plan, Switch: A Benchmark and Interactive Agent Harness for Acting on Evolving User Intent
 

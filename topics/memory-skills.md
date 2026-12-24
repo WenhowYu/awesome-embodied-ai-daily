@@ -2,7 +2,147 @@
 
 [English](memory-skills.md) | [简体中文](memory-skills.zh-CN.md) | [All topics](README.md)
 
-767 unique papers. These are navigation summaries; consult the daily entries for full metrics, caveats, and code status.
+787 unique papers. These are navigation summaries; consult the daily entries for full metrics, caveats, and code status.
+
+## SPM-Nav: Persistent Space--Portal Memory for Zero-Shot Object Navigation
+
+- [arXiv 2612.39390](https://arxiv.org/abs/2612.39390) · v1 · [Latest entry](../daily/2026-12-24.md#arxiv-2612.39390)
+- Coverage history: [2026-12-24 (v1, new)](../daily/2026-12-24.md#arxiv-2612.39390)
+
+Stores negative search evidence, regional progress and validated inter-region portals in persistent spatial memory.
+
+## OpenXNav: A Generalist Physical Agent for Any Open-World Navigation
+
+- [arXiv 2612.39195](https://arxiv.org/abs/2612.39195) · v1 · [Latest entry](../daily/2026-12-24.md#arxiv-2612.39195)
+- Coverage history: [2026-12-24 (v1, new)](../daily/2026-12-24.md#arxiv-2612.39195)
+
+Uses panoramic observation and pose history, maps and pixel goals without predefined task categories to guide open-world navigation.
+
+## Selection, Not Compression: Adaptive Context Management for Embodied Agents in Long-Horizon Manipulation
+
+- [arXiv 2612.39037](https://arxiv.org/abs/2612.39037) · v1 · [Latest entry](../daily/2026-12-24.md#arxiv-2612.39037)
+- Coverage history: [2026-12-24 (v1, new)](../daily/2026-12-24.md#arxiv-2612.39037)
+
+Selects key visual, plan, action-feedback and memory records instead of summarizing, optionally adapting coverage thresholds with RL.
+
+## RoboWeave: A Probabilistic Neural Skill Graph for Continual Decoupled Manipulation
+
+- [arXiv 2612.38929](https://arxiv.org/abs/2612.38929) · v1 · [Latest entry](../daily/2026-12-24.md#arxiv-2612.38929)
+- Coverage history: [2026-12-24 (v1, new)](../daily/2026-12-24.md#arxiv-2612.38929)
+
+Uses offline generated skill graphs, an onboard boundary transition policy and local kernel memory for continual routing to frozen per-phase experts.
+
+## Fast-CogNav: Efficient Cognitive Process Modeling for Object Goal Navigation with LLMs
+
+- [arXiv 2612.38771](https://arxiv.org/abs/2612.38771) · v1 · [Latest entry](../daily/2026-12-24.md#arxiv-2612.38771)
+- Coverage history: [2026-12-24 (v1, new)](../daily/2026-12-24.md#arxiv-2612.38771)
+
+Reuses 3D object semantics and residual scene-graph changes, asynchronous vision and confidence-driven landmark choice to reduce LLM queries.
+
+## Task and Motion Planning on Scene Graphs for Long-Horizon Object Rearrangement
+
+- [arXiv 2612.38731](https://arxiv.org/abs/2612.38731) · v1 · [Latest entry](../daily/2026-12-24.md#arxiv-2612.38731)
+- Coverage history: [2026-12-24 (v1, new)](../daily/2026-12-24.md#arxiv-2612.38731)
+
+Grounds long-horizon task and motion planning in contact graphs, generates feasible goal graphs and refines edit-distance action skeletons.
+
+## What Makes a Good Harness for Robot-Use Agents?
+
+- [arXiv 2612.38661](https://arxiv.org/abs/2612.38661) · v1 · [Latest entry](../daily/2026-12-24.md#arxiv-2612.38661)
+- Coverage history: [2026-12-24 (v1, new)](../daily/2026-12-24.md#arxiv-2612.38661)
+
+Robo-Pi provides persistent Python, concurrent local sensor-based corrections, collision checking before dispatch, text skills and learned-policy tools.
+
+## Not Your Average Joe: Role-Guided Robot Acclimation at Deployment
+
+- [arXiv 2612.38641](https://arxiv.org/abs/2612.38641) · v1 · [Latest entry](../daily/2026-12-24.md#arxiv-2612.38641)
+- Coverage history: [2026-12-24 (v1, new)](../daily/2026-12-24.md#arxiv-2612.38641)
+
+Uses a coarse robot role to predict likely task decisions and guide pre-task exploration and memory retention while freezing skill policy.
+
+## Memor: Scaling Flexible Memory Decoding for Spatial Intelligence
+
+- [arXiv 2612.38632](https://arxiv.org/abs/2612.38632) · v1 · [Latest entry](../daily/2026-12-24.md#arxiv-2612.38632)
+- Coverage history: [2026-12-24 (v1, new)](../daily/2026-12-24.md#arxiv-2612.38632)
+
+Learns a scene-memory backbone with geometry and pose pretraining and task-specific queries for 3D, language and navigation decoders.
+
+## Memory as Program: Should Agents Run Their Experience Instead of Rereading It?
+
+- [arXiv 2612.38570](https://arxiv.org/abs/2612.38570) · v1 · [Latest entry](../daily/2026-12-24.md#arxiv-2612.38570)
+- Coverage history: [2026-12-24 (v1, new)](../daily/2026-12-24.md#arxiv-2612.38570)
+
+Turns experience into executable symbolic memory queries, return estimates and admissibility rules with state updates but fixed program definitions.
+
+## Trace Bilevel Skills: Learning Reusable Agent Skills from Execution Traces
+
+- [arXiv 2612.38377](https://arxiv.org/abs/2612.38377) · v1 · [Latest entry](../daily/2026-12-24.md#arxiv-2612.38377)
+- Coverage history: [2026-12-24 (v1, new)](../daily/2026-12-24.md#arxiv-2612.38377)
+
+Uses deployment feedback to select trace evidence and constrain additions, deletions and revisions to reusable skills through bilevel optimization.
+
+## Vivid Memories: Fine-Grained Trajectory Memory For On-Policy Agent Self-Distillation
+
+- [arXiv 2612.38171](https://arxiv.org/abs/2612.38171) · v1 · [Latest entry](../daily/2026-12-24.md#arxiv-2612.38171)
+- Coverage history: [2026-12-24 (v1, new)](../daily/2026-12-24.md#arxiv-2612.38171)
+
+Retrieves successful and failed trajectory turns before acting and scales group-relative advantages with per-turn offline judgments without reversing signs.
+
+## maPO-Exec: An Execution Ontology for Efficient Multi-Agent Plan Execution and Fault Diagnosis
+
+- [arXiv 2612.38064](https://arxiv.org/abs/2612.38064) · v1 · [Latest entry](../daily/2026-12-24.md#arxiv-2612.38064)
+- Coverage history: [2026-12-24 (v1, new)](../daily/2026-12-24.md#arxiv-2612.38064)
+
+Records multi-agent execution as a graph with observed, derived or inferred epistemic provenance for synchronization and fault diagnosis.
+
+## NavInOne: Joint Capability Learning for Sequential Multi-Object Navigation
+
+- [arXiv 2612.37792](https://arxiv.org/abs/2612.37792) · v1 · [Latest entry](../daily/2026-12-24.md#arxiv-2612.37792)
+- Coverage history: [2026-12-24 (v1, new)](../daily/2026-12-24.md#arxiv-2612.37792)
+
+Jointly supervises multimodal action, spatial understanding, goal organization and completion, with memory and a visual stop check.
+
+## KARD: A Systematic Design of Robot-Use Agents for Complex Bimanual Manipulation Tasks
+
+- [arXiv 2612.01893](https://arxiv.org/abs/2612.01893) · v2 · [Latest entry](../daily/2026-12-24.md#arxiv-2612.01893)
+- Coverage history: [2026-12-24 (v2, revised)](../daily/2026-12-24.md#arxiv-2612.01893)
+
+v2 adds KARD-Uni following benchmark restrictions on prepared skills and reports organizer evaluation separate from practice-refined KARD-RSI.
+
+## When Does a Memory Descendant Need Repair? Structural Lineage vs. Stale State in Persistent Agent Memory
+
+- [arXiv 2611.35443](https://arxiv.org/abs/2611.35443) · v2 · [Latest entry](../daily/2026-12-24.md#arxiv-2611.35443)
+- Coverage history: [2026-12-24 (v2, revised)](../daily/2026-12-24.md#arxiv-2611.35443)
+
+v2 extends reasoning-depth controls and provenance attribution comparisons for stale descendant memory.
+
+## DRAM: Delta-rule Recurrent Associative Memory for Robot Manipulation Policies
+
+- [arXiv 2609.32453](https://arxiv.org/abs/2609.32453) · v3 · [Latest entry](../daily/2026-12-24.md#arxiv-2609.32453)
+- Coverage history: [2026-12-24 (v3, revised)](../daily/2026-12-24.md#arxiv-2609.32453)
+
+v3 expands coupled delta-rule update derivation and describes how separate and shared query/write sources feed the policy.
+
+## Measuring How Persistent Memory Changes the Actions and Costs of Language Model Agents That Use Tools
+
+- [arXiv 2609.05441](https://arxiv.org/abs/2609.05441) · v2 · [Latest entry](../daily/2026-12-24.md#arxiv-2609.05441)
+- Coverage history: [2026-12-24 (v2, revised)](../daily/2026-12-24.md#arxiv-2609.05441)
+
+v2 expands MERIT to 98,590 tool-agent episodes, temporal/conflict-aware retrieval, implicit-update tier and counterfactual replay; corrects earlier model episode count.
+
+## Zeva: In-Context Causal Learning for Generalizable Embodied Manipulation
+
+- [arXiv 2608.30880](https://arxiv.org/abs/2608.30880) · v3 · [Latest entry](../daily/2026-12-24.md#arxiv-2608.30880)
+- Coverage history: [2026-12-24 (v3, revised)](../daily/2026-12-24.md#arxiv-2608.30880)
+
+v3 expands causal interaction extraction, dual-time-scale memory, repeated-attempt protocols and new evaluation detail.
+
+## C-NAV: Towards Self-Evolving Continual Object Navigation in Open World
+
+- [arXiv 2510.20685](https://arxiv.org/abs/2510.20685) · v5 · [Latest entry](../daily/2026-12-24.md#arxiv-2510.20685)
+- Coverage history: [2026-12-24 (v5, revised)](../daily/2026-12-24.md#arxiv-2510.20685)
+
+v5 corrects tables and figures, clarifies continual-navigation experimental settings and expands ablations.
 
 ## Speak, Plan, Switch: A Benchmark and Interactive Agent Harness for Acting on Evolving User Intent
 

@@ -2,7 +2,28 @@
 
 [English](evaluation.md) | [简体中文](evaluation.zh-CN.md) | [所有主题](README.zh-CN.md)
 
-875 篇独立论文。以下为导航摘要；完整数值、实验限制与代码状态见每日归档。
+878 篇独立论文。以下为导航摘要；完整数值、实验限制与代码状态见每日归档。
+
+## IFRoboEval: Compositional Evaluation of Fine-Grained Instruction Following in Robotic Manipulation
+
+- [arXiv 2612.38776](https://arxiv.org/abs/2612.38776) · v1 · [最新归档](../daily/2026-12-24.zh-CN.md#arxiv-2612.38776)
+- 收录历史: [2026-12-24 (v1, new)](../daily/2026-12-24.zh-CN.md#arxiv-2612.38776)
+
+合成目标、终态、事件顺序、过程要求，评估独立、同时和条件组合。
+
+## DexGauge: Benchmarking Dexterous Manipulation Beyond Task Success
+
+- [arXiv 2612.38303](https://arxiv.org/abs/2612.38303) · v1 · [最新归档](../daily/2026-12-24.zh-CN.md#arxiv-2612.38303)
+- 收录历史: [2026-12-24 (v1, new)](../daily/2026-12-24.zh-CN.md#arxiv-2612.38303)
+
+DexGauge 独立评估进度和力/形变约束，用移除触觉的配对试验区分控制机制。
+
+## Knowing When to Stop: Risk-Controlled Internal Stopping for Vision-Language-Action Policies
+
+- [arXiv 2612.19947](https://arxiv.org/abs/2612.19947) · v2 · [最新归档](../daily/2026-12-24.zh-CN.md#arxiv-2612.19947)
+- 收录历史: [2026-12-24 (v2, revised)](../daily/2026-12-24.zh-CN.md#arxiv-2612.19947)
+
+v2 扩展物理保持监督、风险控制停止与教师动作锚定终止内部化评估。
 
 ## ReCASE: Cross-Embodiment Evaluation of Robot Execution Quality
 

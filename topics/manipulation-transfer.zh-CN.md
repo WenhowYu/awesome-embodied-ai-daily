@@ -2,7 +2,98 @@
 
 [English](manipulation-transfer.md) | [简体中文](manipulation-transfer.zh-CN.md) | [所有主题](README.zh-CN.md)
 
-854 篇独立论文。以下为导航摘要；完整数值、实验限制与代码状态见每日归档。
+867 篇独立论文。以下为导航摘要；完整数值、实验限制与代码状态见每日归档。
+
+## Belief in Hand: Purely Tactile Object Reorientation from Unknown Initial Poses
+
+- [arXiv 2612.39744](https://arxiv.org/abs/2612.39744) · v1 · [最新归档](../daily/2026-12-24.zh-CN.md#arxiv-2612.39744)
+- 收录历史: [2026-12-24 (v1, new)](../daily/2026-12-24.zh-CN.md#arxiv-2612.39744)
+
+联合训练触觉粒子信念状态估计和 RL 控制，初始物体位姿未知，从接触获取信息。
+
+## TacSpace: Kinematic Hand-Cloud Querying with Spatial Tactile-Geometric Fusion for Contact-Rich Dexterous Manipulation
+
+- [arXiv 2612.39639](https://arxiv.org/abs/2612.39639) · v1 · [最新归档](../daily/2026-12-24.zh-CN.md#arxiv-2612.39639)
+- 收录历史: [2026-12-24 (v1, new)](../daily/2026-12-24.zh-CN.md#arxiv-2612.39639)
+
+以运动学手部表面点锚定视觉触觉特征，融合至流匹配动作。
+
+## PrintTac: Reproducible Tactile Fingertips for Scalable Robot Learning
+
+- [arXiv 2612.39576](https://arxiv.org/abs/2612.39576) · v1 · [最新归档](../daily/2026-12-24.zh-CN.md#arxiv-2612.39576)
+- 收录历史: [2026-12-24 (v1, new)](../daily/2026-12-24.zh-CN.md#arxiv-2612.39576)
+
+采用可复制造印柔性结构与磁感测构造低成本触觉指尖及同步移动 UMI 数据。
+
+## Ego2Dex: Learning Dexterous Manipulation through Shared Human-Robot Hand Latents
+
+- [arXiv 2612.39252](https://arxiv.org/abs/2612.39252) · v1 · [最新归档](../daily/2026-12-24.zh-CN.md#arxiv-2612.39252)
+- 收录历史: [2026-12-24 (v1, new)](../daily/2026-12-24.zh-CN.md#arxiv-2612.39252)
+
+通过手部特定编解码器学习人机共享手潜变量，并联合预测未来视频与相对腕动作。
+
+## LATCH: Sim-to-Real Visual-Force Learning to Assemble a Terminal into a Connector Housing with Recovery
+
+- [arXiv 2612.38887](https://arxiv.org/abs/2612.38887) · v1 · [最新归档](../daily/2026-12-24.zh-CN.md#arxiv-2612.38887)
+- 收录历史: [2026-12-24 (v1, new)](../daily/2026-12-24.zh-CN.md#arxiv-2612.38887)
+
+以仿真特权脚本教师生成正常及诱导故障插入，保留视觉力历史并把导致失败动作排出训练目标。
+
+## CrossFunGrasp: Cross-Embodiment Functional Grasp Synthesis via Coordinated Optimization of Functional Contacts and Grasp Stability
+
+- [arXiv 2612.38805](https://arxiv.org/abs/2612.38805) · v1 · [最新归档](../daily/2026-12-24.zh-CN.md#arxiv-2612.38805)
+- 收录历史: [2026-12-24 (v1, new)](../daily/2026-12-24.zh-CN.md#arxiv-2612.38805)
+
+分离功能操作接触和支撑抓握接触，在维持功能对齐条件下优化稳定。
+
+## Biomimetic Dual-modality Tactile Simulation Bridging Cross-Sensor Tactile Perception
+
+- [arXiv 2612.38778](https://arxiv.org/abs/2612.38778) · v1 · [最新归档](../daily/2026-12-24.zh-CN.md#arxiv-2612.38778)
+- 收录历史: [2026-12-24 (v1, new)](../daily/2026-12-24.zh-CN.md#arxiv-2612.38778)
+
+同步仿真力及视觉触觉信号，并训练稀疏力至密集接触表示超分辨。
+
+## Exo-UMI: An In-the-Wild Robot Teaching System with Exoskeleton Tracking and the Action-Conditioned Tactile Expert
+
+- [arXiv 2612.38187](https://arxiv.org/abs/2612.38187) · v1 · [最新归档](../daily/2026-12-24.zh-CN.md#arxiv-2612.38187)
+- 收录历史: [2026-12-24 (v1, new)](../daily/2026-12-24.zh-CN.md#arxiv-2612.38187)
+
+外骨骼跟踪便携示教结合接触图传感，以实测和预测触觉差异修正尚未下发的动作。
+
+## Spatially Grounded Affordance Conditioning for Instruction-Guided 6-DoF Grasping
+
+- [arXiv 2612.38184](https://arxiv.org/abs/2612.38184) · v1 · [最新归档](../daily/2026-12-24.zh-CN.md#arxiv-2612.38184)
+- 收录历史: [2026-12-24 (v1, new)](../daily/2026-12-24.zh-CN.md#arxiv-2612.38184)
+
+以空间证据解析指令 affordance，将无坐标部件身份传至目标点云重 grounding 后扩散抓握。
+
+## Litchi: A Multiscale Agentic Simulator for Physical AI
+
+- [arXiv 2612.38163](https://arxiv.org/abs/2612.38163) · v1 · [最新归档](../daily/2026-12-24.zh-CN.md#arxiv-2612.38163)
+- 收录历史: [2026-12-24 (v1, new)](../daily/2026-12-24.zh-CN.md#arxiv-2612.38163)
+
+构建多尺度任务仿真器，由编码代理生成场景、复用求解器并经专家核查。
+
+## Towards Generalist 6-DoF Grasp Quality Estimation via Equivariant Heterogeneous Graph Networks
+
+- [arXiv 2612.38039](https://arxiv.org/abs/2612.38039) · v1 · [最新归档](../daily/2026-12-24.zh-CN.md#arxiv-2612.38039)
+- 收录历史: [2026-12-24 (v1, new)](../daily/2026-12-24.zh-CN.md#arxiv-2612.38039)
+
+基于夹爪与表面几何等变异构图训练检测器无关的抓握质量重排。
+
+## RoboTok: A Scalable Data Engine for Internet Demonstration Video Retrieval and Dexterous Manipulation Learning
+
+- [arXiv 2609.03199](https://arxiv.org/abs/2609.03199) · v3 · [最新归档](../daily/2026-12-24.zh-CN.md#arxiv-2609.03199)
+- 收录历史: [2026-12-24 (v3, revised)](../daily/2026-12-24.zh-CN.md#arxiv-2609.03199)
+
+v3 扩展精确 DTW 检索评估及检索手部运动先验用于策略训练的描述。
+
+## Perfect Demo Makes Poor Teacher: Learning Robust Alignment from Critical Motion Segments
+
+- [arXiv 2606.15587](https://arxiv.org/abs/2606.15587) · v3 · [最新归档](../daily/2026-12-24.zh-CN.md#arxiv-2606.15587)
+- 收录历史: [2026-12-24 (v3, revised)](../daily/2026-12-24.zh-CN.md#arxiv-2606.15587)
+
+v3 扩展刻意接触阶段示教与重采样关键段的比较。
 
 ## Keep-In-Touch (KIT): Preserving Task-Critical Contact in Humanoid Loco-Manipulation Using Generated Human Video
 

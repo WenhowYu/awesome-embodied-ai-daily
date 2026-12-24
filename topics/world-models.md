@@ -2,7 +2,105 @@
 
 [English](world-models.md) | [简体中文](world-models.zh-CN.md) | [All topics](README.md)
 
-767 unique papers. These are navigation summaries; consult the daily entries for full metrics, caveats, and code status.
+780 unique papers. These are navigation summaries; consult the daily entries for full metrics, caveats, and code status.
+
+## The Geometry of Action-Induced Change in World Models
+
+- [arXiv 2612.39633](https://arxiv.org/abs/2612.39633) · v1 · [Latest entry](../daily/2026-12-24.md#arxiv-2612.39633)
+- Coverage history: [2026-12-24 (v1, new)](../daily/2026-12-24.md#arxiv-2612.39633)
+
+Preserves full latent state but predicts low-rank, history-conditioned action-induced updates, allowing parallel candidate encoding.
+
+## Beyond Representation Collapse: How Action Learning Reshapes JEPA Features for Robot Manipulation
+
+- [arXiv 2612.39328](https://arxiv.org/abs/2612.39328) · v1 · [Latest entry](../daily/2026-12-24.md#arxiv-2612.39328)
+- Coverage history: [2026-12-24 (v1, new)](../daily/2026-12-24.md#arxiv-2612.39328)
+
+Studies JEPA anti-collapse regularization and adapts encoder with compact action supervision, history and gripper readers.
+
+## MV-JEPA: A World Model for Planning across Observation Conditions
+
+- [arXiv 2612.39254](https://arxiv.org/abs/2612.39254) · v1 · [Latest entry](../daily/2026-12-24.md#arxiv-2612.39254)
+- Coverage history: [2026-12-24 (v1, new)](../daily/2026-12-24.md#arxiv-2612.39254)
+
+Trains action-conditioned latent prediction against all synchronized views, aligning latent dynamics across observation conditions.
+
+## DreamTamer: From Lucky Samples to Reliable Futures in Action Conditioned World Models
+
+- [arXiv 2612.39173](https://arxiv.org/abs/2612.39173) · v1 · [Latest entry](../daily/2026-12-24.md#arxiv-2612.39173)
+- Coverage history: [2026-12-24 (v1, new)](../daily/2026-12-24.md#arxiv-2612.39173)
+
+Uses denoising branch analysis to optimize early interaction-determining steps, combining visual and motion rewards to avoid static reward exploitation.
+
+## DCC-WM: Demasking Causal Construction for Image-Guided Action Planning in Medical Robotics
+
+- [arXiv 2612.38998](https://arxiv.org/abs/2612.38998) · v1 · [Latest entry](../daily/2026-12-24.md#arxiv-2612.38998)
+- Coverage history: [2026-12-24 (v1, new)](../daily/2026-12-24.md#arxiv-2612.38998)
+
+Plans preparatory and subsequent goal actions using an action-conditioned world model, isolating preparation effects under matched budgets.
+
+## Fine-Tuning World Models Without Losing Their Sense of External Forces
+
+- [arXiv 2612.38820](https://arxiv.org/abs/2612.38820) · v1 · [Latest entry](../daily/2026-12-24.md#arxiv-2612.38820)
+- Coverage history: [2026-12-24 (v1, new)](../daily/2026-12-24.md#arxiv-2612.38820)
+
+Uses an estimated external force as a training-only input to preserve a dynamics model's sensitivity to unrecorded disturbances.
+
+## Predicting What Matters: Calibrated Action Risk for Accepting Latent Forecasts in Dynamic Robot Manipulation
+
+- [arXiv 2612.38688](https://arxiv.org/abs/2612.38688) · v1 · [Latest entry](../daily/2026-12-24.md#arxiv-2612.38688)
+- Coverage history: [2026-12-24 (v1, new)](../daily/2026-12-24.md#arxiv-2612.38688)
+
+Learns a forecast-acceptance risk head calibrated to predict action error, holding forecast model and VLA fixed.
+
+## Control Delayed, Not Denied: Low-Latency Video World Models with Speculative Camera Conditioning and Late-Arrival Correction
+
+- [arXiv 2612.38546](https://arxiv.org/abs/2612.38546) · v1 · [Latest entry](../daily/2026-12-24.md#arxiv-2612.38546)
+- Coverage history: [2026-12-24 (v1, new)](../daily/2026-12-24.md#arxiv-2612.38546)
+
+Speculates on future camera controls during denoising and corrects latents when real controls arrive.
+
+## MemReVeil: Agentic Predictive Multimodal Memory with Recursive Self-Improvement for Out-of-Sight Video Generation
+
+- [arXiv 2612.38307](https://arxiv.org/abs/2612.38307) · v1 · [Latest entry](../daily/2026-12-24.md#arxiv-2612.38307)
+- Coverage history: [2026-12-24 (v1, new)](../daily/2026-12-24.md#arxiv-2612.38307)
+
+Predicts hidden state evolution as text and edited future frames, then revises memory and generation with inference-time feedback.
+
+## WorldRUA: Zero-Shot Robot-Use Agents with a Built-in World Model
+
+- [arXiv 2612.38306](https://arxiv.org/abs/2612.38306) · v1 · [Latest entry](../daily/2026-12-24.md#arxiv-2612.38306)
+- Coverage history: [2026-12-24 (v1, new)](../daily/2026-12-24.md#arxiv-2612.38306)
+
+A training-free RUA incrementally constructs scene-specific world models, rehearses programs before physical dispatch and actively observes uncertain contact geometry.
+
+## WAM-Guard: Three Weak Signals Make a Stronger Failure Monitor for World Action Models
+
+- [arXiv 2612.38068](https://arxiv.org/abs/2612.38068) · v1 · [Latest entry](../daily/2026-12-24.md#arxiv-2612.38068)
+- Coverage history: [2026-12-24 (v1, new)](../daily/2026-12-24.md#arxiv-2612.38068)
+
+Standardizes and averages progress increase, imagined change and internal-feature signals from a frozen WAM for failure monitoring.
+
+## Spectral Latent World Models for Cadence-Flexible Planning
+
+- [arXiv 2612.37900](https://arxiv.org/abs/2612.37900) · v1 · [Latest entry](../daily/2026-12-24.md#arxiv-2612.37900)
+- Coverage history: [2026-12-24 (v1, new)](../daily/2026-12-24.md#arxiv-2612.37900)
+
+Predicts a continuous future latent curve through one-shot temporal DCT coefficients rather than grid-locked autoregression.
+
+## Roll-JEPA: Compressing the World Without Losing Control
+
+- [arXiv 2612.37438](https://arxiv.org/abs/2612.37438) · v2 · [Latest entry](../daily/2026-12-24.md#arxiv-2612.37438)
+- Coverage history: [2026-12-23 (v1, new)](../daily/2026-12-23.md#arxiv-2612.37438) · [2026-12-24 (v2, revised)](../daily/2026-12-24.md#arxiv-2612.37438)
+
+v2 corrects the abstract's second RoboTwin 2.0 success rate from 83.2% to 83.7%.
+
+## How Much Planning Is Enough? Reducing Search and Computation in World-Model Planning
+
+- [arXiv 2610.08350](https://arxiv.org/abs/2610.08350) · v2 · [Latest entry](../daily/2026-12-24.md#arxiv-2610.08350)
+- Coverage history: [2026-12-24 (v2, revised)](../daily/2026-12-24.md#arxiv-2610.08350)
+
+v2 distinguishes search-budget compression from static-context reuse and extends planning efficiency analyses.
 
 ## EgoUniVerse: Unified Egocentric World Modeling via Video-Like Embodied Representations
 
@@ -31,13 +129,6 @@ Stops world-model search when estimated gains fall below calibrated prediction-e
 - Coverage history: [2026-12-23 (v1, new)](../daily/2026-12-23.md#arxiv-2612.37544)
 
 Combines an action-free observation-path diffusion planner with frozen-world-model MPC, using path disagreement and locally achievable gaps to choose lookahead.
-
-## Roll-JEPA: Compressing the World Without Losing Control
-
-- [arXiv 2612.37438](https://arxiv.org/abs/2612.37438) · v1 · [Latest entry](../daily/2026-12-23.md#arxiv-2612.37438)
-- Coverage history: [2026-12-23 (v1, new)](../daily/2026-12-23.md#arxiv-2612.37438)
-
-Uses action-conditioned successive latent prediction and action supervision to compress control-relevant features without a separate target network.
 
 ## When World Models Stall: Execution-Conditioned Planning in Latent Space
 

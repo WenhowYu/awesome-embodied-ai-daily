@@ -2,7 +2,105 @@
 
 [English](vla.md) | [简体中文](vla.zh-CN.md) | [所有主题](README.zh-CN.md)
 
-607 篇独立论文。以下为导航摘要；完整数值、实验限制与代码状态见每日归档。
+621 篇独立论文。以下为导航摘要；完整数值、实验限制与代码状态见每日归档。
+
+## Learning to Dynamically Ground Human Demonstrations for In-Context Robot Learning
+
+- [arXiv 2612.39232](https://arxiv.org/abs/2612.39232) · v1 · [最新归档](../daily/2026-12-24.zh-CN.md#arxiv-2612.39232)
+- 收录历史: [2026-12-24 (v1, new)](../daily/2026-12-24.zh-CN.md#arxiv-2612.39232)
+
+以重定向和进度对齐生成配对人类/机器人示教，执行时动态选择局部参考视频窗口。
+
+## MARPLE: Large Language Models Are Scalable Robot Policy Learners
+
+- [arXiv 2612.39169](https://arxiv.org/abs/2612.39169) · v1 · [最新归档](../daily/2026-12-24.zh-CN.md#arxiv-2612.39169)
+- 收录历史: [2026-12-24 (v1, new)](../daily/2026-12-24.zh-CN.md#arxiv-2612.39169)
+
+用下一路点数字文本与视觉语言数据联合学习，推理时以上一动作 token 做推测解码。
+
+## LatentBFM: A Latent-Predictive Behavioral Foundation Model for Zero-Shot Humanoid Whole-Body Control
+
+- [arXiv 2612.39159](https://arxiv.org/abs/2612.39159) · v1 · [最新归档](../daily/2026-12-24.zh-CN.md#arxiv-2612.39159)
+- 收录历史: [2026-12-24 (v1, new)](../daily/2026-12-24.zh-CN.md#arxiv-2612.39159)
+
+以 TD-JEPA 预测行为嵌入，使用共享度量对齐在线训练与零样本奖励读出。
+
+## MARLIN-VLA: Motion-Aware Representation Learning with Intermediate-Layer Networks for Disturbed Docking
+
+- [arXiv 2612.39048](https://arxiv.org/abs/2612.39048) · v1 · [最新归档](../daily/2026-12-24.zh-CN.md#arxiv-2612.39048)
+- 收录历史: [2026-12-24 (v1, new)](../daily/2026-12-24.zh-CN.md#arxiv-2612.39048)
+
+为受扰对接 VLA 加入因果 RGB 运动图及中间层几何监督。
+
+## ReCycle: Training Visuomotor Diffusion Policies on Unlabeled Data with Cycle-Consistency
+
+- [arXiv 2612.38769](https://arxiv.org/abs/2612.38769) · v1 · [最新归档](../daily/2026-12-24.zh-CN.md#arxiv-2612.38769)
+- 收录历史: [2026-12-24 (v1, new)](../daily/2026-12-24.zh-CN.md#arxiv-2612.38769)
+
+用动作无标注循环一致性、潜空间混合及分阶段加权约束共享策略、正逆动力学扩散条件分布。
+
+## Agent-Guided Reinforcement Learning for Robot Policy Improvement
+
+- [arXiv 2612.38679](https://arxiv.org/abs/2612.38679) · v1 · [最新归档](../daily/2026-12-24.zh-CN.md#arxiv-2612.38679)
+- 收录历史: [2026-12-24 (v1, new)](../daily/2026-12-24.zh-CN.md#arxiv-2612.38679)
+
+工具推理代理异步诊断失败 rollout，并在在线 RL 中加入建议动作软模仿。
+
+## JevBot: Embodied Decision Models as Efficient Robot-Use Agents
+
+- [arXiv 2612.38446](https://arxiv.org/abs/2612.38446) · v1 · [最新归档](../daily/2026-12-24.zh-CN.md#arxiv-2612.38446)
+- 收录历史: [2026-12-24 (v1, new)](../daily/2026-12-24.zh-CN.md#arxiv-2612.38446)
+
+无文本决策模型单次前向回答八项动作关键帧选择，规划器执行，监督训练后用仿真二元奖励 RL。
+
+## NUDGE: Efficient Structured Action Correction for Vision-Language-Action Models under Latency
+
+- [arXiv 2612.38437](https://arxiv.org/abs/2612.38437) · v1 · [最新归档](../daily/2026-12-24.zh-CN.md#arxiv-2612.38437)
+- 收录历史: [2026-12-24 (v1, new)](../daily/2026-12-24.zh-CN.md#arxiv-2612.38437)
+
+从当前状态、视觉和动作历史学习延迟名义动作的有界逐步修正，不读取 VLA 隐状态。
+
+## Transductive Generative Modeling: Learning Robot Policies that can Extend to Unseen Conditions
+
+- [arXiv 2612.38386](https://arxiv.org/abs/2612.38386) · v1 · [最新归档](../daily/2026-12-24.zh-CN.md#arxiv-2612.38386)
+- 收录历史: [2026-12-24 (v1, new)](../daily/2026-12-24.zh-CN.md#arxiv-2612.38386)
+
+用分布内锚点及位移双线性修正条件扩散或流场，适配未见条件。
+
+## HIVE: History-Initialized Visuomotor Evolution with a Compact Visual Bottleneck for Robotic Manipulation
+
+- [arXiv 2612.38369](https://arxiv.org/abs/2612.38369) · v1 · [最新归档](../daily/2026-12-24.zh-CN.md#arxiv-2612.38369)
+- 收录历史: [2026-12-24 (v1, new)](../daily/2026-12-24.zh-CN.md#arxiv-2612.38369)
+
+从历史动作及结果初始化联合动作视觉流，并压缩 DINOv3 视觉 token。
+
+## ResetGuard: Preparing Context Resets Ahead of Demand in On-Device Streaming Vision-Language Navigation
+
+- [arXiv 2612.38133](https://arxiv.org/abs/2612.38133) · v1 · [最新归档](../daily/2026-12-24.zh-CN.md#arxiv-2612.38133)
+- 收录历史: [2026-12-24 (v1, new)](../daily/2026-12-24.zh-CN.md#arxiv-2612.38133)
+
+免重训保存视觉特征，在隔离状态中提前准备确定性 KV 重置前缀。
+
+## VALID: Validation Aware Leaf Influence-weighted Data Mixing for Physical AI Fine-tuning
+
+- [arXiv 2612.38122](https://arxiv.org/abs/2612.38122) · v1 · [最新归档](../daily/2026-12-24.zh-CN.md#arxiv-2612.38122)
+- 收录历史: [2026-12-24 (v1, new)](../daily/2026-12-24.zh-CN.md#arxiv-2612.38122)
+
+按细粒度场景影响力加权数据，以分层贝叶斯共享与验证锚定优化混合。
+
+## PerturBot: Breaking Shortcut Priors in Vision-Language-Action Models with Perturbative Training
+
+- [arXiv 2610.04616](https://arxiv.org/abs/2610.04616) · v2 · [最新归档](../daily/2026-12-24.zh-CN.md#arxiv-2610.04616)
+- 收录历史: [2026-12-24 (v2, revised)](../daily/2026-12-24.zh-CN.md#arxiv-2610.04616)
+
+v2 扩展 VLA 扰动训练受控组件组合及因果灵敏度指标。
+
+## DyQ-VLA: Dynamic Quantization and Compensation for VLA models with Runtime Error Awareness
+
+- [arXiv 2603.07904](https://arxiv.org/abs/2603.07904) · v5 · [最新归档](../daily/2026-12-24.zh-CN.md#arxiv-2603.07904)
+- 收录历史: [2026-12-24 (v5, revised)](../daily/2026-12-24.zh-CN.md#arxiv-2603.07904)
+
+v5 扩展闭环 VLA 量化的运行误差与精度/补偿消融。
 
 ## Ordered Action Transport for Generative Robot Policies
 

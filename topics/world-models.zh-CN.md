@@ -2,7 +2,105 @@
 
 [English](world-models.md) | [简体中文](world-models.zh-CN.md) | [所有主题](README.zh-CN.md)
 
-767 篇独立论文。以下为导航摘要；完整数值、实验限制与代码状态见每日归档。
+780 篇独立论文。以下为导航摘要；完整数值、实验限制与代码状态见每日归档。
+
+## The Geometry of Action-Induced Change in World Models
+
+- [arXiv 2612.39633](https://arxiv.org/abs/2612.39633) · v1 · [最新归档](../daily/2026-12-24.zh-CN.md#arxiv-2612.39633)
+- 收录历史: [2026-12-24 (v1, new)](../daily/2026-12-24.zh-CN.md#arxiv-2612.39633)
+
+保留完整潜状态，预测历史条件低秩动作响应，从而并行编码候选。
+
+## Beyond Representation Collapse: How Action Learning Reshapes JEPA Features for Robot Manipulation
+
+- [arXiv 2612.39328](https://arxiv.org/abs/2612.39328) · v1 · [最新归档](../daily/2026-12-24.zh-CN.md#arxiv-2612.39328)
+- 收录历史: [2026-12-24 (v1, new)](../daily/2026-12-24.zh-CN.md#arxiv-2612.39328)
+
+研究 JEPA 防坍塌正则化，以紧凑动作监督、历史与夹爪读出适配编码器。
+
+## MV-JEPA: A World Model for Planning across Observation Conditions
+
+- [arXiv 2612.39254](https://arxiv.org/abs/2612.39254) · v1 · [最新归档](../daily/2026-12-24.zh-CN.md#arxiv-2612.39254)
+- 收录历史: [2026-12-24 (v1, new)](../daily/2026-12-24.zh-CN.md#arxiv-2612.39254)
+
+动作条件潜空间预测匹配所有同步视角，以跨观测条件对齐动态。
+
+## DreamTamer: From Lucky Samples to Reliable Futures in Action Conditioned World Models
+
+- [arXiv 2612.39173](https://arxiv.org/abs/2612.39173) · v1 · [最新归档](../daily/2026-12-24.zh-CN.md#arxiv-2612.39173)
+- 收录历史: [2026-12-24 (v1, new)](../daily/2026-12-24.zh-CN.md#arxiv-2612.39173)
+
+分析去噪分支后主要优化决定交互结果的早期步骤，结合图像与运动奖励避免静态奖励投机。
+
+## DCC-WM: Demasking Causal Construction for Image-Guided Action Planning in Medical Robotics
+
+- [arXiv 2612.38998](https://arxiv.org/abs/2612.38998) · v1 · [最新归档](../daily/2026-12-24.zh-CN.md#arxiv-2612.38998)
+- 收录历史: [2026-12-24 (v1, new)](../daily/2026-12-24.zh-CN.md#arxiv-2612.38998)
+
+利用动作条件世界模型规划前置准备与目标动作，在匹配预算下分辨准备作用。
+
+## Fine-Tuning World Models Without Losing Their Sense of External Forces
+
+- [arXiv 2612.38820](https://arxiv.org/abs/2612.38820) · v1 · [最新归档](../daily/2026-12-24.zh-CN.md#arxiv-2612.38820)
+- 收录历史: [2026-12-24 (v1, new)](../daily/2026-12-24.zh-CN.md#arxiv-2612.38820)
+
+使用训练时估计的外力输入，保持动力学模型对未记录扰动的感知。
+
+## Predicting What Matters: Calibrated Action Risk for Accepting Latent Forecasts in Dynamic Robot Manipulation
+
+- [arXiv 2612.38688](https://arxiv.org/abs/2612.38688) · v1 · [最新归档](../daily/2026-12-24.zh-CN.md#arxiv-2612.38688)
+- 收录历史: [2026-12-24 (v1, new)](../daily/2026-12-24.zh-CN.md#arxiv-2612.38688)
+
+训练预测动作误差的风险头并校准以决定是否接受预测，固定预测模型与 VLA。
+
+## Control Delayed, Not Denied: Low-Latency Video World Models with Speculative Camera Conditioning and Late-Arrival Correction
+
+- [arXiv 2612.38546](https://arxiv.org/abs/2612.38546) · v1 · [最新归档](../daily/2026-12-24.zh-CN.md#arxiv-2612.38546)
+- 收录历史: [2026-12-24 (v1, new)](../daily/2026-12-24.zh-CN.md#arxiv-2612.38546)
+
+去噪期间先预测未来相机控制，真实控制到达后修正潜变量。
+
+## MemReVeil: Agentic Predictive Multimodal Memory with Recursive Self-Improvement for Out-of-Sight Video Generation
+
+- [arXiv 2612.38307](https://arxiv.org/abs/2612.38307) · v1 · [最新归档](../daily/2026-12-24.zh-CN.md#arxiv-2612.38307)
+- 收录历史: [2026-12-24 (v1, new)](../daily/2026-12-24.zh-CN.md#arxiv-2612.38307)
+
+以文本与编辑未来帧预测遮挡状态演化，并通过测试时反馈修订记忆和生成。
+
+## WorldRUA: Zero-Shot Robot-Use Agents with a Built-in World Model
+
+- [arXiv 2612.38306](https://arxiv.org/abs/2612.38306) · v1 · [最新归档](../daily/2026-12-24.zh-CN.md#arxiv-2612.38306)
+- 收录历史: [2026-12-24 (v1, new)](../daily/2026-12-24.zh-CN.md#arxiv-2612.38306)
+
+免训练 RUA 增量构建场景世界模型，物理执行前预演程序，并主动观测不确定的接触几何。
+
+## WAM-Guard: Three Weak Signals Make a Stronger Failure Monitor for World Action Models
+
+- [arXiv 2612.38068](https://arxiv.org/abs/2612.38068) · v1 · [最新归档](../daily/2026-12-24.zh-CN.md#arxiv-2612.38068)
+- 收录历史: [2026-12-24 (v1, new)](../daily/2026-12-24.zh-CN.md#arxiv-2612.38068)
+
+对冻结 WAM 的进度变化、预测变化及内部特征信号统一标度求平均，进行失败监测。
+
+## Spectral Latent World Models for Cadence-Flexible Planning
+
+- [arXiv 2612.37900](https://arxiv.org/abs/2612.37900) · v1 · [最新归档](../daily/2026-12-24.zh-CN.md#arxiv-2612.37900)
+- 收录历史: [2026-12-24 (v1, new)](../daily/2026-12-24.zh-CN.md#arxiv-2612.37900)
+
+通过一次预测时间 DCT 系数生成连续未来潜变量曲线，而非固定网格自回归。
+
+## Roll-JEPA: Compressing the World Without Losing Control
+
+- [arXiv 2612.37438](https://arxiv.org/abs/2612.37438) · v2 · [最新归档](../daily/2026-12-24.zh-CN.md#arxiv-2612.37438)
+- 收录历史: [2026-12-23 (v1, new)](../daily/2026-12-23.zh-CN.md#arxiv-2612.37438) · [2026-12-24 (v2, revised)](../daily/2026-12-24.zh-CN.md#arxiv-2612.37438)
+
+v2 将摘要的第二项 RoboTwin 2.0 成功率从 83.2% 修正为 83.7%。
+
+## How Much Planning Is Enough? Reducing Search and Computation in World-Model Planning
+
+- [arXiv 2610.08350](https://arxiv.org/abs/2610.08350) · v2 · [最新归档](../daily/2026-12-24.zh-CN.md#arxiv-2610.08350)
+- 收录历史: [2026-12-24 (v2, revised)](../daily/2026-12-24.zh-CN.md#arxiv-2610.08350)
+
+v2 区分搜索预算缩减与静态上下文复用，扩展规划效率分析。
 
 ## EgoUniVerse: Unified Egocentric World Modeling via Video-Like Embodied Representations
 
@@ -31,13 +129,6 @@
 - 收录历史: [2026-12-23 (v1, new)](../daily/2026-12-23.zh-CN.md#arxiv-2612.37544)
 
 将无动作训练的观测路径扩散规划器与冻结世界模型 MPC 结合，用路径分歧及可达差距选择前视范围。
-
-## Roll-JEPA: Compressing the World Without Losing Control
-
-- [arXiv 2612.37438](https://arxiv.org/abs/2612.37438) · v1 · [最新归档](../daily/2026-12-23.zh-CN.md#arxiv-2612.37438)
-- 收录历史: [2026-12-23 (v1, new)](../daily/2026-12-23.zh-CN.md#arxiv-2612.37438)
-
-通过动作条件分段潜变量预测与动作监督压缩控制相关特征，不使用独立目标网络。
 
 ## When World Models Stall: Execution-Conditioned Planning in Latent Space
 

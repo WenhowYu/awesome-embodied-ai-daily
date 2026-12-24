@@ -2,7 +2,42 @@
 
 [English](rl-adaptation.md) | [简体中文](rl-adaptation.zh-CN.md) | [所有主题](README.zh-CN.md)
 
-534 篇独立论文。以下为导航摘要；完整数值、实验限制与代码状态见每日归档。
+539 篇独立论文。以下为导航摘要；完整数值、实验限制与代码状态见每日归档。
+
+## MimicNow: Full-Coverage, Large-Scale Motion Tracking in Minutes via World-Model Curricula
+
+- [arXiv 2612.39768](https://arxiv.org/abs/2612.39768) · v1 · [最新归档](../daily/2026-12-24.zh-CN.md#arxiv-2612.39768)
+- 收录历史: [2026-12-24 (v1, new)](../daily/2026-12-24.zh-CN.md#arxiv-2612.39768)
+
+利用世界模型筛查运动库失败来选择课程，并将想象更新限制在可靠非接触区域。
+
+## FastWhirl: Accelerating and Stabilizing Policy Learning for In-Hand Manipulation
+
+- [arXiv 2612.39492](https://arxiv.org/abs/2612.39492) · v1 · [最新归档](../daily/2026-12-24.zh-CN.md#arxiv-2612.39492)
+- 收录历史: [2026-12-24 (v1, new)](../daily/2026-12-24.zh-CN.md#arxiv-2612.39492)
+
+可微手物世界模型梯度结合接触相对特征、逐步裁剪及双模型保守回报。
+
+## DashFORL: Stabilizing and Accelerating Contact-Rich First-Order Reinforcement Learning
+
+- [arXiv 2612.39249](https://arxiv.org/abs/2612.39249) · v1 · [最新归档](../daily/2026-12-24.zh-CN.md#arxiv-2612.39249)
+- 收录历史: [2026-12-24 (v1, new)](../daily/2026-12-24.zh-CN.md#arxiv-2612.39249)
+
+通过可微碰撞接触求解、截断批处理及训练架构稳定解析策略梯度。
+
+## ReTone: Adapting Joint Impedance Beneath Frozen Humanoid Motion Trackers
+
+- [arXiv 2612.38709](https://arxiv.org/abs/2612.38709) · v1 · [最新归档](../daily/2026-12-24.zh-CN.md#arxiv-2612.38709)
+- 收录历史: [2026-12-24 (v1, new)](../daily/2026-12-24.zh-CN.md#arxiv-2612.38709)
+
+在冻结 humanoid 跟踪器下分离期望关节阻抗选择和硬件补偿，使用逐关节循环记忆。
+
+## PF-RL: Progress Field Reinforcement Learning via Goal-Conditioned Value Geometry for Vision-Language-Action Models
+
+- [arXiv 2609.32634](https://arxiv.org/abs/2609.32634) · v2 · [最新归档](../daily/2026-12-24.zh-CN.md#arxiv-2609.32634)
+- 收录历史: [2026-12-24 (v2, revised)](../daily/2026-12-24.zh-CN.md#arxiv-2609.32634)
+
+v2 作者因第 5.3 节图 4(b)、4(c) 实验数据错误撤回 PF-RL。
 
 ## ForceSteer: Force-Guided Noise and Compliance Steering for Real-World VLA Reinforcement Learning
 

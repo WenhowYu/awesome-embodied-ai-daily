@@ -2,7 +2,42 @@
 
 [English](rl-adaptation.md) | [简体中文](rl-adaptation.zh-CN.md) | [All topics](README.md)
 
-534 unique papers. These are navigation summaries; consult the daily entries for full metrics, caveats, and code status.
+539 unique papers. These are navigation summaries; consult the daily entries for full metrics, caveats, and code status.
+
+## MimicNow: Full-Coverage, Large-Scale Motion Tracking in Minutes via World-Model Curricula
+
+- [arXiv 2612.39768](https://arxiv.org/abs/2612.39768) · v1 · [Latest entry](../daily/2026-12-24.md#arxiv-2612.39768)
+- Coverage history: [2026-12-24 (v1, new)](../daily/2026-12-24.md#arxiv-2612.39768)
+
+Screens library failures with a world model for curriculum selection and keeps imagined updates within reliable non-contact regions.
+
+## FastWhirl: Accelerating and Stabilizing Policy Learning for In-Hand Manipulation
+
+- [arXiv 2612.39492](https://arxiv.org/abs/2612.39492) · v1 · [Latest entry](../daily/2026-12-24.md#arxiv-2612.39492)
+- Coverage history: [2026-12-24 (v1, new)](../daily/2026-12-24.md#arxiv-2612.39492)
+
+Uses differentiable hand-object model gradients with contact-relative features, per-step clipping and pessimistic two-model returns.
+
+## DashFORL: Stabilizing and Accelerating Contact-Rich First-Order Reinforcement Learning
+
+- [arXiv 2612.39249](https://arxiv.org/abs/2612.39249) · v1 · [Latest entry](../daily/2026-12-24.md#arxiv-2612.39249)
+- Coverage history: [2026-12-24 (v1, new)](../daily/2026-12-24.md#arxiv-2612.39249)
+
+Stabilizes analytic policy gradients through differentiable collision/contact solvers, truncated batching and training architecture choices.
+
+## ReTone: Adapting Joint Impedance Beneath Frozen Humanoid Motion Trackers
+
+- [arXiv 2612.38709](https://arxiv.org/abs/2612.38709) · v1 · [Latest entry](../daily/2026-12-24.md#arxiv-2612.38709)
+- Coverage history: [2026-12-24 (v1, new)](../daily/2026-12-24.md#arxiv-2612.38709)
+
+Separates desired joint impedance selection from hardware compensation under frozen humanoid trackers, with recurrent per-joint memory.
+
+## PF-RL: Progress Field Reinforcement Learning via Goal-Conditioned Value Geometry for Vision-Language-Action Models
+
+- [arXiv 2609.32634](https://arxiv.org/abs/2609.32634) · v2 · [Latest entry](../daily/2026-12-24.md#arxiv-2609.32634)
+- Coverage history: [2026-12-24 (v2, revised)](../daily/2026-12-24.md#arxiv-2609.32634)
+
+v2 is an author withdrawal of PF-RL due to an experimental data error in Section 5.3, Figures 4(b) and 4(c).
 
 ## ForceSteer: Force-Guided Noise and Compliance Steering for Real-World VLA Reinforcement Learning
 
