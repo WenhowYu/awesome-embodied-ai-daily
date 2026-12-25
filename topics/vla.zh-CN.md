@@ -2,7 +2,91 @@
 
 [English](vla.md) | [简体中文](vla.zh-CN.md) | [所有主题](README.zh-CN.md)
 
-621 篇独立论文。以下为导航摘要；完整数值、实验限制与代码状态见每日归档。
+633 篇独立论文。以下为导航摘要；完整数值、实验限制与代码状态见每日归档。
+
+## MF-OPD: On-Policy Distillation for Multi-Task Flow VLAs
+
+- [arXiv 2612.41128](https://arxiv.org/abs/2612.41128) · v1 · [最新归档](../daily/2026-12-25.zh-CN.md#arxiv-2612.41128)
+- 收录历史: [2026-12-25 (v1, new)](../daily/2026-12-25.zh-CN.md#arxiv-2612.41128)
+
+MF-OPD 将流采样随机化实现逐步蒸馏，离线缓存学生 rollout 观测并根据分布变化下教师置信加权。
+
+## WSP4VLA: Cross-Task Generalization in Weight Space Programming for Vision-Language-Action Models
+
+- [arXiv 2612.41035](https://arxiv.org/abs/2612.41035) · v1 · [最新归档](../daily/2026-12-25.zh-CN.md#arxiv-2612.41035)
+- 收录历史: [2026-12-25 (v1, new)](../daily/2026-12-25.zh-CN.md#arxiv-2612.41035)
+
+WSP4VLA 以程序编辑视觉投影，使受扰图像匹配同状态干净图像的原特征。
+
+## ORIGIN-0: Embracing Action-Centric Physical AI Pretraining
+
+- [arXiv 2612.40796](https://arxiv.org/abs/2612.40796) · v1 · [最新归档](../daily/2026-12-25.zh-CN.md#arxiv-2612.40796)
+- 收录历史: [2026-12-25 (v1, new)](../daily/2026-12-25.zh-CN.md#arxiv-2612.40796)
+
+ORIGIN-0 从零训练统一表征—动作—世界潜在预测模型，架构兼容多种传感器及动作维度，不解码像素。
+
+## Auriga-Atom: Hierarchical Composition of Deliberative Planners and Action Models for Bimanual Manipulation
+
+- [arXiv 2612.40608](https://arxiv.org/abs/2612.40608) · v1 · [最新归档](../daily/2026-12-25.zh-CN.md#arxiv-2612.40608)
+- 收录历史: [2026-12-25 (v1, new)](../daily/2026-12-25.zh-CN.md#arxiv-2612.40608)
+
+Auriga 通过纪元记忆、运行时置信与空闲臂监督以及边界轨迹修整组合冻结规划与动作模型。
+
+## GRAM: Geometric Relational Action Model for Robotic Manipulation
+
+- [arXiv 2612.40603](https://arxiv.org/abs/2612.40603) · v1 · [最新归档](../daily/2026-12-25.zh-CN.md#arxiv-2612.40603)
+- 收录历史: [2026-12-25 (v1, new)](../daily/2026-12-25.zh-CN.md#arxiv-2612.40603)
+
+GRAM 分别建模交互实体与几何关系，以关系特征解码动作提议，引导视觉目标条件动作生成。
+
+## EquiKey: Object-Centric SE(3)-Equivariant Keypose Guidance for One-Shot VLA Adaptation
+
+- [arXiv 2612.40587](https://arxiv.org/abs/2612.40587) · v1 · [最新归档](../daily/2026-12-25.zh-CN.md#arxiv-2612.40587)
+- 收录历史: [2026-12-25 (v1, new)](../daily/2026-12-25.zh-CN.md#arxiv-2612.40587)
+
+EquiKey 从单条示教学物体相对 SE(3) 关键位姿，按时序引导冻结的关键位姿条件 VLA。
+
+## SuTaR: Surrogate-Guided Tactile Residual Learning for Vision-Language-Action Models
+
+- [arXiv 2612.40558](https://arxiv.org/abs/2612.40558) · v1 · [最新归档](../daily/2026-12-25.zh-CN.md#arxiv-2612.40558)
+- 收录历史: [2026-12-25 (v1, new)](../daily/2026-12-25.zh-CN.md#arxiv-2612.40558)
+
+SuTaR 训练时利用响应代理搜索触觉残差目标，再由当前动作模型验证候选。
+
+## Constrained Chunking: Online Policy Optimization for Contact-Rich Manipulation via Inference-Time Refinement
+
+- [arXiv 2612.40531](https://arxiv.org/abs/2612.40531) · v1 · [最新归档](../daily/2026-12-25.zh-CN.md#arxiv-2612.40531)
+- 收录历史: [2026-12-25 (v1, new)](../daily/2026-12-25.zh-CN.md#arxiv-2612.40531)
+
+Constrained Chunking 通过可微代价 critic 在执行前修整高预测代价动作块，并利用修整动作在线改进策略。
+
+## Virtual Hand: Test-Time Grasp Canonicalization for Sim-Trained VLAs in Precision Insertion
+
+- [arXiv 2612.40013](https://arxiv.org/abs/2612.40013) · v1 · [最新归档](../daily/2026-12-25.zh-CN.md#arxiv-2612.40013)
+- 收录历史: [2026-12-25 (v1, new)](../daily/2026-12-25.zh-CN.md#arxiv-2612.40013)
+
+Virtual Hand 使用数字孪生将抓持位姿规范化，并把名义策略动作映射回实际旋转夹爪。
+
+## Lift3D-VLA: Lifting VLA Models to 3D Geometry and Dynamics-Aware Manipulation
+
+- [arXiv 2607.06564](https://arxiv.org/abs/2607.06564) · v2 · [最新归档](../daily/2026-12-25.zh-CN.md#arxiv-2607.06564)
+- 收录历史: [2026-12-25 (v2, revised)](../daily/2026-12-25.zh-CN.md#arxiv-2607.06564)
+
+v2 扩展显式三维编码、时间几何和动作生成解释，新增大量补充材料。
+
+## MuseVLA: Adaptive Multimodal Sensing for Robotic Manipulation
+
+- [arXiv 2606.17598](https://arxiv.org/abs/2606.17598) · v3 · [最新归档](../daily/2026-12-25.zh-CN.md#arxiv-2606.17598)
+- 收录历史: [2026-12-25 (v3, revised)](../daily/2026-12-25.zh-CN.md#arxiv-2606.17598)
+
+v3 扩充传感器选择、定位、联合训练及级联多模态真机评估。
+
+## Action-Prior Denoising for Smooth Real-Time Chunking
+
+- [arXiv 2605.25537](https://arxiv.org/abs/2605.25537) · v2 · [最新归档](../daily/2026-12-25.zh-CN.md#arxiv-2605.25537)
+- 收录历史: [2026-12-25 (v2, revised)](../daily/2026-12-25.zh-CN.md#arxiv-2605.25537)
+
+v2 修正权重和损失公式，澄清旧 N=1 使用二值掩码，并增加求解器分析及仿真操作实验。
 
 ## Learning to Dynamically Ground Human Demonstrations for In-Context Robot Learning
 

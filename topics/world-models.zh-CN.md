@@ -2,7 +2,112 @@
 
 [English](world-models.md) | [简体中文](world-models.zh-CN.md) | [所有主题](README.zh-CN.md)
 
-780 篇独立论文。以下为导航摘要；完整数值、实验限制与代码状态见每日归档。
+793 篇独立论文。以下为导航摘要；完整数值、实验限制与代码状态见每日归档。
+
+## WAM Beats VLA on Most Tasks in a Controlled Comparison
+
+- [arXiv 2612.41454](https://arxiv.org/abs/2612.41454) · v1 · [最新归档](../daily/2026-12-25.zh-CN.md#arxiv-2612.41454)
+- 收录历史: [2026-12-25 (v1, new)](../daily/2026-12-25.zh-CN.md#arxiv-2612.41454)
+
+Q-VLA 与 W-WAM 对照统一示教、训练日程及 638M 动作专家结构；主 WAM 仅训练时预测视频。
+
+## Motion World Models for Robot Control
+
+- [arXiv 2612.41448](https://arxiv.org/abs/2612.41448) · v1 · [最新归档](../daily/2026-12-25.zh-CN.md#arxiv-2612.41448)
+- 收录历史: [2026-12-25 (v1, new)](../daily/2026-12-25.zh-CN.md#arxiv-2612.41448)
+
+MWM 联合预测 RGB、稠密运动和相对深度，动作专家读取视频模型内部特征。
+
+## Spatial World Model: Spatially Structured Latent Dynamics and Planning
+
+- [arXiv 2612.41156](https://arxiv.org/abs/2612.41156) · v1 · [最新归档](../daily/2026-12-25.zh-CN.md#arxiv-2612.41156)
+- 收录历史: [2026-12-25 (v1, new)](../daily/2026-12-25.zh-CN.md#arxiv-2612.41156)
+
+SWM 约束潜在转移的正交与方向顺序，以潜在投影引导路线图规划。
+
+## MoRA-World: A World Robots Can Practice In
+
+- [arXiv 2612.40964](https://arxiv.org/abs/2612.40964) · v1 · [最新归档](../daily/2026-12-25.zh-CN.md#arxiv-2612.40964)
+- 收录历史: [2026-12-25 (v1, new)](../daily/2026-12-25.zh-CN.md#arxiv-2612.40964)
+
+MoRA-World 结合显式三维物理引导与同步视频渲染，以代码代理生成并验证的程序跨布局扩展示教。
+
+## SplatWorlds: Scaling Visual Environment Diversity with 3D Gaussian Splatting World Model for Generalizable Robot Manipulation
+
+- [arXiv 2612.40948](https://arxiv.org/abs/2612.40948) · v1 · [最新归档](../daily/2026-12-25.zh-CN.md#arxiv-2612.40948)
+- 收录历史: [2026-12-25 (v1, new)](../daily/2026-12-25.zh-CN.md#arxiv-2612.40948)
+
+SplatWorlds 将静态 3DGS 环境与动态机器人交互分离，离线复用物理交互种子。
+
+## WorldPACE: Physically Aligned Post-Training for Reliable World Modeling
+
+- [arXiv 2612.40834](https://arxiv.org/abs/2612.40834) · v1 · [最新归档](../daily/2026-12-25.zh-CN.md#arxiv-2612.40834)
+- 收录历史: [2026-12-25 (v1, new)](../daily/2026-12-25.zh-CN.md#arxiv-2612.40834)
+
+WorldPACE 通过价值引导交互校准物理结果，并将自生成预测与真实观测特征对齐。
+
+## R3M-WAM: Rethinking End-to-End Memory Supervision for History-Dependent Robotic Manipulation
+
+- [arXiv 2612.40741](https://arxiv.org/abs/2612.40741) · v1 · [最新归档](../daily/2026-12-25.zh-CN.md#arxiv-2612.40741)
+- 收录历史: [2026-12-25 (v1, new)](../daily/2026-12-25.zh-CN.md#arxiv-2612.40741)
+
+R3M-WAM 在动作块边界更新固定大小循环记忆，用潜在动作和未来特征监督补充动作去噪。
+
+## LS-JEPA: Learning Long Short-Term Dynamics for Fast Latent Planning
+
+- [arXiv 2612.40732](https://arxiv.org/abs/2612.40732) · v1 · [最新归档](../daily/2026-12-25.zh-CN.md#arxiv-2612.40732)
+- 收录历史: [2026-12-25 (v1, new)](../daily/2026-12-25.zh-CN.md#arxiv-2612.40732)
+
+LS-JEPA 学习长短时间尺度潜在动力学和终点条件逆动力学，并以新观测进行单步重规划。
+
+## JASPER: Joint Action-State Prediction with Embedding Regularization
+
+- [arXiv 2612.40588](https://arxiv.org/abs/2612.40588) · v1 · [最新归档](../daily/2026-12-25.zh-CN.md#arxiv-2612.40588)
+- 收录历史: [2026-12-25 (v1, new)](../daily/2026-12-25.zh-CN.md#arxiv-2612.40588)
+
+JASPER 联合学习潜在编码、无动作条件的未来预测及读取未来的控制器，通过损失重加权和停止梯度稳定流匹配。
+
+## VoxWAM: 4D Semantic Occupancy Fields for World-Action Manipulation from Multi-View RGB
+
+- [arXiv 2612.40194](https://arxiv.org/abs/2612.40194) · v1 · [最新归档](../daily/2026-12-25.zh-CN.md#arxiv-2612.40194)
+- 收录历史: [2026-12-25 (v1, new)](../daily/2026-12-25.zh-CN.md#arxiv-2612.40194)
+
+VoxWAM 由标定 RGB 估计度量语义占据场，学习动作条件动力学，并将场特征接入紧凑动作策略。
+
+## MemAnchor: Memory-Anchored Denoising for Video World Models
+
+- [arXiv 2612.40151](https://arxiv.org/abs/2612.40151) · v1 · [最新归档](../daily/2026-12-25.zh-CN.md#arxiv-2612.40151)
+- 收录历史: [2026-12-25 (v1, new)](../daily/2026-12-25.zh-CN.md#arxiv-2612.40151)
+
+MemAnchor 将历史帧和点重投影至目标对齐潜变量块，早期去噪融合并逐渐取消约束。
+
+## SwiftRTC: Accelerating Real-Time Chunking in World Action Models Without Retraining
+
+- [arXiv 2612.39884](https://arxiv.org/abs/2612.39884) · v1 · [最新归档](../daily/2026-12-25.zh-CN.md#arxiv-2612.39884)
+- 收录历史: [2026-12-25 (v1, new)](../daily/2026-12-25.zh-CN.md#arxiv-2612.39884)
+
+SwiftRTC 识别与动作无关的上下文，将引导梯度限制于动作查询，并重叠视频计算与动作更新，保留 RTC 更新规则。
+
+## When World Models Stall: Execution-Conditioned Planning in Latent Space
+
+- [arXiv 2612.37206](https://arxiv.org/abs/2612.37206) · v2 · [最新归档](../daily/2026-12-25.zh-CN.md#arxiv-2612.37206)
+- 收录历史: [2026-12-23 (v1, new)](../daily/2026-12-23.zh-CN.md#arxiv-2612.37206) · [2026-12-25 (v2, revised)](../daily/2026-12-25.zh-CN.md#arxiv-2612.37206)
+
+v2 扩展执行条件规划，加入记忆、重加权、其他世界模型以及触发与持续修正对照。
+
+## Amortizing Both Levels of Hierarchical JEPA Planning with Learned Macro-Action Proposals and Action Decoders
+
+- [arXiv 2612.27272](https://arxiv.org/abs/2612.27272) · v2 · [最新归档](../daily/2026-12-25.zh-CN.md#arxiv-2612.27272)
+- 收录历史: [2026-12-18 (v1, new)](../daily/2026-12-18.zh-CN.md#arxiv-2612.27272) · [2026-12-25 (v2, revised)](../daily/2026-12-25.zh-CN.md#arxiv-2612.27272)
+
+v2 官方撤回：作者说明误上传未经修订的旧稿，实验评估存在未解决问题。
+
+## AffordanceWAM: Affordance-Aware Joint World-Action Modeling for Robot Manipulation
+
+- [arXiv 2609.22332](https://arxiv.org/abs/2609.22332) · v4 · [最新归档](../daily/2026-12-25.zh-CN.md#arxiv-2609.22332)
+- 收录历史: [2026-12-25 (v4, revised)](../daily/2026-12-25.zh-CN.md#arxiv-2609.22332)
+
+v4 增加分离可供性流消融、数据规模控制及预测世界后训练细节。
 
 ## The Geometry of Action-Induced Change in World Models
 
@@ -129,13 +234,6 @@ v2 区分搜索预算缩减与静态上下文复用，扩展规划效率分析�
 - 收录历史: [2026-12-23 (v1, new)](../daily/2026-12-23.zh-CN.md#arxiv-2612.37544)
 
 将无动作训练的观测路径扩散规划器与冻结世界模型 MPC 结合，用路径分歧及可达差距选择前视范围。
-
-## When World Models Stall: Execution-Conditioned Planning in Latent Space
-
-- [arXiv 2612.37206](https://arxiv.org/abs/2612.37206) · v1 · [最新归档](../daily/2026-12-23.zh-CN.md#arxiv-2612.37206)
-- 收录历史: [2026-12-23 (v1, new)](../daily/2026-12-23.zh-CN.md#arxiv-2612.37206)
-
-记忆停滞状态并调整本体目标分量权重，无需新增可学习参数即可修改潜空间规划目标。
 
 ## JEPA Dots 2: Toward General Physical Intelligence
 
@@ -640,13 +738,6 @@ v4 扩展几何与 RGB 的匹配对照，并明确动作查询能访问哪些 to
 - 收录历史: [2026-12-18 (v1, new)](../daily/2026-12-18.zh-CN.md#arxiv-2612.27954)
 
 用多重打靶优化穿过学习式世界模型的规划轨迹。
-
-## Amortizing Both Levels of Hierarchical JEPA Planning with Learned Macro-Action Proposals and Action Decoders
-
-- [arXiv 2612.27272](https://arxiv.org/abs/2612.27272) · v1 · [最新归档](../daily/2026-12-18.zh-CN.md#arxiv-2612.27272)
-- 收录历史: [2026-12-18 (v1, new)](../daily/2026-12-18.zh-CN.md#arxiv-2612.27272)
-
-为层次潜空间规划同时学习宏动作提案与动作解码。
 
 ## EtherWM: Large Video Models for Minute-Long Robot World Modeling
 

@@ -2,7 +2,147 @@
 
 [English](evaluation.md) | [简体中文](evaluation.zh-CN.md) | [所有主题](README.zh-CN.md)
 
-878 篇独立论文。以下为导航摘要；完整数值、实验限制与代码状态见每日归档。
+898 篇独立论文。以下为导航摘要；完整数值、实验限制与代码状态见每日归档。
+
+## Rethinking Scene Graphs in the Foundation Model Era: From Visual Relations to World-State Abstractions
+
+- [arXiv 2612.41457](https://arxiv.org/abs/2612.41457) · v1 · [最新归档](../daily/2026-12-25.zh-CN.md#arxiv-2612.41457)
+- 收录历史: [2026-12-25 (v1, new)](../daily/2026-12-25.zh-CN.md#arxiv-2612.41457)
+
+综述显式场景图作为可独立检查的世界状态抽象，并研究任务特定状态充分性。
+
+## Seasoned Place: Benchmarking Spatial Understanding for Seasoned Robots
+
+- [arXiv 2612.41439](https://arxiv.org/abs/2612.41439) · v1 · [最新归档](../daily/2026-12-25.zh-CN.md#arxiv-2612.41439)
+- 收录历史: [2026-12-25 (v1, new)](../daily/2026-12-25.zh-CN.md#arxiv-2612.41439)
+
+Seasoned Place 连接时序机器人观测、物体位姿与事件，评测长期空间历史和预测。
+
+## When Can a Disconnected Agent Act? Budgeted Policy Leases and Safe Abstention Under Stale State
+
+- [arXiv 2612.41317](https://arxiv.org/abs/2612.41317) · v1 · [最新归档](../daily/2026-12-25.zh-CN.md#arxiv-2612.41317)
+- 收录历史: [2026-12-25 (v1, new)](../daily/2026-12-25.zh-CN.md#arxiv-2612.41317)
+
+策略租约仅在有权威约束的谓词承诺有效时认证陈旧状态下的工具授权。
+
+## Audit Starvation: When Budget-Constrained Oversight of LLM Agents Neglects Violation Types, and What Fixes It
+
+- [arXiv 2612.41276](https://arxiv.org/abs/2612.41276) · v1 · [最新归档](../daily/2026-12-25.zh-CN.md#arxiv-2612.41276)
+- 收录历史: [2026-12-25 (v1, new)](../daily/2026-12-25.zh-CN.md#arxiv-2612.41276)
+
+Audit Starvation 分析有限监督预算如何在总体召回高时忽略某些违规类型。
+
+## AWKN-Mark: A Stage-Level Benchmark for Whole-Body Humanoid Loco-Manipulation with Real-to-Sim Validation
+
+- [arXiv 2612.41209](https://arxiv.org/abs/2612.41209) · v1 · [最新归档](../daily/2026-12-25.zh-CN.md#arxiv-2612.41209)
+- 收录历史: [2026-12-25 (v1, new)](../daily/2026-12-25.zh-CN.md#arxiv-2612.41209)
+
+AWKN-Mark 不打断执行就按物理阶段标准评分，并用真实测量校准仿真。
+
+## ForeGuard: Task-Grounded Predictive Multimodal Safety for Embodied Agents
+
+- [arXiv 2612.41074](https://arxiv.org/abs/2612.41074) · v1 · [最新归档](../daily/2026-12-25.zh-CN.md#arxiv-2612.41074)
+- 收录历史: [2026-12-25 (v1, new)](../daily/2026-12-25.zh-CN.md#arxiv-2612.41074)
+
+ForeGuard 区分多模态任务冲突与物理危险，用策略条件未来预测提供警告，当前观测决定是否放行。
+
+## From Policies to Systems: Characterizing and Optimizing Embodied AI Execution with EmbodiedPerf
+
+- [arXiv 2612.40954](https://arxiv.org/abs/2612.40954) · v1 · [最新归档](../daily/2026-12-25.zh-CN.md#arxiv-2612.40954)
+- 收录历史: [2026-12-25 (v1, new)](../daily/2026-12-25.zh-CN.md#arxiv-2612.40954)
+
+EmbodiedPerf 测量任务级时延与能耗，包含高低层策略共用计算时的干扰。
+
+## DuplexOne: Real-Time Tool and Computer Use with a Single Full-Duplex Policy
+
+- [arXiv 2612.40869](https://arxiv.org/abs/2612.40869) · v1 · [最新归档](../daily/2026-12-25.zh-CN.md#arxiv-2612.40869)
+- 收录历史: [2026-12-25 (v1, new)](../daily/2026-12-25.zh-CN.md#arxiv-2612.40869)
+
+DuplexOne 在同一实时线上联合建模语音、实时观测、工具及桌面动作。
+
+## Calibrated Refusal Optimization for Multimodal Tool-Use Agents
+
+- [arXiv 2612.40753](https://arxiv.org/abs/2612.40753) · v1 · [最新归档](../daily/2026-12-25.zh-CN.md#arxiv-2612.40753)
+- 收录历史: [2026-12-25 (v1, new)](../daily/2026-12-25.zh-CN.md#arxiv-2612.40753)
+
+Rotus 以拒止理由及参考最短成功轨迹的高效证据收集奖励校准多模态工具代理。
+
+## WEDex: Can Frontier Models Control Two Dexterous Hands in the Real World?
+
+- [arXiv 2612.40532](https://arxiv.org/abs/2612.40532) · v1 · [最新归档](../daily/2026-12-25.zh-CN.md#arxiv-2612.40532)
+- 收录历史: [2026-12-25 (v1, new)](../daily/2026-12-25.zh-CN.md#arxiv-2612.40532)
+
+WEDex 在真实双臂灵巧手机器人上以统一三视角工具接口评测七个前沿模型。
+
+## Same Trace, Opposite Outcomes: Auditing Successful Agent Trajectories with Counterfactual Tools
+
+- [arXiv 2612.40487](https://arxiv.org/abs/2612.40487) · v1 · [最新归档](../daily/2026-12-25.zh-CN.md#arxiv-2612.40487)
+- 收录历史: [2026-12-25 (v1, new)](../daily/2026-12-25.zh-CN.md#arxiv-2612.40487)
+
+反事实工具审计保持全部已观测交互不变，改变未查询响应，从而区分有根据的不可能与过早拒止。
+
+## Risk Bounds for Physical AI: Decision Ambiguity and Model Incompleteness
+
+- [arXiv 2612.40347](https://arxiv.org/abs/2612.40347) · v1 · [最新归档](../daily/2026-12-25.zh-CN.md#arxiv-2612.40347)
+- 收录历史: [2026-12-25 (v1, new)](../daily/2026-12-25.zh-CN.md#arxiv-2612.40347)
+
+Risk Bounds 将不可逆物理决定中的后果模型有效性、信息充分性及响应有效性分别建模。
+
+## TraceCraft: Synthesizing and Verifying Agent Trajectories in Executable Environments
+
+- [arXiv 2612.40269](https://arxiv.org/abs/2612.40269) · v1 · [最新归档](../daily/2026-12-25.zh-CN.md#arxiv-2612.40269)
+- 收录历史: [2026-12-25 (v1, new)](../daily/2026-12-25.zh-CN.md#arxiv-2612.40269)
+
+TraceCraft 构造有状态依据的可行任务，以规则、模型判断及观测不变量检查交互轨迹。
+
+## InteractionGym: Closed-Loop Simulation for Real-Time Omni Agents
+
+- [arXiv 2612.40251](https://arxiv.org/abs/2612.40251) · v1 · [最新归档](../daily/2026-12-25.zh-CN.md#arxiv-2612.40251)
+- 收录历史: [2026-12-25 (v1, new)](../daily/2026-12-25.zh-CN.md#arxiv-2612.40251)
+
+InteractionGym 为全双工代理、用户和环境事件提供共享虚拟时钟，区分计算与执行时间。
+
+## QuickGameBench: Benchmarking AI Systems That See, Think, and Act in Realtime
+
+- [arXiv 2612.40075](https://arxiv.org/abs/2612.40075) · v1 · [最新归档](../daily/2026-12-25.zh-CN.md#arxiv-2612.40075)
+- 收录历史: [2026-12-25 (v1, new)](../daily/2026-12-25.zh-CN.md#arxiv-2612.40075)
+
+QuickGameBench 在持续运行时钟而非暂停回合中测量代理。
+
+## Spatial Coding First Exam: Evaluating Native Spatial Coding of VLMs in Metric Space
+
+- [arXiv 2612.39846](https://arxiv.org/abs/2612.39846) · v1 · [最新归档](../daily/2026-12-25.zh-CN.md#arxiv-2612.39846)
+- 收录历史: [2026-12-25 (v1, new)](../daily/2026-12-25.zh-CN.md#arxiv-2612.39846)
+
+Spatial Coding First Exam 评测 VLM 原生生成度量三维可执行场景及下游规划迁移。
+
+## Open-OmniCoach: Evidence-Enhanced Trajectory Learning for Omni Video Agents
+
+- [arXiv 2611.31891](https://arxiv.org/abs/2611.31891) · v2 · [最新归档](../daily/2026-12-25.zh-CN.md#arxiv-2611.31891)
+- 收录历史: [2026-12-25 (v2, revised)](../daily/2026-12-25.zh-CN.md#arxiv-2611.31891)
+
+v2 将推理上限纠正为 32 轮并删除 OmniVideo-100K 数据规模对照，保留过程审计。
+
+## OpenViTac: Learning and Benchmarking Visuo-Tactile Policies in a Unified Sim-and-Real Framework
+
+- [arXiv 2610.10384](https://arxiv.org/abs/2610.10384) · v2 · [最新归档](../daily/2026-12-25.zh-CN.md#arxiv-2610.10384)
+- 收录历史: [2026-12-25 (v2, revised)](../daily/2026-12-25.zh-CN.md#arxiv-2610.10384)
+
+v2 扩充四种触觉能力维度、统一基线分析及仿真／真机实现描述。
+
+## Intent-Governed Tool Authorization for AI Agents
+
+- [arXiv 2606.22916](https://arxiv.org/abs/2606.22916) · v5 · [最新归档](../daily/2026-12-25.zh-CN.md#arxiv-2606.22916)
+- 收录历史: [2026-12-25 (v5, revised)](../daily/2026-12-25.zh-CN.md#arxiv-2606.22916)
+
+v5 用纠正的 OpenPort 重跑及 AgentDojo 组件评测替代 v4 端到端结果，记录解析差异及撤销的结论。
+
+## RoboStressBench: Benchmarking VLM Robustness to Physical Visual Stress in Embodied Scenes
+
+- [arXiv 2606.00828](https://arxiv.org/abs/2606.00828) · v2 · [最新归档](../daily/2026-12-25.zh-CN.md#arxiv-2606.00828)
+- 收录历史: [2026-12-25 (v2, revised)](../daily/2026-12-25.zh-CN.md#arxiv-2606.00828)
+
+v2 扩充视觉压力分类及数据构造，通过正常／受扰配对隔离视觉退化。
 
 ## IFRoboEval: Compositional Evaluation of Fine-Grained Instruction Following in Robotic Manipulation
 

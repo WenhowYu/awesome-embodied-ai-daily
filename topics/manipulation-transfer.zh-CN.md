@@ -2,7 +2,133 @@
 
 [English](manipulation-transfer.md) | [简体中文](manipulation-transfer.zh-CN.md) | [所有主题](README.zh-CN.md)
 
-867 篇独立论文。以下为导航摘要；完整数值、实验限制与代码状态见每日归档。
+884 篇独立论文。以下为导航摘要；完整数值、实验限制与代码状态见每日归档。
+
+## PPATO: Whole-Body Trajectory Optimization with a Tracking-Policy Prior for Humanoid-Object Interaction
+
+- [arXiv 2612.41247](https://arxiv.org/abs/2612.41247) · v1 · [最新归档](../daily/2026-12-25.zh-CN.md#arxiv-2612.41247)
+- 收录历史: [2026-12-25 (v1, new)](../daily/2026-12-25.zh-CN.md#arxiv-2612.41247)
+
+PPATO 将预训练全身跟踪策略置入轨迹优化，集中搜索于人形与物体交互。
+
+## YanLing: Contact-Centric Humanoid Skill Learning from Language and Human Demonstrations
+
+- [arXiv 2612.41243](https://arxiv.org/abs/2612.41243) · v1 · [最新归档](../daily/2026-12-25.zh-CN.md#arxiv-2612.41243)
+- 收录历史: [2026-12-25 (v1, new)](../daily/2026-12-25.zh-CN.md#arxiv-2612.41243)
+
+YanLing 用移动表面接触描述人形技能，通过接触重定向与物体条件反馈控制。
+
+## One-shot contact-rich manipulation via keypoint-anchored retargeting
+
+- [arXiv 2612.41192](https://arxiv.org/abs/2612.41192) · v1 · [最新归档](../daily/2026-12-25.zh-CN.md#arxiv-2612.41192)
+- 收录历史: [2026-12-25 (v1, new)](../daily/2026-12-25.zh-CN.md#arxiv-2612.41192)
+
+单样本重定向将 VLM 推理限制于离散关键点选择，再几何求姿、有限配准和柔顺执行，无需训练。
+
+## COLD: Correcting Open-Loop Dexterous Trajectories from Reinforcement Learning with LLMs and Human Feedback
+
+- [arXiv 2612.41132](https://arxiv.org/abs/2612.41132) · v1 · [最新归档](../daily/2026-12-25.zh-CN.md#arxiv-2612.41132)
+- 收录历史: [2026-12-25 (v1, new)](../daily/2026-12-25.zh-CN.md#arxiv-2612.41132)
+
+COLD 利用真机试验记录和人为反馈由 LLM 诊断并修改 RL 生成的开环灵巧轨迹。
+
+## DexTrust: Learning Dexterous Manipulation from Noisy Hand-Object Estimates in Monocular Videos
+
+- [arXiv 2612.40788](https://arxiv.org/abs/2612.40788) · v1 · [最新归档](../daily/2026-12-25.zh-CN.md#arxiv-2612.40788)
+- 收录历史: [2026-12-25 (v1, new)](../daily/2026-12-25.zh-CN.md#arxiv-2612.40788)
+
+DexTrust 依据触觉接触调节对有噪手物参考的依赖，采用残差 RL 和在线偏差纠正。
+
+## Hi-H2H: Human Motion Mid-Training for Data-Efficient Humanoid Learning
+
+- [arXiv 2612.40758](https://arxiv.org/abs/2612.40758) · v1 · [最新归档](../daily/2026-12-25.zh-CN.md#arxiv-2612.40758)
+- 收录历史: [2026-12-25 (v1, new)](../daily/2026-12-25.zh-CN.md#arxiv-2612.40758)
+
+Hi-H2H 在通用预训练和机器人后训练之间加入可穿戴第一人称人体运动中间训练。
+
+## LitchiCore: A Task-Oriented Physics Engine for Real-to-Sim-to-Real Robot Learning
+
+- [arXiv 2612.40699](https://arxiv.org/abs/2612.40699) · v1 · [最新归档](../daily/2026-12-25.zh-CN.md#arxiv-2612.40699)
+- 收录历史: [2026-12-25 (v1, new)](../daily/2026-12-25.zh-CN.md#arxiv-2612.40699)
+
+LitchiCore 通过真机标定、仿真训练和硬件测试迭代构建任务所需物理机制。
+
+## Semi-Supervised Inverse Dynamics Models: Labeling Human Videos with Robot Actions
+
+- [arXiv 2612.40520](https://arxiv.org/abs/2612.40520) · v1 · [最新归档](../daily/2026-12-25.zh-CN.md#arxiv-2612.40520)
+- 收录历史: [2026-12-25 (v1, new)](../daily/2026-12-25.zh-CN.md#arxiv-2612.40520)
+
+半监督逆动力学用机器人数据教师生成伪动作，联合人类视频训练输出度量动作的学生。
+
+## Contact Force on Demand: A Factored Diffusion Policy with Closed-Loop Compliant Execution
+
+- [arXiv 2612.40440](https://arxiv.org/abs/2612.40440) · v1 · [最新归档](../daily/2026-12-25.zh-CN.md#arxiv-2612.40440)
+- 收录历史: [2026-12-25 (v1, new)](../daily/2026-12-25.zh-CN.md#arxiv-2612.40440)
+
+FORTE 分离运动与力目标，并经确定性闭环执行层调节实测力。
+
+## Fast Touch Processing via Tactile Token Pruning
+
+- [arXiv 2612.40345](https://arxiv.org/abs/2612.40345) · v1 · [最新归档](../daily/2026-12-25.zh-CN.md#arxiv-2612.40345)
+- 收录历史: [2026-12-25 (v1, new)](../daily/2026-12-25.zh-CN.md#arxiv-2612.40345)
+
+触觉 Token Pruning 通过无接触参考差分与自动阈值，在触觉 ViT 前去除无效块。
+
+## The cost of repeated robot reconfiguration: an experimental comparison of imitation learning and conventional programming
+
+- [arXiv 2612.40286](https://arxiv.org/abs/2612.40286) · v1 · [最新归档](../daily/2026-12-25.zh-CN.md#arxiv-2612.40286)
+- 收录历史: [2026-12-25 (v1, new)](../daily/2026-12-25.zh-CN.md#arxiv-2612.40286)
+
+在反复换产中比较模仿学习与传统编程，分离人员工时及生产单元停机。
+
+## Blink: Efficient Egocentric Video Labeling for Robot Foundation Models
+
+- [arXiv 2612.40092](https://arxiv.org/abs/2612.40092) · v1 · [最新归档](../daily/2026-12-25.zh-CN.md#arxiv-2612.40092)
+- 收录历史: [2026-12-25 (v1, new)](../daily/2026-12-25.zh-CN.md#arxiv-2612.40092)
+
+Blink 用编解码运动矢量及 CPU 像素跟踪，仅在自适应锚帧执行 GPU SLAM。
+
+## O2RFlow: Object-to-Robot Flow for Embodiment-Agnostic One-Shot Imitation from Human Video
+
+- [arXiv 2612.39984](https://arxiv.org/abs/2612.39984) · v1 · [最新归档](../daily/2026-12-25.zh-CN.md#arxiv-2612.39984)
+- 收录历史: [2026-12-25 (v1, new)](../daily/2026-12-25.zh-CN.md#arxiv-2612.39984)
+
+O2RFlow 将目标物体运动跨场景迁移，再预测机器人表面流而非本体特定动作。
+
+## SSPARC: Stable Streaming Parallel Text-to-Motion Humanoid Robot Controller
+
+- [arXiv 2612.39819](https://arxiv.org/abs/2612.39819) · v1 · [最新归档](../daily/2026-12-25.zh-CN.md#arxiv-2612.39819)
+- 收录历史: [2026-12-25 (v1, new)](../daily/2026-12-25.zh-CN.md#arxiv-2612.39819)
+
+SSPARC 在机器人空间原生生成流式多轨人形动作，以包含跌倒恢复的统一控制器跟踪。
+
+## From Parts to Sim: Bottom-Up Autoregressive Generation of Sim-Ready 3D Assets
+
+- [arXiv 2612.39800](https://arxiv.org/abs/2612.39800) · v1 · [最新归档](../daily/2026-12-25.zh-CN.md#arxiv-2612.39800)
+- 收录历史: [2026-12-25 (v1, new)](../daily/2026-12-25.zh-CN.md#arxiv-2612.39800)
+
+From Parts to Sim 自底向上生成关节物体，区分几何部件与刚性连杆，建模关节物理属性。
+
+## Touch-AoE: Joint Tactile and Geometric Modeling of Egocentric Hand Manipulation
+
+- [arXiv 2612.37032](https://arxiv.org/abs/2612.37032) · v2 · [最新归档](../daily/2026-12-25.zh-CN.md#arxiv-2612.37032)
+- 收录历史: [2026-12-23 (v1, new)](../daily/2026-12-23.zh-CN.md#arxiv-2612.37032) · [2026-12-25 (v2, revised)](../daily/2026-12-25.zh-CN.md#arxiv-2612.37032)
+
+v2 由此前简短文本扩展为完整方法、人类视频结果及机器人迁移评估。
+
+## EgoHumanoid-V2: Human-to-Humanoid Transfer of Coordinated Whole-Body Skills for Loco-Manipulation
+
+- [arXiv 2609.37181](https://arxiv.org/abs/2609.37181) · v2 · [最新归档](../daily/2026-12-25.zh-CN.md#arxiv-2609.37181)
+- 收录历史: [2026-12-25 (v2, revised)](../daily/2026-12-25.zh-CN.md#arxiv-2609.37181)
+
+v2 扩展多轮对齐分析，并明确区分真机任务得分与完整成功。
+
+## Humanoid-DART: Humanoid Loco-Manipulation using Diffusion-guided Augmentation through Relabeling and Tracking
+
+- [arXiv 2606.26855](https://arxiv.org/abs/2606.26855) · v2 · [最新归档](../daily/2026-12-25.zh-CN.md#arxiv-2606.26855)
+- 收录历史: [2026-12-25 (v2, revised)](../daily/2026-12-25.zh-CN.md#arxiv-2606.26855)
+
+v2 扩充进化轨迹库、部分解掩码注意分析与跟踪控制协议。
 
 ## Belief in Hand: Purely Tactile Object Reorientation from Unknown Initial Poses
 
@@ -115,13 +241,6 @@ v3 扩展刻意接触阶段示教与重采样关键段的比较。
 - 收录历史: [2026-12-23 (v1, new)](../daily/2026-12-23.zh-CN.md#arxiv-2612.37306)
 
 结合重建几何、手物交互线索与几何位置编码，从头戴视频合成腕部相机视频。
-
-## Touch-AoE: Joint Tactile and Geometric Modeling of Egocentric Hand Manipulation
-
-- [arXiv 2612.37032](https://arxiv.org/abs/2612.37032) · v1 · [最新归档](../daily/2026-12-23.zh-CN.md#arxiv-2612.37032)
-- 收录历史: [2026-12-23 (v1, new)](../daily/2026-12-23.zh-CN.md#arxiv-2612.37032)
-
-定义统一手部网格位姿、接触与触觉响应接口，从四帧第一视角 RGB 联合预测。
 
 ## CAFT: Unified Tactile Encoding with Contact-Anchored Force over Time
 

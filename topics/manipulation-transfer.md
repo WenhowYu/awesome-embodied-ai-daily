@@ -2,7 +2,133 @@
 
 [English](manipulation-transfer.md) | [简体中文](manipulation-transfer.zh-CN.md) | [All topics](README.md)
 
-867 unique papers. These are navigation summaries; consult the daily entries for full metrics, caveats, and code status.
+884 unique papers. These are navigation summaries; consult the daily entries for full metrics, caveats, and code status.
+
+## PPATO: Whole-Body Trajectory Optimization with a Tracking-Policy Prior for Humanoid-Object Interaction
+
+- [arXiv 2612.41247](https://arxiv.org/abs/2612.41247) · v1 · [Latest entry](../daily/2026-12-25.md#arxiv-2612.41247)
+- Coverage history: [2026-12-25 (v1, new)](../daily/2026-12-25.md#arxiv-2612.41247)
+
+PPATO places a pretrained whole-body tracking policy inside trajectory optimization to concentrate search on humanoid-object interactions.
+
+## YanLing: Contact-Centric Humanoid Skill Learning from Language and Human Demonstrations
+
+- [arXiv 2612.41243](https://arxiv.org/abs/2612.41243) · v1 · [Latest entry](../daily/2026-12-25.md#arxiv-2612.41243)
+- Coverage history: [2026-12-25 (v1, new)](../daily/2026-12-25.md#arxiv-2612.41243)
+
+YanLing describes humanoid skills with contacts on moving surfaces, uses contact-aware retargeting and object-conditioned feedback.
+
+## One-shot contact-rich manipulation via keypoint-anchored retargeting
+
+- [arXiv 2612.41192](https://arxiv.org/abs/2612.41192) · v1 · [Latest entry](../daily/2026-12-25.md#arxiv-2612.41192)
+- Coverage history: [2026-12-25 (v1, new)](../daily/2026-12-25.md#arxiv-2612.41192)
+
+One-shot retargeting restricts VLM inference to discrete keypoint choices, then solves geometric pose, bounded registration and compliant execution without training.
+
+## COLD: Correcting Open-Loop Dexterous Trajectories from Reinforcement Learning with LLMs and Human Feedback
+
+- [arXiv 2612.41132](https://arxiv.org/abs/2612.41132) · v1 · [Latest entry](../daily/2026-12-25.md#arxiv-2612.41132)
+- Coverage history: [2026-12-25 (v1, new)](../daily/2026-12-25.md#arxiv-2612.41132)
+
+COLD uses recorded real trials and human feedback for an LLM to diagnose and edit open-loop RL-generated dexterous trajectories.
+
+## DexTrust: Learning Dexterous Manipulation from Noisy Hand-Object Estimates in Monocular Videos
+
+- [arXiv 2612.40788](https://arxiv.org/abs/2612.40788) · v1 · [Latest entry](../daily/2026-12-25.md#arxiv-2612.40788)
+- Coverage history: [2026-12-25 (v1, new)](../daily/2026-12-25.md#arxiv-2612.40788)
+
+DexTrust gates reliance on noisy hand-object references by tactile contact, using residual RL and online bias correction.
+
+## Hi-H2H: Human Motion Mid-Training for Data-Efficient Humanoid Learning
+
+- [arXiv 2612.40758](https://arxiv.org/abs/2612.40758) · v1 · [Latest entry](../daily/2026-12-25.md#arxiv-2612.40758)
+- Coverage history: [2026-12-25 (v1, new)](../daily/2026-12-25.md#arxiv-2612.40758)
+
+Hi-H2H adds task-oriented wearable first-person human motion mid-training between general pretraining and robot post-training.
+
+## LitchiCore: A Task-Oriented Physics Engine for Real-to-Sim-to-Real Robot Learning
+
+- [arXiv 2612.40699](https://arxiv.org/abs/2612.40699) · v1 · [Latest entry](../daily/2026-12-25.md#arxiv-2612.40699)
+- Coverage history: [2026-12-25 (v1, new)](../daily/2026-12-25.md#arxiv-2612.40699)
+
+LitchiCore develops task-oriented simulation mechanisms through repeated real calibration, simulator training and hardware testing.
+
+## Semi-Supervised Inverse Dynamics Models: Labeling Human Videos with Robot Actions
+
+- [arXiv 2612.40520](https://arxiv.org/abs/2612.40520) · v1 · [Latest entry](../daily/2026-12-25.md#arxiv-2612.40520)
+- Coverage history: [2026-12-25 (v1, new)](../daily/2026-12-25.md#arxiv-2612.40520)
+
+Semi-supervised inverse dynamics uses robot-trained teacher pseudo-actions plus human videos to train a student that labels metric actions.
+
+## Contact Force on Demand: A Factored Diffusion Policy with Closed-Loop Compliant Execution
+
+- [arXiv 2612.40440](https://arxiv.org/abs/2612.40440) · v1 · [Latest entry](../daily/2026-12-25.md#arxiv-2612.40440)
+- Coverage history: [2026-12-25 (v1, new)](../daily/2026-12-25.md#arxiv-2612.40440)
+
+FORTE represents force targets separately from motion and regulates actual force with a deterministic closed-loop execution layer.
+
+## Fast Touch Processing via Tactile Token Pruning
+
+- [arXiv 2612.40345](https://arxiv.org/abs/2612.40345) · v1 · [Latest entry](../daily/2026-12-25.md#arxiv-2612.40345)
+- Coverage history: [2026-12-25 (v1, new)](../daily/2026-12-25.md#arxiv-2612.40345)
+
+Tactile Token Pruning drops inactive patches using no-contact reference difference and automatic thresholding before a tactile ViT.
+
+## The cost of repeated robot reconfiguration: an experimental comparison of imitation learning and conventional programming
+
+- [arXiv 2612.40286](https://arxiv.org/abs/2612.40286) · v1 · [Latest entry](../daily/2026-12-25.md#arxiv-2612.40286)
+- Coverage history: [2026-12-25 (v1, new)](../daily/2026-12-25.md#arxiv-2612.40286)
+
+Compares imitation learning and conventional programming across repeated changeovers, separating operator labor from cell downtime.
+
+## Blink: Efficient Egocentric Video Labeling for Robot Foundation Models
+
+- [arXiv 2612.40092](https://arxiv.org/abs/2612.40092) · v1 · [Latest entry](../daily/2026-12-25.md#arxiv-2612.40092)
+- Coverage history: [2026-12-25 (v1, new)](../daily/2026-12-25.md#arxiv-2612.40092)
+
+Blink uses codec motion vectors and CPU pixel tracking, running SLAM only on adaptively placed GPU anchor frames.
+
+## O2RFlow: Object-to-Robot Flow for Embodiment-Agnostic One-Shot Imitation from Human Video
+
+- [arXiv 2612.39984](https://arxiv.org/abs/2612.39984) · v1 · [Latest entry](../daily/2026-12-25.md#arxiv-2612.39984)
+- Coverage history: [2026-12-25 (v1, new)](../daily/2026-12-25.md#arxiv-2612.39984)
+
+O2RFlow transfers intended object motion across scenes, then predicts robot-surface flow rather than embodiment-specific actions.
+
+## SSPARC: Stable Streaming Parallel Text-to-Motion Humanoid Robot Controller
+
+- [arXiv 2612.39819](https://arxiv.org/abs/2612.39819) · v1 · [Latest entry](../daily/2026-12-25.md#arxiv-2612.39819)
+- Coverage history: [2026-12-25 (v1, new)](../daily/2026-12-25.md#arxiv-2612.39819)
+
+SSPARC generates streaming multitrack humanoid motion natively in robot space and trains a unified tracking controller with fall recovery.
+
+## From Parts to Sim: Bottom-Up Autoregressive Generation of Sim-Ready 3D Assets
+
+- [arXiv 2612.39800](https://arxiv.org/abs/2612.39800) · v1 · [Latest entry](../daily/2026-12-25.md#arxiv-2612.39800)
+- Coverage history: [2026-12-25 (v1, new)](../daily/2026-12-25.md#arxiv-2612.39800)
+
+From Parts to Sim generates articulated objects bottom-up, distinguishing geometric parts from rigid links and modeling physical joint attributes.
+
+## Touch-AoE: Joint Tactile and Geometric Modeling of Egocentric Hand Manipulation
+
+- [arXiv 2612.37032](https://arxiv.org/abs/2612.37032) · v2 · [Latest entry](../daily/2026-12-25.md#arxiv-2612.37032)
+- Coverage history: [2026-12-23 (v1, new)](../daily/2026-12-23.md#arxiv-2612.37032) · [2026-12-25 (v2, revised)](../daily/2026-12-25.md#arxiv-2612.37032)
+
+v2 adds full methodology, human-video results and robot transfer evaluation in place of the short earlier text.
+
+## EgoHumanoid-V2: Human-to-Humanoid Transfer of Coordinated Whole-Body Skills for Loco-Manipulation
+
+- [arXiv 2609.37181](https://arxiv.org/abs/2609.37181) · v2 · [Latest entry](../daily/2026-12-25.md#arxiv-2609.37181)
+- Coverage history: [2026-12-25 (v2, revised)](../daily/2026-12-25.md#arxiv-2609.37181)
+
+v2 expands alignment-round analysis and explicit real-task score versus completion metrics.
+
+## Humanoid-DART: Humanoid Loco-Manipulation using Diffusion-guided Augmentation through Relabeling and Tracking
+
+- [arXiv 2606.26855](https://arxiv.org/abs/2606.26855) · v2 · [Latest entry](../daily/2026-12-25.md#arxiv-2606.26855)
+- Coverage history: [2026-12-25 (v2, revised)](../daily/2026-12-25.md#arxiv-2606.26855)
+
+v2 expands the evolutionary archive, partial unmasking attention analysis and tracking-control protocol.
 
 ## Belief in Hand: Purely Tactile Object Reorientation from Unknown Initial Poses
 
@@ -115,13 +241,6 @@ Predicts each arm's manipulation or sensing role and relative viewpoint, then co
 - Coverage history: [2026-12-23 (v1, new)](../daily/2026-12-23.md#arxiv-2612.37306)
 
 Synthesizes wrist-camera video from head-mounted video with reconstructed geometry, hand interaction cues and geometry-aware positional encoding.
-
-## Touch-AoE: Joint Tactile and Geometric Modeling of Egocentric Hand Manipulation
-
-- [arXiv 2612.37032](https://arxiv.org/abs/2612.37032) · v1 · [Latest entry](../daily/2026-12-23.md#arxiv-2612.37032)
-- Coverage history: [2026-12-23 (v1, new)](../daily/2026-12-23.md#arxiv-2612.37032)
-
-Defines a common hand mesh pose, contact and tactile-response interface and learns joint predictions from four egocentric RGB frames.
 
 ## CAFT: Unified Tactile Encoding with Contact-Anchored Force over Time
 

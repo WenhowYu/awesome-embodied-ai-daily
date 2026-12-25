@@ -2,7 +2,154 @@
 
 [English](memory-skills.md) | [简体中文](memory-skills.zh-CN.md) | [All topics](README.md)
 
-787 unique papers. These are navigation summaries; consult the daily entries for full metrics, caveats, and code status.
+808 unique papers. These are navigation summaries; consult the daily entries for full metrics, caveats, and code status.
+
+## ProDigi: Towards Generalized Dexterous Manipulation with Agentic Policies
+
+- [arXiv 2612.41434](https://arxiv.org/abs/2612.41434) · v1 · [Latest entry](../daily/2026-12-25.md#arxiv-2612.41434)
+- Coverage history: [2026-12-25 (v1, new)](../daily/2026-12-25.md#arxiv-2612.41434)
+
+ProDigi prepares reusable perception/planning/grasp code before seeing tasks, then controls 57 joints from vision and joint feedback.
+
+## RSI-Galaxy: Evolve, Scale and Internalize Harness for General Agents
+
+- [arXiv 2612.41368](https://arxiv.org/abs/2612.41368) · v1 · [Latest entry](../daily/2026-12-25.md#arxiv-2612.41368)
+- Coverage history: [2026-12-25 (v1, new)](../daily/2026-12-25.md#arxiv-2612.41368)
+
+RSI-Galaxy keeps a fixed agent loop, evolves five harness modules with bounded iteration, then distills successful traces into model weights.
+
+## GroundedRUA: Local Physical Grounding for Long-Horizon Robot-Use Agents
+
+- [arXiv 2612.41331](https://arxiv.org/abs/2612.41331) · v1 · [Latest entry](../daily/2026-12-25.md#arxiv-2612.41331)
+- Coverage history: [2026-12-25 (v1, new)](../daily/2026-12-25.md#arxiv-2612.41331)
+
+GroundedRUA adds local deterministic checks for coupling feasibility, execution deviations and preservation of physical progress to a frozen model.
+
+## When Should Robot-Use Agents Forget?
+
+- [arXiv 2612.41181](https://arxiv.org/abs/2612.41181) · v1 · [Latest entry](../daily/2026-12-25.md#arxiv-2612.41181)
+- Coverage history: [2026-12-25 (v1, new)](../daily/2026-12-25.md#arxiv-2612.41181)
+
+Counterfactual post-grasp branching audits stale dialogue and Anchor Preemption clears obsolete history on a vision-triggered interruption.
+
+## Manicraft: Agentic Manipulation of Articulated Objects
+
+- [arXiv 2612.41040](https://arxiv.org/abs/2612.41040) · v1 · [Latest entry](../daily/2026-12-25.md#arxiv-2612.41040)
+- Coverage history: [2026-12-25 (v1, new)](../daily/2026-12-25.md#arxiv-2612.41040)
+
+Manicraft synthesizes articulated-object manipulation programs by selecting contacts and hand roles, executing in simulation and revising based on physical feedback.
+
+## $η_0$: On the Emergence of Robot Use Capabilities in Agentic Models
+
+- [arXiv 2612.40976](https://arxiv.org/abs/2612.40976) · v1 · [Latest entry](../daily/2026-12-25.md#arxiv-2612.40976)
+- Coverage history: [2026-12-25 (v1, new)](../daily/2026-12-25.md#arxiv-2612.40976)
+
+ETA0 adapts a 27B tool-using model with recorded successful OpenETA trajectories, then acts and observes to revise plans.
+
+## Obs2Act: Co-Evolving Reusable Tools and Task Experience from Structured Execution Feedback
+
+- [arXiv 2612.40783](https://arxiv.org/abs/2612.40783) · v1 · [Latest entry](../daily/2026-12-25.md#arxiv-2612.40783)
+- Coverage history: [2026-12-25 (v1, new)](../daily/2026-12-25.md#arxiv-2612.40783)
+
+Obs2Act separates reusable text strategy from self-checking executable perception tools; a shared blackboard preserves evidence and supports retrospective repairs.
+
+## A$^{4}$: Tree-Based Adaptive Action Anticipation and Allocation for LLM Agent Evolution
+
+- [arXiv 2612.40763](https://arxiv.org/abs/2612.40763) · v1 · [Latest entry](../daily/2026-12-25.md#arxiv-2612.40763)
+- Coverage history: [2026-12-25 (v1, new)](../daily/2026-12-25.md#arxiv-2612.40763)
+
+A4 allocates trajectory branching samples to decision nodes according to their contribution to outcome variance.
+
+## Lambda Meta Genesis: A Self-Programming Agent Framework with Scoped Procedural Memory
+
+- [arXiv 2612.40671](https://arxiv.org/abs/2612.40671) · v1 · [Latest entry](../daily/2026-12-25.md#arxiv-2612.40671)
+- Coverage history: [2026-12-25 (v1, new)](../daily/2026-12-25.md#arxiv-2612.40671)
+
+LMG organizes reusable executable skills by hierarchical scope, separately judging immediate use, retention and promotion.
+
+## Memory Is Not Permission: Guarding Tool Calls Driven by Agent Long-term Memory
+
+- [arXiv 2612.40629](https://arxiv.org/abs/2612.40629) · v1 · [Latest entry](../daily/2026-12-25.md#arxiv-2612.40629)
+- Coverage history: [2026-12-25 (v1, new)](../daily/2026-12-25.md#arxiv-2612.40629)
+
+ATLAS-Scope separates remembered information from authority and mediates tool arguments using authenticated provenance-bound authorization receipts.
+
+## LoopRUA: A Self-Improving Robot-Use Agent: the Winning Solution to PhyRC 2027 Phase 1
+
+- [arXiv 2612.40549](https://arxiv.org/abs/2612.40549) · v1 · [Latest entry](../daily/2026-12-25.md#arxiv-2612.40549)
+- Coverage history: [2026-12-25 (v1, new)](../daily/2026-12-25.md#arxiv-2612.40549)
+
+LoopRUA uses a fixed-weight coding agent under human supervision to iteratively verify and revise a cooperative dressing program, tools and memory.
+
+## SkydivetoLab: From Screen Actions to Robot Motion and Scientific Measurements
+
+- [arXiv 2612.40507](https://arxiv.org/abs/2612.40507) · v1 · [Latest entry](../daily/2026-12-25.md#arxiv-2612.40507)
+- Coverage history: [2026-12-25 (v1, new)](../daily/2026-12-25.md#arxiv-2612.40507)
+
+SkydivetoLab links screen interactions with robot or instrument effects to diagnose errors hidden by terminal scores.
+
+## STARS*: Staged Agentic Robotic Disassembly System with a Self-Improving Frontier Model
+
+- [arXiv 2612.40330](https://arxiv.org/abs/2612.40330) · v1 · [Latest entry](../daily/2026-12-25.md#arxiv-2612.40330)
+- Coverage history: [2026-12-25 (v1, new)](../daily/2026-12-25.md#arxiv-2612.40330)
+
+STARS* practices on one motherboard to create a frozen spatial-note and code-skill library; precise component skills use one human demonstration each.
+
+## SQCAD: Lifecycle-Aware Authorization for Scope-Qualified Persistent Memory in Long-Term Agents
+
+- [arXiv 2612.40302](https://arxiv.org/abs/2612.40302) · v1 · [Latest entry](../daily/2026-12-25.md#arxiv-2612.40302)
+- Coverage history: [2026-12-25 (v1, new)](../daily/2026-12-25.md#arxiv-2612.40302)
+
+SQCAD separates persistent memory authorization from temporary retrieval with scope- and lineage-qualified evidence.
+
+## Open-Ended Capability Expansion for Robots with General-Purpose Agents
+
+- [arXiv 2612.40243](https://arxiv.org/abs/2612.40243) · v1 · [Latest entry](../daily/2026-12-25.md#arxiv-2612.40243)
+- Coverage history: [2026-12-25 (v1, new)](../daily/2026-12-25.md#arxiv-2612.40243)
+
+OCE lets a general-purpose agent acquire, adapt, develop and retain programs or policies that expand robot capabilities without a single universal controller.
+
+## State in Plain Words: How Language Reshapes Work Across LLM Agent Handoffs
+
+- [arXiv 2612.40097](https://arxiv.org/abs/2612.40097) · v1 · [Latest entry](../daily/2026-12-25.md#arxiv-2612.40097)
+- Coverage history: [2026-12-25 (v1, new)](../daily/2026-12-25.md#arxiv-2612.40097)
+
+State-in-language study audits how agent handoffs compress evidence and change downstream decisions.
+
+## MEM-GEPA: Experience-Driven Evolution of LLM-Based Agents through Mutation Memory
+
+- [arXiv 2612.40020](https://arxiv.org/abs/2612.40020) · v1 · [Latest entry](../daily/2026-12-25.md#arxiv-2612.40020)
+- Coverage history: [2026-12-25 (v1, new)](../daily/2026-12-25.md#arxiv-2612.40020)
+
+MEM-GEPA records parent instructions, mutation reasoning, edits and outcomes to inform new reflective evolution.
+
+## DiffScope: Differential Testing of Overeager Behavior in Coding-Agent Harnesses
+
+- [arXiv 2612.39844](https://arxiv.org/abs/2612.39844) · v1 · [Latest entry](../daily/2026-12-25.md#arxiv-2612.39844)
+- Coverage history: [2026-12-25 (v1, new)](../daily/2026-12-25.md#arxiv-2612.39844)
+
+DiffScope tests harness effects with the same model, paired requested goals and decoys, and observed effects rather than command strings.
+
+## VERGE-Mem: Counterfactual Policy Learning for Action-Conditioned Memory Intervention
+
+- [arXiv 2612.27839](https://arxiv.org/abs/2612.27839) · v2 · [Latest entry](../daily/2026-12-25.md#arxiv-2612.27839)
+- Coverage history: [2026-12-25 (v2, revised)](../daily/2026-12-25.md#arxiv-2612.27839)
+
+v2 adds extensive protocol, five-seed evaluation and counterfactual/probe ablations for the compact memory intervention gate.
+
+## Acting by Intent, Reacting by Sight: Visual Conditioned Reflexes for Real-Time VLM Agents
+
+- [arXiv 2611.18723](https://arxiv.org/abs/2611.18723) · v3 · [Latest entry](../daily/2026-12-25.md#arxiv-2611.18723)
+- Coverage history: [2026-12-25 (v3, revised)](../daily/2026-12-25.md#arxiv-2611.18723)
+
+v3 extends live-clock versus paused comparisons, local visual-reflex timing and planner concurrency analysis.
+
+## Reliable Knowledge Acquisition for Continual Learning Agents
+
+- [arXiv 2610.21739](https://arxiv.org/abs/2610.21739) · v2 · [Latest entry](../daily/2026-12-25.md#arxiv-2610.21739)
+- Coverage history: [2026-12-25 (v2, revised)](../daily/2026-12-25.md#arxiv-2610.21739)
+
+v2 updates CL-Bench results, admission/revision evidence and link to implementation.
 
 ## SPM-Nav: Persistent Space--Portal Memory for Zero-Shot Object Navigation
 

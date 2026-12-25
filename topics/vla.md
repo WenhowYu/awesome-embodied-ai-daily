@@ -2,7 +2,91 @@
 
 [English](vla.md) | [简体中文](vla.zh-CN.md) | [All topics](README.md)
 
-621 unique papers. These are navigation summaries; consult the daily entries for full metrics, caveats, and code status.
+633 unique papers. These are navigation summaries; consult the daily entries for full metrics, caveats, and code status.
+
+## MF-OPD: On-Policy Distillation for Multi-Task Flow VLAs
+
+- [arXiv 2612.41128](https://arxiv.org/abs/2612.41128) · v1 · [Latest entry](../daily/2026-12-25.md#arxiv-2612.41128)
+- Coverage history: [2026-12-25 (v1, new)](../daily/2026-12-25.md#arxiv-2612.41128)
+
+MF-OPD turns flow sampling into a stochastic process for per-step distillation, retaining student-rollout observations offline and weighting teacher confidence under shift.
+
+## WSP4VLA: Cross-Task Generalization in Weight Space Programming for Vision-Language-Action Models
+
+- [arXiv 2612.41035](https://arxiv.org/abs/2612.41035) · v1 · [Latest entry](../daily/2026-12-25.md#arxiv-2612.41035)
+- Coverage history: [2026-12-25 (v1, new)](../daily/2026-12-25.md#arxiv-2612.41035)
+
+WSP4VLA uses a program to edit a visual projection, matching original clean-image features on corresponding perturbed images.
+
+## ORIGIN-0: Embracing Action-Centric Physical AI Pretraining
+
+- [arXiv 2612.40796](https://arxiv.org/abs/2612.40796) · v1 · [Latest entry](../daily/2026-12-25.md#arxiv-2612.40796)
+- Coverage history: [2026-12-25 (v1, new)](../daily/2026-12-25.md#arxiv-2612.40796)
+
+ORIGIN-0 trains a unified representation-action-world latent predictor from scratch with an architecture spanning sensors and heterogeneous action dimensions without pixel decoding.
+
+## Auriga-Atom: Hierarchical Composition of Deliberative Planners and Action Models for Bimanual Manipulation
+
+- [arXiv 2612.40608](https://arxiv.org/abs/2612.40608) · v1 · [Latest entry](../daily/2026-12-25.md#arxiv-2612.40608)
+- Coverage history: [2026-12-25 (v1, new)](../daily/2026-12-25.md#arxiv-2612.40608)
+
+Auriga composes frozen deliberation and action models using epoch memory, runtime confidence/idle-arm supervision and trajectory-boundary refinement.
+
+## GRAM: Geometric Relational Action Model for Robotic Manipulation
+
+- [arXiv 2612.40603](https://arxiv.org/abs/2612.40603) · v1 · [Latest entry](../daily/2026-12-25.md#arxiv-2612.40603)
+- Coverage history: [2026-12-25 (v1, new)](../daily/2026-12-25.md#arxiv-2612.40603)
+
+GRAM models interacting entities and their geometric relations separately, decoding relational features into proposals for visual-goal-guided action generation.
+
+## EquiKey: Object-Centric SE(3)-Equivariant Keypose Guidance for One-Shot VLA Adaptation
+
+- [arXiv 2612.40587](https://arxiv.org/abs/2612.40587) · v1 · [Latest entry](../daily/2026-12-25.md#arxiv-2612.40587)
+- Coverage history: [2026-12-25 (v1, new)](../daily/2026-12-25.md#arxiv-2612.40587)
+
+EquiKey predicts object-relative SE(3) keyposes from one demonstration, then supplies scheduled targets to a frozen keypose-conditioned VLA.
+
+## SuTaR: Surrogate-Guided Tactile Residual Learning for Vision-Language-Action Models
+
+- [arXiv 2612.40558](https://arxiv.org/abs/2612.40558) · v1 · [Latest entry](../daily/2026-12-25.md#arxiv-2612.40558)
+- Coverage history: [2026-12-25 (v1, new)](../daily/2026-12-25.md#arxiv-2612.40558)
+
+SuTaR uses a training-only response surrogate to propose tactile residual targets, verifying candidate residuals with the current action model.
+
+## Constrained Chunking: Online Policy Optimization for Contact-Rich Manipulation via Inference-Time Refinement
+
+- [arXiv 2612.40531](https://arxiv.org/abs/2612.40531) · v1 · [Latest entry](../daily/2026-12-25.md#arxiv-2612.40531)
+- Coverage history: [2026-12-25 (v1, new)](../daily/2026-12-25.md#arxiv-2612.40531)
+
+Constrained Chunking refines high-predicted-cost action chunks with a differentiable cost critic and uses refined actions for online policy improvement.
+
+## Virtual Hand: Test-Time Grasp Canonicalization for Sim-Trained VLAs in Precision Insertion
+
+- [arXiv 2612.40013](https://arxiv.org/abs/2612.40013) · v1 · [Latest entry](../daily/2026-12-25.md#arxiv-2612.40013)
+- Coverage history: [2026-12-25 (v1, new)](../daily/2026-12-25.md#arxiv-2612.40013)
+
+Virtual Hand canonicalizes grasp pose with a rendered twin and maps nominal policy actions back to the physically rotated gripper.
+
+## Lift3D-VLA: Lifting VLA Models to 3D Geometry and Dynamics-Aware Manipulation
+
+- [arXiv 2607.06564](https://arxiv.org/abs/2607.06564) · v2 · [Latest entry](../daily/2026-12-25.md#arxiv-2607.06564)
+- Coverage history: [2026-12-25 (v2, revised)](../daily/2026-12-25.md#arxiv-2607.06564)
+
+v2 expands explicit 3D encoding, temporal geometry and action-generation explanations, with substantial supplementary material.
+
+## MuseVLA: Adaptive Multimodal Sensing for Robotic Manipulation
+
+- [arXiv 2606.17598](https://arxiv.org/abs/2606.17598) · v3 · [Latest entry](../daily/2026-12-25.md#arxiv-2606.17598)
+- Coverage history: [2026-12-25 (v3, revised)](../daily/2026-12-25.md#arxiv-2606.17598)
+
+v3 expands sensor selection, grounding, co-training and real evaluation of cascaded multimodal tasks.
+
+## Action-Prior Denoising for Smooth Real-Time Chunking
+
+- [arXiv 2605.25537](https://arxiv.org/abs/2605.25537) · v2 · [Latest entry](../daily/2026-12-25.md#arxiv-2605.25537)
+- Coverage history: [2026-12-25 (v2, revised)](../daily/2026-12-25.md#arxiv-2605.25537)
+
+v2 corrects weighting/loss equations and clarifies that the earlier N=1 condition was binary-masked; adds solver analysis and simulation manipulation experiments.
 
 ## Learning to Dynamically Ground Human Demonstrations for In-Context Robot Learning
 

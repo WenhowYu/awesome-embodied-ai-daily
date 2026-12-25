@@ -2,7 +2,112 @@
 
 [English](world-models.md) | [简体中文](world-models.zh-CN.md) | [All topics](README.md)
 
-780 unique papers. These are navigation summaries; consult the daily entries for full metrics, caveats, and code status.
+793 unique papers. These are navigation summaries; consult the daily entries for full metrics, caveats, and code status.
+
+## WAM Beats VLA on Most Tasks in a Controlled Comparison
+
+- [arXiv 2612.41454](https://arxiv.org/abs/2612.41454) · v1 · [Latest entry](../daily/2026-12-25.md#arxiv-2612.41454)
+- Coverage history: [2026-12-25 (v1, new)](../daily/2026-12-25.md#arxiv-2612.41454)
+
+Controlled Q-VLA/W-WAM comparison matches demonstrations, schedule and 638M action-expert architecture; video prediction is training-only in the main WAM.
+
+## Motion World Models for Robot Control
+
+- [arXiv 2612.41448](https://arxiv.org/abs/2612.41448) · v1 · [Latest entry](../daily/2026-12-25.md#arxiv-2612.41448)
+- Coverage history: [2026-12-25 (v1, new)](../daily/2026-12-25.md#arxiv-2612.41448)
+
+Motion World Models jointly predict RGB, dense motion and relative depth, with an action expert reading the video model's features.
+
+## Spatial World Model: Spatially Structured Latent Dynamics and Planning
+
+- [arXiv 2612.41156](https://arxiv.org/abs/2612.41156) · v1 · [Latest entry](../daily/2026-12-25.md#arxiv-2612.41156)
+- Coverage history: [2026-12-25 (v1, new)](../daily/2026-12-25.md#arxiv-2612.41156)
+
+SWM enforces orthogonal, directionally ordered latent transitions, using latent projections to guide roadmap planning.
+
+## MoRA-World: A World Robots Can Practice In
+
+- [arXiv 2612.40964](https://arxiv.org/abs/2612.40964) · v1 · [Latest entry](../daily/2026-12-25.md#arxiv-2612.40964)
+- Coverage history: [2026-12-25 (v1, new)](../daily/2026-12-25.md#arxiv-2612.40964)
+
+MoRA-World combines explicit 3D physical guidance with synchronized learned video rendering; coding-agent-generated verified programs expand a demonstration across layouts.
+
+## SplatWorlds: Scaling Visual Environment Diversity with 3D Gaussian Splatting World Model for Generalizable Robot Manipulation
+
+- [arXiv 2612.40948](https://arxiv.org/abs/2612.40948) · v1 · [Latest entry](../daily/2026-12-25.md#arxiv-2612.40948)
+- Coverage history: [2026-12-25 (v1, new)](../daily/2026-12-25.md#arxiv-2612.40948)
+
+SplatWorlds separates static 3DGS environment diversity from dynamic robot-object interactions, recomposing physics-grounded seeds offline.
+
+## WorldPACE: Physically Aligned Post-Training for Reliable World Modeling
+
+- [arXiv 2612.40834](https://arxiv.org/abs/2612.40834) · v1 · [Latest entry](../daily/2026-12-25.md#arxiv-2612.40834)
+- Coverage history: [2026-12-25 (v1, new)](../daily/2026-12-25.md#arxiv-2612.40834)
+
+WorldPACE calibrates physical outcomes through value-guided interactions and aligns self-generated predictions with grounded features.
+
+## R3M-WAM: Rethinking End-to-End Memory Supervision for History-Dependent Robotic Manipulation
+
+- [arXiv 2612.40741](https://arxiv.org/abs/2612.40741) · v1 · [Latest entry](../daily/2026-12-25.md#arxiv-2612.40741)
+- Coverage history: [2026-12-25 (v1, new)](../daily/2026-12-25.md#arxiv-2612.40741)
+
+R3M-WAM updates a fixed-size recurrent memory at chunk boundaries and supplements action denoising with latent-action and future-feature supervision.
+
+## LS-JEPA: Learning Long Short-Term Dynamics for Fast Latent Planning
+
+- [arXiv 2612.40732](https://arxiv.org/abs/2612.40732) · v1 · [Latest entry](../daily/2026-12-25.md#arxiv-2612.40732)
+- Coverage history: [2026-12-25 (v1, new)](../daily/2026-12-25.md#arxiv-2612.40732)
+
+LS-JEPA learns short and long latent transitions plus endpoint-conditioned inverse dynamics, with fresh-observation one-step replanning.
+
+## JASPER: Joint Action-State Prediction with Embedding Regularization
+
+- [arXiv 2612.40588](https://arxiv.org/abs/2612.40588) · v1 · [Latest entry](../daily/2026-12-25.md#arxiv-2612.40588)
+- Coverage history: [2026-12-25 (v1, new)](../daily/2026-12-25.md#arxiv-2612.40588)
+
+JASPER learns a latent encoder, action-unconditioned future predictor and future-attending controller jointly, stabilizing flow matching with loss reweighting and a stop-gradient.
+
+## VoxWAM: 4D Semantic Occupancy Fields for World-Action Manipulation from Multi-View RGB
+
+- [arXiv 2612.40194](https://arxiv.org/abs/2612.40194) · v1 · [Latest entry](../daily/2026-12-25.md#arxiv-2612.40194)
+- Coverage history: [2026-12-25 (v1, new)](../daily/2026-12-25.md#arxiv-2612.40194)
+
+VoxWAM uses calibrated RGB to estimate a metric semantic occupancy field, learns its action-conditioned dynamics, and routes learned field features into a compact action policy.
+
+## MemAnchor: Memory-Anchored Denoising for Video World Models
+
+- [arXiv 2612.40151](https://arxiv.org/abs/2612.40151) · v1 · [Latest entry](../daily/2026-12-25.md#arxiv-2612.40151)
+- Coverage history: [2026-12-25 (v1, new)](../daily/2026-12-25.md#arxiv-2612.40151)
+
+MemAnchor reprojects historical frames and points into target-aligned latent patches, blends them into early denoising, then anneals the anchoring to zero.
+
+## SwiftRTC: Accelerating Real-Time Chunking in World Action Models Without Retraining
+
+- [arXiv 2612.39884](https://arxiv.org/abs/2612.39884) · v1 · [Latest entry](../daily/2026-12-25.md#arxiv-2612.39884)
+- Coverage history: [2026-12-25 (v1, new)](../daily/2026-12-25.md#arxiv-2612.39884)
+
+SwiftRTC identifies action-independent context, limits guidance gradients to action queries, and overlaps video computation with action updates while preserving the RTC update.
+
+## When World Models Stall: Execution-Conditioned Planning in Latent Space
+
+- [arXiv 2612.37206](https://arxiv.org/abs/2612.37206) · v2 · [Latest entry](../daily/2026-12-25.md#arxiv-2612.37206)
+- Coverage history: [2026-12-23 (v1, new)](../daily/2026-12-23.md#arxiv-2612.37206) · [2026-12-25 (v2, revised)](../daily/2026-12-25.md#arxiv-2612.37206)
+
+v2 expands execution-conditioned planning with memory, reweighting, alternative world models and triggered versus permanent correction controls.
+
+## Amortizing Both Levels of Hierarchical JEPA Planning with Learned Macro-Action Proposals and Action Decoders
+
+- [arXiv 2612.27272](https://arxiv.org/abs/2612.27272) · v2 · [Latest entry](../daily/2026-12-25.md#arxiv-2612.27272)
+- Coverage history: [2026-12-18 (v1, new)](../daily/2026-12-18.md#arxiv-2612.27272) · [2026-12-25 (v2, revised)](../daily/2026-12-25.md#arxiv-2612.27272)
+
+Official withdrawal in v2: authors state that the wrong unrevised draft was uploaded with unresolved evaluation problems.
+
+## AffordanceWAM: Affordance-Aware Joint World-Action Modeling for Robot Manipulation
+
+- [arXiv 2609.22332](https://arxiv.org/abs/2609.22332) · v4 · [Latest entry](../daily/2026-12-25.md#arxiv-2609.22332)
+- Coverage history: [2026-12-25 (v4, revised)](../daily/2026-12-25.md#arxiv-2609.22332)
+
+v4 adds separated affordance-stream ablations, data-scale controls and predicted-world post-training details.
 
 ## The Geometry of Action-Induced Change in World Models
 
@@ -129,13 +234,6 @@ Stops world-model search when estimated gains fall below calibrated prediction-e
 - Coverage history: [2026-12-23 (v1, new)](../daily/2026-12-23.md#arxiv-2612.37544)
 
 Combines an action-free observation-path diffusion planner with frozen-world-model MPC, using path disagreement and locally achievable gaps to choose lookahead.
-
-## When World Models Stall: Execution-Conditioned Planning in Latent Space
-
-- [arXiv 2612.37206](https://arxiv.org/abs/2612.37206) · v1 · [Latest entry](../daily/2026-12-23.md#arxiv-2612.37206)
-- Coverage history: [2026-12-23 (v1, new)](../daily/2026-12-23.md#arxiv-2612.37206)
-
-Uses stalled-state history and proprioceptive goal weights to change the latent planner objective without adding learned parameters.
 
 ## JEPA Dots 2: Toward General Physical Intelligence
 
@@ -640,13 +738,6 @@ Imagines intermediate goals inside a world-action policy.
 - Coverage history: [2026-12-18 (v1, new)](../daily/2026-12-18.md#arxiv-2612.27954)
 
 Uses multiple shooting to optimize plans through a learned world model.
-
-## Amortizing Both Levels of Hierarchical JEPA Planning with Learned Macro-Action Proposals and Action Decoders
-
-- [arXiv 2612.27272](https://arxiv.org/abs/2612.27272) · v1 · [Latest entry](../daily/2026-12-18.md#arxiv-2612.27272)
-- Coverage history: [2026-12-18 (v1, new)](../daily/2026-12-18.md#arxiv-2612.27272)
-
-Learns both macro-action proposals and action decoders for hierarchical latent planning.
 
 ## EtherWM: Large Video Models for Minute-Long Robot World Modeling
 

@@ -2,7 +2,84 @@
 
 [English](rl-adaptation.md) | [简体中文](rl-adaptation.zh-CN.md) | [All topics](README.md)
 
-539 unique papers. These are navigation summaries; consult the daily entries for full metrics, caveats, and code status.
+550 unique papers. These are navigation summaries; consult the daily entries for full metrics, caveats, and code status.
+
+## RUA-R1: Scaling Reinforcement Learning across Heterogeneous Simulators for Robot-Use Agents
+
+- [arXiv 2612.41437](https://arxiv.org/abs/2612.41437) · v1 · [Latest entry](../daily/2026-12-25.md#arxiv-2612.41437)
+- Coverage history: [2026-12-25 (v1, new)](../daily/2026-12-25.md#arxiv-2612.41437)
+
+RUA-R1 trains Qwen3.8-27B with online RL across heterogeneous simulators, using a common geometric/actuation harness, asynchronous collection and frontier curriculum.
+
+## Self Decision Distillation: From Token Prediction to Jev-Like Typed Decision Making
+
+- [arXiv 2612.41022](https://arxiv.org/abs/2612.41022) · v1 · [Latest entry](../daily/2026-12-25.md#arxiv-2612.41022)
+- Coverage history: [2026-12-25 (v1, new)](../daily/2026-12-25.md#arxiv-2612.41022)
+
+Self Decision Distillation trains a single-pass option-scoring student with auxiliary self-generated rationale prediction, discarded at inference.
+
+## Reinforcement Learning from Outcomes Underpays Checking Evidence and Withholding Rare Forbidden Actions in Tool-Using Agents
+
+- [arXiv 2612.40924](https://arxiv.org/abs/2612.40924) · v1 · [Latest entry](../daily/2026-12-25.md#arxiv-2612.40924)
+- Coverage history: [2026-12-25 (v1, new)](../daily/2026-12-25.md#arxiv-2612.40924)
+
+Paired counterfactual tool simulations expose outcome rewards that underpay evidence checking and rare denials; informative checks can be reused across episodes.
+
+## Adapting Strong Receding-Horizon Quadruped Stair Policies: Action Selection, Dynamics Identification, Tracking Compensation, and Capability Retention
+
+- [arXiv 2612.40820](https://arxiv.org/abs/2612.40820) · v1 · [Latest entry](../daily/2026-12-25.md#arxiv-2612.40820)
+- Coverage history: [2026-12-25 (v1, new)](../daily/2026-12-25.md#arxiv-2612.40820)
+
+Separates receding-horizon action choice, local dynamics identification, tracking compensation and anchored weight updates under survival constraints.
+
+## NetScribe: Learning to Write Robot Policy Networks from Expert Networks
+
+- [arXiv 2612.40615](https://arxiv.org/abs/2612.40615) · v1 · [Latest entry](../daily/2026-12-25.md#arxiv-2612.40615)
+- Coverage history: [2026-12-25 (v1, new)](../daily/2026-12-25.md#arxiv-2612.40615)
+
+NetScribe generates compact task-specific policy weight deltas from images and instruction, trained on verified expert networks.
+
+## DiffTau: Gradients Through Hard-Contact Events via Saltation Matrices for Both Actor and Critic
+
+- [arXiv 2612.40433](https://arxiv.org/abs/2612.40433) · v1 · [Latest entry](../daily/2026-12-25.md#arxiv-2612.40433)
+- Coverage history: [2026-12-25 (v1, new)](../daily/2026-12-25.md#arxiv-2612.40433)
+
+DiffTau differentiates hard-contact event times using saltation matrices for actor and critic gradients.
+
+## Share First, Specialize Later: Temporal Parameter Sharing in Multi-Agent Reinforcement Learning
+
+- [arXiv 2612.40061](https://arxiv.org/abs/2612.40061) · v1 · [Latest entry](../daily/2026-12-25.md#arxiv-2612.40061)
+- Coverage history: [2026-12-25 (v1, new)](../daily/2026-12-25.md#arxiv-2612.40061)
+
+BOSS starts with shared multi-agent parameters and optimizes when to split agents into independently trained policies.
+
+## What Should We Collect Next? Budget-Aware Data Mixture Allocation for Policy Hill Climbing
+
+- [arXiv 2612.39999](https://arxiv.org/abs/2612.39999) · v1 · [Latest entry](../daily/2026-12-25.md#arxiv-2612.39999)
+- Coverage history: [2026-12-25 (v1, new)](../daily/2026-12-25.md#arxiv-2612.39999)
+
+BudgetMix iteratively estimates the task-specific benefit and cost of each demonstration source and allocates limited collection budgets accordingly.
+
+## Execution-Constrained Action-Chunk Learning for Few-Episode Quadruped Locomotion Adaptation
+
+- [arXiv 2612.13137](https://arxiv.org/abs/2612.13137) · v2 · [Latest entry](../daily/2026-12-25.md#arxiv-2612.13137)
+- Coverage history: [2026-12-25 (v2, revised)](../daily/2026-12-25.md#arxiv-2612.13137)
+
+v2 expands NMPC/WBC evaluation, updates figures and appendix, and clarifies proposal/accepted-action comparisons.
+
+## Learning When Not to Act: Mitigating Tool Abuse in Agentic Reinforcement Learning
+
+- [arXiv 2606.02132](https://arxiv.org/abs/2606.02132) · v3 · [Latest entry](../daily/2026-12-25.md#arxiv-2606.02132)
+- Coverage history: [2026-12-25 (v3, revised)](../daily/2026-12-25.md#arxiv-2606.02132)
+
+v3 revises selective tool-use optimization to emphasize tool-free rollout members and difficulty-aware reward shaping, expanding multi-family evaluation.
+
+## Constraint-Conditioned Policy Optimization for Versatile Safe Reinforcement Learning
+
+- [arXiv 2310.03718](https://arxiv.org/abs/2310.03718) · v3 · [Latest entry](../daily/2026-12-25.md#arxiv-2310.03718)
+- Coverage history: [2026-12-25 (v3, revised)](../daily/2026-12-25.md#arxiv-2310.03718)
+
+v3 publishes erratum correcting aggregation and reporting errors in constraint-conditioned safe RL generalization tables.
 
 ## MimicNow: Full-Coverage, Large-Scale Motion Tracking in Minutes via World-Model Curricula
 

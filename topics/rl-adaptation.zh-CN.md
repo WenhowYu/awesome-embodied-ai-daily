@@ -2,7 +2,84 @@
 
 [English](rl-adaptation.md) | [简体中文](rl-adaptation.zh-CN.md) | [所有主题](README.zh-CN.md)
 
-539 篇独立论文。以下为导航摘要；完整数值、实验限制与代码状态见每日归档。
+550 篇独立论文。以下为导航摘要；完整数值、实验限制与代码状态见每日归档。
+
+## RUA-R1: Scaling Reinforcement Learning across Heterogeneous Simulators for Robot-Use Agents
+
+- [arXiv 2612.41437](https://arxiv.org/abs/2612.41437) · v1 · [最新归档](../daily/2026-12-25.zh-CN.md#arxiv-2612.41437)
+- 收录历史: [2026-12-25 (v1, new)](../daily/2026-12-25.zh-CN.md#arxiv-2612.41437)
+
+RUA-R1 在异构仿真器中对 Qwen3.8-27B 在线 RL，采用统一几何／执行接口、异步采样及前沿课程。
+
+## Self Decision Distillation: From Token Prediction to Jev-Like Typed Decision Making
+
+- [arXiv 2612.41022](https://arxiv.org/abs/2612.41022) · v1 · [最新归档](../daily/2026-12-25.zh-CN.md#arxiv-2612.41022)
+- 收录历史: [2026-12-25 (v1, new)](../daily/2026-12-25.zh-CN.md#arxiv-2612.41022)
+
+SDD 以自生成理由预测辅助训练单次前向选项评分学生，推理时移除理由预测头。
+
+## Reinforcement Learning from Outcomes Underpays Checking Evidence and Withholding Rare Forbidden Actions in Tool-Using Agents
+
+- [arXiv 2612.40924](https://arxiv.org/abs/2612.40924) · v1 · [最新归档](../daily/2026-12-25.zh-CN.md#arxiv-2612.40924)
+- 收录历史: [2026-12-25 (v1, new)](../daily/2026-12-25.zh-CN.md#arxiv-2612.40924)
+
+配对反事实工具仿真揭示结果奖励对证据检查和少见拒止的激励不足，并跨回合复用有信息的检查。
+
+## Adapting Strong Receding-Horizon Quadruped Stair Policies: Action Selection, Dynamics Identification, Tracking Compensation, and Capability Retention
+
+- [arXiv 2612.40820](https://arxiv.org/abs/2612.40820) · v1 · [最新归档](../daily/2026-12-25.zh-CN.md#arxiv-2612.40820)
+- 收录历史: [2026-12-25 (v1, new)](../daily/2026-12-25.zh-CN.md#arxiv-2612.40820)
+
+在生存约束下隔离滚动时域动作选择、局部动力学辨识、跟踪补偿和锚定权重更新。
+
+## NetScribe: Learning to Write Robot Policy Networks from Expert Networks
+
+- [arXiv 2612.40615](https://arxiv.org/abs/2612.40615) · v1 · [最新归档](../daily/2026-12-25.zh-CN.md#arxiv-2612.40615)
+- 收录历史: [2026-12-25 (v1, new)](../daily/2026-12-25.zh-CN.md#arxiv-2612.40615)
+
+NetScribe 根据图像与指令生成紧凑任务策略权重增量，以验证后的专家网络监督。
+
+## DiffTau: Gradients Through Hard-Contact Events via Saltation Matrices for Both Actor and Critic
+
+- [arXiv 2612.40433](https://arxiv.org/abs/2612.40433) · v1 · [最新归档](../daily/2026-12-25.zh-CN.md#arxiv-2612.40433)
+- 收录历史: [2026-12-25 (v1, new)](../daily/2026-12-25.zh-CN.md#arxiv-2612.40433)
+
+DiffTau 用跃迁矩阵对硬接触事件时刻求导，改善 actor 和 critic 梯度。
+
+## Share First, Specialize Later: Temporal Parameter Sharing in Multi-Agent Reinforcement Learning
+
+- [arXiv 2612.40061](https://arxiv.org/abs/2612.40061) · v1 · [最新归档](../daily/2026-12-25.zh-CN.md#arxiv-2612.40061)
+- 收录历史: [2026-12-25 (v1, new)](../daily/2026-12-25.zh-CN.md#arxiv-2612.40061)
+
+BOSS 先共享多代理参数，再优化何时分裂为独立训练策略。
+
+## What Should We Collect Next? Budget-Aware Data Mixture Allocation for Policy Hill Climbing
+
+- [arXiv 2612.39999](https://arxiv.org/abs/2612.39999) · v1 · [最新归档](../daily/2026-12-25.zh-CN.md#arxiv-2612.39999)
+- 收录历史: [2026-12-25 (v1, new)](../daily/2026-12-25.zh-CN.md#arxiv-2612.39999)
+
+BudgetMix 迭代估计各示教来源对不同任务的收益与成本，分配有限采集预算。
+
+## Execution-Constrained Action-Chunk Learning for Few-Episode Quadruped Locomotion Adaptation
+
+- [arXiv 2612.13137](https://arxiv.org/abs/2612.13137) · v2 · [最新归档](../daily/2026-12-25.zh-CN.md#arxiv-2612.13137)
+- 收录历史: [2026-12-25 (v2, revised)](../daily/2026-12-25.zh-CN.md#arxiv-2612.13137)
+
+v2 扩展 NMPC/WBC 评估，更新图与附录，澄清提议和接受动作对照。
+
+## Learning When Not to Act: Mitigating Tool Abuse in Agentic Reinforcement Learning
+
+- [arXiv 2606.02132](https://arxiv.org/abs/2606.02132) · v3 · [最新归档](../daily/2026-12-25.zh-CN.md#arxiv-2606.02132)
+- 收录历史: [2026-12-25 (v3, revised)](../daily/2026-12-25.zh-CN.md#arxiv-2606.02132)
+
+v3 修订选择性工具调用优化，强调无工具轨迹及难度奖励，扩展多模型家族评估。
+
+## Constraint-Conditioned Policy Optimization for Versatile Safe Reinforcement Learning
+
+- [arXiv 2310.03718](https://arxiv.org/abs/2310.03718) · v3 · [最新归档](../daily/2026-12-25.zh-CN.md#arxiv-2310.03718)
+- 收录历史: [2026-12-25 (v3, revised)](../daily/2026-12-25.zh-CN.md#arxiv-2310.03718)
+
+v3 发布勘误，修正约束条件安全 RL 泛化表格中的聚合与报告错误。
 
 ## MimicNow: Full-Coverage, Large-Scale Motion Tracking in Minutes via World-Model Curricula
 

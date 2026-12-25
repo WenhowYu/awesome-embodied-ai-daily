@@ -2,7 +2,154 @@
 
 [English](memory-skills.md) | [简体中文](memory-skills.zh-CN.md) | [所有主题](README.zh-CN.md)
 
-787 篇独立论文。以下为导航摘要；完整数值、实验限制与代码状态见每日归档。
+808 篇独立论文。以下为导航摘要；完整数值、实验限制与代码状态见每日归档。
+
+## ProDigi: Towards Generalized Dexterous Manipulation with Agentic Policies
+
+- [arXiv 2612.41434](https://arxiv.org/abs/2612.41434) · v1 · [最新归档](../daily/2026-12-25.zh-CN.md#arxiv-2612.41434)
+- 收录历史: [2026-12-25 (v1, new)](../daily/2026-12-25.zh-CN.md#arxiv-2612.41434)
+
+ProDigi 在看到任务前准备可复用感知、规划和抓取代码，再根据视觉与关节反馈控制 57 个关节。
+
+## RSI-Galaxy: Evolve, Scale and Internalize Harness for General Agents
+
+- [arXiv 2612.41368](https://arxiv.org/abs/2612.41368) · v1 · [最新归档](../daily/2026-12-25.zh-CN.md#arxiv-2612.41368)
+- 收录历史: [2026-12-25 (v1, new)](../daily/2026-12-25.zh-CN.md#arxiv-2612.41368)
+
+RSI-Galaxy 固定代理主循环，有限迭代进化五个 harness 模块，再将成功轨迹蒸馏入模型权重。
+
+## GroundedRUA: Local Physical Grounding for Long-Horizon Robot-Use Agents
+
+- [arXiv 2612.41331](https://arxiv.org/abs/2612.41331) · v1 · [最新归档](../daily/2026-12-25.zh-CN.md#arxiv-2612.41331)
+- 收录历史: [2026-12-25 (v1, new)](../daily/2026-12-25.zh-CN.md#arxiv-2612.41331)
+
+GroundedRUA 给冻结模型加入局部确定性耦合可行性检查、执行偏差诊断及物理进度维持。
+
+## When Should Robot-Use Agents Forget?
+
+- [arXiv 2612.41181](https://arxiv.org/abs/2612.41181) · v1 · [最新归档](../daily/2026-12-25.zh-CN.md#arxiv-2612.41181)
+- 收录历史: [2026-12-25 (v1, new)](../daily/2026-12-25.zh-CN.md#arxiv-2612.41181)
+
+通过抓持后反事实分支审计陈旧对话，Anchor Preemption 在视觉触发中断时清除过时历史。
+
+## Manicraft: Agentic Manipulation of Articulated Objects
+
+- [arXiv 2612.41040](https://arxiv.org/abs/2612.41040) · v1 · [最新归档](../daily/2026-12-25.zh-CN.md#arxiv-2612.41040)
+- 收录历史: [2026-12-25 (v1, new)](../daily/2026-12-25.zh-CN.md#arxiv-2612.41040)
+
+Manicraft 选择接触目标和手部角色，生成操作程序，在仿真运行后根据物理反馈修订。
+
+## $η_0$: On the Emergence of Robot Use Capabilities in Agentic Models
+
+- [arXiv 2612.40976](https://arxiv.org/abs/2612.40976) · v1 · [最新归档](../daily/2026-12-25.zh-CN.md#arxiv-2612.40976)
+- 收录历史: [2026-12-25 (v1, new)](../daily/2026-12-25.zh-CN.md#arxiv-2612.40976)
+
+ETA0 用记录的成功 OpenETA 轨迹适配 27B 工具调用模型，再执行、观察并修订计划。
+
+## Obs2Act: Co-Evolving Reusable Tools and Task Experience from Structured Execution Feedback
+
+- [arXiv 2612.40783](https://arxiv.org/abs/2612.40783) · v1 · [最新归档](../daily/2026-12-25.zh-CN.md#arxiv-2612.40783)
+- 收录历史: [2026-12-25 (v1, new)](../daily/2026-12-25.zh-CN.md#arxiv-2612.40783)
+
+Obs2Act 分离可复用文本策略与可自检的感知工具，以共享黑板记录证据并支持回合后修复。
+
+## A$^{4}$: Tree-Based Adaptive Action Anticipation and Allocation for LLM Agent Evolution
+
+- [arXiv 2612.40763](https://arxiv.org/abs/2612.40763) · v1 · [最新归档](../daily/2026-12-25.zh-CN.md#arxiv-2612.40763)
+- 收录历史: [2026-12-25 (v1, new)](../daily/2026-12-25.zh-CN.md#arxiv-2612.40763)
+
+A4 按决策节点对结果方差的贡献分配分支采样预算。
+
+## Lambda Meta Genesis: A Self-Programming Agent Framework with Scoped Procedural Memory
+
+- [arXiv 2612.40671](https://arxiv.org/abs/2612.40671) · v1 · [最新归档](../daily/2026-12-25.zh-CN.md#arxiv-2612.40671)
+- 收录历史: [2026-12-25 (v1, new)](../daily/2026-12-25.zh-CN.md#arxiv-2612.40671)
+
+LMG 按层级范围组织可执行技能，分别判断即时应用、保留及跨会话推广。
+
+## Memory Is Not Permission: Guarding Tool Calls Driven by Agent Long-term Memory
+
+- [arXiv 2612.40629](https://arxiv.org/abs/2612.40629) · v1 · [最新归档](../daily/2026-12-25.zh-CN.md#arxiv-2612.40629)
+- 收录历史: [2026-12-25 (v1, new)](../daily/2026-12-25.zh-CN.md#arxiv-2612.40629)
+
+ATLAS-Scope 区分记忆信息与执行权限，用有认证及来源约束的凭据审核工具参数。
+
+## LoopRUA: A Self-Improving Robot-Use Agent: the Winning Solution to PhyRC 2027 Phase 1
+
+- [arXiv 2612.40549](https://arxiv.org/abs/2612.40549) · v1 · [最新归档](../daily/2026-12-25.zh-CN.md#arxiv-2612.40549)
+- 收录历史: [2026-12-25 (v1, new)](../daily/2026-12-25.zh-CN.md#arxiv-2612.40549)
+
+LoopRUA 由固定权重代码代理在人类监督下迭代检验和修改协作穿衣程序、工具及记忆。
+
+## SkydivetoLab: From Screen Actions to Robot Motion and Scientific Measurements
+
+- [arXiv 2612.40507](https://arxiv.org/abs/2612.40507) · v1 · [最新归档](../daily/2026-12-25.zh-CN.md#arxiv-2612.40507)
+- 收录历史: [2026-12-25 (v1, new)](../daily/2026-12-25.zh-CN.md#arxiv-2612.40507)
+
+SkydivetoLab 关联屏幕交互与机器人／仪器实际效果，诊断终局分数掩盖的错误。
+
+## STARS*: Staged Agentic Robotic Disassembly System with a Self-Improving Frontier Model
+
+- [arXiv 2612.40330](https://arxiv.org/abs/2612.40330) · v1 · [最新归档](../daily/2026-12-25.zh-CN.md#arxiv-2612.40330)
+- 收录历史: [2026-12-25 (v1, new)](../daily/2026-12-25.zh-CN.md#arxiv-2612.40330)
+
+STARS* 在单块主板练习形成冻结空间笔记与代码技能库，精细部件技能各用一条人类示教。
+
+## SQCAD: Lifecycle-Aware Authorization for Scope-Qualified Persistent Memory in Long-Term Agents
+
+- [arXiv 2612.40302](https://arxiv.org/abs/2612.40302) · v1 · [最新归档](../daily/2026-12-25.zh-CN.md#arxiv-2612.40302)
+- 收录历史: [2026-12-25 (v1, new)](../daily/2026-12-25.zh-CN.md#arxiv-2612.40302)
+
+SQCAD 用带范围和来源链的证据区分持久记忆授权与临时检索。
+
+## Open-Ended Capability Expansion for Robots with General-Purpose Agents
+
+- [arXiv 2612.40243](https://arxiv.org/abs/2612.40243) · v1 · [最新归档](../daily/2026-12-25.zh-CN.md#arxiv-2612.40243)
+- 收录历史: [2026-12-25 (v1, new)](../daily/2026-12-25.zh-CN.md#arxiv-2612.40243)
+
+OCE 由通用代理获取、改造、开发并保存程序或策略以扩展机器人能力，不要求统一控制器。
+
+## State in Plain Words: How Language Reshapes Work Across LLM Agent Handoffs
+
+- [arXiv 2612.40097](https://arxiv.org/abs/2612.40097) · v1 · [最新归档](../daily/2026-12-25.zh-CN.md#arxiv-2612.40097)
+- 收录历史: [2026-12-25 (v1, new)](../daily/2026-12-25.zh-CN.md#arxiv-2612.40097)
+
+研究审计代理间语言交接如何压缩证据并改变后续决策。
+
+## MEM-GEPA: Experience-Driven Evolution of LLM-Based Agents through Mutation Memory
+
+- [arXiv 2612.40020](https://arxiv.org/abs/2612.40020) · v1 · [最新归档](../daily/2026-12-25.zh-CN.md#arxiv-2612.40020)
+- 收录历史: [2026-12-25 (v1, new)](../daily/2026-12-25.zh-CN.md#arxiv-2612.40020)
+
+MEM-GEPA 记录父指令、变异理由、编辑及结果，指导后续反思进化。
+
+## DiffScope: Differential Testing of Overeager Behavior in Coding-Agent Harnesses
+
+- [arXiv 2612.39844](https://arxiv.org/abs/2612.39844) · v1 · [最新归档](../daily/2026-12-25.zh-CN.md#arxiv-2612.39844)
+- 收录历史: [2026-12-25 (v1, new)](../daily/2026-12-25.zh-CN.md#arxiv-2612.39844)
+
+DiffScope 固定模型、配对目标和诱饵，以实际效果而非命令文本评测 harness。
+
+## VERGE-Mem: Counterfactual Policy Learning for Action-Conditioned Memory Intervention
+
+- [arXiv 2612.27839](https://arxiv.org/abs/2612.27839) · v2 · [最新归档](../daily/2026-12-25.zh-CN.md#arxiv-2612.27839)
+- 收录历史: [2026-12-25 (v2, revised)](../daily/2026-12-25.zh-CN.md#arxiv-2612.27839)
+
+v2 新增大量协议、五种子评估及紧凑记忆干预门的反事实／探查消融。
+
+## Acting by Intent, Reacting by Sight: Visual Conditioned Reflexes for Real-Time VLM Agents
+
+- [arXiv 2611.18723](https://arxiv.org/abs/2611.18723) · v3 · [最新归档](../daily/2026-12-25.zh-CN.md#arxiv-2611.18723)
+- 收录历史: [2026-12-25 (v3, revised)](../daily/2026-12-25.zh-CN.md#arxiv-2611.18723)
+
+v3 增加实时与暂停时钟对照、本地视觉反射时序及规划并发分析。
+
+## Reliable Knowledge Acquisition for Continual Learning Agents
+
+- [arXiv 2610.21739](https://arxiv.org/abs/2610.21739) · v2 · [最新归档](../daily/2026-12-25.zh-CN.md#arxiv-2610.21739)
+- 收录历史: [2026-12-25 (v2, revised)](../daily/2026-12-25.zh-CN.md#arxiv-2610.21739)
+
+v2 更新 CL-Bench 结果、知识准入／修订证据与实现链接。
 
 ## SPM-Nav: Persistent Space--Portal Memory for Zero-Shot Object Navigation
 

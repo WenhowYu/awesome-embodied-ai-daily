@@ -2,7 +2,147 @@
 
 [English](evaluation.md) | [简体中文](evaluation.zh-CN.md) | [All topics](README.md)
 
-878 unique papers. These are navigation summaries; consult the daily entries for full metrics, caveats, and code status.
+898 unique papers. These are navigation summaries; consult the daily entries for full metrics, caveats, and code status.
+
+## Rethinking Scene Graphs in the Foundation Model Era: From Visual Relations to World-State Abstractions
+
+- [arXiv 2612.41457](https://arxiv.org/abs/2612.41457) · v1 · [Latest entry](../daily/2026-12-25.md#arxiv-2612.41457)
+- Coverage history: [2026-12-25 (v1, new)](../daily/2026-12-25.md#arxiv-2612.41457)
+
+Surveys explicit scene graphs as independently checkable world-state abstractions and examines task-specific state sufficiency.
+
+## Seasoned Place: Benchmarking Spatial Understanding for Seasoned Robots
+
+- [arXiv 2612.41439](https://arxiv.org/abs/2612.41439) · v1 · [Latest entry](../daily/2026-12-25.md#arxiv-2612.41439)
+- Coverage history: [2026-12-25 (v1, new)](../daily/2026-12-25.md#arxiv-2612.41439)
+
+Seasoned Place links chronological robot observations, object poses and events to test persistent spatial history and prediction.
+
+## When Can a Disconnected Agent Act? Budgeted Policy Leases and Safe Abstention Under Stale State
+
+- [arXiv 2612.41317](https://arxiv.org/abs/2612.41317) · v1 · [Latest entry](../daily/2026-12-25.md#arxiv-2612.41317)
+- Coverage history: [2026-12-25 (v1, new)](../daily/2026-12-25.md#arxiv-2612.41317)
+
+Policy leases certify stale-state tool authorization only while authority-enforced predicate commitments remain valid.
+
+## Audit Starvation: When Budget-Constrained Oversight of LLM Agents Neglects Violation Types, and What Fixes It
+
+- [arXiv 2612.41276](https://arxiv.org/abs/2612.41276) · v1 · [Latest entry](../daily/2026-12-25.md#arxiv-2612.41276)
+- Coverage history: [2026-12-25 (v1, new)](../daily/2026-12-25.md#arxiv-2612.41276)
+
+Audit Starvation studies how limited oversight budgets can ignore particular violation types despite high aggregate recall.
+
+## AWKN-Mark: A Stage-Level Benchmark for Whole-Body Humanoid Loco-Manipulation with Real-to-Sim Validation
+
+- [arXiv 2612.41209](https://arxiv.org/abs/2612.41209) · v1 · [Latest entry](../daily/2026-12-25.md#arxiv-2612.41209)
+- Coverage history: [2026-12-25 (v1, new)](../daily/2026-12-25.md#arxiv-2612.41209)
+
+AWKN-Mark scores physical stage criteria without interrupting task execution and calibrates simulation against robot measurements.
+
+## ForeGuard: Task-Grounded Predictive Multimodal Safety for Embodied Agents
+
+- [arXiv 2612.41074](https://arxiv.org/abs/2612.41074) · v1 · [Latest entry](../daily/2026-12-25.md#arxiv-2612.41074)
+- Coverage history: [2026-12-25 (v1, new)](../daily/2026-12-25.md#arxiv-2612.41074)
+
+ForeGuard distinguishes multimodal task conflicts and physical hazards, using policy-conditioned predicted futures for warnings while current observations govern admission.
+
+## From Policies to Systems: Characterizing and Optimizing Embodied AI Execution with EmbodiedPerf
+
+- [arXiv 2612.40954](https://arxiv.org/abs/2612.40954) · v1 · [Latest entry](../daily/2026-12-25.md#arxiv-2612.40954)
+- Coverage history: [2026-12-25 (v1, new)](../daily/2026-12-25.md#arxiv-2612.40954)
+
+EmbodiedPerf measures task-level latency and energy, including interference when high-level and low-level policies share computation.
+
+## DuplexOne: Real-Time Tool and Computer Use with a Single Full-Duplex Policy
+
+- [arXiv 2612.40869](https://arxiv.org/abs/2612.40869) · v1 · [Latest entry](../daily/2026-12-25.md#arxiv-2612.40869)
+- Coverage history: [2026-12-25 (v1, new)](../daily/2026-12-25.md#arxiv-2612.40869)
+
+DuplexOne jointly models speech, live observations, tools and desktop action on one real-time timeline.
+
+## Calibrated Refusal Optimization for Multimodal Tool-Use Agents
+
+- [arXiv 2612.40753](https://arxiv.org/abs/2612.40753) · v1 · [Latest entry](../daily/2026-12-25.md#arxiv-2612.40753)
+- Coverage history: [2026-12-25 (v1, new)](../daily/2026-12-25.md#arxiv-2612.40753)
+
+Rotus calibrates multimodal tool agents with rewards for refusal reasons and efficient evidence gathering against shortest successful trajectories.
+
+## WEDex: Can Frontier Models Control Two Dexterous Hands in the Real World?
+
+- [arXiv 2612.40532](https://arxiv.org/abs/2612.40532) · v1 · [Latest entry](../daily/2026-12-25.md#arxiv-2612.40532)
+- Coverage history: [2026-12-25 (v1, new)](../daily/2026-12-25.md#arxiv-2612.40532)
+
+WEDex evaluates seven frontier models with the same three-view tool harness on a physical bimanual dexterous robot.
+
+## Same Trace, Opposite Outcomes: Auditing Successful Agent Trajectories with Counterfactual Tools
+
+- [arXiv 2612.40487](https://arxiv.org/abs/2612.40487) · v1 · [Latest entry](../daily/2026-12-25.md#arxiv-2612.40487)
+- Coverage history: [2026-12-25 (v1, new)](../daily/2026-12-25.md#arxiv-2612.40487)
+
+Counterfactual tool auditing changes an unqueried response while preserving all observed interactions to distinguish justified impossibility from premature refusal.
+
+## Risk Bounds for Physical AI: Decision Ambiguity and Model Incompleteness
+
+- [arXiv 2612.40347](https://arxiv.org/abs/2612.40347) · v1 · [Latest entry](../daily/2026-12-25.md#arxiv-2612.40347)
+- Coverage history: [2026-12-25 (v1, new)](../daily/2026-12-25.md#arxiv-2612.40347)
+
+Risk Bounds separates consequence model validity, information sufficiency and response effectiveness in irreversible physical decisions.
+
+## TraceCraft: Synthesizing and Verifying Agent Trajectories in Executable Environments
+
+- [arXiv 2612.40269](https://arxiv.org/abs/2612.40269) · v1 · [Latest entry](../daily/2026-12-25.md#arxiv-2612.40269)
+- Coverage history: [2026-12-25 (v1, new)](../daily/2026-12-25.md#arxiv-2612.40269)
+
+TraceCraft constructs grounded feasible tasks and checks agent interaction trajectories with rules, model assessments and observation-derived invariants.
+
+## InteractionGym: Closed-Loop Simulation for Real-Time Omni Agents
+
+- [arXiv 2612.40251](https://arxiv.org/abs/2612.40251) · v1 · [Latest entry](../daily/2026-12-25.md#arxiv-2612.40251)
+- Coverage history: [2026-12-25 (v1, new)](../daily/2026-12-25.md#arxiv-2612.40251)
+
+InteractionGym provides a shared virtual clock for full-duplex agent, user and environment events, separating computation from execution time.
+
+## QuickGameBench: Benchmarking AI Systems That See, Think, and Act in Realtime
+
+- [arXiv 2612.40075](https://arxiv.org/abs/2612.40075) · v1 · [Latest entry](../daily/2026-12-25.md#arxiv-2612.40075)
+- Coverage history: [2026-12-25 (v1, new)](../daily/2026-12-25.md#arxiv-2612.40075)
+
+QuickGameBench measures agents under a continuously advancing clock instead of paused turn-based interaction.
+
+## Spatial Coding First Exam: Evaluating Native Spatial Coding of VLMs in Metric Space
+
+- [arXiv 2612.39846](https://arxiv.org/abs/2612.39846) · v1 · [Latest entry](../daily/2026-12-25.md#arxiv-2612.39846)
+- Coverage history: [2026-12-25 (v1, new)](../daily/2026-12-25.md#arxiv-2612.39846)
+
+Spatial Coding First Exam tests native VLM reconstruction of metric 3D executable scenes and downstream planning transfer.
+
+## Open-OmniCoach: Evidence-Enhanced Trajectory Learning for Omni Video Agents
+
+- [arXiv 2611.31891](https://arxiv.org/abs/2611.31891) · v2 · [Latest entry](../daily/2026-12-25.md#arxiv-2611.31891)
+- Coverage history: [2026-12-25 (v2, revised)](../daily/2026-12-25.md#arxiv-2611.31891)
+
+v2 corrects inference limit to 32 turns and removes OmniVideo-100K data-scale comparison while retaining process-level audit.
+
+## OpenViTac: Learning and Benchmarking Visuo-Tactile Policies in a Unified Sim-and-Real Framework
+
+- [arXiv 2610.10384](https://arxiv.org/abs/2610.10384) · v2 · [Latest entry](../daily/2026-12-25.md#arxiv-2610.10384)
+- Coverage history: [2026-12-25 (v2, revised)](../daily/2026-12-25.md#arxiv-2610.10384)
+
+v2 expands four tactile capability axes, unified baseline analysis and sim/real implementation description.
+
+## Intent-Governed Tool Authorization for AI Agents
+
+- [arXiv 2606.22916](https://arxiv.org/abs/2606.22916) · v5 · [Latest entry](../daily/2026-12-25.md#arxiv-2606.22916)
+- Coverage history: [2026-12-25 (v5, revised)](../daily/2026-12-25.md#arxiv-2606.22916)
+
+v5 replaces v4 end-to-end results with corrected OpenPort reruns and AgentDojo component evaluation, documenting parser discrepancy and withdrawn claims.
+
+## RoboStressBench: Benchmarking VLM Robustness to Physical Visual Stress in Embodied Scenes
+
+- [arXiv 2606.00828](https://arxiv.org/abs/2606.00828) · v2 · [Latest entry](../daily/2026-12-25.md#arxiv-2606.00828)
+- Coverage history: [2026-12-25 (v2, revised)](../daily/2026-12-25.md#arxiv-2606.00828)
+
+v2 expands stress taxonomy and dataset construction, with matched nominal-stressed comparisons intended to isolate visual degradation.
 
 ## IFRoboEval: Compositional Evaluation of Fine-Grained Instruction Following in Robotic Manipulation
 
