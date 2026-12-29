@@ -2,7 +2,126 @@
 
 [English](rl-adaptation.md) | [简体中文](rl-adaptation.zh-CN.md) | [All topics](README.md)
 
-550 unique papers. These are navigation summaries; consult the daily entries for full metrics, caveats, and code status.
+564 unique papers. These are navigation summaries; consult the daily entries for full metrics, caveats, and code status.
+
+## MimicDuo: Co-Designed Differentiable Physics and Policy Learning for General Humanoid Motion Tracking in Minutes
+
+- [arXiv 2612.45358](https://arxiv.org/abs/2612.45358) · v1 · [Latest entry](../daily/2026-12-29.md#arxiv-2612.45358)
+- Coverage history: [2026-12-29 (v1, new)](../daily/2026-12-29.md#arxiv-2612.45358)
+
+Combines long-clip forward rollouts with short-window differentiable physics gradients for motion tracking.
+
+## Hybrid Reinforcement Learning and Planning for Whole-Body Contact-Rich Manipulation
+
+- [arXiv 2612.45315](https://arxiv.org/abs/2612.45315) · v1 · [Latest entry](../daily/2026-12-29.md#arxiv-2612.45315)
+- Coverage history: [2026-12-29 (v1, new)](../daily/2026-12-29.md#arxiv-2612.45315)
+
+Switches between learned whole-body contact skills and motion planning based on value prediction.
+
+## ReAscent: Recursive Self-Improvement Beyond Reinforcement Learning Plateaus
+
+- [arXiv 2612.45062](https://arxiv.org/abs/2612.45062) · v1 · [Latest entry](../daily/2026-12-29.md#arxiv-2612.45062)
+- Coverage history: [2026-12-29 (v1, new)](../daily/2026-12-29.md#arxiv-2612.45062)
+
+Alternates distillation for retention and independent GRPO exploration to address RL plateaus.
+
+## Learning Where to Adapt: Sparse Delta Learning for Online Test-Time Adaptation
+
+- [arXiv 2612.44892](https://arxiv.org/abs/2612.44892) · v1 · [Latest entry](../daily/2026-12-29.md#arxiv-2612.44892)
+- Coverage history: [2026-12-29 (v1, new)](../daily/2026-12-29.md#arxiv-2612.44892)
+
+Learns structured sparse parameter-group support for online test-time adaptation.
+
+## MXI-Heft: Outcome-Driven Dexterous Control from Incomplete Intents
+
+- [arXiv 2612.44851](https://arxiv.org/abs/2612.44851) · v1 · [Latest entry](../daily/2026-12-29.md#arxiv-2612.44851)
+- Coverage history: [2026-12-29 (v1, new)](../daily/2026-12-29.md#arxiv-2612.44851)
+
+Optimizes object outcomes rather than full finger trajectories using tactile feedback under incomplete intents.
+
+## HERON-E0: Scaling Unified Skill Learning for Humanoid Loco-Manipulation
+
+- [arXiv 2612.44790](https://arxiv.org/abs/2612.44790) · v1 · [Latest entry](../daily/2026-12-29.md#arxiv-2612.44790)
+- Coverage history: [2026-12-29 (v1, new)](../daily/2026-12-29.md#arxiv-2612.44790)
+
+Pretrains unified multi-skill humanoid policy linking high-level spatial targets to low-level tracking.
+
+## Trajectory-Consistent Diffusion Policies for Offline Reinforcement Learning
+
+- [arXiv 2612.44457](https://arxiv.org/abs/2612.44457) · v1 · [Latest entry](../daily/2026-12-29.md#arxiv-2612.44457)
+- Coverage history: [2026-12-29 (v1, new)](../daily/2026-12-29.md#arxiv-2612.44457)
+
+Regularizes denoising trajectories for offline RL action reliability.
+
+## Progressive Motion Fluency in Imitation Learning through MPC-Accelerated Execution and Continual Learning
+
+- [arXiv 2612.44065](https://arxiv.org/abs/2612.44065) · v1 · [Latest entry](../daily/2026-12-29.md#arxiv-2612.44065)
+- Coverage history: [2026-12-29 (v1, new)](../daily/2026-12-29.md#arxiv-2612.44065)
+
+Cycles MPC time compression and continual imitation learning on successful robot runs.
+
+## What Must Be Learned to Adapt? Decision-Directed Identification Under Environment Shift
+
+- [arXiv 2612.43326](https://arxiv.org/abs/2612.43326) · v1 · [Latest entry](../daily/2026-12-29.md#arxiv-2612.43326)
+- Coverage history: [2026-12-29 (v1, new)](../daily/2026-12-29.md#arxiv-2612.43326)
+
+Stops environment identification once a controller is acceptable in all plausible calibrated shifts.
+
+## Value Sim-to-Real: Simulation Values for Efficient Real-World RL
+
+- [arXiv 2612.43279](https://arxiv.org/abs/2612.43279) · v1 · [Latest entry](../daily/2026-12-29.md#arxiv-2612.43279)
+- Coverage history: [2026-12-29 (v1, new)](../daily/2026-12-29.md#arxiv-2612.43279)
+
+Learns task-value supervision in simulation as dense rewards for real-world RL.
+
+## Do Embodied In-Context Learners Infer Physics from Demonstrations?
+
+- [arXiv 2612.42983](https://arxiv.org/abs/2612.42983) · v1 · [Latest entry](../daily/2026-12-29.md#arxiv-2612.42983)
+- Coverage history: [2026-12-29 (v1, new)](../daily/2026-12-29.md#arxiv-2612.42983)
+
+Intervenes on demonstration goals or outcomes to distinguish copying from physical inference.
+
+## Coordinated Multi-Arm Action Chunks with Factorized Actors and Joint Critics
+
+- [arXiv 2612.42910](https://arxiv.org/abs/2612.42910) · v1 · [Latest entry](../daily/2026-12-29.md#arxiv-2612.42910)
+- Coverage history: [2026-12-29 (v1, new)](../daily/2026-12-29.md#arxiv-2612.42910)
+
+Factorizes flow-matching actors per arm with permutation-invariant joint task, coordination, and safety critics.
+
+## Feel2Improve: Understanding RL Refinement of Visuotactile Diffusion Policies
+
+- [arXiv 2612.42851](https://arxiv.org/abs/2612.42851) · v1 · [Latest entry](../daily/2026-12-29.md#arxiv-2612.42851)
+- Coverage history: [2026-12-29 (v1, new)](../daily/2026-12-29.md#arxiv-2612.42851)
+
+Studies online and offline RL refinement of visuotactile diffusion policies.
+
+## BIRD: On-Policy Reasoning Distillation for Efficient Embodied AI
+
+- [arXiv 2612.42716](https://arxiv.org/abs/2612.42716) · v1 · [Latest entry](../daily/2026-12-29.md#arxiv-2612.42716)
+- Coverage history: [2026-12-29 (v1, new)](../daily/2026-12-29.md#arxiv-2612.42716)
+
+Uses on-policy reasoning distillation with dual reasoning/action heads for smaller embodied models.
+
+## Residual Reinforcement Learning for Policy Optimization in Dual-Arm Cooperative Manipulation
+
+- [arXiv 2612.42096](https://arxiv.org/abs/2612.42096) · v1 · [Latest entry](../daily/2026-12-29.md#arxiv-2612.42096)
+- Coverage history: [2026-12-29 (v1, new)](../daily/2026-12-29.md#arxiv-2612.42096)
+
+Learns residual corrections for closed-chain dual-arm action chunks from sparse rewards.
+
+## Scaling Physical Intelligence through Verifiable Experience
+
+- [arXiv 2612.41881](https://arxiv.org/abs/2612.41881) · v1 · [Latest entry](../daily/2026-12-29.md#arxiv-2612.41881)
+- Coverage history: [2026-12-29 (v1, new)](../daily/2026-12-29.md#arxiv-2612.41881)
+
+Front-loads frontier exploration into verified simulation and evolves local execution policies.
+
+## Large Language Models Can Edit Robot Policies in Weight Space
+
+- [arXiv 2612.14417](https://arxiv.org/abs/2612.14417) · v3 · [Latest entry](../daily/2026-12-29.md#arxiv-2612.14417)
+- Coverage history: [2026-12-18 (v2, revised)](../daily/2026-12-18.md#arxiv-2612.14417) · [2026-12-29 (v3, revised)](../daily/2026-12-29.md#arxiv-2612.14417)
+
+Reorganizes closed-loop weight-editing experiments and clarifies physical deployment scope.
 
 ## RUA-R1: Scaling Reinforcement Learning across Heterogeneous Simulators for Robot-Use Agents
 
@@ -339,13 +458,6 @@ Steers a pretrained generative policy and selects between its original and refin
 - Coverage history: [2026-12-18 (v1, new)](../daily/2026-12-18.md#arxiv-2612.27496)
 
 Applies test-time training to visual navigation with frozen deployed policy weights.
-
-## Large Language Models Can Edit Robot Policies in Weight Space
-
-- [arXiv 2612.14417](https://arxiv.org/abs/2612.14417) · v2 · [Latest entry](../daily/2026-12-18.md#arxiv-2612.14417)
-- Coverage history: [2026-12-18 (v2, revised)](../daily/2026-12-18.md#arxiv-2612.14417)
-
-v2 adds Unitree Go2 hardware tests and examines the scope of direct weight edits.
 
 ## TrustIntervene: Certified Interventions via World Modeling for Real-Robot Agentic Reinforcement Learning
 
@@ -3252,13 +3364,6 @@ Relative action credit augments PPO with an action-conditioned critic comparing 
 
 Echo amortizes visual RL cost by having a state-only auxiliary actor imitate the visual actor and collect unrendered off-policy experience for their privileged critic.
 
-## VLA-Corrector: Lightweight Detect-and-Correct Inference for Adaptive Action Horizon
-
-- [arXiv 2607.01804](https://arxiv.org/abs/2607.01804) · v2 · [Latest entry](../daily/2026-10-30.md#arxiv-2607.01804)
-- Coverage history: [2026-10-30 (v2, revised)](../daily/2026-10-30.md#arxiv-2607.01804)
-
-VLA-Corrector combines learned latent-dynamics monitoring, event-triggered chunk truncation and recovery-directed gradient guidance without updating the VLA backbone. Revision adds deployment cost accounting and a direct asynchronous, matched-call RTC comparison.
-
 ## GUI-AC: Enhancing Continual Learning in GUI Agents
 
 - [arXiv 2606.10522](https://arxiv.org/abs/2606.10522) · v3 · [Latest entry](../daily/2026-10-30.md#arxiv-2606.10522)
@@ -3832,13 +3937,6 @@ An EMA teacher under normal appearance aligns shallow/deep action representation
 - Coverage history: [2026-10-20 (v1, new)](../daily/2026-10-20.md#arxiv-2610.25632)
 
 A per-task bank of 24 success/failure-labeled rollouts supplies temporal feature references. Online steering chooses intervention timing, direction, and strength while π0.5/Fast-WAM stay frozen. It does not update the main model weights at test time.
-
-## Self-Improving Video-to-Action Models
-
-- [arXiv 2610.24177](https://arxiv.org/abs/2610.24177) · v1 · [Latest entry](../daily/2026-10-20.md#arxiv-2610.24177)
-- Coverage history: [2026-10-20 (v1, new)](../daily/2026-10-20.md#arxiv-2610.24177)
-
-A video planner proposes goal videos, and a video-to-action model generates video/action training pairs through its own interactions and improves iteratively.
 
 ## AnchorQ: Sample-Efficient Reinforcement Learning for Policy Improvement via Flow-Reversed Action Anchors
 

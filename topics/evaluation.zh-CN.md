@@ -2,7 +2,154 @@
 
 [English](evaluation.md) | [简体中文](evaluation.zh-CN.md) | [所有主题](README.zh-CN.md)
 
-898 篇独立论文。以下为导航摘要；完整数值、实验限制与代码状态见每日归档。
+916 篇独立论文。以下为导航摘要；完整数值、实验限制与代码状态见每日归档。
+
+## Safety Doesn't Translate: Cross-Lingual Safety Degradation in VLM-Controlled Robots
+
+- [arXiv 2612.44887](https://arxiv.org/abs/2612.44887) · v1 · [最新归档](../daily/2026-12-29.zh-CN.md#arxiv-2612.44887)
+- 收录历史: [2026-12-29 (v1, new)](../daily/2026-12-29.zh-CN.md#arxiv-2612.44887)
+
+评估VLM机器人代理语言拒绝与动作计划间的跨语言差异。
+
+## RoboNCAP: Would Your Robot Brake for a Hand? Contact, Recovery and Indirect Risk in Robot Manipulation
+
+- [arXiv 2612.44596](https://arxiv.org/abs/2612.44596) · v1 · [最新归档](../daily/2026-12-29.zh-CN.md#arxiv-2612.44596)
+- 收录历史: [2026-12-29 (v1, new)](../daily/2026-12-29.zh-CN.md#arxiv-2612.44596)
+
+在标准仿真遭遇中区分接触、恢复和间接物理风险。
+
+## Do We Still Need Grasp Detectors? Investigating the Capabilities and Expert Overreliance of Multimodal Foundation Models
+
+- [arXiv 2612.44553](https://arxiv.org/abs/2612.44553) · v1 · [最新归档](../daily/2026-12-29.zh-CN.md#arxiv-2612.44553)
+- 收录历史: [2026-12-29 (v1, new)](../daily/2026-12-29.zh-CN.md#arxiv-2612.44553)
+
+评估多模态模型是否需要抓取检测器及分数公开对选择的影响。
+
+## When Do World Models Get "What If" Right? Auditing Self-Imagined Interventions via Checkpoint-Forked Rung-2 CATE
+
+- [arXiv 2612.44547](https://arxiv.org/abs/2612.44547) · v1 · [最新归档](../daily/2026-12-29.zh-CN.md#arxiv-2612.44547)
+- 收录历史: [2026-12-29 (v1, new)](../daily/2026-12-29.zh-CN.md#arxiv-2612.44547)
+
+分叉匹配检查点，反事实审计代理世界模型干预。
+
+## BEHAVIOR Humanoid: A Large-scale Loco-manipulation Simulation Benchmark for Whole-body Intelligence
+
+- [arXiv 2612.44088](https://arxiv.org/abs/2612.44088) · v1 · [最新归档](../daily/2026-12-29.zh-CN.md#arxiv-2612.44088)
+- 收录历史: [2026-12-29 (v1, new)](../daily/2026-12-29.zh-CN.md#arxiv-2612.44088)
+
+评测包含运动、长程操作与分布偏移的人形全身能力。
+
+## TouchOrPose: Auditing Whether Vision-to-Touch Models See Force or Only Hand Pose
+
+- [arXiv 2612.44071](https://arxiv.org/abs/2612.44071) · v1 · [最新归档](../daily/2026-12-29.zh-CN.md#arxiv-2612.44071)
+- 收录历史: [2026-12-29 (v1, new)](../daily/2026-12-29.zh-CN.md#arxiv-2612.44071)
+
+针对姿态基线及相同实测姿态审视视觉到触觉预测。
+
+## Whole-Body Safety in Multiagent Manipulation via Reciprocal Barrier Allocation and Graph Neural Networks
+
+- [arXiv 2612.44017](https://arxiv.org/abs/2612.44017) · v1 · [最新归档](../daily/2026-12-29.zh-CN.md#arxiv-2612.44017)
+- 收录历史: [2026-12-29 (v1, new)](../daily/2026-12-29.zh-CN.md#arxiv-2612.44017)
+
+将互惠全身安全约束分配给去中心化参与者。
+
+## Auditing RAG and Agent-Memory Evaluations with Measured Error Rates
+
+- [arXiv 2612.43880](https://arxiv.org/abs/2612.43880) · v1 · [最新归档](../daily/2026-12-29.zh-CN.md#arxiv-2612.43880)
+- 收录历史: [2026-12-29 (v1, new)](../daily/2026-12-29.zh-CN.md#arxiv-2612.43880)
+
+匹配token预算并测量评判器错误，审计记忆检索基准。
+
+## REGAIN: Understanding Failure Handling in Robot Foundation Models
+
+- [arXiv 2612.43849](https://arxiv.org/abs/2612.43849) · v1 · [最新归档](../daily/2026-12-29.zh-CN.md#arxiv-2612.43849)
+- 收录历史: [2026-12-29 (v1, new)](../daily/2026-12-29.zh-CN.md#arxiv-2612.43849)
+
+通过Y形记录配对策略诱发失败与纠正续轨迹，联合评估检测、恢复和全程结果。
+
+## The Same Action in Every Country: Measuring Cultural Etiquette in Language Model Planners for Humanoid Robots
+
+- [arXiv 2612.43528](https://arxiv.org/abs/2612.43528) · v1 · [最新归档](../daily/2026-12-29.zh-CN.md#arxiv-2612.43528)
+- 收录历史: [2026-12-29 (v1, new)](../daily/2026-12-29.zh-CN.md#arxiv-2612.43528)
+
+固定场景改变国家语境评估机器人规划器文化敏感性。
+
+## Which Object Comes First? How Vision-Language Models Follow Action Order in Robot Instructions
+
+- [arXiv 2612.43446](https://arxiv.org/abs/2612.43446) · v1 · [最新归档](../daily/2026-12-29.zh-CN.md#arxiv-2612.43446)
+- 收录历史: [2026-12-29 (v1, new)](../daily/2026-12-29.zh-CN.md#arxiv-2612.43446)
+
+分离操作指令中的时间顺序解析与视觉定位。
+
+## ReFlex: Real-Time Failure Monitoring and Pose-Adaptive Recovery Across Tasks
+
+- [arXiv 2612.42731](https://arxiv.org/abs/2612.42731) · v1 · [最新归档](../daily/2026-12-29.zh-CN.md#arxiv-2612.42731)
+- 收录历史: [2026-12-29 (v1, new)](../daily/2026-12-29.zh-CN.md#arxiv-2612.42731)
+
+用离线示教校准源任务失败监测器并执行位姿自适应RGB-D恢复。
+
+## Masonry Dojo: Evaluating General-Purpose Large Language Models as Robot Policies for Precision Tasks in Construction
+
+- [arXiv 2612.42551](https://arxiv.org/abs/2612.42551) · v1 · [最新归档](../daily/2026-12-29.zh-CN.md#arxiv-2612.42551)
+- 收录历史: [2026-12-29 (v1, new)](../daily/2026-12-29.zh-CN.md#arxiv-2612.42551)
+
+在毫米级砌砖放置对比通用LLM直接策略和示教训练策略。
+
+## Evaluating LoRA on Visual Spatial Reasoning with Matched, Shuffled, Blank, and Text-Only Inputs
+
+- [arXiv 2612.42431](https://arxiv.org/abs/2612.42431) · v1 · [最新归档](../daily/2026-12-29.zh-CN.md#arxiv-2612.42431)
+- 收录历史: [2026-12-29 (v1, new)](../daily/2026-12-29.zh-CN.md#arxiv-2612.42431)
+
+以匹配、打乱和空图控制区分LoRA空间视觉定位与文本捷径。
+
+## From Trial Counts to Evidence: Effective Sample Sizes and a Reporting Standard for Real-Robot VLA Benchmarks
+
+- [arXiv 2612.41997](https://arxiv.org/abs/2612.41997) · v1 · [最新归档](../daily/2026-12-29.zh-CN.md#arxiv-2612.41997)
+- 收录历史: [2026-12-29 (v1, new)](../daily/2026-12-29.zh-CN.md#arxiv-2612.41997)
+
+测量真机VLA试验计数中的聚类并提出有效样本量报告规范。
+
+## JoyBench 1.0: A Benchmark and Paired Egocentric Dataset for Long-Horizon Robotic Manipulation
+
+- [arXiv 2612.41875](https://arxiv.org/abs/2612.41875) · v1 · [最新归档](../daily/2026-12-29.zh-CN.md#arxiv-2612.41875)
+- 收录历史: [2026-12-29 (v1, new)](../daily/2026-12-29.zh-CN.md#arxiv-2612.41875)
+
+统一长程仿真任务与配对第一视角人类示教。
+
+## EEAfford: A Benchmark for Multi-End-Effector 3D Affordance Grounding
+
+- [arXiv 2612.41753](https://arxiv.org/abs/2612.41753) · v1 · [最新归档](../daily/2026-12-29.zh-CN.md#arxiv-2612.41753)
+- 收录历史: [2026-12-29 (v1, new)](../daily/2026-12-29.zh-CN.md#arxiv-2612.41753)
+
+评测多种末端执行器可行三维可供性及无目标情形。
+
+## Demo2Eval: From a Single Demonstration to Faithful Real-World Robot Policy Evaluation
+
+- [arXiv 2612.33436](https://arxiv.org/abs/2612.33436) · v2 · [最新归档](../daily/2026-12-29.zh-CN.md#arxiv-2612.33436)
+- 收录历史: [2026-12-22 (v1, new)](../daily/2026-12-22.zh-CN.md#arxiv-2612.33436) · [2026-12-29 (v2, revised)](../daily/2026-12-29.zh-CN.md#arxiv-2612.33436)
+
+修订异步执行与技能晋升协议，详述对齐真机RTC对比。
+
+## HospitalBench: Diagnosing Where and Why Embodied Agents Fail on Long Hospital Task Chains
+
+- [arXiv 2611.19274](https://arxiv.org/abs/2611.19274) · v2 · [最新归档](../daily/2026-12-29.zh-CN.md#arxiv-2611.19274)
+- 收录历史: [2026-11-17 (v1, new)](../daily/2026-11-17.zh-CN.md#arxiv-2611.19274) · [2026-12-29 (v2, revised)](../daily/2026-12-29.zh-CN.md#arxiv-2611.19274)
+
+增加HospitalBench七模型诊断结果、区间和成本。
+
+## An Audit of RINSE's Smoothness Curation Metrics Under Episode-Length, Operator, and Checkpoint Controls
+
+- [arXiv 2610.17427](https://arxiv.org/abs/2610.17427) · v2 · [最新归档](../daily/2026-12-29.zh-CN.md#arxiv-2610.17427)
+- 收录历史: [2026-12-29 (v2, revised)](../daily/2026-12-29.zh-CN.md#arxiv-2610.17427)
+
+修复v1 TED旋转实现错误并修订结论与控制。
+
+## Robo2Process: Benchmarking and Learning Process-Aware Understanding in Vision-Language Robotic Manipulation
+
+- [arXiv 2606.13040](https://arxiv.org/abs/2606.13040) · v5 · [最新归档](../daily/2026-12-29.zh-CN.md#arxiv-2606.13040)
+- 收录历史: [2026-12-29 (v5, revised)](../daily/2026-12-29.zh-CN.md#arxiv-2606.13040)
+
+在全部18而非16模型上重算任务间相关，去除因果措辞。
 
 ## Rethinking Scene Graphs in the Foundation Model Era: From Visual Relations to World-State Abstractions
 
@@ -2097,13 +2244,6 @@ SkillBuffBench 在配对任务中交叉比较无技能、人工选对技能和�
 
 WM-Quant 保留早期编码及动作路径精度，并以完整自回归规划轨迹标定激活范围。
 
-## DeltaHarness: Self-Evolving Harnesses for Resource-Adaptive Tool Execution
-
-- [arXiv 2611.21688](https://arxiv.org/abs/2611.21688) · v1 · [最新归档](../daily/2026-11-18.zh-CN.md#arxiv-2611.21688)
-- 收录历史: [2026-11-18 (v1, new)](../daily/2026-11-18.zh-CN.md#arxiv-2611.21688)
-
-DeltaHarness 根据冷启动实测修订调度、执行计划和后续试验，并用独立确认组把关替换。
-
 ## Let the Mind Conceive, Let the Hand Achieve: Coupling Grounded Action and Progress Evaluation for Long-Horizon Manipulation
 
 - [arXiv 2610.18352](https://arxiv.org/abs/2610.18352) · v2 · [最新归档](../daily/2026-11-18.zh-CN.md#arxiv-2610.18352)
@@ -2334,13 +2474,6 @@ Pros4D 将观测到的4D隐状态滚动到未来，并以语义和几何监督�
 - 收录历史: [2026-11-17 (v1, new)](../daily/2026-11-17.zh-CN.md#arxiv-2611.19332)
 
 NI-ACT 从预录运动皮层活动一次性提取持久意图 token，条件化视觉运动抓取策略。
-
-## HospitalBench: Diagnosing Where and Why Embodied Agents Fail on Long Hospital Task Chains
-
-- [arXiv 2611.19274](https://arxiv.org/abs/2611.19274) · v1 · [最新归档](../daily/2026-11-17.zh-CN.md#arxiv-2611.19274)
-- 收录历史: [2026-11-17 (v1, new)](../daily/2026-11-17.zh-CN.md#arxiv-2611.19274)
-
-构建具有因果依赖的医院任务链，诊断失败阶段、恢复与位姿漂移。
 
 ## Can an Agent Rethink What It Knows? Selective Scene Memory Updates in a Changing World
 
@@ -5036,13 +5169,6 @@ EAFG 在任务规划前主动获取视觉证据，并决定继续探索、开始
 - 收录历史: [2026-10-30 (v2, revised)](../daily/2026-10-30.zh-CN.md#arxiv-2607.11884)
 
 Mixture of Frames 在统一动作表示中融合坐标系专属扩散预测。v2 新增坐标系集合扩展实验，以及更强的容量与几何感知对照。
-
-## VLA-Corrector: Lightweight Detect-and-Correct Inference for Adaptive Action Horizon
-
-- [arXiv 2607.01804](https://arxiv.org/abs/2607.01804) · v2 · [最新归档](../daily/2026-10-30.zh-CN.md#arxiv-2607.01804)
-- 收录历史: [2026-10-30 (v2, revised)](../daily/2026-10-30.zh-CN.md#arxiv-2607.01804)
-
-VLA-Corrector 用学习到的潜在动力学监测、事件触发动作块截断及恢复方向梯度引导，在不更新 VLA 主干的情况下纠偏。本次修订新增部署开销核算和异步、近似匹配调用预算的 RTC 对比。
 
 ## RE4: Transformation-aware Imitation of Object Interactions Using Manipulation Modes
 

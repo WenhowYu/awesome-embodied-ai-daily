@@ -2,7 +2,385 @@
 
 [English](memory-skills.md) | [简体中文](memory-skills.zh-CN.md) | [All topics](README.md)
 
-808 unique papers. These are navigation summaries; consult the daily entries for full metrics, caveats, and code status.
+858 unique papers. These are navigation summaries; consult the daily entries for full metrics, caveats, and code status.
+
+## PodeRUA: Pointing and Coding Turn Small VLMs into Robot-Use Agents
+
+- [arXiv 2612.45377](https://arxiv.org/abs/2612.45377) · v1 · [Latest entry](../daily/2026-12-29.md#arxiv-2612.45377)
+- Coverage history: [2026-12-29 (v1, new)](../daily/2026-12-29.md#arxiv-2612.45377)
+
+Combines lightweight VLM pointing, geometric tools and generated code for small robot-use agents.
+
+## $η_0$-RL Towards General Embodied Intelligence
+
+- [arXiv 2612.45317](https://arxiv.org/abs/2612.45317) · v1 · [Latest entry](../daily/2026-12-29.md#arxiv-2612.45317)
+- Coverage history: [2026-12-29 (v1, new)](../daily/2026-12-29.md#arxiv-2612.45317)
+
+Trains Qwen3.8-27B with demo-free simulation RL across five coding harnesses, exposes optional controller/planner and code tools.
+
+## Don't Let the Agent Choose the Evidence: AgentBounds for Preventing Out-of-Scope Actions
+
+- [arXiv 2612.45306](https://arxiv.org/abs/2612.45306) · v1 · [Latest entry](../daily/2026-12-29.md#arxiv-2612.45306)
+- Coverage history: [2026-12-29 (v1, new)](../daily/2026-12-29.md#arxiv-2612.45306)
+
+Separates independent evidence gathering from action permission logic in runtime monitoring.
+
+## LARGE-TRE: Robot Task Planning with Behavior Trees through Large Language Model Fine-Tuning and Genetic Programming
+
+- [arXiv 2612.45266](https://arxiv.org/abs/2612.45266) · v1 · [Latest entry](../daily/2026-12-29.md#arxiv-2612.45266)
+- Coverage history: [2026-12-29 (v1, new)](../daily/2026-12-29.md#arxiv-2612.45266)
+
+Generates behavior trees with fine-tuned LLM and genetic-programming search.
+
+## OmniRUA: A Unified Model for Real-Time and Full-Duplex Robot-Use Agents
+
+- [arXiv 2612.45239](https://arxiv.org/abs/2612.45239) · v1 · [Latest entry](../daily/2026-12-29.md#arxiv-2612.45239)
+- Coverage history: [2026-12-29 (v1, new)](../daily/2026-12-29.md#arxiv-2612.45239)
+
+Unifies full-duplex live monitoring, speech interruption and bounded memory in a multimodal model.
+
+## ORA: A Controlled Study of Scaffolding and Action Abstraction for Open Robot-Use Agents
+
+- [arXiv 2612.45193](https://arxiv.org/abs/2612.45193) · v1 · [Latest entry](../daily/2026-12-29.md#arxiv-2612.45193)
+- Coverage history: [2026-12-29 (v1, new)](../daily/2026-12-29.md#arxiv-2612.45193)
+
+Studies calibrated sensing, code versus tool abstractions and open-model scaffolding under controlled comparisons.
+
+## AlphaBrain 2.0: A Brain-Inspired Embodied Foundation Model with Ultra-Long Memory and Safe Control
+
+- [arXiv 2612.45040](https://arxiv.org/abs/2612.45040) · v1 · [Latest entry](../daily/2026-12-29.md#arxiv-2612.45040)
+- Coverage history: [2026-12-29 (v1, new)](../daily/2026-12-29.md#arxiv-2612.45040)
+
+Pairs geometry-aware flow control with long-memory module and agent interface.
+
+## VLMotion: Geometry-Grounded Foundation-Model Planning for Training-Free Robotic Manipulation
+
+- [arXiv 2612.44968](https://arxiv.org/abs/2612.44968) · v1 · [Latest entry](../daily/2026-12-29.md#arxiv-2612.44968)
+- Coverage history: [2026-12-29 (v1, new)](../daily/2026-12-29.md#arxiv-2612.44968)
+
+Uses plan-guided geometry and language-steered visual focusing for frozen VLM agents.
+
+## SkillMonitor: Applicability-Driven Dynamic Skill Injection for LLM Agents
+
+- [arXiv 2612.44826](https://arxiv.org/abs/2612.44826) · v1 · [Latest entry](../daily/2026-12-29.md#arxiv-2612.44826)
+- Coverage history: [2026-12-29 (v1, new)](../daily/2026-12-29.md#arxiv-2612.44826)
+
+Predicts applicability of skills at each step rather than similarity or uncertainty alone.
+
+## GoodRUA: A Practical Recipe for Efficient Post-Training of Robot-Use Agents
+
+- [arXiv 2612.44628](https://arxiv.org/abs/2612.44628) · v1 · [Latest entry](../daily/2026-12-29.md#arxiv-2612.44628)
+- Coverage history: [2026-12-29 (v1, new)](../daily/2026-12-29.md#arxiv-2612.44628)
+
+Uses quota sampling and recent-window diversity reranking to obtain more informative mixed-outcome groups for RUA RL.
+
+## ActBridge Agent: Task-Agnostic Code-as-Action for Bimanual Manipulation
+
+- [arXiv 2612.44558](https://arxiv.org/abs/2612.44558) · v1 · [Latest entry](../daily/2026-12-29.md#arxiv-2612.44558)
+- Coverage history: [2026-12-29 (v1, new)](../daily/2026-12-29.md#arxiv-2612.44558)
+
+Builds a task-agnostic programmatic bimanual agent under stricter benchmark no-layout-tuning rules.
+
+## SEAMS: Harness Self-Evolution with Adaptive Modification Scope
+
+- [arXiv 2612.44407](https://arxiv.org/abs/2612.44407) · v1 · [Latest entry](../daily/2026-12-29.md#arxiv-2612.44407)
+- Coverage history: [2026-12-29 (v1, new)](../daily/2026-12-29.md#arxiv-2612.44407)
+
+Co-evolves harness and modification scope under matched optimization token budget.
+
+## What Must an Agent Remember to Revise Unfinished Work? Separating Information Access from Execution Defaults
+
+- [arXiv 2612.44239](https://arxiv.org/abs/2612.44239) · v1 · [Latest entry](../daily/2026-12-29.md#arxiv-2612.44239)
+- Coverage history: [2026-12-29 (v1, new)](../daily/2026-12-29.md#arxiv-2612.44239)
+
+Separates information accessibility and executor defaults in interrupted revision tasks.
+
+## MemDist: Memory-Guided Self-Distillation for Recursive Agentic Post-Training
+
+- [arXiv 2612.44208](https://arxiv.org/abs/2612.44208) · v1 · [Latest entry](../daily/2026-12-29.md#arxiv-2612.44208)
+- Coverage history: [2026-12-29 (v1, new)](../daily/2026-12-29.md#arxiv-2612.44208)
+
+Guides agentic self-distillation with experience memory across recursive training rounds.
+
+## SimFoundry: Closed-Loop Simulation Generation with Embodied Program Validation
+
+- [arXiv 2612.44077](https://arxiv.org/abs/2612.44077) · v1 · [Latest entry](../daily/2026-12-29.md#arxiv-2612.44077)
+- Coverage history: [2026-12-29 (v1, new)](../daily/2026-12-29.md#arxiv-2612.44077)
+
+Constructs simulation-ready assets and validates embodied programs via static review and simulator failure feedback.
+
+## IntentRecall: Grounding Instructions in Pixels and Paths through Revisable Memory
+
+- [arXiv 2612.44021](https://arxiv.org/abs/2612.44021) · v1 · [Latest entry](../daily/2026-12-29.md#arxiv-2612.44021)
+- Coverage history: [2026-12-29 (v1, new)](../daily/2026-12-29.md#arxiv-2612.44021)
+
+Revises historical spatial representations with fresh views rather than only accumulating observations.
+
+## Memory Self-Play: Self-Evolving Memory Agents That Learn from Raw Conversations Alone
+
+- [arXiv 2612.43997](https://arxiv.org/abs/2612.43997) · v1 · [Latest entry](../daily/2026-12-29.md#arxiv-2612.43997)
+- Coverage history: [2026-12-29 (v1, new)](../daily/2026-12-29.md#arxiv-2612.43997)
+
+Co-trains memory writer, questioner and answerer from raw conversation without external annotations.
+
+## Ruler-SI: Noise-Calibrated Adaptive Validation for Agent Self-Improvement
+
+- [arXiv 2612.43788](https://arxiv.org/abs/2612.43788) · v1 · [Latest entry](../daily/2026-12-29.md#arxiv-2612.43788)
+- Coverage history: [2026-12-29 (v1, new)](../daily/2026-12-29.md#arxiv-2612.43788)
+
+Adapts candidate validation budgets to estimated noise during agent self-improvement.
+
+## Which Memories Should a Dialogue Agent Use? Utility-Based Access to Long-Term Memory
+
+- [arXiv 2612.43628](https://arxiv.org/abs/2612.43628) · v1 · [Latest entry](../daily/2026-12-29.md#arxiv-2612.43628)
+- Coverage history: [2026-12-29 (v1, new)](../daily/2026-12-29.md#arxiv-2612.43628)
+
+Uses a training-free utility score for memory access instead of embedding similarity alone.
+
+## SAGE-PhyRUA: Physical Self-Improvement for Precision Manipulation and Force Control
+
+- [arXiv 2612.43622](https://arxiv.org/abs/2612.43622) · v1 · [Latest entry](../daily/2026-12-29.md#arxiv-2612.43622)
+- Coverage history: [2026-12-29 (v1, new)](../daily/2026-12-29.md#arxiv-2612.43622)
+
+Reuses executable precision and force-control skills revised from physical traces.
+
+## E5prit: Explore, Envision, Execute, Evaluate, and Evolve in 4D for Robot-Use Agents
+
+- [arXiv 2612.43366](https://arxiv.org/abs/2612.43366) · v1 · [Latest entry](../daily/2026-12-29.md#arxiv-2612.43366)
+- Coverage history: [2026-12-29 (v1, new)](../daily/2026-12-29.md#arxiv-2612.43366)
+
+Uses pre- and post-execution physical contracts in a shared metric 4D prediction and observation space to trigger program repair.
+
+## Feedback-Aware Task Grounding for Embodied Robots under Incomplete Human Guidance
+
+- [arXiv 2612.43354](https://arxiv.org/abs/2612.43354) · v1 · [Latest entry](../daily/2026-12-29.md#arxiv-2612.43354)
+- Coverage history: [2026-12-29 (v1, new)](../daily/2026-12-29.md#arxiv-2612.43354)
+
+Accumulates partial disjunctive feedback and chooses questions using answerability-aware partitions.
+
+## RUA-RSI: Robot-Use Agents That Build Worlds to Recursively Improve Themselves
+
+- [arXiv 2612.43061](https://arxiv.org/abs/2612.43061) · v1 · [Latest entry](../daily/2026-12-29.md#arxiv-2612.43061)
+- Coverage history: [2026-12-29 (v1, new)](../daily/2026-12-29.md#arxiv-2612.43061)
+
+Builds a task-specific physical world before acting, rehearses and improves a reusable harness.
+
+## MidRobo: Verifiable Data Synthesis and Mid-Training for Embodied Coding Agents
+
+- [arXiv 2612.43021](https://arxiv.org/abs/2612.43021) · v1 · [Latest entry](../daily/2026-12-29.md#arxiv-2612.43021)
+- Coverage history: [2026-12-29 (v1, new)](../daily/2026-12-29.md#arxiv-2612.43021)
+
+Mid-trains embodied coding agents on verifiable synthetic robot interactions and general multimodal data.
+
+## CRANE: Training-Free Robot Manipulation with a VLM Agent, One Wrist Camera, and One Demonstration per Object
+
+- [arXiv 2612.42946](https://arxiv.org/abs/2612.42946) · v1 · [Latest entry](../daily/2026-12-29.md#arxiv-2612.42946)
+- Coverage history: [2026-12-29 (v1, new)](../daily/2026-12-29.md#arxiv-2612.42946)
+
+Uses a single wrist view, replay and deterministic IK under a pretrained VLM agent.
+
+## When Thought Takes Hold: Persistent Reasoning Memory for Long-Horizon LLM Agents
+
+- [arXiv 2612.42852](https://arxiv.org/abs/2612.42852) · v1 · [Latest entry](../daily/2026-12-29.md#arxiv-2612.42852)
+- Coverage history: [2026-12-29 (v1, new)](../daily/2026-12-29.md#arxiv-2612.42852)
+
+Maintains persistent latent reasoning memory and aligns masked-history computation with full-context teacher.
+
+## LazyRUA: Why Plan Again When You Can Act?
+
+- [arXiv 2612.42814](https://arxiv.org/abs/2612.42814) · v1 · [Latest entry](../daily/2026-12-29.md#arxiv-2612.42814)
+- Coverage history: [2026-12-29 (v1, new)](../daily/2026-12-29.md#arxiv-2612.42814)
+
+Updates compact planner representations using tool outcomes, forming locally checked programs and replanning only when needed.
+
+## Cyrene: Policy Compliance under Agent Context Compaction via Rule Externalization and Enforcement
+
+- [arXiv 2612.42782](https://arxiv.org/abs/2612.42782) · v1 · [Latest entry](../daily/2026-12-29.md#arxiv-2612.42782)
+- Coverage history: [2026-12-29 (v1, new)](../daily/2026-12-29.md#arxiv-2612.42782)
+
+Externalizes source-linked rules and checks proposed tool arguments before execution after context compaction.
+
+## Narua-0: An Agentic-Native Model for Embodied Navigation
+
+- [arXiv 2612.42510](https://arxiv.org/abs/2612.42510) · v1 · [Latest entry](../daily/2026-12-29.md#arxiv-2612.42510)
+- Coverage history: [2026-12-29 (v1, new)](../daily/2026-12-29.md#arxiv-2612.42510)
+
+Trains a compact agentic navigation model in simulation for onboard operation.
+
+## Spatial-RSI: Recursive Harness Evolution for Agentic Spatial Reasoning
+
+- [arXiv 2612.42406](https://arxiv.org/abs/2612.42406) · v1 · [Latest entry](../daily/2026-12-29.md#arxiv-2612.42406)
+- Coverage history: [2026-12-29 (v1, new)](../daily/2026-12-29.md#arxiv-2612.42406)
+
+Recursively evolves spatial-reasoning harnesses using geometric feedback.
+
+## DexHarness: Harness Learning for Dexterous Manipulation
+
+- [arXiv 2612.42300](https://arxiv.org/abs/2612.42300) · v1 · [Latest entry](../daily/2026-12-29.md#arxiv-2612.42300)
+- Coverage history: [2026-12-29 (v1, new)](../daily/2026-12-29.md#arxiv-2612.42300)
+
+Learns and adapts modular dexterous direct-control harnesses across hands and camera configurations.
+
+## EvoPMG-Nav: Recursive Self-Improvement for Navigation over Physical Memory Graphs
+
+- [arXiv 2612.42242](https://arxiv.org/abs/2612.42242) · v1 · [Latest entry](../daily/2026-12-29.md#arxiv-2612.42242)
+- Coverage history: [2026-12-29 (v1, new)](../daily/2026-12-29.md#arxiv-2612.42242)
+
+Evolves coordinate-free recovery rules over physical and attempt memory while clearing room maps.
+
+## Don't Wait for the Brain: Latency-Aware Plan Prefetching and Re-grounding for Hierarchical VLA Agents
+
+- [arXiv 2612.41960](https://arxiv.org/abs/2612.41960) · v1 · [Latest entry](../daily/2026-12-29.md#arxiv-2612.41960)
+- Coverage history: [2026-12-29 (v1, new)](../daily/2026-12-29.md#arxiv-2612.41960)
+
+Prefetches hierarchical plans while re-grounding stale cached spatial parameters and scheduling by latency.
+
+## ImiAgent: Geometry-Grounded Agentic Imitation for Robotic Manipulation
+
+- [arXiv 2612.41945](https://arxiv.org/abs/2612.41945) · v1 · [Latest entry](../daily/2026-12-29.md#arxiv-2612.41945)
+- Coverage history: [2026-12-29 (v1, new)](../daily/2026-12-29.md#arxiv-2612.41945)
+
+Transfers relational constraints from demonstrations through geometric tools and self-harness refinement.
+
+## Engram: Verified Shared Memory and Cost-Accounted Reuse for AI Agents
+
+- [arXiv 2612.41935](https://arxiv.org/abs/2612.41935) · v1 · [Latest entry](../daily/2026-12-29.md#arxiv-2612.41935)
+- Coverage history: [2026-12-29 (v1, new)](../daily/2026-12-29.md#arxiv-2612.41935)
+
+Tracks verified shared memory reuse costs including retrieval, reread and review.
+
+## Clotho-v1.x: Harness Learning as World Model Refinement from Expert Feedback
+
+- [arXiv 2612.41867](https://arxiv.org/abs/2612.41867) · v1 · [Latest entry](../daily/2026-12-29.md#arxiv-2612.41867)
+- Coverage history: [2026-12-29 (v1, new)](../daily/2026-12-29.md#arxiv-2612.41867)
+
+Uses expert feedback to iteratively revise a fixed-model scientific harness.
+
+## TRIAD: A Tri-Layer Embodied Knowledge Graph for Precondition-Grounded Long-Horizon Planning
+
+- [arXiv 2612.41839](https://arxiv.org/abs/2612.41839) · v1 · [Latest entry](../daily/2026-12-29.md#arxiv-2612.41839)
+- Coverage history: [2026-12-29 (v1, new)](../daily/2026-12-29.md#arxiv-2612.41839)
+
+Maintains a persistent three-layer knowledge graph with action precondition checking.
+
+## Uni-MemRSI: Recursive Self-Improvement through Generalizable Memory for Robot-Use Agents
+
+- [arXiv 2612.41662](https://arxiv.org/abs/2612.41662) · v1 · [Latest entry](../daily/2026-12-29.md#arxiv-2612.41662)
+- Coverage history: [2026-12-29 (v1, new)](../daily/2026-12-29.md#arxiv-2612.41662)
+
+Stores reusable coordinate-free procedures and execution checks while refreshing geometry.
+
+## CAVAL: Calibrated Runtime Action Verification for LLM Agents without a Trusted Runtime Reference
+
+- [arXiv 2612.41579](https://arxiv.org/abs/2612.41579) · v1 · [Latest entry](../daily/2026-12-29.md#arxiv-2612.41579)
+- Coverage history: [2026-12-29 (v1, new)](../daily/2026-12-29.md#arxiv-2612.41579)
+
+Calibrates runtime action verification from history without trusting user-task references.
+
+## MemLoop: Agentic Long-Video Understanding with Active Multimodal Memory
+
+- [arXiv 2612.41569](https://arxiv.org/abs/2612.41569) · v1 · [Latest entry](../daily/2026-12-29.md#arxiv-2612.41569)
+- Coverage history: [2026-12-29 (v1, new)](../daily/2026-12-29.md#arxiv-2612.41569)
+
+Uses active multimodal memory and frame tools for long-video reasoning under bounded context.
+
+## ERIO: A Closed-Loop Sensorimotor Architecture for Embodied Intelligence
+
+- [arXiv 2612.21894](https://arxiv.org/abs/2612.21894) · v2 · [Latest entry](../daily/2026-12-29.md#arxiv-2612.21894)
+- Coverage history: [2026-12-29 (v2, revised)](../daily/2026-12-29.md#arxiv-2612.21894)
+
+Expands description of causal sensory history, action grounding and matched trials.
+
+## Which User Preferences Survive an Agent Migration? Learning to Propose Harness Changes for a Frozen Foundation Model
+
+- [arXiv 2612.19988](https://arxiv.org/abs/2612.19988) · v3 · [Latest entry](../daily/2026-12-29.md#arxiv-2612.19988)
+- Coverage history: [2026-12-29 (v3, revised)](../daily/2026-12-29.md#arxiv-2612.19988)
+
+Adds repair decision and evidence worksheet, detailed paired repair outcomes.
+
+## DeltaHarness: Self-Evolving Harnesses for Resource-Adaptive Tool Execution
+
+- [arXiv 2611.21688](https://arxiv.org/abs/2611.21688) · v2 · [Latest entry](../daily/2026-12-29.md#arxiv-2611.21688)
+- Coverage history: [2026-11-18 (v1, new)](../daily/2026-11-18.md#arxiv-2611.21688) · [2026-12-29 (v2, revised)](../daily/2026-12-29.md#arxiv-2611.21688)
+
+Revises execution harness comparison and evidence grouping protocol.
+
+## MemHarmBench: Evaluating Cross-Session Prompt Injection in Memory-Persistent AI Agents
+
+- [arXiv 2611.01700](https://arxiv.org/abs/2611.01700) · v2 · [Latest entry](../daily/2026-12-29.md#arxiv-2611.01700)
+- Coverage history: [2026-12-29 (v2, revised)](../daily/2026-12-29.md#arxiv-2611.01700)
+
+Official withdrawal; do not use the withdrawn version as evidence.
+
+## MUSE: Multi-Level Memory with Selective Runtime Injection for Scientific Coding Agents
+
+- [arXiv 2610.38332](https://arxiv.org/abs/2610.38332) · v2 · [Latest entry](../daily/2026-12-29.md#arxiv-2610.38332)
+- Coverage history: [2026-12-29 (v2, revised)](../daily/2026-12-29.md#arxiv-2610.38332)
+
+Expands staged memory gates, transfer and model-specific experiments.
+
+## Capability-Driven Self-Evolution of Agent Memory
+
+- [arXiv 2610.06361](https://arxiv.org/abs/2610.06361) · v2 · [Latest entry](../daily/2026-12-29.md#arxiv-2610.06361)
+- Coverage history: [2026-12-29 (v2, revised)](../daily/2026-12-29.md#arxiv-2610.06361)
+
+Expands capability-specialist maintenance and robustness ablations.
+
+## Make Code as Policy Great Again: Frontier Agents Write, Call, and Evolve Robot Tools
+
+- [arXiv 2609.39018](https://arxiv.org/abs/2609.39018) · v2 · [Latest entry](../daily/2026-12-29.md#arxiv-2609.39018)
+- Coverage history: [2026-12-29 (v2, revised)](../daily/2026-12-29.md#arxiv-2609.39018)
+
+Expands RoboDojo/URAI evaluation with reusable tool acceptance and 15 additional tasks.
+
+## TraceFlow: Guiding Frozen Flow-Matching Robot Policies with Success and Failure Traces
+
+- [arXiv 2609.20646](https://arxiv.org/abs/2609.20646) · v3 · [Latest entry](../daily/2026-12-29.md#arxiv-2609.20646)
+- Coverage history: [2026-12-29 (v3, revised)](../daily/2026-12-29.md#arxiv-2609.20646)
+
+Adds paired OptimusVLA comparison with history admission variants and fixed checkpoints.
+
+## HINT: Efficient Agent-Policy Coordination with Grounded Intent Steering for Robotic Manipulation
+
+- [arXiv 2609.02653](https://arxiv.org/abs/2609.02653) · v5 · [Latest entry](../daily/2026-12-29.md#arxiv-2609.02653)
+- Coverage history: [2026-12-22 (v4, revised)](../daily/2026-12-22.md#arxiv-2609.02653) · [2026-12-29 (v5, revised)](../daily/2026-12-29.md#arxiv-2609.02653)
+
+Clarifies first-error attribution in HINT reasoning/motor failure analysis.
+
+## AttriMem: Attribution-Guided Process Feedback for Agent Memory Construction
+
+- [arXiv 2607.21106](https://arxiv.org/abs/2607.21106) · v4 · [Latest entry](../daily/2026-12-29.md#arxiv-2607.21106)
+- Coverage history: [2026-12-29 (v4, revised)](../daily/2026-12-29.md#arxiv-2607.21106)
+
+Revises attribution reward setup, dataset splits and controlled memory builder comparisons.
+
+## Contract-Grounded Behavior Tree Synthesis via Coding Agents
+
+- [arXiv 2607.12220](https://arxiv.org/abs/2607.12220) · v2 · [Latest entry](../daily/2026-12-29.md#arxiv-2607.12220)
+- Coverage history: [2026-12-29 (v2, revised)](../daily/2026-12-29.md#arxiv-2607.12220)
+
+Expands contract-grounded behavior-tree ablation and deployment comparison.
+
+## Retrieve-then-Steer: Online Success Memory for Test-Time Adaptation of Generative VLAs
+
+- [arXiv 2605.10094](https://arxiv.org/abs/2605.10094) · v3 · [Latest entry](../daily/2026-12-29.md#arxiv-2605.10094)
+- Coverage history: [2026-12-29 (v3, revised)](../daily/2026-12-29.md#arxiv-2605.10094)
+
+Updates persistent-deployment setting and adds/elevates comparison and limitation detail.
+
+## HIMM: Human-Inspired Long-Term Memory Modeling for Embodied Exploration and Question Answering
+
+- [arXiv 2602.15513](https://arxiv.org/abs/2602.15513) · v3 · [Latest entry](../daily/2026-12-29.md#arxiv-2602.15513)
+- Coverage history: [2026-12-29 (v3, revised)](../daily/2026-12-29.md#arxiv-2602.15513)
+
+Adds a real-world exploration section with Unitree Go2 and RGB-D.
+
+## STAR: Learning Diverse Robot Skill Abstractions through Rotation-Augmented Vector Quantization
+
+- [arXiv 2506.03863](https://arxiv.org/abs/2506.03863) · v4 · [Latest entry](../daily/2026-12-29.md#arxiv-2506.03863)
+- Coverage history: [2026-12-29 (v4, revised)](../daily/2026-12-29.md#arxiv-2506.03863)
+
+Clarifies how the codebook training loss is calculated and corrects reported values.
 
 ## ProDigi: Towards Generalized Dexterous Manipulation with Agentic Policies
 
@@ -612,13 +990,6 @@ v4 expands the humanoid harness's review and reference-execution framework and r
 - Coverage history: [2026-12-22 (v2, revised)](../daily/2026-12-22.md#arxiv-2609.39794)
 
 v2 substantially reorganizes explicit skill memory and cross-domain Bridge-and-Adapt evaluation.
-
-## HINT: Efficient Agent-Policy Coordination with Grounded Intent Steering for Robotic Manipulation
-
-- [arXiv 2609.02653](https://arxiv.org/abs/2609.02653) · v4 · [Latest entry](../daily/2026-12-22.md#arxiv-2609.02653)
-- Coverage history: [2026-12-22 (v4, revised)](../daily/2026-12-22.md#arxiv-2609.02653)
-
-v4 substantially revises HINT into slow-fast intent management and grounded steering with event-driven monitoring.
 
 ## AuroRUA: Training VLMs into Open-Source Robot-Use Agents with Reflective Fine-Tuning
 
@@ -2902,13 +3273,6 @@ EvoDisco learns when and how to compress, refine, bridge or reframe memories, us
 
 SkillBuffBench crosses no skill, curated skill and automatic library discovery with memory, model and harness under paired tasks.
 
-## DeltaHarness: Self-Evolving Harnesses for Resource-Adaptive Tool Execution
-
-- [arXiv 2611.21688](https://arxiv.org/abs/2611.21688) · v1 · [Latest entry](../daily/2026-11-18.md#arxiv-2611.21688)
-- Coverage history: [2026-11-18 (v1, new)](../daily/2026-11-18.md#arxiv-2611.21688)
-
-DeltaHarness updates dispatch, execution plans and future probes from cold-start measurements, with a separate confirmation panel controlling replacement.
-
 ## AdaRSI: On-Demand Recursive Self-Improvement for Embodied Agents
 
 - [arXiv 2610.20474](https://arxiv.org/abs/2610.20474) · v2 · [Latest entry](../daily/2026-11-18.md#arxiv-2610.20474)
@@ -3041,13 +3405,6 @@ Routes between a frozen VLA and independently RL-trained stage-specific policies
 - Coverage history: [2026-11-17 (v1, new)](../daily/2026-11-17.md#arxiv-2611.19287)
 
 Parallelizes short navigation action prefixes and adapts their execution length using the score margin.
-
-## HospitalBench: Diagnosing Where and Why Embodied Agents Fail on Long Hospital Task Chains
-
-- [arXiv 2611.19274](https://arxiv.org/abs/2611.19274) · v1 · [Latest entry](../daily/2026-11-17.md#arxiv-2611.19274)
-- Coverage history: [2026-11-17 (v1, new)](../daily/2026-11-17.md#arxiv-2611.19274)
-
-Provides causally linked hospital task chains with diagnostics for failure stage, recovery and pose drift.
 
 ## Can an Agent Rethink What It Knows? Selective Scene Memory Updates in a Changing World
 
@@ -5610,13 +5967,6 @@ SARAM reuses old LoRA adapters, sparsely allocates new ones, and penalizes redun
 - Coverage history: [2026-10-20 (v1, new)](../daily/2026-10-20.md#arxiv-2610.24767)
 
 RGB-D, poses, and human dialogue are written to memory for instance navigation and question answering across 142 episodes, 27 scanned scenes, and nine memory representations. The diagnostic separates grounding, retrieval, and action localization.
-
-## Self-Improving Video-to-Action Models
-
-- [arXiv 2610.24177](https://arxiv.org/abs/2610.24177) · v1 · [Latest entry](../daily/2026-10-20.md#arxiv-2610.24177)
-- Coverage history: [2026-10-20 (v1, new)](../daily/2026-10-20.md#arxiv-2610.24177)
-
-A video planner proposes goal videos, and a video-to-action model generates video/action training pairs through its own interactions and improves iteratively.
 
 ## Beyond Success Rate: Interventional Evaluation of Memory in Vision-Language-Action Systems
 

@@ -2,7 +2,154 @@
 
 [English](manipulation-transfer.md) | [简体中文](manipulation-transfer.zh-CN.md) | [所有主题](README.zh-CN.md)
 
-884 篇独立论文。以下为导航摘要；完整数值、实验限制与代码状态见每日归档。
+904 篇独立论文。以下为导航摘要；完整数值、实验限制与代码状态见每日归档。
+
+## Look Ahead Together, Act Locally: Learning a Shared Predictive Brain for Multi-Robot Manipulation
+
+- [arXiv 2612.45387](https://arxiv.org/abs/2612.45387) · v1 · [最新归档](../daily/2026-12-29.zh-CN.md#arxiv-2612.45387)
+- 收录历史: [2026-12-29 (v1, new)](../daily/2026-12-29.zh-CN.md#arxiv-2612.45387)
+
+共享预测协调与各机器人预训练控制器解耦。
+
+## ABot-Sim 0: From Sim-Ready 3D Assets to Real-World Robotic Manipulation
+
+- [arXiv 2612.45318](https://arxiv.org/abs/2612.45318) · v1 · [最新归档](../daily/2026-12-29.zh-CN.md#arxiv-2612.45318)
+- 收录历史: [2026-12-29 (v1, new)](../daily/2026-12-29.zh-CN.md#arxiv-2612.45318)
+
+构建可复用仿真资产和任务特定示教用于真实操作。
+
+## PACT: Learning Perceptive Humanoid Traversal through Contact and Path Composition
+
+- [arXiv 2612.44993](https://arxiv.org/abs/2612.44993) · v1 · [最新归档](../daily/2026-12-29.zh-CN.md#arxiv-2612.44993)
+- 收录历史: [2026-12-29 (v1, new)](../daily/2026-12-29.zh-CN.md#arxiv-2612.44993)
+
+组合接触序列与根路径，生成供RL使用的人形运动参考。
+
+## RoboFlywheel: Towards a Data-Centric Foundation for Embodied AI
+
+- [arXiv 2612.44705](https://arxiv.org/abs/2612.44705) · v1 · [最新归档](../daily/2026-12-29.zh-CN.md#arxiv-2612.44705)
+- 收录历史: [2026-12-29 (v1, new)](../daily/2026-12-29.zh-CN.md#arxiv-2612.44705)
+
+汇集多源具身数据与标准化处理，支持受控数据选择研究。
+
+## HapCap: Correcting the Haptic Knowledge of a Vision-Language Model with a Few Human Haptic Attribute Ratings
+
+- [arXiv 2612.44630](https://arxiv.org/abs/2612.44630) · v1 · [最新归档](../daily/2026-12-29.zh-CN.md#arxiv-2612.44630)
+- 收录历史: [2026-12-29 (v1, new)](../daily/2026-12-29.zh-CN.md#arxiv-2612.44630)
+
+融合冻结时间序列编码器和VLM预测人类触觉评分及理由。
+
+## DM1-Flash: Towards Dexterous Intelligence
+
+- [arXiv 2612.44337](https://arxiv.org/abs/2612.44337) · v1 · [最新归档](../daily/2026-12-29.zh-CN.md#arxiv-2612.44337)
+- 收录历史: [2026-12-29 (v1, new)](../daily/2026-12-29.zh-CN.md#arxiv-2612.44337)
+
+大规模预训练中对齐推理、连续运动与统一动作表征。
+
+## Unifying Fingertip Motion and Joint Posture for Dexterous Hand Retargeting
+
+- [arXiv 2612.44305](https://arxiv.org/abs/2612.44305) · v1 · [最新归档](../daily/2026-12-29.zh-CN.md#arxiv-2612.44305)
+- 收录历史: [2026-12-29 (v1, new)](../daily/2026-12-29.zh-CN.md#arxiv-2612.44305)
+
+利用归一化关节语义与指尖几何进行手部运动重定向。
+
+## Paidex: Dense Interaction Caption is All You Need
+
+- [arXiv 2612.44304](https://arxiv.org/abs/2612.44304) · v1 · [最新归档](../daily/2026-12-29.zh-CN.md#arxiv-2612.44304)
+- 收录历史: [2026-12-29 (v1, new)](../daily/2026-12-29.zh-CN.md#arxiv-2612.44304)
+
+利用与第一视角手轨迹对齐的稠密交互描述预训练VLA。
+
+## Human-Guided Local Robotic Polishing via Joint Motion-Force Representation and Force-Conditioned Imitation Learning
+
+- [arXiv 2612.44221](https://arxiv.org/abs/2612.44221) · v1 · [最新归档](../daily/2026-12-29.zh-CN.md#arxiv-2612.44221)
+- 收录历史: [2026-12-29 (v1, new)](../daily/2026-12-29.zh-CN.md#arxiv-2612.44221)
+
+从人类抛光示教学习联合运动与力序列。
+
+## EgoTUI: Egocentric Tactile Universal Interface from Human to Humanoid
+
+- [arXiv 2612.44148](https://arxiv.org/abs/2612.44148) · v1 · [最新归档](../daily/2026-12-29.zh-CN.md#arxiv-2612.44148)
+- 收录历史: [2026-12-29 (v1, new)](../daily/2026-12-29.zh-CN.md#arxiv-2612.44148)
+
+对齐人类及人形接口的第一视角视觉、稠密触觉和已验证手部轨迹。
+
+## Where to Stand for Manipulation: Affordance Prediction and Feasibility-Guided Standing Refinement for Last-Meter Mobile Manipulation
+
+- [arXiv 2612.44096](https://arxiv.org/abs/2612.44096) · v1 · [最新归档](../daily/2026-12-29.zh-CN.md#arxiv-2612.44096)
+- 收录历史: [2026-12-29 (v1, new)](../daily/2026-12-29.zh-CN.md#arxiv-2612.44096)
+
+预测操作就绪的站位可供性并依据下游可行性优化位姿。
+
+## TurnMimic: Preserving Hand Trajectories During Humanoid Turns
+
+- [arXiv 2612.43292](https://arxiv.org/abs/2612.43292) · v1 · [最新归档](../daily/2026-12-29.zh-CN.md#arxiv-2612.43292)
+- 收录历史: [2026-12-29 (v1, new)](../daily/2026-12-29.zh-CN.md#arxiv-2612.43292)
+
+编辑人形转身轨迹以保持原手部位姿。
+
+## Giving LLM Agents a Body: Zero-Shot Whole-Body Operation of Humanoid Robots
+
+- [arXiv 2612.43096](https://arxiv.org/abs/2612.43096) · v1 · [最新归档](../daily/2026-12-29.zh-CN.md#arxiv-2612.43096)
+- 收录历史: [2026-12-29 (v1, new)](../daily/2026-12-29.zh-CN.md#arxiv-2612.43096)
+
+通过Agent2Body将语言代理接入全身命令、感知与运动回执。
+
+## TACER: Verified 3D Tabletop Scene Generation for Simulation and Interaction
+
+- [arXiv 2612.42928](https://arxiv.org/abs/2612.42928) · v1 · [最新归档](../daily/2026-12-29.zh-CN.md#arxiv-2612.42928)
+- 收录历史: [2026-12-29 (v1, new)](../daily/2026-12-29.zh-CN.md#arxiv-2612.42928)
+
+构造可执行桌面资产和场景，验证反馈引导修正。
+
+## MELT: Multiscale Point Tokens for Zero-Shot Sim-to-Real Pick-and-Place
+
+- [arXiv 2612.42819](https://arxiv.org/abs/2612.42819) · v1 · [最新归档](../daily/2026-12-29.zh-CN.md#arxiv-2612.42819)
+- 收录历史: [2026-12-29 (v1, new)](../daily/2026-12-29.zh-CN.md#arxiv-2612.42819)
+
+融合多尺度点标记，完全仿真训练循环放置控制。
+
+## POINSOT: A Five-Point View of Simulation-Only Training for Humanoid Loco-Manipulation
+
+- [arXiv 2612.42774](https://arxiv.org/abs/2612.42774) · v1 · [最新归档](../daily/2026-12-29.zh-CN.md#arxiv-2612.42774)
+- 收录历史: [2026-12-29 (v1, new)](../daily/2026-12-29.zh-CN.md#arxiv-2612.42774)
+
+提供五点显式接口，将VLA连接到完全仿真训练的冻结全身跟踪器。
+
+## RoboTisan: Robotic English-Wheel Forming with Vision-Language Planning and Online Adaptation
+
+- [arXiv 2612.42508](https://arxiv.org/abs/2612.42508) · v1 · [最新归档](../daily/2026-12-29.zh-CN.md#arxiv-2612.42508)
+- 收录历史: [2026-12-29 (v1, new)](../daily/2026-12-29.zh-CN.md#arxiv-2612.42508)
+
+视觉语言规划结合在线物理适应进行板材成形。
+
+## AtomBFM: A Humanoid Behavior Foundation Model with Composable and Extensible Control Atoms
+
+- [arXiv 2612.42238](https://arxiv.org/abs/2612.42238) · v1 · [最新归档](../daily/2026-12-29.zh-CN.md#arxiv-2612.42238)
+- 收录历史: [2026-12-29 (v1, new)](../daily/2026-12-29.zh-CN.md#arxiv-2612.42238)
+
+通过学习控制原子组合和扩展精准全身控制目标。
+
+## Coordinated Articulated Object Loco-Manipulation with Terrain-Aware Reinforcement Learning
+
+- [arXiv 2612.42070](https://arxiv.org/abs/2612.42070) · v1 · [最新归档](../daily/2026-12-29.zh-CN.md#arxiv-2612.42070)
+- 收录历史: [2026-12-29 (v1, new)](../daily/2026-12-29.zh-CN.md#arxiv-2612.42070)
+
+协调地形感知底盘与柔顺机械臂控制操作关节物体。
+
+## CLARiM: Closed-Loop Active Perception for Relational Grounding in Mobile Manipulation
+
+- [arXiv 2612.42007](https://arxiv.org/abs/2612.42007) · v1 · [最新归档](../daily/2026-12-29.zh-CN.md#arxiv-2612.42007)
+- 收录历史: [2026-12-29 (v1, new)](../daily/2026-12-29.zh-CN.md#arxiv-2612.42007)
+
+主动感知结合失败历史回溯关系定位并重规划视角。
+
+## WareVerse: From Seeing to Interacting via Digital Twin Refinement for Warehouse Humanoids
+
+- [arXiv 2612.41737](https://arxiv.org/abs/2612.41737) · v1 · [最新归档](../daily/2026-12-29.zh-CN.md#arxiv-2612.41737)
+- 收录历史: [2026-12-29 (v1, new)](../daily/2026-12-29.zh-CN.md#arxiv-2612.41737)
+
+通过稀疏交互修正仓库数字孪生的接触物理。
 
 ## PPATO: Whole-Body Trajectory Optimization with a Tracking-Policy Prior for Humanoid-Object Interaction
 
@@ -311,13 +458,6 @@ EgoWhale 并行执行第一视角至机器人数据合成。
 - 收录历史: [2026-12-22 (v1, new)](../daily/2026-12-22.zh-CN.md#arxiv-2612.34555)
 
 MirrorMan 将单目模仿与人形跟踪器反馈结合。
-
-## Demo2Eval: From a Single Demonstration to Faithful Real-World Robot Policy Evaluation
-
-- [arXiv 2612.33436](https://arxiv.org/abs/2612.33436) · v1 · [最新归档](../daily/2026-12-22.zh-CN.md#arxiv-2612.33436)
-- 收录历史: [2026-12-22 (v1, new)](../daily/2026-12-22.zh-CN.md#arxiv-2612.33436)
-
-Demo2Eval 从一条实体示教重建评估环境和执行动力学。
 
 ## RITE: Reference Interrupts for Time-Critical Evasion in Humanoids
 

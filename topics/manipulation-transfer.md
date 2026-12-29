@@ -2,7 +2,154 @@
 
 [English](manipulation-transfer.md) | [简体中文](manipulation-transfer.zh-CN.md) | [All topics](README.md)
 
-884 unique papers. These are navigation summaries; consult the daily entries for full metrics, caveats, and code status.
+904 unique papers. These are navigation summaries; consult the daily entries for full metrics, caveats, and code status.
+
+## Look Ahead Together, Act Locally: Learning a Shared Predictive Brain for Multi-Robot Manipulation
+
+- [arXiv 2612.45387](https://arxiv.org/abs/2612.45387) · v1 · [Latest entry](../daily/2026-12-29.md#arxiv-2612.45387)
+- Coverage history: [2026-12-29 (v1, new)](../daily/2026-12-29.md#arxiv-2612.45387)
+
+Separates shared predictive coordination from independent per-robot pretrained controllers.
+
+## ABot-Sim 0: From Sim-Ready 3D Assets to Real-World Robotic Manipulation
+
+- [arXiv 2612.45318](https://arxiv.org/abs/2612.45318) · v1 · [Latest entry](../daily/2026-12-29.md#arxiv-2612.45318)
+- Coverage history: [2026-12-29 (v1, new)](../daily/2026-12-29.md#arxiv-2612.45318)
+
+Builds reusable simulation assets and task-specific demonstrations for real manipulation.
+
+## PACT: Learning Perceptive Humanoid Traversal through Contact and Path Composition
+
+- [arXiv 2612.44993](https://arxiv.org/abs/2612.44993) · v1 · [Latest entry](../daily/2026-12-29.md#arxiv-2612.44993)
+- Coverage history: [2026-12-29 (v1, new)](../daily/2026-12-29.md#arxiv-2612.44993)
+
+Composes contact sequences and root paths to generate humanoid motion references for RL.
+
+## RoboFlywheel: Towards a Data-Centric Foundation for Embodied AI
+
+- [arXiv 2612.44705](https://arxiv.org/abs/2612.44705) · v1 · [Latest entry](../daily/2026-12-29.md#arxiv-2612.44705)
+- Coverage history: [2026-12-29 (v1, new)](../daily/2026-12-29.md#arxiv-2612.44705)
+
+Aggregates diverse embodied data and standardized processing for controlled data-choice studies.
+
+## HapCap: Correcting the Haptic Knowledge of a Vision-Language Model with a Few Human Haptic Attribute Ratings
+
+- [arXiv 2612.44630](https://arxiv.org/abs/2612.44630) · v1 · [Latest entry](../daily/2026-12-29.md#arxiv-2612.44630)
+- Coverage history: [2026-12-29 (v1, new)](../daily/2026-12-29.md#arxiv-2612.44630)
+
+Combines frozen time-series encoder and VLM to estimate human haptic ratings and rationales.
+
+## DM1-Flash: Towards Dexterous Intelligence
+
+- [arXiv 2612.44337](https://arxiv.org/abs/2612.44337) · v1 · [Latest entry](../daily/2026-12-29.md#arxiv-2612.44337)
+- Coverage history: [2026-12-29 (v1, new)](../daily/2026-12-29.md#arxiv-2612.44337)
+
+Aligns reasoning, continuous motions and a unified action representation in large-scale pretraining.
+
+## Unifying Fingertip Motion and Joint Posture for Dexterous Hand Retargeting
+
+- [arXiv 2612.44305](https://arxiv.org/abs/2612.44305) · v1 · [Latest entry](../daily/2026-12-29.md#arxiv-2612.44305)
+- Coverage history: [2026-12-29 (v1, new)](../daily/2026-12-29.md#arxiv-2612.44305)
+
+Retargets hand motion via normalized joint semantics plus fingertip geometry.
+
+## Paidex: Dense Interaction Caption is All You Need
+
+- [arXiv 2612.44304](https://arxiv.org/abs/2612.44304) · v1 · [Latest entry](../daily/2026-12-29.md#arxiv-2612.44304)
+- Coverage history: [2026-12-29 (v1, new)](../daily/2026-12-29.md#arxiv-2612.44304)
+
+Pretrains VLA using dense interaction captions aligned to egocentric hand trajectories.
+
+## Human-Guided Local Robotic Polishing via Joint Motion-Force Representation and Force-Conditioned Imitation Learning
+
+- [arXiv 2612.44221](https://arxiv.org/abs/2612.44221) · v1 · [Latest entry](../daily/2026-12-29.md#arxiv-2612.44221)
+- Coverage history: [2026-12-29 (v1, new)](../daily/2026-12-29.md#arxiv-2612.44221)
+
+Learns joint motion-force sequences from human polishing demonstrations.
+
+## EgoTUI: Egocentric Tactile Universal Interface from Human to Humanoid
+
+- [arXiv 2612.44148](https://arxiv.org/abs/2612.44148) · v1 · [Latest entry](../daily/2026-12-29.md#arxiv-2612.44148)
+- Coverage history: [2026-12-29 (v1, new)](../daily/2026-12-29.md#arxiv-2612.44148)
+
+Collects aligned egocentric vision, dense touch and verified hand trajectories across human and humanoid interfaces.
+
+## Where to Stand for Manipulation: Affordance Prediction and Feasibility-Guided Standing Refinement for Last-Meter Mobile Manipulation
+
+- [arXiv 2612.44096](https://arxiv.org/abs/2612.44096) · v1 · [Latest entry](../daily/2026-12-29.md#arxiv-2612.44096)
+- Coverage history: [2026-12-29 (v1, new)](../daily/2026-12-29.md#arxiv-2612.44096)
+
+Predicts manipulation-ready standing affordances and refines poses for downstream feasibility.
+
+## TurnMimic: Preserving Hand Trajectories During Humanoid Turns
+
+- [arXiv 2612.43292](https://arxiv.org/abs/2612.43292) · v1 · [Latest entry](../daily/2026-12-29.md#arxiv-2612.43292)
+- Coverage history: [2026-12-29 (v1, new)](../daily/2026-12-29.md#arxiv-2612.43292)
+
+Edits humanoid turning trajectories to preserve preexisting hand poses.
+
+## Giving LLM Agents a Body: Zero-Shot Whole-Body Operation of Humanoid Robots
+
+- [arXiv 2612.43096](https://arxiv.org/abs/2612.43096) · v1 · [Latest entry](../daily/2026-12-29.md#arxiv-2612.43096)
+- Coverage history: [2026-12-29 (v1, new)](../daily/2026-12-29.md#arxiv-2612.43096)
+
+Connects language agents directly to whole-body commands, perception and motion receipts via Agent2Body.
+
+## TACER: Verified 3D Tabletop Scene Generation for Simulation and Interaction
+
+- [arXiv 2612.42928](https://arxiv.org/abs/2612.42928) · v1 · [Latest entry](../daily/2026-12-29.md#arxiv-2612.42928)
+- Coverage history: [2026-12-29 (v1, new)](../daily/2026-12-29.md#arxiv-2612.42928)
+
+Constructs executable tabletop assets and scenes with verification-guided refinement.
+
+## MELT: Multiscale Point Tokens for Zero-Shot Sim-to-Real Pick-and-Place
+
+- [arXiv 2612.42819](https://arxiv.org/abs/2612.42819) · v1 · [Latest entry](../daily/2026-12-29.md#arxiv-2612.42819)
+- Coverage history: [2026-12-29 (v1, new)](../daily/2026-12-29.md#arxiv-2612.42819)
+
+Fuses multiscale point tokens for recurrent placement control trained solely in simulation.
+
+## POINSOT: A Five-Point View of Simulation-Only Training for Humanoid Loco-Manipulation
+
+- [arXiv 2612.42774](https://arxiv.org/abs/2612.42774) · v1 · [Latest entry](../daily/2026-12-29.md#arxiv-2612.42774)
+- Coverage history: [2026-12-29 (v1, new)](../daily/2026-12-29.md#arxiv-2612.42774)
+
+Provides a five-point explicit interface from VLA to frozen humanoid tracker trained entirely in simulation.
+
+## RoboTisan: Robotic English-Wheel Forming with Vision-Language Planning and Online Adaptation
+
+- [arXiv 2612.42508](https://arxiv.org/abs/2612.42508) · v1 · [Latest entry](../daily/2026-12-29.md#arxiv-2612.42508)
+- Coverage history: [2026-12-29 (v1, new)](../daily/2026-12-29.md#arxiv-2612.42508)
+
+Combines vision-language planning with online physical adaptation for sheet forming.
+
+## AtomBFM: A Humanoid Behavior Foundation Model with Composable and Extensible Control Atoms
+
+- [arXiv 2612.42238](https://arxiv.org/abs/2612.42238) · v1 · [Latest entry](../daily/2026-12-29.md#arxiv-2612.42238)
+- Coverage history: [2026-12-29 (v1, new)](../daily/2026-12-29.md#arxiv-2612.42238)
+
+Composes and extends precise whole-body control targets through learned control atoms.
+
+## Coordinated Articulated Object Loco-Manipulation with Terrain-Aware Reinforcement Learning
+
+- [arXiv 2612.42070](https://arxiv.org/abs/2612.42070) · v1 · [Latest entry](../daily/2026-12-29.md#arxiv-2612.42070)
+- Coverage history: [2026-12-29 (v1, new)](../daily/2026-12-29.md#arxiv-2612.42070)
+
+Coordinates terrain-aware base and compliant arm control for articulated objects.
+
+## CLARiM: Closed-Loop Active Perception for Relational Grounding in Mobile Manipulation
+
+- [arXiv 2612.42007](https://arxiv.org/abs/2612.42007) · v1 · [Latest entry](../daily/2026-12-29.md#arxiv-2612.42007)
+- Coverage history: [2026-12-29 (v1, new)](../daily/2026-12-29.md#arxiv-2612.42007)
+
+Uses active perception and failure history to backtrack relational grounding and replan views.
+
+## WareVerse: From Seeing to Interacting via Digital Twin Refinement for Warehouse Humanoids
+
+- [arXiv 2612.41737](https://arxiv.org/abs/2612.41737) · v1 · [Latest entry](../daily/2026-12-29.md#arxiv-2612.41737)
+- Coverage history: [2026-12-29 (v1, new)](../daily/2026-12-29.md#arxiv-2612.41737)
+
+Refines warehouse digital twins using sparse interactions to calibrate contact physics.
 
 ## PPATO: Whole-Body Trajectory Optimization with a Tracking-Policy Prior for Humanoid-Object Interaction
 
@@ -311,13 +458,6 @@ A common agent coordinates locomotion and manipulation across simulated wheeled 
 - Coverage history: [2026-12-22 (v1, new)](../daily/2026-12-22.md#arxiv-2612.34555)
 
 MirrorMan integrates monocular imitation with feedback from the humanoid tracker.
-
-## Demo2Eval: From a Single Demonstration to Faithful Real-World Robot Policy Evaluation
-
-- [arXiv 2612.33436](https://arxiv.org/abs/2612.33436) · v1 · [Latest entry](../daily/2026-12-22.md#arxiv-2612.33436)
-- Coverage history: [2026-12-22 (v1, new)](../daily/2026-12-22.md#arxiv-2612.33436)
-
-Demo2Eval reconstructs evaluation environments and execution dynamics from one physical demonstration.
 
 ## RITE: Reference Interrupts for Time-Critical Evasion in Humanoids
 

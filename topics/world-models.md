@@ -2,7 +2,259 @@
 
 [English](world-models.md) | [简体中文](world-models.zh-CN.md) | [All topics](README.md)
 
-793 unique papers. These are navigation summaries; consult the daily entries for full metrics, caveats, and code status.
+827 unique papers. These are navigation summaries; consult the daily entries for full metrics, caveats, and code status.
+
+## Learning Which Experiences to Reuse in World Action Models
+
+- [arXiv 2612.45018](https://arxiv.org/abs/2612.45018) · v1 · [Latest entry](../daily/2026-12-29.md#arxiv-2612.45018)
+- Coverage history: [2026-12-29 (v1, new)](../daily/2026-12-29.md#arxiv-2612.45018)
+
+Retrieves experience by predicted required change rather than appearance and gates its influence on WAM actions.
+
+## Kinvas: Grounding World Action Models with Kinematic Canvases
+
+- [arXiv 2612.44926](https://arxiv.org/abs/2612.44926) · v1 · [Latest entry](../daily/2026-12-29.md#arxiv-2612.44926)
+- Coverage history: [2026-12-29 (v1, new)](../daily/2026-12-29.md#arxiv-2612.44926)
+
+Renders kinematic canvases from robot geometry and camera rays, jointly predicts them in WAM with future observations.
+
+## Inverse Forcing for World Action Modeling
+
+- [arXiv 2612.44619](https://arxiv.org/abs/2612.44619) · v1 · [Latest entry](../daily/2026-12-29.md#arxiv-2612.44619)
+- Coverage history: [2026-12-29 (v1, new)](../daily/2026-12-29.md#arxiv-2612.44619)
+
+Trains WAM to reconstruct current observations from predicted actions and future observations.
+
+## CodeWM-RL: Training a Small Language Model to Write Executable World Models from Verifier Feedback
+
+- [arXiv 2612.44518](https://arxiv.org/abs/2612.44518) · v1 · [Latest entry](../daily/2026-12-29.md#arxiv-2612.44518)
+- Coverage history: [2026-12-29 (v1, new)](../daily/2026-12-29.md#arxiv-2612.44518)
+
+Trains small code model to synthesize executable worlds with verifier feedback and interaction coverage.
+
+## Hi-AM: Efficient World-Action Modeling for Humanoid Loco-Manipulation
+
+- [arXiv 2612.44425](https://arxiv.org/abs/2612.44425) · v1 · [Latest entry](../daily/2026-12-29.md#arxiv-2612.44425)
+- Coverage history: [2026-12-29 (v1, new)](../daily/2026-12-29.md#arxiv-2612.44425)
+
+Predicts frozen semantic visual features instead of video VAE latents, with asymmetric backbone and action expert.
+
+## Mochi 2: Scaling Next-Frame Prediction for Generalist Robot Intelligence
+
+- [arXiv 2612.44398](https://arxiv.org/abs/2612.44398) · v1 · [Latest entry](../daily/2026-12-29.md#arxiv-2612.44398)
+- Coverage history: [2026-12-29 (v1, new)](../daily/2026-12-29.md#arxiv-2612.44398)
+
+Scales causal next-frame prediction in a sparse MoE for simulation and zero-shot control.
+
+## Gamma-Zero ($γ_0$): A Coarse-to-Fine World-Action Model for Humanoid Loco-Manipulation
+
+- [arXiv 2612.44265](https://arxiv.org/abs/2612.44265) · v1 · [Latest entry](../daily/2026-12-29.md#arxiv-2612.44265)
+- Coverage history: [2026-12-29 (v1, new)](../daily/2026-12-29.md#arxiv-2612.44265)
+
+Separates coarse hand-object interaction and fine whole-body motions in humanoid WAM.
+
+## Harnessing General Foundation Models as World Models
+
+- [arXiv 2612.44233](https://arxiv.org/abs/2612.44233) · v1 · [Latest entry](../daily/2026-12-29.md#arxiv-2612.44233)
+- Coverage history: [2026-12-29 (v1, new)](../daily/2026-12-29.md#arxiv-2612.44233)
+
+Selects a program, frozen foundation model or blend for prediction based on prior errors and rules, tests new library proposals.
+
+## RIVE: Can Image Editors Learn to Act Across Worlds?
+
+- [arXiv 2612.43755](https://arxiv.org/abs/2612.43755) · v1 · [Latest entry](../daily/2026-12-29.md#arxiv-2612.43755)
+- Coverage history: [2026-12-29 (v1, new)](../daily/2026-12-29.md#arxiv-2612.43755)
+
+Uses frozen image-editor features and decomposed instructions to select objects and act.
+
+## One Trajectory, Many Worlds: Scaling Robot Video-Action Data with Quality-Aware Generative Re-Rendering
+
+- [arXiv 2612.43752](https://arxiv.org/abs/2612.43752) · v1 · [Latest entry](../daily/2026-12-29.md#arxiv-2612.43752)
+- Coverage history: [2026-12-29 (v1, new)](../daily/2026-12-29.md#arxiv-2612.43752)
+
+Screens generatively rerendered videos for action compatibility before augmenting robot training.
+
+## VILM: Voxel-Indexed Latent Memory for Video World Models
+
+- [arXiv 2612.43557](https://arxiv.org/abs/2612.43557) · v1 · [Latest entry](../daily/2026-12-29.md#arxiv-2612.43557)
+- Coverage history: [2026-12-29 (v1, new)](../daily/2026-12-29.md#arxiv-2612.43557)
+
+Indexes latent visual memory by sparse voxels and source camera geometry for viewpoint revisiting.
+
+## Ananke-WorldModel via Contractive 4D Lorentz Dynamics
+
+- [arXiv 2612.43483](https://arxiv.org/abs/2612.43483) · v1 · [Latest entry](../daily/2026-12-29.md#arxiv-2612.43483)
+- Coverage history: [2026-12-29 (v1, new)](../daily/2026-12-29.md#arxiv-2612.43483)
+
+Represents predictive visual dynamics on contractive Lorentz blocks.
+
+## DexTacMimic: Toward Long-Horizon Dexterous Manipulation via Touch World Modeling
+
+- [arXiv 2612.43260](https://arxiv.org/abs/2612.43260) · v1 · [Latest entry](../daily/2026-12-29.md#arxiv-2612.43260)
+- Coverage history: [2026-12-29 (v1, new)](../daily/2026-12-29.md#arxiv-2612.43260)
+
+Hierarchical touch world modeling carries contact history into subgoal and grasp-stability estimation.
+
+## Fiber-Preserving Calibration of Outcome Distributions in Video World Models
+
+- [arXiv 2612.43185](https://arxiv.org/abs/2612.43185) · v1 · [Latest entry](../daily/2026-12-29.md#arxiv-2612.43185)
+- Coverage history: [2026-12-29 (v1, new)](../daily/2026-12-29.md#arxiv-2612.43185)
+
+Calibrates chance outcome frequencies in video generators while limiting distribution shift within each outcome.
+
+## AnchorWAM: Imagining Key Events for Faster and Reliable Robotic Manipulation
+
+- [arXiv 2612.42918](https://arxiv.org/abs/2612.42918) · v1 · [Latest entry](../daily/2026-12-29.md#arxiv-2612.42918)
+- Coverage history: [2026-12-29 (v1, new)](../daily/2026-12-29.md#arxiv-2612.42918)
+
+Uses key grasp/release events to adapt prediction horizons and motion pace without generating video at inference.
+
+## When Can Local Planning Replace Search in World Models?
+
+- [arXiv 2612.42714](https://arxiv.org/abs/2612.42714) · v1 · [Latest entry](../daily/2026-12-29.md#arxiv-2612.42714)
+- Coverage history: [2026-12-29 (v1, new)](../daily/2026-12-29.md#arxiv-2612.42714)
+
+Studies when forward-only local world-model refinement can replace broad search.
+
+## World Models Beyond Native Encoders: Guiding Perception and Task Readouts with Frozen Dynamics
+
+- [arXiv 2612.42651](https://arxiv.org/abs/2612.42651) · v1 · [Latest entry](../daily/2026-12-29.md#arxiv-2612.42651)
+- Coverage history: [2026-12-29 (v1, new)](../daily/2026-12-29.md#arxiv-2612.42651)
+
+Maps new visual encoders into frozen world-model dynamics via shared-image ridge alignment.
+
+## Tunnel Room: Probing What JEPA World Models Preserve
+
+- [arXiv 2612.42557](https://arxiv.org/abs/2612.42557) · v1 · [Latest entry](../daily/2026-12-29.md#arxiv-2612.42557)
+- Coverage history: [2026-12-29 (v1, new)](../daily/2026-12-29.md#arxiv-2612.42557)
+
+Probes whether JEPA features preserve small cues that determine tunnel destination.
+
+## Rank-JEPA: Relative Action Scoring with Latent Prediction Differences
+
+- [arXiv 2612.42507](https://arxiv.org/abs/2612.42507) · v1 · [Latest entry](../daily/2026-12-29.md#arxiv-2612.42507)
+- Coverage history: [2026-12-29 (v1, new)](../daily/2026-12-29.md#arxiv-2612.42507)
+
+Ranks candidate actions from latent prediction differences rather than absolute goal distance.
+
+## Code2World2Action: Code-Guided World Action Models
+
+- [arXiv 2612.42338](https://arxiv.org/abs/2612.42338) · v1 · [Latest entry](../daily/2026-12-29.md#arxiv-2612.42338)
+- Coverage history: [2026-12-29 (v1, new)](../daily/2026-12-29.md#arxiv-2612.42338)
+
+Uses code-generated digital-twin motion videos as conditioning for learned WAM control.
+
+## Teaching World Action Models to Put the Future into Words
+
+- [arXiv 2612.42047](https://arxiv.org/abs/2612.42047) · v1 · [Latest entry](../daily/2026-12-29.md#arxiv-2612.42047)
+- Coverage history: [2026-12-29 (v1, new)](../daily/2026-12-29.md#arxiv-2612.42047)
+
+Predicts future descriptions as text alongside or instead of video in a WAM.
+
+## ProxyAnything: Scalable Video-to-Proxy Synthesis for Code World Models
+
+- [arXiv 2612.42000](https://arxiv.org/abs/2612.42000) · v1 · [Latest entry](../daily/2026-12-29.md#arxiv-2612.42000)
+- Coverage history: [2026-12-29 (v1, new)](../daily/2026-12-29.md#arxiv-2612.42000)
+
+Learns video rendering from code-compatible low-poly geometry proxies inferred from real footage.
+
+## DexWAR: Reliable Dexterous Manipulation via World Model-Guided Action Refinement
+
+- [arXiv 2612.41909](https://arxiv.org/abs/2612.41909) · v1 · [Latest entry](../daily/2026-12-29.md#arxiv-2612.41909)
+- Coverage history: [2026-12-29 (v1, new)](../daily/2026-12-29.md#arxiv-2612.41909)
+
+Refines dexterous actions with contact-sensitive world modeling while holding the base policy fixed.
+
+## 3DProgramWorld: Learning Programmatic World Models for Dense 3D Dynamics
+
+- [arXiv 2612.41623](https://arxiv.org/abs/2612.41623) · v1 · [Latest entry](../daily/2026-12-29.md#arxiv-2612.41623)
+- Coverage history: [2026-12-29 (v1, new)](../daily/2026-12-29.md#arxiv-2612.41623)
+
+Learns executable 3D dynamics programs rather than implicit neural predictors.
+
+## Back to State: Explicit Physical State World Models for Continuous Control
+
+- [arXiv 2612.41525](https://arxiv.org/abs/2612.41525) · v1 · [Latest entry](../daily/2026-12-29.md#arxiv-2612.41525)
+- Coverage history: [2026-12-29 (v1, new)](../daily/2026-12-29.md#arxiv-2612.41525)
+
+Learns explicit physical state world models for constraint-aware control and analytical objectives.
+
+## ORIGIN-0: Embracing Action-Centric Physical AI Pretraining
+
+- [arXiv 2612.40796](https://arxiv.org/abs/2612.40796) · v2 · [Latest entry](../daily/2026-12-29.md#arxiv-2612.40796)
+- Coverage history: [2026-12-25 (v1, new)](../daily/2026-12-25.md#arxiv-2612.40796) · [2026-12-29 (v2, revised)](../daily/2026-12-29.md#arxiv-2612.40796)
+
+Updates comparative tables and new detailed capability breakdown for action-centric pretrained policy.
+
+## WorldRUA: Zero-Shot Robot-Use Agents with a Built-in World Model
+
+- [arXiv 2612.38306](https://arxiv.org/abs/2612.38306) · v2 · [Latest entry](../daily/2026-12-29.md#arxiv-2612.38306)
+- Coverage history: [2026-12-24 (v1, new)](../daily/2026-12-24.md#arxiv-2612.38306) · [2026-12-29 (v2, revised)](../daily/2026-12-29.md#arxiv-2612.38306)
+
+Replaces overbroad contact/clearance interpretation with explicit logged subset and grasp counts.
+
+## From Imagining Questions to Imagining Tools: Building Executable World Models for Simulation Question Answering
+
+- [arXiv 2612.35255](https://arxiv.org/abs/2612.35255) · v3 · [Latest entry](../daily/2026-12-29.md#arxiv-2612.35255)
+- Coverage history: [2026-12-29 (v3, revised)](../daily/2026-12-29.md#arxiv-2612.35255)
+
+Expands distinction between imagined questions and new executable tools under fixed acquisition budgets.
+
+## Just-in-Time Worlds: An Agentic World Model That Grows Where You Go
+
+- [arXiv 2612.22951](https://arxiv.org/abs/2612.22951) · v2 · [Latest entry](../daily/2026-12-29.md#arxiv-2612.22951)
+- Coverage history: [2026-12-29 (v2, revised)](../daily/2026-12-29.md#arxiv-2612.22951)
+
+Clarifies paired layout generation tests, exclusions and latency denominator.
+
+## Physical Words: A Vocabulary for Structuring Latent Reasoning in Robot Manipulation
+
+- [arXiv 2610.26854](https://arxiv.org/abs/2610.26854) · v4 · [Latest entry](../daily/2026-12-29.md#arxiv-2610.26854)
+- Coverage history: [2026-12-29 (v4, revised)](../daily/2026-12-29.md#arxiv-2610.26854)
+
+Adds within-word representation controls and deployment runtime optimization details.
+
+## Self-Improving Video-to-Action Models
+
+- [arXiv 2610.24177](https://arxiv.org/abs/2610.24177) · v2 · [Latest entry](../daily/2026-12-29.md#arxiv-2610.24177)
+- Coverage history: [2026-10-20 (v1, new)](../daily/2026-10-20.md#arxiv-2610.24177) · [2026-12-29 (v2, revised)](../daily/2026-12-29.md#arxiv-2610.24177)
+
+Adds video-likelihood rewards, implementation details and hardware throughput tables.
+
+## D-JEPA: A Decision-Aligned Latent World Model
+
+- [arXiv 2609.24749](https://arxiv.org/abs/2609.24749) · v2 · [Latest entry](../daily/2026-12-29.md#arxiv-2609.24749)
+- Coverage history: [2026-12-29 (v2, revised)](../daily/2026-12-29.md#arxiv-2609.24749)
+
+Adds complementary predictive adaptation and representation-lifting comparisons.
+
+## VisualPatchWorld: Code LLMs as Hypothesis Generators for Executable World Models
+
+- [arXiv 2607.25236](https://arxiv.org/abs/2607.25236) · v3 · [Latest entry](../daily/2026-12-29.md#arxiv-2607.25236)
+- Coverage history: [2026-12-29 (v3, revised)](../daily/2026-12-29.md#arxiv-2607.25236)
+
+Expands program-family induction and structural repair discussion including failure in contact dynamics.
+
+## ImageWAM: Do World Action Models Really Need Video Generation, or Just Image Editing?
+
+- [arXiv 2606.19531](https://arxiv.org/abs/2606.19531) · v2 · [Latest entry](../daily/2026-12-29.md#arxiv-2606.19531)
+- Coverage history: [2026-12-29 (v2, revised)](../daily/2026-12-29.md#arxiv-2606.19531)
+
+Corrects GR00T baseline and clarifies unequal physical trial counts.
+
+## Video2Act: A Dual-Rate Video Diffusion Policy with Hierarchical Spatio-Temporal Memory
+
+- [arXiv 2512.03044](https://arxiv.org/abs/2512.03044) · v4 · [Latest entry](../daily/2026-12-29.md#arxiv-2512.03044)
+- Coverage history: [2026-12-29 (v4, revised)](../daily/2026-12-29.md#arxiv-2512.03044)
+
+Reworks memory/policy exposition and restructures RoboTwin per-task evaluation tables.
+
+## H-GAR: A Hierarchical Interaction Framework via Goal-Driven Observation-Action Refinement for Robotic Manipulation
+
+- [arXiv 2511.17079](https://arxiv.org/abs/2511.17079) · v3 · [Latest entry](../daily/2026-12-29.md#arxiv-2511.17079)
+- Coverage history: [2026-12-29 (v3, revised)](../daily/2026-12-29.md#arxiv-2511.17079)
+
+Adds supplementary measured evidence for the previously schematic FVD-success relationship.
 
 ## WAM Beats VLA on Most Tasks in a Controlled Comparison
 
@@ -171,13 +423,6 @@ Speculates on future camera controls during denoising and corrects latents when 
 - Coverage history: [2026-12-24 (v1, new)](../daily/2026-12-24.md#arxiv-2612.38307)
 
 Predicts hidden state evolution as text and edited future frames, then revises memory and generation with inference-time feedback.
-
-## WorldRUA: Zero-Shot Robot-Use Agents with a Built-in World Model
-
-- [arXiv 2612.38306](https://arxiv.org/abs/2612.38306) · v1 · [Latest entry](../daily/2026-12-24.md#arxiv-2612.38306)
-- Coverage history: [2026-12-24 (v1, new)](../daily/2026-12-24.md#arxiv-2612.38306)
-
-A training-free RUA incrementally constructs scene-specific world models, rehearses programs before physical dispatch and actively observes uncertain contact geometry.
 
 ## WAM-Guard: Three Weak Signals Make a Stronger Failure Monitor for World Action Models
 
@@ -5533,13 +5778,6 @@ The benchmark evaluates 17 policies, including VLAs and WAMs, using 22 static pe
 - Coverage history: [2026-10-20 (v1, new)](../daily/2026-10-20.md#arxiv-2610.24579)
 
 Forty LIBERO tasks receive three trajectory types at three speed levels, with physics advancing during inference according to measured latency. Six policies each face 1,800 dynamic conditions, supported by 9,000 dynamic demonstrations.
-
-## Self-Improving Video-to-Action Models
-
-- [arXiv 2610.24177](https://arxiv.org/abs/2610.24177) · v1 · [Latest entry](../daily/2026-10-20.md#arxiv-2610.24177)
-- Coverage history: [2026-10-20 (v1, new)](../daily/2026-10-20.md#arxiv-2610.24177)
-
-A video planner proposes goal videos, and a video-to-action model generates video/action training pairs through its own interactions and improves iteratively.
 
 ## LAW: Unifying Language, Action, and World Modeling for Agentic Physical Intelligence
 

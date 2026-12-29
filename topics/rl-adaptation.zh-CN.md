@@ -2,7 +2,126 @@
 
 [English](rl-adaptation.md) | [简体中文](rl-adaptation.zh-CN.md) | [所有主题](README.zh-CN.md)
 
-550 篇独立论文。以下为导航摘要；完整数值、实验限制与代码状态见每日归档。
+564 篇独立论文。以下为导航摘要；完整数值、实验限制与代码状态见每日归档。
+
+## MimicDuo: Co-Designed Differentiable Physics and Policy Learning for General Humanoid Motion Tracking in Minutes
+
+- [arXiv 2612.45358](https://arxiv.org/abs/2612.45358) · v1 · [最新归档](../daily/2026-12-29.zh-CN.md#arxiv-2612.45358)
+- 收录历史: [2026-12-29 (v1, new)](../daily/2026-12-29.zh-CN.md#arxiv-2612.45358)
+
+结合长片段前向rollout和短窗口可微物理梯度进行运动跟踪。
+
+## Hybrid Reinforcement Learning and Planning for Whole-Body Contact-Rich Manipulation
+
+- [arXiv 2612.45315](https://arxiv.org/abs/2612.45315) · v1 · [最新归档](../daily/2026-12-29.zh-CN.md#arxiv-2612.45315)
+- 收录历史: [2026-12-29 (v1, new)](../daily/2026-12-29.zh-CN.md#arxiv-2612.45315)
+
+根据价值预测在学习式全身接触技能和运动规划间切换。
+
+## ReAscent: Recursive Self-Improvement Beyond Reinforcement Learning Plateaus
+
+- [arXiv 2612.45062](https://arxiv.org/abs/2612.45062) · v1 · [最新归档](../daily/2026-12-29.zh-CN.md#arxiv-2612.45062)
+- 收录历史: [2026-12-29 (v1, new)](../daily/2026-12-29.zh-CN.md#arxiv-2612.45062)
+
+交替用蒸馏保持已学能力及独立GRPO探索，缓解RL平台期。
+
+## Learning Where to Adapt: Sparse Delta Learning for Online Test-Time Adaptation
+
+- [arXiv 2612.44892](https://arxiv.org/abs/2612.44892) · v1 · [最新归档](../daily/2026-12-29.zh-CN.md#arxiv-2612.44892)
+- 收录历史: [2026-12-29 (v1, new)](../daily/2026-12-29.zh-CN.md#arxiv-2612.44892)
+
+在线测试时适配学习结构化稀疏参数组。
+
+## MXI-Heft: Outcome-Driven Dexterous Control from Incomplete Intents
+
+- [arXiv 2612.44851](https://arxiv.org/abs/2612.44851) · v1 · [最新归档](../daily/2026-12-29.zh-CN.md#arxiv-2612.44851)
+- 收录历史: [2026-12-29 (v1, new)](../daily/2026-12-29.zh-CN.md#arxiv-2612.44851)
+
+不完备意图下以触觉反馈优化物体结果，而非完整手指轨迹。
+
+## HERON-E0: Scaling Unified Skill Learning for Humanoid Loco-Manipulation
+
+- [arXiv 2612.44790](https://arxiv.org/abs/2612.44790) · v1 · [最新归档](../daily/2026-12-29.zh-CN.md#arxiv-2612.44790)
+- 收录历史: [2026-12-29 (v1, new)](../daily/2026-12-29.zh-CN.md#arxiv-2612.44790)
+
+预训练统一多技能人形策略，将高层空间目标连接至低层跟踪。
+
+## Trajectory-Consistent Diffusion Policies for Offline Reinforcement Learning
+
+- [arXiv 2612.44457](https://arxiv.org/abs/2612.44457) · v1 · [最新归档](../daily/2026-12-29.zh-CN.md#arxiv-2612.44457)
+- 收录历史: [2026-12-29 (v1, new)](../daily/2026-12-29.zh-CN.md#arxiv-2612.44457)
+
+约束离线RL动作去噪轨迹一致性。
+
+## Progressive Motion Fluency in Imitation Learning through MPC-Accelerated Execution and Continual Learning
+
+- [arXiv 2612.44065](https://arxiv.org/abs/2612.44065) · v1 · [最新归档](../daily/2026-12-29.zh-CN.md#arxiv-2612.44065)
+- 收录历史: [2026-12-29 (v1, new)](../daily/2026-12-29.zh-CN.md#arxiv-2612.44065)
+
+循环MPC时间压缩与基于成功运行的持续模仿学习。
+
+## What Must Be Learned to Adapt? Decision-Directed Identification Under Environment Shift
+
+- [arXiv 2612.43326](https://arxiv.org/abs/2612.43326) · v1 · [最新归档](../daily/2026-12-29.zh-CN.md#arxiv-2612.43326)
+- 收录历史: [2026-12-29 (v1, new)](../daily/2026-12-29.zh-CN.md#arxiv-2612.43326)
+
+当控制器在所有合理校准偏移中均可接受时停止识别。
+
+## Value Sim-to-Real: Simulation Values for Efficient Real-World RL
+
+- [arXiv 2612.43279](https://arxiv.org/abs/2612.43279) · v1 · [最新归档](../daily/2026-12-29.zh-CN.md#arxiv-2612.43279)
+- 收录历史: [2026-12-29 (v1, new)](../daily/2026-12-29.zh-CN.md#arxiv-2612.43279)
+
+在仿真学习任务价值监督，作为真机RL稠密奖励。
+
+## Do Embodied In-Context Learners Infer Physics from Demonstrations?
+
+- [arXiv 2612.42983](https://arxiv.org/abs/2612.42983) · v1 · [最新归档](../daily/2026-12-29.zh-CN.md#arxiv-2612.42983)
+- 收录历史: [2026-12-29 (v1, new)](../daily/2026-12-29.zh-CN.md#arxiv-2612.42983)
+
+干预示教目标或结果，区分模仿与物理推断。
+
+## Coordinated Multi-Arm Action Chunks with Factorized Actors and Joint Critics
+
+- [arXiv 2612.42910](https://arxiv.org/abs/2612.42910) · v1 · [最新归档](../daily/2026-12-29.zh-CN.md#arxiv-2612.42910)
+- 收录历史: [2026-12-29 (v1, new)](../daily/2026-12-29.zh-CN.md#arxiv-2612.42910)
+
+每臂分解流匹配actor，使用排列不变的联合任务、协调和安全critic。
+
+## Feel2Improve: Understanding RL Refinement of Visuotactile Diffusion Policies
+
+- [arXiv 2612.42851](https://arxiv.org/abs/2612.42851) · v1 · [最新归档](../daily/2026-12-29.zh-CN.md#arxiv-2612.42851)
+- 收录历史: [2026-12-29 (v1, new)](../daily/2026-12-29.zh-CN.md#arxiv-2612.42851)
+
+研究视触觉扩散策略在线与离线RL微调。
+
+## BIRD: On-Policy Reasoning Distillation for Efficient Embodied AI
+
+- [arXiv 2612.42716](https://arxiv.org/abs/2612.42716) · v1 · [最新归档](../daily/2026-12-29.zh-CN.md#arxiv-2612.42716)
+- 收录历史: [2026-12-29 (v1, new)](../daily/2026-12-29.zh-CN.md#arxiv-2612.42716)
+
+用双推理动作头实施在线在策略推理蒸馏，面向小具身模型。
+
+## Residual Reinforcement Learning for Policy Optimization in Dual-Arm Cooperative Manipulation
+
+- [arXiv 2612.42096](https://arxiv.org/abs/2612.42096) · v1 · [最新归档](../daily/2026-12-29.zh-CN.md#arxiv-2612.42096)
+- 收录历史: [2026-12-29 (v1, new)](../daily/2026-12-29.zh-CN.md#arxiv-2612.42096)
+
+稀疏奖励学习闭链双臂动作块残差修正。
+
+## Scaling Physical Intelligence through Verifiable Experience
+
+- [arXiv 2612.41881](https://arxiv.org/abs/2612.41881) · v1 · [最新归档](../daily/2026-12-29.zh-CN.md#arxiv-2612.41881)
+- 收录历史: [2026-12-29 (v1, new)](../daily/2026-12-29.zh-CN.md#arxiv-2612.41881)
+
+将前沿探索前置至可验证仿真，进化本地执行策略。
+
+## Large Language Models Can Edit Robot Policies in Weight Space
+
+- [arXiv 2612.14417](https://arxiv.org/abs/2612.14417) · v3 · [最新归档](../daily/2026-12-29.zh-CN.md#arxiv-2612.14417)
+- 收录历史: [2026-12-18 (v2, revised)](../daily/2026-12-18.zh-CN.md#arxiv-2612.14417) · [2026-12-29 (v3, revised)](../daily/2026-12-29.zh-CN.md#arxiv-2612.14417)
+
+重组权重编辑闭环实验并澄清真机部署范围。
 
 ## RUA-R1: Scaling Reinforcement Learning across Heterogeneous Simulators for Robot-Use Agents
 
@@ -339,13 +458,6 @@ EdgeRunner 先试验程序化技能，再把强化学习分配给尚未解决的
 - 收录历史: [2026-12-18 (v1, new)](../daily/2026-12-18.zh-CN.md#arxiv-2612.27496)
 
 将测试时训练用于视觉导航，部署策略权重保持冻结。
-
-## Large Language Models Can Edit Robot Policies in Weight Space
-
-- [arXiv 2612.14417](https://arxiv.org/abs/2612.14417) · v2 · [最新归档](../daily/2026-12-18.zh-CN.md#arxiv-2612.14417)
-- 收录历史: [2026-12-18 (v2, revised)](../daily/2026-12-18.zh-CN.md#arxiv-2612.14417)
-
-v2 新增 Unitree Go2 真机试验，并分析直接权重编辑的范围。
 
 ## TrustIntervene: Certified Interventions via World Modeling for Real-Robot Agentic Reinforcement Learning
 
@@ -3252,13 +3364,6 @@ CSO两阶段后训练离散技能策略：先用成功在线轨迹对齐技能�
 
 Echo 让状态辅助策略模仿视觉策略并采集无需渲染的离策略经验，共享特权critic以降低视觉RL成本。
 
-## VLA-Corrector: Lightweight Detect-and-Correct Inference for Adaptive Action Horizon
-
-- [arXiv 2607.01804](https://arxiv.org/abs/2607.01804) · v2 · [最新归档](../daily/2026-10-30.zh-CN.md#arxiv-2607.01804)
-- 收录历史: [2026-10-30 (v2, revised)](../daily/2026-10-30.zh-CN.md#arxiv-2607.01804)
-
-VLA-Corrector 用学习到的潜在动力学监测、事件触发动作块截断及恢复方向梯度引导，在不更新 VLA 主干的情况下纠偏。本次修订新增部署开销核算和异步、近似匹配调用预算的 RTC 对比。
-
 ## GUI-AC: Enhancing Continual Learning in GUI Agents
 
 - [arXiv 2606.10522](https://arxiv.org/abs/2606.10522) · v3 · [最新归档](../daily/2026-10-30.zh-CN.md#arxiv-2606.10522)
@@ -3832,13 +3937,6 @@ critic 加权残差学习被 ACT 吸收：关闭残差后的成功率从 16% 提
 - 收录历史: [2026-10-20 (v1, new)](../daily/2026-10-20.zh-CN.md#arxiv-2610.25632)
 
 用每任务 24 条带成败标签的 rollout 建立时序特征参考库，在线选择干预时机、方向和强度，冻结 π0.5／Fast-WAM。连接经验参考与测试时适应，不更新主模型权重。
-
-## Self-Improving Video-to-Action Models
-
-- [arXiv 2610.24177](https://arxiv.org/abs/2610.24177) · v1 · [最新归档](../daily/2026-10-20.zh-CN.md#arxiv-2610.24177)
-- 收录历史: [2026-10-20 (v1, new)](../daily/2026-10-20.zh-CN.md#arxiv-2610.24177)
-
-视频规划器提出目标视频，V2A 模型以自身交互生成视频—动作训练对并反复改进。
 
 ## AnchorQ: Sample-Efficient Reinforcement Learning for Policy Improvement via Flow-Reversed Action Anchors
 

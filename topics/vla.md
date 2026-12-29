@@ -2,7 +2,189 @@
 
 [English](vla.md) | [简体中文](vla.zh-CN.md) | [All topics](README.md)
 
-633 unique papers. These are navigation summaries; consult the daily entries for full metrics, caveats, and code status.
+655 unique papers. These are navigation summaries; consult the daily entries for full metrics, caveats, and code status.
+
+## S$^2$Ctrl: Speculative Steering for Non-Blocking VLA Control
+
+- [arXiv 2612.45130](https://arxiv.org/abs/2612.45130) · v1 · [Latest entry](../daily/2026-12-29.md#arxiv-2612.45130)
+- Coverage history: [2026-12-29 (v1, new)](../daily/2026-12-29.md#arxiv-2612.45130)
+
+Asynchronous VLM lookahead selectively steers continuous VLA via cross-temporal semantic alignment.
+
+## CAPO: Real-World Reinforcement Learning for VLA via Corrective Adjoint Policy Optimization
+
+- [arXiv 2612.44465](https://arxiv.org/abs/2612.44465) · v1 · [Latest entry](../daily/2026-12-29.md#arxiv-2612.44465)
+- Coverage history: [2026-12-29 (v1, new)](../daily/2026-12-29.md#arxiv-2612.44465)
+
+Learns values from human corrections and translates value gradients into native flow policy changes.
+
+## ACA: Adaptive Action Chunking for Efficient Vision-Language-Action Asynchronous Inference
+
+- [arXiv 2612.44403](https://arxiv.org/abs/2612.44403) · v1 · [Latest entry](../daily/2026-12-29.md#arxiv-2612.44403)
+- Coverage history: [2026-12-29 (v1, new)](../daily/2026-12-29.md#arxiv-2612.44403)
+
+Schedules asynchronous inference and aligns new chunks to executed actions without changing policy decoder.
+
+## XMan-VLA: Training and Execution Recipesfor Everyday Humanoid Manipulation
+
+- [arXiv 2612.44350](https://arxiv.org/abs/2612.44350) · v1 · [Latest entry](../daily/2026-12-29.md#arxiv-2612.44350)
+- Coverage history: [2026-12-29 (v1, new)](../daily/2026-12-29.md#arxiv-2612.44350)
+
+Combines kinematic adaptation, region and validity supervision, timestamp-aligned chunks and DAgger.
+
+## Depth-Only Adaptation of a Pretrained Vision-Language-Action Model via Paired RGB-Depth Images
+
+- [arXiv 2612.44319](https://arxiv.org/abs/2612.44319) · v1 · [Latest entry](../daily/2026-12-29.md#arxiv-2612.44319)
+- Coverage history: [2026-12-29 (v1, new)](../daily/2026-12-29.md#arxiv-2612.44319)
+
+Adapts RGB encoder to paired depth images without action labels or changes to language/action modules.
+
+## Versal: Generalizable, Language-Steerable Control Across Every Robot
+
+- [arXiv 2612.44211](https://arxiv.org/abs/2612.44211) · v1 · [Latest entry](../daily/2026-12-29.md#arxiv-2612.44211)
+- Coverage history: [2026-12-29 (v1, new)](../daily/2026-12-29.md#arxiv-2612.44211)
+
+Uses dual-camera fixed chunk-start frames in a universal TCP action representation, with asynchronous agent steering and takeover.
+
+## Real-Time Action Chunking for Relative-Action Robot Policies
+
+- [arXiv 2612.44153](https://arxiv.org/abs/2612.44153) · v1 · [Latest entry](../daily/2026-12-29.md#arxiv-2612.44153)
+- Coverage history: [2026-12-29 (v1, new)](../daily/2026-12-29.md#arxiv-2612.44153)
+
+Aligns relative-action chunks in absolute target frames and learns with pseudo tracking-error supervision.
+
+## Training Action-Chunked Policies for Variable Replanning Horizons
+
+- [arXiv 2612.43891](https://arxiv.org/abs/2612.43891) · v1 · [Latest entry](../daily/2026-12-29.md#arxiv-2612.43891)
+- Coverage history: [2026-12-29 (v1, new)](../daily/2026-12-29.md#arxiv-2612.43891)
+
+Adds horizon-aware and reference-activity-weighted training supervision to action chunks.
+
+## PointmapVLA: Scaling Robot Learning with Robot-Centric Pointmaps
+
+- [arXiv 2612.43639](https://arxiv.org/abs/2612.43639) · v1 · [Latest entry](../daily/2026-12-29.md#arxiv-2612.43639)
+- Coverage history: [2026-12-29 (v1, new)](../daily/2026-12-29.md#arxiv-2612.43639)
+
+Jointly pretrains robot-centric pointmaps, 3D VQA, and action prediction.
+
+## FARVLA: A Force-Aligned Real2Sim2Real Pipeline with Residual Reinforcement Learning for Force-Aware VLA Models
+
+- [arXiv 2612.43532](https://arxiv.org/abs/2612.43532) · v1 · [Latest entry](../daily/2026-12-29.md#arxiv-2612.43532)
+- Coverage history: [2026-12-29 (v1, new)](../daily/2026-12-29.md#arxiv-2612.43532)
+
+Aligns real and simulated force trends, then trains a gated residual on frozen force-conditioned VLA.
+
+## From VLA to WAM: Rethinking Hardware Architecture Design for Embodied AI
+
+- [arXiv 2612.43411](https://arxiv.org/abs/2612.43411) · v1 · [Latest entry](../daily/2026-12-29.md#arxiv-2612.43411)
+- Coverage history: [2026-12-29 (v1, new)](../daily/2026-12-29.md#arxiv-2612.43411)
+
+Profiles inference workloads of six VLAs and nine WAMs on Orin and Thor mobile SoCs.
+
+## FakeVLA: A Probe for Analyzing Visual Representations for Robot Actions
+
+- [arXiv 2612.42822](https://arxiv.org/abs/2612.42822) · v1 · [Latest entry](../daily/2026-12-29.md#arxiv-2612.42822)
+- Coverage history: [2026-12-29 (v1, new)](../daily/2026-12-29.md#arxiv-2612.42822)
+
+Uses nearest-neighbor action retrieval as a probe of frozen VLA visual features.
+
+## LIBERO-Lens: Benchmarking Vision-Language-Action Models under Lens Contamination
+
+- [arXiv 2612.42555](https://arxiv.org/abs/2612.42555) · v1 · [Latest entry](../daily/2026-12-29.md#arxiv-2612.42555)
+- Coverage history: [2026-12-29 (v1, new)](../daily/2026-12-29.md#arxiv-2612.42555)
+
+Keeps LIBERO dynamics and success criteria fixed while injecting seeded lens-attached contamination.
+
+## Bringing $π_{0.5}$ to 60 Hz: Real-Time Inference for Dynamic Dexterous Manipulation
+
+- [arXiv 2612.42549](https://arxiv.org/abs/2612.42549) · v1 · [Latest entry](../daily/2026-12-29.md#arxiv-2612.42549)
+- Coverage history: [2026-12-29 (v1, new)](../daily/2026-12-29.md#arxiv-2612.42549)
+
+Optimizes supervised pi0.5 inference and synchronized control for high-frequency dynamic dexterity.
+
+## ThinkBackVLA: Reason What Broke, Return to the Familiar for Retraining-Free Adaptation to Compound Mid-Task Changes
+
+- [arXiv 2612.42533](https://arxiv.org/abs/2612.42533) · v1 · [Latest entry](../daily/2026-12-29.md#arxiv-2612.42533)
+- Coverage history: [2026-12-29 (v1, new)](../daily/2026-12-29.md#arxiv-2612.42533)
+
+Returns to familiar views and poses after compound task changes, combining reasoning with reusable execution states.
+
+## TrajScale-VLA: Trajectory Aligned Scale Autoregressive Action Generation for Vision-Language-Action Models
+
+- [arXiv 2612.42222](https://arxiv.org/abs/2612.42222) · v1 · [Latest entry](../daily/2026-12-29.md#arxiv-2612.42222)
+- Coverage history: [2026-12-29 (v1, new)](../daily/2026-12-29.md#arxiv-2612.42222)
+
+Uses trajectory-aligned hierarchical action tokenization for autoregressive VLA.
+
+## Decoupled Counterfactual Action Distillation: Resolving the Debiasing-Manipulation Conflict in Vision-Language-Action Models
+
+- [arXiv 2612.41990](https://arxiv.org/abs/2612.41990) · v1 · [Latest entry](../daily/2026-12-29.md#arxiv-2612.41990)
+- Coverage history: [2026-12-29 (v1, new)](../daily/2026-12-29.md#arxiv-2612.41990)
+
+Separates counterfactual language guidance from task-phase action refinement.
+
+## Which Embodied Reasoning Fields Matter? An Intervention-Guided Compact Textual Interface for VLAs
+
+- [arXiv 2612.32213](https://arxiv.org/abs/2612.32213) · v2 · [Latest entry](../daily/2026-12-29.md#arxiv-2612.32213)
+- Coverage history: [2026-12-22 (v1, new)](../daily/2026-12-22.md#arxiv-2612.32213) · [2026-12-29 (v2, revised)](../daily/2026-12-29.md#arxiv-2612.32213)
+
+Extends reasoning-field interventions with incremental belief editing and locked-test external policy comparisons.
+
+## "Subtask Is All You Need" (and some more): A Subtask-Conditioned Control DiT for Robot Manipulation on VLABench
+
+- [arXiv 2612.20742](https://arxiv.org/abs/2612.20742) · v3 · [Latest entry](../daily/2026-12-29.md#arxiv-2612.20742)
+- Coverage history: [2026-12-18 (v2, revised)](../daily/2026-12-18.md#arxiv-2612.20742) · [2026-12-29 (v3, revised)](../daily/2026-12-29.md#arxiv-2612.20742)
+
+Updates per-track VLABench counts and score reporting.
+
+## BO-VLA: Behavior Routing and Object Grounding for Compositional Generalization in Vision-Language-Action Models
+
+- [arXiv 2612.09814](https://arxiv.org/abs/2612.09814) · v2 · [Latest entry](../daily/2026-12-29.md#arxiv-2612.09814)
+- Coverage history: [2026-12-29 (v2, revised)](../daily/2026-12-29.md#arxiv-2612.09814)
+
+Expands two-/three-stage composition and object-grounding real evaluation.
+
+## Steering Generative Robot Policies with Lexicographic Preferences
+
+- [arXiv 2609.15014](https://arxiv.org/abs/2609.15014) · v2 · [Latest entry](../daily/2026-12-29.md#arxiv-2609.15014)
+- Coverage history: [2026-12-29 (v2, revised)](../daily/2026-12-29.md#arxiv-2609.15014)
+
+Adds D3IL controlled preference-ordering comparison to steering of frozen generative policy.
+
+## VLA-Corrector: Lightweight Detect-and-Correct Inference for Adaptive Action Horizon
+
+- [arXiv 2607.01804](https://arxiv.org/abs/2607.01804) · v3 · [Latest entry](../daily/2026-12-29.md#arxiv-2607.01804)
+- Coverage history: [2026-10-30 (v2, revised)](../daily/2026-10-30.md#arxiv-2607.01804) · [2026-12-29 (v3, revised)](../daily/2026-12-29.md#arxiv-2607.01804)
+
+Adds matched-call asynchronous RTC and recovery ablations beyond analytical timing.
+
+## Overcoming Dynamics-Blindness: Training-Free Pace-and-Path Correction for VLA Models
+
+- [arXiv 2605.11459](https://arxiv.org/abs/2605.11459) · v3 · [Latest entry](../daily/2026-12-29.md#arxiv-2605.11459)
+- Coverage history: [2026-12-29 (v3, revised)](../daily/2026-12-29.md#arxiv-2605.11459)
+
+Expands non-oracle perception and real robot evaluation for dynamic pace/path correction.
+
+## StarVLA-$α$: Reducing Complexity in Vision-Language-Action Systems
+
+- [arXiv 2604.11757](https://arxiv.org/abs/2604.11757) · v3 · [Latest entry](../daily/2026-12-29.md#arxiv-2604.11757)
+- Coverage history: [2026-12-29 (v3, revised)](../daily/2026-12-29.md#arxiv-2604.11757)
+
+Corrects baseline figures and revises action-head/data comparison discussion.
+
+## StarVLA: A Lego-like Codebase for Vision-Language-Action Model Developing
+
+- [arXiv 2604.05014](https://arxiv.org/abs/2604.05014) · v2 · [Latest entry](../daily/2026-12-29.md#arxiv-2604.05014)
+- Coverage history: [2026-12-29 (v2, revised)](../daily/2026-12-29.md#arxiv-2604.05014)
+
+Corrects numerical means in published comparison tables.
+
+## TTF-VLA: Temporal Token Fusion via Pixel-Attention Integration for Vision-Language-Action Models
+
+- [arXiv 2508.19257](https://arxiv.org/abs/2508.19257) · v4 · [Latest entry](../daily/2026-12-29.md#arxiv-2508.19257)
+- Coverage history: [2026-12-29 (v4, revised)](../daily/2026-12-29.md#arxiv-2508.19257)
+
+Corrects temporal token fusion table scores and keyframe experiment wording.
 
 ## MF-OPD: On-Policy Distillation for Multi-Task Flow VLAs
 
@@ -17,13 +199,6 @@ MF-OPD turns flow sampling into a stochastic process for per-step distillation, 
 - Coverage history: [2026-12-25 (v1, new)](../daily/2026-12-25.md#arxiv-2612.41035)
 
 WSP4VLA uses a program to edit a visual projection, matching original clean-image features on corresponding perturbed images.
-
-## ORIGIN-0: Embracing Action-Centric Physical AI Pretraining
-
-- [arXiv 2612.40796](https://arxiv.org/abs/2612.40796) · v1 · [Latest entry](../daily/2026-12-25.md#arxiv-2612.40796)
-- Coverage history: [2026-12-25 (v1, new)](../daily/2026-12-25.md#arxiv-2612.40796)
-
-ORIGIN-0 trains a unified representation-action-world latent predictor from scratch with an architecture spanning sensors and heterogeneous action dimensions without pixel decoding.
 
 ## Auriga-Atom: Hierarchical Composition of Deliberative Planners and Action Models for Bimanual Manipulation
 
@@ -396,13 +571,6 @@ The study changes instructions and scenes during execution to distinguish langua
 
 ShiftBack coordinates spatial and visual corrections to reuse imitation policies in shifted layouts.
 
-## Which Embodied Reasoning Fields Matter? An Intervention-Guided Compact Textual Interface for VLAs
-
-- [arXiv 2612.32213](https://arxiv.org/abs/2612.32213) · v1 · [Latest entry](../daily/2026-12-22.md#arxiv-2612.32213)
-- Coverage history: [2026-12-22 (v1, new)](../daily/2026-12-22.md#arxiv-2612.32213)
-
-SparseSpec uses intervention-selected textual reasoning fields and verifies reused phrases with current observations.
-
 ## Same Objective, Different Moments: Residual-Guided Temporal Resampling for VLA Continuation
 
 - [arXiv 2612.32184](https://arxiv.org/abs/2612.32184) · v1 · [Latest entry](../daily/2026-12-22.md#arxiv-2612.32184)
@@ -507,13 +675,6 @@ Compares teaching a flow policy with final chunks versus velocity targets on sol
 - Coverage history: [2026-12-18 (v1, new)](../daily/2026-12-18.md#arxiv-2612.27445)
 
 Uses contrastive flow to refine a generalist policy at test time without changing weights.
-
-## "Subtask Is All You Need" (and some more): A Subtask-Conditioned Control DiT for Robot Manipulation on VLABench
-
-- [arXiv 2612.20742](https://arxiv.org/abs/2612.20742) · v2 · [Latest entry](../daily/2026-12-18.md#arxiv-2612.20742)
-- Coverage history: [2026-12-18 (v2, revised)](../daily/2026-12-18.md#arxiv-2612.20742)
-
-v2 expands the full VLABench evaluation and adds a planner replacement using the same perception and controller.
 
 ## Latent Bridge: Feature Delta Prediction for Efficient Dual-System Vision-Language-Action Model Inference
 
@@ -3657,13 +3818,6 @@ ActionUNet adds multiscale temporal features and continuous action decoding to V
 - Coverage history: [2026-10-30 (v3, revised)](../daily/2026-10-30.md#arxiv-2607.13429)
 
 Anchor-Align constrains VLM representational drift and aligns motion with language during VLA finetuning. Revision adds semantic-label controls and expands hardware evidence across architectures and embodiments.
-
-## VLA-Corrector: Lightweight Detect-and-Correct Inference for Adaptive Action Horizon
-
-- [arXiv 2607.01804](https://arxiv.org/abs/2607.01804) · v2 · [Latest entry](../daily/2026-10-30.md#arxiv-2607.01804)
-- Coverage history: [2026-10-30 (v2, revised)](../daily/2026-10-30.md#arxiv-2607.01804)
-
-VLA-Corrector combines learned latent-dynamics monitoring, event-triggered chunk truncation and recovery-directed gradient guidance without updating the VLA backbone. Revision adds deployment cost accounting and a direct asynchronous, matched-call RTC comparison.
 
 ## ThinkWorld: World Imagination Reinforces Chain-of-Dynamics Reasoning
 

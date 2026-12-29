@@ -2,7 +2,189 @@
 
 [English](vla.md) | [简体中文](vla.zh-CN.md) | [所有主题](README.zh-CN.md)
 
-633 篇独立论文。以下为导航摘要；完整数值、实验限制与代码状态见每日归档。
+655 篇独立论文。以下为导航摘要；完整数值、实验限制与代码状态见每日归档。
+
+## S$^2$Ctrl: Speculative Steering for Non-Blocking VLA Control
+
+- [arXiv 2612.45130](https://arxiv.org/abs/2612.45130) · v1 · [最新归档](../daily/2026-12-29.zh-CN.md#arxiv-2612.45130)
+- 收录历史: [2026-12-29 (v1, new)](../daily/2026-12-29.zh-CN.md#arxiv-2612.45130)
+
+异步VLM预测通过跨时序语义对齐选择性引导持续VLA。
+
+## CAPO: Real-World Reinforcement Learning for VLA via Corrective Adjoint Policy Optimization
+
+- [arXiv 2612.44465](https://arxiv.org/abs/2612.44465) · v1 · [最新归档](../daily/2026-12-29.zh-CN.md#arxiv-2612.44465)
+- 收录历史: [2026-12-29 (v1, new)](../daily/2026-12-29.zh-CN.md#arxiv-2612.44465)
+
+由人类纠正学习价值，将价值梯度传入原生流策略更新。
+
+## ACA: Adaptive Action Chunking for Efficient Vision-Language-Action Asynchronous Inference
+
+- [arXiv 2612.44403](https://arxiv.org/abs/2612.44403) · v1 · [最新归档](../daily/2026-12-29.zh-CN.md#arxiv-2612.44403)
+- 收录历史: [2026-12-29 (v1, new)](../daily/2026-12-29.zh-CN.md#arxiv-2612.44403)
+
+调度异步推理并对齐已执行动作，无需改变策略解码器。
+
+## XMan-VLA: Training and Execution Recipesfor Everyday Humanoid Manipulation
+
+- [arXiv 2612.44350](https://arxiv.org/abs/2612.44350) · v1 · [最新归档](../daily/2026-12-29.zh-CN.md#arxiv-2612.44350)
+- 收录历史: [2026-12-29 (v1, new)](../daily/2026-12-29.zh-CN.md#arxiv-2612.44350)
+
+结合运动学适配、区域与有效性监督、时间戳对齐动作块及DAgger。
+
+## Depth-Only Adaptation of a Pretrained Vision-Language-Action Model via Paired RGB-Depth Images
+
+- [arXiv 2612.44319](https://arxiv.org/abs/2612.44319) · v1 · [最新归档](../daily/2026-12-29.zh-CN.md#arxiv-2612.44319)
+- 收录历史: [2026-12-29 (v1, new)](../daily/2026-12-29.zh-CN.md#arxiv-2612.44319)
+
+使用配对深度图像适配RGB编码器，无动作标签，不改变语言动作模块。
+
+## Versal: Generalizable, Language-Steerable Control Across Every Robot
+
+- [arXiv 2612.44211](https://arxiv.org/abs/2612.44211) · v1 · [最新归档](../daily/2026-12-29.zh-CN.md#arxiv-2612.44211)
+- 收录历史: [2026-12-29 (v1, new)](../daily/2026-12-29.zh-CN.md#arxiv-2612.44211)
+
+使用双相机固定块起始坐标的通用TCP动作表征，异步代理引导和接管。
+
+## Real-Time Action Chunking for Relative-Action Robot Policies
+
+- [arXiv 2612.44153](https://arxiv.org/abs/2612.44153) · v1 · [最新归档](../daily/2026-12-29.zh-CN.md#arxiv-2612.44153)
+- 收录历史: [2026-12-29 (v1, new)](../daily/2026-12-29.zh-CN.md#arxiv-2612.44153)
+
+将相对动作块对齐至绝对目标坐标并用伪跟踪误差训练。
+
+## Training Action-Chunked Policies for Variable Replanning Horizons
+
+- [arXiv 2612.43891](https://arxiv.org/abs/2612.43891) · v1 · [最新归档](../daily/2026-12-29.zh-CN.md#arxiv-2612.43891)
+- 收录历史: [2026-12-29 (v1, new)](../daily/2026-12-29.zh-CN.md#arxiv-2612.43891)
+
+为动作块增加跨度感知与参考动作活动加权监督。
+
+## PointmapVLA: Scaling Robot Learning with Robot-Centric Pointmaps
+
+- [arXiv 2612.43639](https://arxiv.org/abs/2612.43639) · v1 · [最新归档](../daily/2026-12-29.zh-CN.md#arxiv-2612.43639)
+- 收录历史: [2026-12-29 (v1, new)](../daily/2026-12-29.zh-CN.md#arxiv-2612.43639)
+
+联合预训练机器人中心点图、三维问答与动作预测。
+
+## FARVLA: A Force-Aligned Real2Sim2Real Pipeline with Residual Reinforcement Learning for Force-Aware VLA Models
+
+- [arXiv 2612.43532](https://arxiv.org/abs/2612.43532) · v1 · [最新归档](../daily/2026-12-29.zh-CN.md#arxiv-2612.43532)
+- 收录历史: [2026-12-29 (v1, new)](../daily/2026-12-29.zh-CN.md#arxiv-2612.43532)
+
+对齐真实与仿真力趋势，再在冻结力感知VLA上学习门控残差。
+
+## From VLA to WAM: Rethinking Hardware Architecture Design for Embodied AI
+
+- [arXiv 2612.43411](https://arxiv.org/abs/2612.43411) · v1 · [最新归档](../daily/2026-12-29.zh-CN.md#arxiv-2612.43411)
+- 收录历史: [2026-12-29 (v1, new)](../daily/2026-12-29.zh-CN.md#arxiv-2612.43411)
+
+在Orin与Thor移动SoC分析六VLA和九WAM推理负载。
+
+## FakeVLA: A Probe for Analyzing Visual Representations for Robot Actions
+
+- [arXiv 2612.42822](https://arxiv.org/abs/2612.42822) · v1 · [最新归档](../daily/2026-12-29.zh-CN.md#arxiv-2612.42822)
+- 收录历史: [2026-12-29 (v1, new)](../daily/2026-12-29.zh-CN.md#arxiv-2612.42822)
+
+最近邻动作检索作为冻结VLA视觉特征探针。
+
+## LIBERO-Lens: Benchmarking Vision-Language-Action Models under Lens Contamination
+
+- [arXiv 2612.42555](https://arxiv.org/abs/2612.42555) · v1 · [最新归档](../daily/2026-12-29.zh-CN.md#arxiv-2612.42555)
+- 收录历史: [2026-12-29 (v1, new)](../daily/2026-12-29.zh-CN.md#arxiv-2612.42555)
+
+保持LIBERO动力学与成功判据不变，注入固定种子镜头附着污染。
+
+## Bringing $π_{0.5}$ to 60 Hz: Real-Time Inference for Dynamic Dexterous Manipulation
+
+- [arXiv 2612.42549](https://arxiv.org/abs/2612.42549) · v1 · [最新归档](../daily/2026-12-29.zh-CN.md#arxiv-2612.42549)
+- 收录历史: [2026-12-29 (v1, new)](../daily/2026-12-29.zh-CN.md#arxiv-2612.42549)
+
+优化监督训练pi0.5的推理与同步控制，支持高频动态灵巧操作。
+
+## ThinkBackVLA: Reason What Broke, Return to the Familiar for Retraining-Free Adaptation to Compound Mid-Task Changes
+
+- [arXiv 2612.42533](https://arxiv.org/abs/2612.42533) · v1 · [最新归档](../daily/2026-12-29.zh-CN.md#arxiv-2612.42533)
+- 收录历史: [2026-12-29 (v1, new)](../daily/2026-12-29.zh-CN.md#arxiv-2612.42533)
+
+复合任务变化后返回熟悉视角和位姿，将推理与可复用执行状态结合。
+
+## TrajScale-VLA: Trajectory Aligned Scale Autoregressive Action Generation for Vision-Language-Action Models
+
+- [arXiv 2612.42222](https://arxiv.org/abs/2612.42222) · v1 · [最新归档](../daily/2026-12-29.zh-CN.md#arxiv-2612.42222)
+- 收录历史: [2026-12-29 (v1, new)](../daily/2026-12-29.zh-CN.md#arxiv-2612.42222)
+
+用轨迹对齐的层级动作标记支持自回归VLA。
+
+## Decoupled Counterfactual Action Distillation: Resolving the Debiasing-Manipulation Conflict in Vision-Language-Action Models
+
+- [arXiv 2612.41990](https://arxiv.org/abs/2612.41990) · v1 · [最新归档](../daily/2026-12-29.zh-CN.md#arxiv-2612.41990)
+- 收录历史: [2026-12-29 (v1, new)](../daily/2026-12-29.zh-CN.md#arxiv-2612.41990)
+
+将反事实语言引导与分阶段动作修正分离。
+
+## Which Embodied Reasoning Fields Matter? An Intervention-Guided Compact Textual Interface for VLAs
+
+- [arXiv 2612.32213](https://arxiv.org/abs/2612.32213) · v2 · [最新归档](../daily/2026-12-29.zh-CN.md#arxiv-2612.32213)
+- 收录历史: [2026-12-22 (v1, new)](../daily/2026-12-22.zh-CN.md#arxiv-2612.32213) · [2026-12-29 (v2, revised)](../daily/2026-12-29.zh-CN.md#arxiv-2612.32213)
+
+拓展推理字段干预，包含增量信念编辑及锁定测试外部策略比较。
+
+## "Subtask Is All You Need" (and some more): A Subtask-Conditioned Control DiT for Robot Manipulation on VLABench
+
+- [arXiv 2612.20742](https://arxiv.org/abs/2612.20742) · v3 · [最新归档](../daily/2026-12-29.zh-CN.md#arxiv-2612.20742)
+- 收录历史: [2026-12-18 (v2, revised)](../daily/2026-12-18.zh-CN.md#arxiv-2612.20742) · [2026-12-29 (v3, revised)](../daily/2026-12-29.zh-CN.md#arxiv-2612.20742)
+
+更新VLABench逐轨任务分母及分数。
+
+## BO-VLA: Behavior Routing and Object Grounding for Compositional Generalization in Vision-Language-Action Models
+
+- [arXiv 2612.09814](https://arxiv.org/abs/2612.09814) · v2 · [最新归档](../daily/2026-12-29.zh-CN.md#arxiv-2612.09814)
+- 收录历史: [2026-12-29 (v2, revised)](../daily/2026-12-29.zh-CN.md#arxiv-2612.09814)
+
+扩展两/三阶段组合与物体定位真机评测。
+
+## Steering Generative Robot Policies with Lexicographic Preferences
+
+- [arXiv 2609.15014](https://arxiv.org/abs/2609.15014) · v2 · [最新归档](../daily/2026-12-29.zh-CN.md#arxiv-2609.15014)
+- 收录历史: [2026-12-29 (v2, revised)](../daily/2026-12-29.zh-CN.md#arxiv-2609.15014)
+
+为冻结生成策略引导增加D3IL受控偏好顺序比较。
+
+## VLA-Corrector: Lightweight Detect-and-Correct Inference for Adaptive Action Horizon
+
+- [arXiv 2607.01804](https://arxiv.org/abs/2607.01804) · v3 · [最新归档](../daily/2026-12-29.zh-CN.md#arxiv-2607.01804)
+- 收录历史: [2026-10-30 (v2, revised)](../daily/2026-10-30.zh-CN.md#arxiv-2607.01804) · [2026-12-29 (v3, revised)](../daily/2026-12-29.zh-CN.md#arxiv-2607.01804)
+
+新增匹配调用异步RTC和恢复消融，超越解析时间分析。
+
+## Overcoming Dynamics-Blindness: Training-Free Pace-and-Path Correction for VLA Models
+
+- [arXiv 2605.11459](https://arxiv.org/abs/2605.11459) · v3 · [最新归档](../daily/2026-12-29.zh-CN.md#arxiv-2605.11459)
+- 收录历史: [2026-12-29 (v3, revised)](../daily/2026-12-29.zh-CN.md#arxiv-2605.11459)
+
+拓展非oracle感知与动态节奏路径修正的真机评测。
+
+## StarVLA-$α$: Reducing Complexity in Vision-Language-Action Systems
+
+- [arXiv 2604.11757](https://arxiv.org/abs/2604.11757) · v3 · [最新归档](../daily/2026-12-29.zh-CN.md#arxiv-2604.11757)
+- 收录历史: [2026-12-29 (v3, revised)](../daily/2026-12-29.zh-CN.md#arxiv-2604.11757)
+
+修正基线数值并更新动作头及数据对比讨论。
+
+## StarVLA: A Lego-like Codebase for Vision-Language-Action Model Developing
+
+- [arXiv 2604.05014](https://arxiv.org/abs/2604.05014) · v2 · [最新归档](../daily/2026-12-29.zh-CN.md#arxiv-2604.05014)
+- 收录历史: [2026-12-29 (v2, revised)](../daily/2026-12-29.zh-CN.md#arxiv-2604.05014)
+
+修正对比表数值均值。
+
+## TTF-VLA: Temporal Token Fusion via Pixel-Attention Integration for Vision-Language-Action Models
+
+- [arXiv 2508.19257](https://arxiv.org/abs/2508.19257) · v4 · [最新归档](../daily/2026-12-29.zh-CN.md#arxiv-2508.19257)
+- 收录历史: [2026-12-29 (v4, revised)](../daily/2026-12-29.zh-CN.md#arxiv-2508.19257)
+
+修正时序token融合表分数和关键帧实验描述。
 
 ## MF-OPD: On-Policy Distillation for Multi-Task Flow VLAs
 
@@ -17,13 +199,6 @@ MF-OPD 将流采样随机化实现逐步蒸馏，离线缓存学生 rollout 观�
 - 收录历史: [2026-12-25 (v1, new)](../daily/2026-12-25.zh-CN.md#arxiv-2612.41035)
 
 WSP4VLA 以程序编辑视觉投影，使受扰图像匹配同状态干净图像的原特征。
-
-## ORIGIN-0: Embracing Action-Centric Physical AI Pretraining
-
-- [arXiv 2612.40796](https://arxiv.org/abs/2612.40796) · v1 · [最新归档](../daily/2026-12-25.zh-CN.md#arxiv-2612.40796)
-- 收录历史: [2026-12-25 (v1, new)](../daily/2026-12-25.zh-CN.md#arxiv-2612.40796)
-
-ORIGIN-0 从零训练统一表征—动作—世界潜在预测模型，架构兼容多种传感器及动作维度，不解码像素。
 
 ## Auriga-Atom: Hierarchical Composition of Deliberative Planners and Action Models for Bimanual Manipulation
 
@@ -396,13 +571,6 @@ A2-VLA 在无需任务专用 VLA 微调时，将推断出的歧义纳入操作�
 
 ShiftBack 协调空间与视觉校正，在变化布局中复用模仿策略。
 
-## Which Embodied Reasoning Fields Matter? An Intervention-Guided Compact Textual Interface for VLAs
-
-- [arXiv 2612.32213](https://arxiv.org/abs/2612.32213) · v1 · [最新归档](../daily/2026-12-22.zh-CN.md#arxiv-2612.32213)
-- 收录历史: [2026-12-22 (v1, new)](../daily/2026-12-22.zh-CN.md#arxiv-2612.32213)
-
-SparseSpec 用干预实验选出文本推理字段，并用当前观测验证复用语句。
-
 ## Same Objective, Different Moments: Residual-Guided Temporal Resampling for VLA Continuation
 
 - [arXiv 2612.32184](https://arxiv.org/abs/2612.32184) · v1 · [最新归档](../daily/2026-12-22.zh-CN.md#arxiv-2612.32184)
@@ -507,13 +675,6 @@ v4 扩展共同延迟条件的比较，并区分隐藏状态漂移与陈旧特�
 - 收录历史: [2026-12-18 (v1, new)](../daily/2026-12-18.zh-CN.md#arxiv-2612.27445)
 
 在测试时利用对比流调整通用策略，而不改权重。
-
-## "Subtask Is All You Need" (and some more): A Subtask-Conditioned Control DiT for Robot Manipulation on VLABench
-
-- [arXiv 2612.20742](https://arxiv.org/abs/2612.20742) · v2 · [最新归档](../daily/2026-12-18.zh-CN.md#arxiv-2612.20742)
-- 收录历史: [2026-12-18 (v2, revised)](../daily/2026-12-18.zh-CN.md#arxiv-2612.20742)
-
-v2 扩展完整 VLABench 评测，并在相同感知与控制器下补充规划器替换。
 
 ## Latent Bridge: Feature Delta Prediction for Efficient Dual-System Vision-Language-Action Model Inference
 
@@ -3657,13 +3818,6 @@ ActionUNet 通过多尺度时序特征与连续动作解码改进 VLA 微调。�
 - 收录历史: [2026-10-30 (v3, revised)](../daily/2026-10-30.zh-CN.md#arxiv-2607.13429)
 
 Anchor-Align 在 VLA 微调中约束 VLM 表征漂移，并对齐运动与语言。本次修订新增语义标签对照，扩展不同架构与机器人形态的实机证据。
-
-## VLA-Corrector: Lightweight Detect-and-Correct Inference for Adaptive Action Horizon
-
-- [arXiv 2607.01804](https://arxiv.org/abs/2607.01804) · v2 · [最新归档](../daily/2026-10-30.zh-CN.md#arxiv-2607.01804)
-- 收录历史: [2026-10-30 (v2, revised)](../daily/2026-10-30.zh-CN.md#arxiv-2607.01804)
-
-VLA-Corrector 用学习到的潜在动力学监测、事件触发动作块截断及恢复方向梯度引导，在不更新 VLA 主干的情况下纠偏。本次修订新增部署开销核算和异步、近似匹配调用预算的 RTC 对比。
 
 ## ThinkWorld: World Imagination Reinforces Chain-of-Dynamics Reasoning
 
