@@ -2,7 +2,91 @@
 
 [English](vla.md) | [简体中文](vla.zh-CN.md) | [所有主题](README.zh-CN.md)
 
-655 篇独立论文。以下为导航摘要；完整数值、实验限制与代码状态见每日归档。
+666 篇独立论文。以下为导航摘要；完整数值、实验限制与代码状态见每日归档。
+
+## When and How to Apply Visual Instructions for Vision-Language-Action Models
+
+- [arXiv 2612.46896](https://arxiv.org/abs/2612.46896) · v1 · [最新归档](../daily/2026-12-30.zh-CN.md#arxiv-2612.46896)
+- 收录历史: [2026-12-30 (v1, new)](../daily/2026-12-30.zh-CN.md#arxiv-2612.46896)
+
+系统消融视觉指令的更新时序、形状、叠加方式和相机覆盖。
+
+## Keep What You Know, Fix As You Go: Evolving Vision-Language-Action Models Beyond Demonstrations
+
+- [arXiv 2612.46774](https://arxiv.org/abs/2612.46774) · v1 · [最新归档](../daily/2026-12-30.zh-CN.md#arxiv-2612.46774)
+- 收录历史: [2026-12-30 (v1, new)](../daily/2026-12-30.zh-CN.md#arxiv-2612.46774)
+
+SOLVER 分离失败轨迹有效前缀及偏离后错误，锚定胜任速度场并整合动作专家 LoRA 更新。
+
+## DuoFrame: Steering Vision-Language-Action Models Towards Robust Spatial Grounding
+
+- [arXiv 2612.46521](https://arxiv.org/abs/2612.46521) · v1 · [最新归档](../daily/2026-12-30.zh-CN.md#arxiv-2612.46521)
+- 收录历史: [2026-12-30 (v1, new)](../daily/2026-12-30.zh-CN.md#arxiv-2612.46521)
+
+DuoFrame 将机器人坐标系方向引导与冻结 VLA 精细位姿调整融合。
+
+## When the Gate Does Not Gate: Bounded Memory Injection with Normalized Direction for Vision-Language-Action Models
+
+- [arXiv 2612.46477](https://arxiv.org/abs/2612.46477) · v1 · [最新归档](../daily/2026-12-30.zh-CN.md#arxiv-2612.46477)
+- 收录历史: [2026-12-30 (v1, new)](../daily/2026-12-30.zh-CN.md#arxiv-2612.46477)
+
+BIND-VLA 对记忆更新方向正交化与归一化，使门控独立控制有界幅度。
+
+## Resume, Don't Restart: Replanning without Progress Regression in Action-Chunked Robot Policies
+
+- [arXiv 2612.46317](https://arxiv.org/abs/2612.46317) · v1 · [最新归档](../daily/2026-12-30.zh-CN.md#arxiv-2612.46317)
+- 收录历史: [2026-12-30 (v1, new)](../daily/2026-12-30.zh-CN.md#arxiv-2612.46317)
+
+ChunkResume 将新动作块与当前指令对齐，而非重播陈旧前缀。
+
+## Deixis: Following Counterfactual Robot Instructions through Two Points
+
+- [arXiv 2612.46275](https://arxiv.org/abs/2612.46275) · v1 · [最新归档](../daily/2026-12-30.zh-CN.md#arxiv-2612.46275)
+- 收录历史: [2026-12-30 (v1, new)](../daily/2026-12-30.zh-CN.md#arxiv-2612.46275)
+
+Deixis 将策略语言输入替换为微调 VLM 的视觉指点。
+
+## Idle-Frame Removal Can Erase Gripper Events: A Data-Export Pitfall in Vision-Language-Action Fine-Tuning
+
+- [arXiv 2612.46019](https://arxiv.org/abs/2612.46019) · v1 · [最新归档](../daily/2026-12-30.zh-CN.md#arxiv-2612.46019)
+- 收录历史: [2026-12-30 (v1, new)](../daily/2026-12-30.zh-CN.md#arxiv-2612.46019)
+
+审计删除静止帧对夹爪事件影响，提出事件保护导出。
+
+## Where and When to Steer: Training-Free Dual-Space Guidance for Vision-Language-Action Policies
+
+- [arXiv 2612.45862](https://arxiv.org/abs/2612.45862) · v1 · [最新归档](../daily/2026-12-30.zh-CN.md#arxiv-2612.45862)
+- 收录历史: [2026-12-30 (v1, new)](../daily/2026-12-30.zh-CN.md#arxiv-2612.45862)
+
+按语言敏感度路由短暂中间视觉与速度引导，提起后恢复原策略。
+
+## LongcheerVLA-1: Gaze-Regularized Cross-Tower Conditioning for Vision-Language-Action Pretraining
+
+- [arXiv 2612.45830](https://arxiv.org/abs/2612.45830) · v1 · [最新归档](../daily/2026-12-30.zh-CN.md#arxiv-2612.45830)
+- 收录历史: [2026-12-30 (v1, new)](../daily/2026-12-30.zh-CN.md#arxiv-2612.45830)
+
+LongcheerVLA-1 通过层间视觉语言键值及离线注视监督实现任务条件注意。
+
+## JPT-Pruner: Joint Patch-Token Pruning for Vision-Language-Action Models
+
+- [arXiv 2612.05108](https://arxiv.org/abs/2612.05108) · v2 · [最新归档](../daily/2026-12-30.zh-CN.md#arxiv-2612.05108)
+- 收录历史: [2026-12-30 (v2, revised)](../daily/2026-12-30.zh-CN.md#arxiv-2612.05108)
+
+v2 扩展剪枝对比、空间偏移讨论与评测协议。
+
+## Breaking the Vision-Action Shortcut: Latent Interface Training for Generalizable Robotics Foundation Models
+
+- [arXiv 2609.12641](https://arxiv.org/abs/2609.12641) · v2 · [最新归档](../daily/2026-12-30.zh-CN.md#arxiv-2609.12641)
+- 收录历史: [2026-12-30 (v2, revised)](../daily/2026-12-30.zh-CN.md#arxiv-2609.12641)
+
+v2 重跑记录基线并修订 LIBERO-Plus 表格数值。
+
+## Revisiting Embodied Chain-of-Thought for Generalizable Robot Manipulation
+
+- [arXiv 2606.03784](https://arxiv.org/abs/2606.03784) · v4 · [最新归档](../daily/2026-12-30.zh-CN.md#arxiv-2606.03784)
+- 收录历史: [2026-12-30 (v4, revised)](../daily/2026-12-30.zh-CN.md#arxiv-2606.03784)
+
+v4 大幅补充具身 CoT 实验与协议、核查表，特别是标签污染分析。
 
 ## S$^2$Ctrl: Speculative Steering for Non-Blocking VLA Control
 
@@ -3062,13 +3146,6 @@ A2-MEAS 结合纠错代码、执行历史、MetaBrain 引导，以及包含潜�
 - 收录历史: [2026-11-09 (v1, new)](../daily/2026-11-09.zh-CN.md#arxiv-2611.08827)
 
 利用上一动作块的几何先验，在视觉编码前针对固定与腕部相机分别剪枝。
-
-## VICTR: Value-Informed In-Context Learning for Vision-Language-Action Models
-
-- [arXiv 2611.08698](https://arxiv.org/abs/2611.08698) · v1 · [最新归档](../daily/2026-11-09.zh-CN.md#arxiv-2611.08698)
-- 收录历史: [2026-11-09 (v1, new)](../daily/2026-11-09.zh-CN.md#arxiv-2611.08698)
-
-按示范条件下估计的任务进度检索动作上下文，而非只依赖视觉相似性。
 
 ## Q-OIL: Optimistic Exploration in Learning from Human Interventions
 

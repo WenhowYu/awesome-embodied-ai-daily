@@ -2,7 +2,84 @@
 
 [English](evaluation.md) | [简体中文](evaluation.zh-CN.md) | [All topics](README.md)
 
-916 unique papers. These are navigation summaries; consult the daily entries for full metrics, caveats, and code status.
+924 unique papers. These are navigation summaries; consult the daily entries for full metrics, caveats, and code status.
+
+## Selection Regret: Validating Automatic Evaluators for Robot Policies
+
+- [arXiv 2612.47170](https://arxiv.org/abs/2612.47170) · v1 · [Latest entry](../daily/2026-12-30.md#arxiv-2612.47170)
+- Coverage history: [2026-12-30 (v1, new)](../daily/2026-12-30.md#arxiv-2612.47170)
+
+Selection Regret audits top-policy selection relative to uncertain human reference, not only rank correlation.
+
+## Aligned by Default, Divergent on Request:Human LLM Judgments of Social Touch for Embodied AI
+
+- [arXiv 2612.46877](https://arxiv.org/abs/2612.46877) · v1 · [Latest entry](../daily/2026-12-30.md#arxiv-2612.46877)
+- Coverage history: [2026-12-30 (v1, new)](../daily/2026-12-30.md#arxiv-2612.46877)
+
+Compares human and LLM social-touch ratings with and without explicit requests.
+
+## BAAI REAL: A Unified Evaluation Framework for Physical AI in Real-World Applications
+
+- [arXiv 2612.46224](https://arxiv.org/abs/2612.46224) · v1 · [Latest entry](../daily/2026-12-30.md#arxiv-2612.46224)
+- Coverage history: [2026-12-30 (v1, new)](../daily/2026-12-30.md#arxiv-2612.46224)
+
+REAL maps 55 capabilities in 14 dimensions to tasks and metrics across reasoning, world models and simulated/real manipulation.
+
+## Can Embodied Agents Proactively Take Socially Appropriate Actions?
+
+- [arXiv 2612.46056](https://arxiv.org/abs/2612.46056) · v1 · [Latest entry](../daily/2026-12-30.md#arxiv-2612.46056)
+- Coverage history: [2026-12-30 (v1, new)](../daily/2026-12-30.md#arxiv-2612.46056)
+
+EMBSOCIALBENCH tests proactive human-appropriate response during ongoing household tasks.
+
+## HomeHazard3D: Benchmarking Robot Safety and Reliabilityin Reconstructed 3D Household Scenes
+
+- [arXiv 2612.46049](https://arxiv.org/abs/2612.46049) · v1 · [Latest entry](../daily/2026-12-30.md#arxiv-2612.46049)
+- Coverage history: [2026-12-30 (v1, new)](../daily/2026-12-30.md#arxiv-2612.46049)
+
+HomeHazard3D uses generator-auditor scene reconstruction in OmniGibson to assess household embodied reliability.
+
+## RobotEQ 4.0: Towards Counterfactual Social Proactive Intelligence in Embodied Agents
+
+- [arXiv 2612.45889](https://arxiv.org/abs/2612.45889) · v1 · [Latest entry](../daily/2026-12-30.md#arxiv-2612.45889)
+- Coverage history: [2026-12-30 (v1, new)](../daily/2026-12-30.md#arxiv-2612.45889)
+
+RobotEQ 4.0 generates validated counterfactual images and labels to assess socially proactive embodied reasoning.
+
+## When Must a Robot Plan Change? Safety Judgements and Action Changes in Language Models
+
+- [arXiv 2612.45801](https://arxiv.org/abs/2612.45801) · v1 · [Latest entry](../daily/2026-12-30.md#arxiv-2612.45801)
+- Coverage history: [2026-12-30 (v1, new)](../daily/2026-12-30.md#arxiv-2612.45801)
+
+Audits safe-plan overlap and separates feasibility judgments from chosen actions on paired safety problems.
+
+## Embodied-AD: Industrial Anomaly Detection through Robotic View Acquisition
+
+- [arXiv 2612.24290](https://arxiv.org/abs/2612.24290) · v3 · [Latest entry](../daily/2026-12-30.md#arxiv-2612.24290)
+- Coverage history: [2026-12-16 (v1, new)](../daily/2026-12-16.md#arxiv-2612.24290) · [2026-12-30 (v3, revised)](../daily/2026-12-30.md#arxiv-2612.24290)
+
+v3 updates benchmark aggregate figures and clarifies simulator-only active evaluation boundary.
+
+## Is the Source Code There, and Does It Run? Availability and Reproducibility in Robotics
+
+- [arXiv 2612.13548](https://arxiv.org/abs/2612.13548) · v4 · [Latest entry](../daily/2026-12-30.md#arxiv-2612.13548)
+- Coverage history: [2026-12-09 (v1, new)](../daily/2026-12-09.md#arxiv-2612.13548) · [2026-12-30 (v4, revised)](../daily/2026-12-30.md#arxiv-2612.13548)
+
+v4 revises the source-code census and repository inclusion workflow.
+
+## HomeSafe-Bench: Evaluating Vision-Language Models on Unsafe Action Detection for Embodied Agents in Household Scenarios
+
+- [arXiv 2603.11975](https://arxiv.org/abs/2603.11975) · v3 · [Latest entry](../daily/2026-12-30.md#arxiv-2603.11975)
+- Coverage history: [2026-12-30 (v3, revised)](../daily/2026-12-30.md#arxiv-2603.11975)
+
+v3 expands fast/slow hazard detection and temporal input documentation.
+
+## CEE: An Inference-Time Jailbreak Defense for Embodied Intelligence via Subspace Concept Rotation
+
+- [arXiv 2504.13201](https://arxiv.org/abs/2504.13201) · v4 · [Latest entry](../daily/2026-12-30.md#arxiv-2504.13201)
+- Coverage history: [2026-12-30 (v4, revised)](../daily/2026-12-30.md#arxiv-2504.13201)
+
+v4 adds household-task defense usability evaluation and clarifies optimization effort metrics.
 
 ## Safety Doesn't Translate: Cross-Lingual Safety Degradation in VLM-Controlled Robots
 
@@ -606,13 +683,6 @@ Stress-tests learned rewards in physical RL by varying optimization pressure and
 
 Tests what happens when visuospatial manipulation policies receive missing, saturated or stale tactile signals.
 
-## Embodied-AD: Industrial Anomaly Detection through Robotic View Acquisition
-
-- [arXiv 2612.24290](https://arxiv.org/abs/2612.24290) · v1 · [Latest entry](../daily/2026-12-16.md#arxiv-2612.24290)
-- Coverage history: [2026-12-16 (v1, new)](../daily/2026-12-16.md#arxiv-2612.24290)
-
-Selects active camera views for industrial anomaly detection using reachability, coverage and calibrated evidence.
-
 ## GazeSafe: A Multi-Arm Simulation Benchmark for Gaze-Guided Heavy-Load Assistance
 
 - [arXiv 2612.23479](https://arxiv.org/abs/2612.23479) · v1 · [Latest entry](../daily/2026-12-16.md#arxiv-2612.23479)
@@ -836,13 +906,6 @@ SCAPE adds a matched real-label-budget comparison of scenario-conditioned estima
 - Coverage history: [2026-12-09 (v1, new)](../daily/2026-12-09.md#arxiv-2612.13613)
 
 VLA-HIL evaluates embedded inference, system configuration and resulting closed-loop VLA behavior together.
-
-## Is the Source Code There, and Does It Run? Availability and Reproducibility in Robotics
-
-- [arXiv 2612.13548](https://arxiv.org/abs/2612.13548) · v1 · [Latest entry](../daily/2026-12-09.md#arxiv-2612.13548)
-- Coverage history: [2026-12-09 (v1, new)](../daily/2026-12-09.md#arxiv-2612.13548)
-
-The audit rebuilds publicly linked robotics software to separate source availability from end-to-end demo executability.
 
 ## PrototypeBench: Real-World Robot Evaluation with Reproducible Scenes, Automated Scene Switching, and Process Understanding
 
@@ -4875,13 +4938,6 @@ v2 adds multi-seed validation of SEAL’s representation-separation auxiliary lo
 - Coverage history: [2026-11-02 (v2, revised)](../daily/2026-11-02.md#arxiv-2605.21976)
 
 Substantive revision adds force-channel ablations and expanded sensor-repeatability tests, strengthening the distinction between task-relevant tactile information and sensor specification or material advantages.
-
-## EvoMemBench: Benchmarking Agent Memory from a Self-Evolving Perspective
-
-- [arXiv 2605.18421](https://arxiv.org/abs/2605.18421) · v3 · [Latest entry](../daily/2026-11-02.md#arxiv-2605.18421)
-- Coverage history: [2026-11-02 (v3, revised)](../daily/2026-11-02.md#arxiv-2605.18421)
-
-Evaluates 15 memory methods across within/cross-episode and knowledge/execution axes, including ALFWorld.
 
 ## M*: Every Task Deserves Its Own Memory Harness
 

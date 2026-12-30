@@ -2,7 +2,175 @@
 
 [English](memory-skills.md) | [简体中文](memory-skills.zh-CN.md) | [所有主题](README.zh-CN.md)
 
-858 篇独立论文。以下为导航摘要；完整数值、实验限制与代码状态见每日归档。
+879 篇独立论文。以下为导航摘要；完整数值、实验限制与代码状态见每日归档。
+
+## WoRV-0: Native Robot Control with Memory and Reasoning from Simulated Demonstrations
+
+- [arXiv 2612.47164](https://arxiv.org/abs/2612.47164) · v1 · [最新归档](../daily/2026-12-30.zh-CN.md#arxiv-2612.47164)
+- 收录历史: [2026-12-30 (v1, new)](../daily/2026-12-30.zh-CN.md#arxiv-2612.47164)
+
+WoRV-0 用含记忆、推理和 adaptive keypose 反馈的示教训练 9B 原生文本控制 VLM。
+
+## Bounded Visual-Token Memory for Streaming VLMs: Structural Priors, Granularity, and Readout Dilution
+
+- [arXiv 2612.47016](https://arxiv.org/abs/2612.47016) · v1 · [最新归档](../daily/2026-12-30.zh-CN.md#arxiv-2612.47016)
+- 收录历史: [2026-12-30 (v1, new)](../daily/2026-12-30.zh-CN.md#arxiv-2612.47016)
+
+SEU-Mem 在字节及活跃 token 预算下分离近期 FIFO 与离散事件记忆。
+
+## MemResidue: Measuring Risk Propagation in Evolving Agent Memory
+
+- [arXiv 2612.47006](https://arxiv.org/abs/2612.47006) · v1 · [最新归档](../daily/2026-12-30.zh-CN.md#arxiv-2612.47006)
+- 收录历史: [2026-12-30 (v1, new)](../daily/2026-12-30.zh-CN.md#arxiv-2612.47006)
+
+MemResidue 通过成对保留或移除记忆载体，区分来源相关记忆残留与行为。
+
+## MnemBound: Fragment-Faithful, Event-False Recall in Multi-Tenant Agent Memory
+
+- [arXiv 2612.46914](https://arxiv.org/abs/2612.46914) · v1 · [最新归档](../daily/2026-12-30.zh-CN.md#arxiv-2612.46914)
+- 收录历史: [2026-12-30 (v1, new)](../daily/2026-12-30.zh-CN.md#arxiv-2612.46914)
+
+MnemBound 测量分别真实的检索片段是否跨边界组合成虚假事件。
+
+## RoboX: Scaffolding End-to-End Training for Robot Manipulation Agents
+
+- [arXiv 2612.46910](https://arxiv.org/abs/2612.46910) · v1 · [最新归档](../daily/2026-12-30.zh-CN.md#arxiv-2612.46910)
+- 收录历史: [2026-12-30 (v1, new)](../daily/2026-12-30.zh-CN.md#arxiv-2612.46910)
+
+RoboX 将定位与动作决策保留在单 VLM，组织几何工具、闭环规划、过程技能及交接对齐 RL 片段。
+
+## DuoRUA: Full-Duplex Human-Robot Interaction While Acting
+
+- [arXiv 2612.46803](https://arxiv.org/abs/2612.46803) · v1 · [最新归档](../daily/2026-12-30.zh-CN.md#arxiv-2612.46803)
+- 收录历史: [2026-12-30 (v1, new)](../daily/2026-12-30.zh-CN.md#arxiv-2612.46803)
+
+DuoRUA 对议程步骤版本化，提前告知意图，并在移动中监听与响应。
+
+## Tell Only What You Know: An Empirical Study of How Coding-Agent Harnesses Report Interrupted Tool Calls
+
+- [arXiv 2612.46686](https://arxiv.org/abs/2612.46686) · v1 · [最新归档](../daily/2026-12-30.zh-CN.md#arxiv-2612.46686)
+- 收录历史: [2026-12-30 (v1, new)](../daily/2026-12-30.zh-CN.md#arxiv-2612.46686)
+
+HarnessCheck 审计中断的有副作用调用；保留已开始调用且报告未知结果减少重复。
+
+## RegICL: In-Context Robot Learning with Region-Level Retrieval
+
+- [arXiv 2612.46574](https://arxiv.org/abs/2612.46574) · v1 · [最新归档](../daily/2026-12-30.zh-CN.md#arxiv-2612.46574)
+- 收录历史: [2026-12-30 (v1, new)](../daily/2026-12-30.zh-CN.md#arxiv-2612.46574)
+
+RegICL 将物体框用于示教检索与显式文本条件。
+
+## Continual Self-Improvement for Personal Agents
+
+- [arXiv 2612.46397](https://arxiv.org/abs/2612.46397) · v1 · [最新归档](../daily/2026-12-30.zh-CN.md#arxiv-2612.46397)
+- 收录历史: [2026-12-30 (v1, new)](../daily/2026-12-30.zh-CN.md#arxiv-2612.46397)
+
+同一策略在隔离环境提题及解题，采用覆盖导向课程和可选参数记忆。
+
+## Robota-PD: Compressing Reasoning and Accelerating Training in Robot-Use Agents via Privileged Distillation
+
+- [arXiv 2612.46308](https://arxiv.org/abs/2612.46308) · v1 · [最新归档](../daily/2026-12-30.zh-CN.md#arxiv-2612.46308)
+- 收录历史: [2026-12-30 (v1, new)](../daily/2026-12-30.zh-CN.md#arxiv-2612.46308)
+
+Robota-PD 通过奖励/优势将高推理预算或仿真特权状态迁移至学生，纯 RL。
+
+## Instant-RUA: Less Reasoning through Skill and Program Reuse
+
+- [arXiv 2612.46283](https://arxiv.org/abs/2612.46283) · v1 · [最新归档](../daily/2026-12-30.zh-CN.md#arxiv-2612.46283)
+- 收录历史: [2026-12-30 (v1, new)](../daily/2026-12-30.zh-CN.md#arxiv-2612.46283)
+
+Instant-RUA 对复用程序逐接触对齐，调用几何技能，仅复用或局部修复失败时调用模型。
+
+## StreamEvolve: Harness Evolution for Memory-Augmented Streaming Video Agent
+
+- [arXiv 2612.46088](https://arxiv.org/abs/2612.46088) · v1 · [最新归档](../daily/2026-12-30.zh-CN.md#arxiv-2612.46088)
+- 收录历史: [2026-12-30 (v1, new)](../daily/2026-12-30.zh-CN.md#arxiv-2612.46088)
+
+StreamEvolve 以失败探查演化记忆访问工具及技能，冻结模型与记忆写入。
+
+## Cadence: bounded two-tempo recursive self-improvement in language-model agents
+
+- [arXiv 2612.46053](https://arxiv.org/abs/2612.46053) · v1 · [最新归档](../daily/2026-12-30.zh-CN.md#arxiv-2612.46053)
+- 收录历史: [2026-12-30 (v1, new)](../daily/2026-12-30.zh-CN.md#arxiv-2612.46053)
+
+Cadence 分离回合内技能准入、持久版本化策略手册及不可修改晋升规则。
+
+## One Action Protocol for All Robots
+
+- [arXiv 2612.45982](https://arxiv.org/abs/2612.45982) · v1 · [最新归档](../daily/2026-12-30.zh-CN.md#arxiv-2612.45982)
+- 收录历史: [2026-12-30 (v1, new)](../daily/2026-12-30.zh-CN.md#arxiv-2612.45982)
+
+US0 用可扩展 111 维物理动作接口协调上游意图，由本体优化与反馈执行。
+
+## SchemaRUA: Bootstrapping and Re-Bootstrapping Motor Skills for Robot-Use Agents
+
+- [arXiv 2612.45878](https://arxiv.org/abs/2612.45878) · v1 · [最新归档](../daily/2026-12-30.zh-CN.md#arxiv-2612.45878)
+- 收录历史: [2026-12-30 (v1, new)](../daily/2026-12-30.zh-CN.md#arxiv-2612.45878)
+
+SchemaRUA 归档局部运动程序，校准检索旧技能，仅复用失败时重写。
+
+## Zero Wrong Actions Is Not Robustness: Multi-Objective Search for Stale-State Handoffs in LLM Agents
+
+- [arXiv 2612.45789](https://arxiv.org/abs/2612.45789) · v1 · [最新归档](../daily/2026-12-30.zh-CN.md#arxiv-2612.45789)
+- 收录历史: [2026-12-30 (v1, new)](../daily/2026-12-30.zh-CN.md#arxiv-2612.45789)
+
+联合评估陈旧状态交接中的错误提交和正确完成，并测试新鲜度提示。
+
+## Can Large Language Models Directly Construct Neural Robot Policies?
+
+- [arXiv 2612.45610](https://arxiv.org/abs/2612.45610) · v1 · [最新归档](../daily/2026-12-30.zh-CN.md#arxiv-2612.45610)
+- 收录历史: [2026-12-30 (v1, new)](../daily/2026-12-30.zh-CN.md#arxiv-2612.45610)
+
+LAW 利用 LLM 直接设计神经网络结构与权重，依据回合反馈迭代。
+
+## LoopRUA: A Self-Improving Robot-Use Agent: the Winning Solution to PhyRC 2027 Phase 1
+
+- [arXiv 2612.40549](https://arxiv.org/abs/2612.40549) · v2 · [最新归档](../daily/2026-12-30.zh-CN.md#arxiv-2612.40549)
+- 收录历史: [2026-12-25 (v1, new)](../daily/2026-12-25.zh-CN.md#arxiv-2612.40549) · [2026-12-30 (v2, revised)](../daily/2026-12-30.zh-CN.md#arxiv-2612.40549)
+
+v2 从排行榜叙述删除 35 支队伍的明确总数，保留排名与得分。
+
+## One View Does Not Fit All: Adaptive Memory Transformation Routing for LLM Agents
+
+- [arXiv 2612.10320](https://arxiv.org/abs/2612.10320) · v2 · [最新归档](../daily/2026-12-30.zh-CN.md#arxiv-2612.10320)
+- 收录历史: [2026-12-30 (v2, revised)](../daily/2026-12-30.zh-CN.md#arxiv-2612.10320)
+
+v2 更换标题并增加 MemRx 路由实验、裁判一致性及运行耗时分析。
+
+## VICTR: Value-Informed In-Context Learning for Vision-Language-Action Models
+
+- [arXiv 2611.08698](https://arxiv.org/abs/2611.08698) · v3 · [最新归档](../daily/2026-12-30.zh-CN.md#arxiv-2611.08698)
+- 收录历史: [2026-11-09 (v1, new)](../daily/2026-11-09.zh-CN.md#arxiv-2611.08698) · [2026-12-30 (v3, revised)](../daily/2026-12-30.zh-CN.md#arxiv-2611.08698)
+
+v3 修正进度检索及基线的真机域外成功率。
+
+## Procedural Memory for Language Agents: A Neurosymbolic Perspective on Explicit Goal Structure
+
+- [arXiv 2610.25996](https://arxiv.org/abs/2610.25996) · v2 · [最新归档](../daily/2026-12-30.zh-CN.md#arxiv-2610.25996)
+- 收录历史: [2026-12-30 (v2, revised)](../daily/2026-12-30.zh-CN.md#arxiv-2610.25996)
+
+v2 扩展程序性目标图有效性控制及局限。
+
+## In-Context Robot Learning with VLM Agents
+
+- [arXiv 2609.19138](https://arxiv.org/abs/2609.19138) · v2 · [最新归档](../daily/2026-12-30.zh-CN.md#arxiv-2609.19138)
+- 收录历史: [2026-12-30 (v2, revised)](../daily/2026-12-30.zh-CN.md#arxiv-2609.19138)
+
+v2 实质扩展 GPT-Policy 系统及评测，区分具身 ICL 与任务指定，增加五类上下文分析。
+
+## EvoMemBench: Benchmarking Agent Memory from a Self-Evolving Perspective
+
+- [arXiv 2605.18421](https://arxiv.org/abs/2605.18421) · v4 · [最新归档](../daily/2026-12-30.zh-CN.md#arxiv-2605.18421)
+- 收录历史: [2026-11-02 (v3, revised)](../daily/2026-11-02.zh-CN.md#arxiv-2605.18421) · [2026-12-30 (v4, revised)](../daily/2026-12-30.zh-CN.md#arxiv-2605.18421)
+
+v4 重写 EvoMemBench 任务分类、回合内执行重构及记忆方法比较。
+
+## SkillFlow: Flow-Driven Recursive Skill Evolution for Agentic Orchestration
+
+- [arXiv 2605.14089](https://arxiv.org/abs/2605.14089) · v4 · [最新归档](../daily/2026-12-30.zh-CN.md#arxiv-2605.14089)
+- 收录历史: [2026-12-30 (v4, revised)](../daily/2026-12-30.zh-CN.md#arxiv-2605.14089)
+
+v4 澄清轨迹平衡训练比较及可复现问题级划分。
 
 ## PodeRUA: Pointing and Coding Turn Small VLMs into Robot-Use Agents
 
@@ -451,13 +619,6 @@ LMG 按层级范围组织可执行技能，分别判断即时应用、保留及�
 - 收录历史: [2026-12-25 (v1, new)](../daily/2026-12-25.zh-CN.md#arxiv-2612.40629)
 
 ATLAS-Scope 区分记忆信息与执行权限，用有认证及来源约束的凭据审核工具参数。
-
-## LoopRUA: A Self-Improving Robot-Use Agent: the Winning Solution to PhyRC 2027 Phase 1
-
-- [arXiv 2612.40549](https://arxiv.org/abs/2612.40549) · v1 · [最新归档](../daily/2026-12-25.zh-CN.md#arxiv-2612.40549)
-- 收录历史: [2026-12-25 (v1, new)](../daily/2026-12-25.zh-CN.md#arxiv-2612.40549)
-
-LoopRUA 由固定权重代码代理在人类监督下迭代检验和修改协作穿衣程序、工具及记忆。
 
 ## SkydivetoLab: From Screen Actions to Robot Motion and Scientific Measurements
 
@@ -3994,13 +4155,6 @@ A2-MEAS 结合纠错代码、执行历史、MetaBrain 引导，以及包含潜�
 
 用 Isaac Sim 模拟家庭机器人、物联网、居民和动态危险，评估有歧义警报下的决策。
 
-## VICTR: Value-Informed In-Context Learning for Vision-Language-Action Models
-
-- [arXiv 2611.08698](https://arxiv.org/abs/2611.08698) · v1 · [最新归档](../daily/2026-11-09.zh-CN.md#arxiv-2611.08698)
-- 收录历史: [2026-11-09 (v1, new)](../daily/2026-11-09.zh-CN.md#arxiv-2611.08698)
-
-按示范条件下估计的任务进度检索动作上下文，而非只依赖视觉相似性。
-
 ## MemWM: Associative Memory-Enhanced Latent World Models for Long-Horizon Planning
 
 - [arXiv 2610.19683](https://arxiv.org/abs/2610.19683) · v3 · [最新归档](../daily/2026-11-09.zh-CN.md#arxiv-2610.19683)
@@ -4882,13 +5036,6 @@ CABA用保留历史锚点上的最坏前向KL筛选候选更新，选择满足�
 - 收录历史: [2026-11-02 (v2, revised)](../daily/2026-11-02.zh-CN.md#arxiv-2607.25397)
 
 v2扩展DR-LfD评测，新增第四项端到端真机任务、置信区间、数据规模比较，以及替换为通用TAMP抓取模块的直接测试。
-
-## EvoMemBench: Benchmarking Agent Memory from a Self-Evolving Perspective
-
-- [arXiv 2605.18421](https://arxiv.org/abs/2605.18421) · v3 · [最新归档](../daily/2026-11-02.zh-CN.md#arxiv-2605.18421)
-- 收录历史: [2026-11-02 (v3, revised)](../daily/2026-11-02.zh-CN.md#arxiv-2605.18421)
-
-沿回合内/跨回合、知识/执行两轴评测15种记忆方法，含ALFWorld。
 
 ## M*: Every Task Deserves Its Own Memory Harness
 

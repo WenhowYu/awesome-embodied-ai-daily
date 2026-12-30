@@ -2,7 +2,154 @@
 
 [English](world-models.md) | [简体中文](world-models.zh-CN.md) | [All topics](README.md)
 
-827 unique papers. These are navigation summaries; consult the daily entries for full metrics, caveats, and code status.
+847 unique papers. These are navigation summaries; consult the daily entries for full metrics, caveats, and code status.
+
+## MixWorld: Sim-and-Real Co-Training for Robotic World Models
+
+- [arXiv 2612.47093](https://arxiv.org/abs/2612.47093) · v1 · [Latest entry](../daily/2026-12-30.md#arxiv-2612.47093)
+- Coverage history: [2026-12-30 (v1, new)](../daily/2026-12-30.md#arxiv-2612.47093)
+
+MixWorld co-trains action-conditioned video models with sim and real trajectories, emphasizing retry/contact and viewpoint diversity.
+
+## ReCAST-WAM: Rethinking Conditioning and Supervision Targets for Robust World-Action Modeling
+
+- [arXiv 2612.46953](https://arxiv.org/abs/2612.46953) · v1 · [Latest entry](../daily/2026-12-30.md#arxiv-2612.46953)
+- Coverage history: [2026-12-30 (v1, new)](../daily/2026-12-30.md#arxiv-2612.46953)
+
+ReCAST-WAM mixes clutter into current observations while separately encoding clean future targets to avoid donor leakage.
+
+## CompWorld: Compositional Action Control for Video World Models
+
+- [arXiv 2612.46951](https://arxiv.org/abs/2612.46951) · v1 · [Latest entry](../daily/2026-12-30.md#arxiv-2612.46951)
+- Coverage history: [2026-12-30 (v1, new)](../daily/2026-12-30.md#arxiv-2612.46951)
+
+CompWorld maps heterogeneous controls into text-aligned action tokens while preserving raw action inputs.
+
+## InstantWAM: Instant World Action Model via Asymmetric One-Step Decoding
+
+- [arXiv 2612.46840](https://arxiv.org/abs/2612.46840) · v1 · [Latest entry](../daily/2026-12-30.md#arxiv-2612.46840)
+- Coverage history: [2026-12-30 (v1, new)](../daily/2026-12-30.md#arxiv-2612.46840)
+
+InstantWAM carries forward the unexecuted suffix and updates it with a single observation-conditioned flow evaluation.
+
+## When Actions Matter: Causal Affordances for Long-Horizon Credit Assignment in World Models
+
+- [arXiv 2612.46760](https://arxiv.org/abs/2612.46760) · v1 · [Latest entry](../daily/2026-12-30.md#arxiv-2612.46760)
+- Coverage history: [2026-12-30 (v1, new)](../daily/2026-12-30.md#arxiv-2612.46760)
+
+WHAM prioritizes causal decision bottlenecks and propagates values across sparse long-horizon chains.
+
+## ED-WAM: Execution-Aware Adaptive Denoising for World Action Models
+
+- [arXiv 2612.46225](https://arxiv.org/abs/2612.46225) · v1 · [Latest entry](../daily/2026-12-30.md#arxiv-2612.46225)
+- Coverage history: [2026-12-30 (v1, new)](../daily/2026-12-30.md#arxiv-2612.46225)
+
+ED-WAM compares imminent geometry, gripper and phase predictions across denoising steps, with phase-specific early exit and residual correction.
+
+## Two Birds, One Token: A Shared Representation for Unified World Modeling and Policy Learning in Minecraft
+
+- [arXiv 2612.46165](https://arxiv.org/abs/2612.46165) · v1 · [Latest entry](../daily/2026-12-30.md#arxiv-2612.46165)
+- Coverage history: [2026-12-30 (v1, new)](../daily/2026-12-30.md#arxiv-2612.46165)
+
+Compresses visual observations and actions into common discrete tokens and uses spatiotemporal diagonal decoding.
+
+## Accelerating World Action Models at Test Time via Parallel Sampling
+
+- [arXiv 2612.46000](https://arxiv.org/abs/2612.46000) · v1 · [Latest entry](../daily/2026-12-30.md#arxiv-2612.46000)
+- Coverage history: [2026-12-30 (v1, new)](../daily/2026-12-30.md#arxiv-2612.46000)
+
+DASH parallelizes denoising-window refinement using velocity extrapolation, Picard iterations and an action-sensitive acceptance budget.
+
+## Auditing world models with limited controller access
+
+- [arXiv 2612.45978](https://arxiv.org/abs/2612.45978) · v1 · [Latest entry](../daily/2026-12-30.md#arxiv-2612.45978)
+- Coverage history: [2026-12-30 (v1, new)](../daily/2026-12-30.md#arxiv-2612.45978)
+
+Audits selection loss from world-model recommendations, deriving limits of observational logs and benefits of controller inspections.
+
+## From In-Distribution to Out-of-Distribution: Rethinking Inference and RoPE in World-Action Models
+
+- [arXiv 2612.45950](https://arxiv.org/abs/2612.45950) · v1 · [Latest entry](../daily/2026-12-30.md#arxiv-2612.45950)
+- Coverage history: [2026-12-30 (v1, new)](../daily/2026-12-30.md#arxiv-2612.45950)
+
+Matched masking and corruption probe future-token dependence; shared 3D action RoPE aligns action and visual positions.
+
+## ActRehearse: Training-Free Robot Manipulation Video Generation via Simulated Action Replay
+
+- [arXiv 2612.45857](https://arxiv.org/abs/2612.45857) · v1 · [Latest entry](../daily/2026-12-30.md#arxiv-2612.45857)
+- Coverage history: [2026-12-30 (v1, new)](../daily/2026-12-30.md#arxiv-2612.45857)
+
+ActRehearse reconstructs approximate scenes and simulates robot-object interactions before conditioning a frozen video generator.
+
+## World Models as Version Spaces: Safe Tool Use under Hidden Rules
+
+- [arXiv 2612.45800](https://arxiv.org/abs/2612.45800) · v1 · [Latest entry](../daily/2026-12-30.md#arxiv-2612.45800)
+- Coverage history: [2026-12-30 (v1, new)](../daily/2026-12-30.md#arxiv-2612.45800)
+
+VERSA models a posterior over plausible hidden execution rules and chooses risk-constrained plans or information gathering.
+
+## JEPA's Last Exam: Benchmarking Decision-Relevant Distinctions in World Models
+
+- [arXiv 2612.45727](https://arxiv.org/abs/2612.45727) · v1 · [Latest entry](../daily/2026-12-30.md#arxiv-2612.45727)
+- Coverage history: [2026-12-30 (v1, new)](../daily/2026-12-30.md#arxiv-2612.45727)
+
+JLE pairs questions with opposite answers to test whether predictions preserve decision-relevant distinctions.
+
+## From Goal Competence to Predictive World Models in POMDPs
+
+- [arXiv 2612.45693](https://arxiv.org/abs/2612.45693) · v1 · [Latest entry](../daily/2026-12-30.md#arxiv-2612.45693)
+- Coverage history: [2026-12-30 (v1, new)](../daily/2026-12-30.md#arxiv-2612.45693)
+
+Relates deterministic goal-conditioned first actions in finite POMDPs to observable predictive laws.
+
+## Towards Open-World Video World Models: A Benchmark for Scene and Object Consistency and Training-Free 3D Guidance
+
+- [arXiv 2612.45474](https://arxiv.org/abs/2612.45474) · v1 · [Latest entry](../daily/2026-12-30.md#arxiv-2612.45474)
+- Coverage history: [2026-12-30 (v1, new)](../daily/2026-12-30.md#arxiv-2612.45474)
+
+Evaluates scene and object persistence under 360-degree camera rotation and adds training-free 3D conditioning.
+
+## CoRe-WAM: Condition-Aligned Distillation and Recurrent Action Refinement for Efficient World-Action Models
+
+- [arXiv 2612.36925](https://arxiv.org/abs/2612.36925) · v2 · [Latest entry](../daily/2026-12-30.md#arxiv-2612.36925)
+- Coverage history: [2026-12-30 (v2, revised)](../daily/2026-12-30.md#arxiv-2612.36925)
+
+v2 clarifies matched teacher/student conditioning diagnostics and specifies snippet-level XYZ error.
+
+## Language-Reasoning JEPA: A Latent World Model for Planning over Language
+
+- [arXiv 2612.35332](https://arxiv.org/abs/2612.35332) · v2 · [Latest entry](../daily/2026-12-30.md#arxiv-2612.35332)
+- Coverage history: [2026-12-30 (v2, revised)](../daily/2026-12-30.md#arxiv-2612.35332)
+
+v2 clarifies goal-conditioning and length extrapolation, with code/checkpoint links.
+
+## Bidirectional Latent World Models
+
+- [arXiv 2612.34388](https://arxiv.org/abs/2612.34388) · v2 · [Latest entry](../daily/2026-12-30.md#arxiv-2612.34388)
+- Coverage history: [2026-12-30 (v2, revised)](../daily/2026-12-30.md#arxiv-2612.34388)
+
+v2 substantially extends backward-subgoal planning with frozen predictors and forward checks.
+
+## STANCE: Contact-Routed World Models for Differentiable Humanoid Control
+
+- [arXiv 2612.30257](https://arxiv.org/abs/2612.30257) · v2 · [Latest entry](../daily/2026-12-30.md#arxiv-2612.30257)
+- Coverage history: [2026-12-21 (v1, new)](../daily/2026-12-21.md#arxiv-2612.30257) · [2026-12-30 (v2, revised)](../daily/2026-12-30.md#arxiv-2612.30257)
+
+v2 expands discussion of physical constraints and analytical-contact gradient failure.
+
+## PhiJEPA: Robust Visual Representations for World Models via Denoising Latent Predictions
+
+- [arXiv 2611.27516](https://arxiv.org/abs/2611.27516) · v2 · [Latest entry](../daily/2026-12-30.md#arxiv-2611.27516)
+- Coverage history: [2026-12-30 (v2, revised)](../daily/2026-12-30.md#arxiv-2611.27516)
+
+v2 greatly expands denoising representation and frozen world-model planning tests.
+
+## TacWAM: Anchor-Guided World Action Model with Mechanics-Aware Tactile Prediction
+
+- [arXiv 2607.28391](https://arxiv.org/abs/2607.28391) · v3 · [Latest entry](../daily/2026-12-30.md#arxiv-2607.28391)
+- Coverage history: [2026-12-30 (v3, revised)](../daily/2026-12-30.md#arxiv-2607.28391)
+
+v3 reorganizes and expands mechanics-aware tactile supervision, history and attention-visibility evaluations.
 
 ## Learning Which Experiences to Reuse in World Action Models
 
@@ -794,13 +941,6 @@ NaviWAM shares parameters between navigation trajectories and next-frame feature
 - Coverage history: [2026-12-21 (v1, new)](../daily/2026-12-21.md#arxiv-2612.30334)
 
 ForceWorld jointly predicts video and external joint torque for closed-loop virtual execution.
-
-## STANCE: Contact-Routed World Models for Differentiable Humanoid Control
-
-- [arXiv 2612.30257](https://arxiv.org/abs/2612.30257) · v1 · [Latest entry](../daily/2026-12-21.md#arxiv-2612.30257)
-- Coverage history: [2026-12-21 (v1, new)](../daily/2026-12-21.md#arxiv-2612.30257)
-
-STANCE routes contact dynamics through a structured differentiable model to improve humanoid control and adaptation.
 
 ## Dexterous In-Hand Reorientation via Proprioceptive World Action Model
 

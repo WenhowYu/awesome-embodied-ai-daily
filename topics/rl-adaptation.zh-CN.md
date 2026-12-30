@@ -2,7 +2,84 @@
 
 [English](rl-adaptation.md) | [简体中文](rl-adaptation.zh-CN.md) | [所有主题](README.zh-CN.md)
 
-564 篇独立论文。以下为导航摘要；完整数值、实验限制与代码状态见每日归档。
+575 篇独立论文。以下为导航摘要；完整数值、实验限制与代码状态见每日归档。
+
+## Unlocking reliable dexterous manipulation from real-world online learning through a soft hand
+
+- [arXiv 2612.47051](https://arxiv.org/abs/2612.47051) · v1 · [最新归档](../daily/2026-12-30.zh-CN.md#arxiv-2612.47051)
+- 收录历史: [2026-12-30 (v1, new)](../daily/2026-12-30.zh-CN.md#arxiv-2612.47051)
+
+SoftSkill 结合软手、原语空间、示教与分阶段真实强化学习。
+
+## Multi-step Critic Learning with Density Ratio Based Off-Policy Correction and OOD Action Handling for Offline RL
+
+- [arXiv 2612.46539](https://arxiv.org/abs/2612.46539) · v1 · [最新归档](../daily/2026-12-30.zh-CN.md#arxiv-2612.46539)
+- 收录历史: [2026-12-30 (v1, new)](../daily/2026-12-30.zh-CN.md#arxiv-2612.46539)
+
+Q-trace 用条件密度比做离线多步 critic 校正及分布外动作惩罚、拒绝采样。
+
+## Code-Guided Policy Learning
+
+- [arXiv 2612.46251](https://arxiv.org/abs/2612.46251) · v1 · [最新归档](../daily/2026-12-30.zh-CN.md#arxiv-2612.46251)
+- 收录历史: [2026-12-30 (v1, new)](../daily/2026-12-30.zh-CN.md#arxiv-2612.46251)
+
+CGPL 将特权闭环代码教师 on-policy 蒸馏到 RGB 学生，并依据学生失败修订教师。
+
+## Recursive Sim-to-Real: Co-Evolving a Simulator and a Policy through Physical Self-Improvement
+
+- [arXiv 2612.46234](https://arxiv.org/abs/2612.46234) · v1 · [最新归档](../daily/2026-12-30.zh-CN.md#arxiv-2612.46234)
+- 收录历史: [2026-12-30 (v1, new)](../daily/2026-12-30.zh-CN.md#arxiv-2612.46234)
+
+RS2R 在仿真残差强化学习与固定真实轨迹的物理参数重拟合间交替。
+
+## RoBOReL: Bayes Optimal Offline Meta Reinforcement Learning for Robotic Manipulation
+
+- [arXiv 2612.46184](https://arxiv.org/abs/2612.46184) · v1 · [最新归档](../daily/2026-12-30.zh-CN.md#arxiv-2612.46184)
+- 收录历史: [2026-12-30 (v1, new)](../daily/2026-12-30.zh-CN.md#arxiv-2612.46184)
+
+离线 Bayes 最优元强化学习联合设计采集与离线检查点选择，快速适应。
+
+## Online Impedance Adaptation for Contact-Rich Manipulation via Diferentiable Reward Gradients
+
+- [arXiv 2612.46176](https://arxiv.org/abs/2612.46176) · v1 · [最新归档](../daily/2026-12-30.zh-CN.md#arxiv-2612.46176)
+- 收录历史: [2026-12-30 (v1, new)](../daily/2026-12-30.zh-CN.md#arxiv-2612.46176)
+
+冻结触觉奖励代理模型在每次擦拭后信赖域梯度调整阻抗增益。
+
+## Failure-Driven Flywheel
+
+- [arXiv 2612.46009](https://arxiv.org/abs/2612.46009) · v1 · [最新归档](../daily/2026-12-30.zh-CN.md#arxiv-2612.46009)
+- 收录历史: [2026-12-30 (v1, new)](../daily/2026-12-30.zh-CN.md#arxiv-2612.46009)
+
+失败驱动飞轮按数据、训练及执行三层诊断目标环境错误，修改最早有效层。
+
+## Beyond Warm Starts: When Does Better Discovery Translate into Better Self-Improvement?
+
+- [arXiv 2612.45398](https://arxiv.org/abs/2612.45398) · v1 · [最新归档](../daily/2026-12-30.zh-CN.md#arxiv-2612.45398)
+- 收录历史: [2026-12-30 (v1, new)](../daily/2026-12-30.zh-CN.md#arxiv-2612.45398)
+
+等表达能力下检验自进化智能体能否发现、选择和部署改进候选。
+
+## How Much, Then Where: Credit-Conserving Action-to-Token Allocation for Multi-Turn Agent Reinforcement Learning
+
+- [arXiv 2608.07118](https://arxiv.org/abs/2608.07118) · v2 · [最新归档](../daily/2026-12-30.zh-CN.md#arxiv-2608.07118)
+- 收录历史: [2026-12-30 (v2, revised)](../daily/2026-12-30.zh-CN.md#arxiv-2608.07118)
+
+v2 实质修订 FACTOR 形式化、动作均值归约和骨干及消融报告。
+
+## Why Does Action Chunking Improve Behavioral Cloning Performance in Robotic Control?
+
+- [arXiv 2608.02547](https://arxiv.org/abs/2608.02547) · v2 · [最新归档](../daily/2026-12-30.zh-CN.md#arxiv-2608.02547)
+- 收录历史: [2026-12-30 (v2, revised)](../daily/2026-12-30.zh-CN.md#arxiv-2608.02547)
+
+v2 澄清与指数稳定性解释的差异及随机延迟、时序集成机制。
+
+## REASAN: Learning Reactive Safe Navigation for Legged Robots
+
+- [arXiv 2512.09537](https://arxiv.org/abs/2512.09537) · v2 · [最新归档](../daily/2026-12-30.zh-CN.md#arxiv-2512.09537)
+- 收录历史: [2026-12-30 (v2, revised)](../daily/2026-12-30.zh-CN.md#arxiv-2512.09537)
+
+v2 扩充反应式安全导航的障碍速度边界和奖励敏感性实验。
 
 ## MimicDuo: Co-Designed Differentiable Physics and Policy Learning for General Humanoid Motion Tracking in Minutes
 

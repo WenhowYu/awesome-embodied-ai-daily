@@ -2,7 +2,154 @@
 
 [English](world-models.md) | [简体中文](world-models.zh-CN.md) | [所有主题](README.zh-CN.md)
 
-827 篇独立论文。以下为导航摘要；完整数值、实验限制与代码状态见每日归档。
+847 篇独立论文。以下为导航摘要；完整数值、实验限制与代码状态见每日归档。
+
+## MixWorld: Sim-and-Real Co-Training for Robotic World Models
+
+- [arXiv 2612.47093](https://arxiv.org/abs/2612.47093) · v1 · [最新归档](../daily/2026-12-30.zh-CN.md#arxiv-2612.47093)
+- 收录历史: [2026-12-30 (v1, new)](../daily/2026-12-30.zh-CN.md#arxiv-2612.47093)
+
+MixWorld 混合仿真与真实轨迹训练动作条件视频模型，扩大重试、接触与视角覆盖。
+
+## ReCAST-WAM: Rethinking Conditioning and Supervision Targets for Robust World-Action Modeling
+
+- [arXiv 2612.46953](https://arxiv.org/abs/2612.46953) · v1 · [最新归档](../daily/2026-12-30.zh-CN.md#arxiv-2612.46953)
+- 收录历史: [2026-12-30 (v1, new)](../daily/2026-12-30.zh-CN.md#arxiv-2612.46953)
+
+ReCAST-WAM 在当前观测混入干扰物，单独编码干净未来目标避免供体泄漏。
+
+## CompWorld: Compositional Action Control for Video World Models
+
+- [arXiv 2612.46951](https://arxiv.org/abs/2612.46951) · v1 · [最新归档](../daily/2026-12-30.zh-CN.md#arxiv-2612.46951)
+- 收录历史: [2026-12-30 (v1, new)](../daily/2026-12-30.zh-CN.md#arxiv-2612.46951)
+
+CompWorld 将异构控制映射到文本对齐动作 token，保留原始动作输入。
+
+## InstantWAM: Instant World Action Model via Asymmetric One-Step Decoding
+
+- [arXiv 2612.46840](https://arxiv.org/abs/2612.46840) · v1 · [最新归档](../daily/2026-12-30.zh-CN.md#arxiv-2612.46840)
+- 收录历史: [2026-12-30 (v1, new)](../daily/2026-12-30.zh-CN.md#arxiv-2612.46840)
+
+InstantWAM 继承未执行后缀，以单次观测条件流预测更新。
+
+## When Actions Matter: Causal Affordances for Long-Horizon Credit Assignment in World Models
+
+- [arXiv 2612.46760](https://arxiv.org/abs/2612.46760) · v1 · [最新归档](../daily/2026-12-30.zh-CN.md#arxiv-2612.46760)
+- 收录历史: [2026-12-30 (v1, new)](../daily/2026-12-30.zh-CN.md#arxiv-2612.46760)
+
+WHAM 优先处理因果决定性瓶颈，并沿稀疏长程链传播价值。
+
+## ED-WAM: Execution-Aware Adaptive Denoising for World Action Models
+
+- [arXiv 2612.46225](https://arxiv.org/abs/2612.46225) · v1 · [最新归档](../daily/2026-12-30.zh-CN.md#arxiv-2612.46225)
+- 收录历史: [2026-12-30 (v1, new)](../daily/2026-12-30.zh-CN.md#arxiv-2612.46225)
+
+ED-WAM 比较即将执行的几何、夹爪和阶段预测，按阶段提前退出并做残差修正。
+
+## Two Birds, One Token: A Shared Representation for Unified World Modeling and Policy Learning in Minecraft
+
+- [arXiv 2612.46165](https://arxiv.org/abs/2612.46165) · v1 · [最新归档](../daily/2026-12-30.zh-CN.md#arxiv-2612.46165)
+- 收录历史: [2026-12-30 (v1, new)](../daily/2026-12-30.zh-CN.md#arxiv-2612.46165)
+
+将视觉观测与动作压缩为共享离散 token，实现时空对角解码。
+
+## Accelerating World Action Models at Test Time via Parallel Sampling
+
+- [arXiv 2612.46000](https://arxiv.org/abs/2612.46000) · v1 · [最新归档](../daily/2026-12-30.zh-CN.md#arxiv-2612.46000)
+- 收录历史: [2026-12-30 (v1, new)](../daily/2026-12-30.zh-CN.md#arxiv-2612.46000)
+
+DASH 用速度外推、Picard 迭代及动作敏感接受预算并行细化去噪窗口。
+
+## Auditing world models with limited controller access
+
+- [arXiv 2612.45978](https://arxiv.org/abs/2612.45978) · v1 · [最新归档](../daily/2026-12-30.zh-CN.md#arxiv-2612.45978)
+- 收录历史: [2026-12-30 (v1, new)](../daily/2026-12-30.zh-CN.md#arxiv-2612.45978)
+
+审计世界模型推荐的选择损失，推导普通轨迹日志的识别界与控制器检查价值。
+
+## From In-Distribution to Out-of-Distribution: Rethinking Inference and RoPE in World-Action Models
+
+- [arXiv 2612.45950](https://arxiv.org/abs/2612.45950) · v1 · [最新归档](../daily/2026-12-30.zh-CN.md#arxiv-2612.45950)
+- 收录历史: [2026-12-30 (v1, new)](../daily/2026-12-30.zh-CN.md#arxiv-2612.45950)
+
+匹配遮蔽、噪声替换检验未来 token 依赖，以共享 3D 动作 RoPE 对齐视觉与动作位置。
+
+## ActRehearse: Training-Free Robot Manipulation Video Generation via Simulated Action Replay
+
+- [arXiv 2612.45857](https://arxiv.org/abs/2612.45857) · v1 · [最新归档](../daily/2026-12-30.zh-CN.md#arxiv-2612.45857)
+- 收录历史: [2026-12-30 (v1, new)](../daily/2026-12-30.zh-CN.md#arxiv-2612.45857)
+
+ActRehearse 重建近似场景，先仿真机器人与物体交互，再条件化冻结视频生成器。
+
+## World Models as Version Spaces: Safe Tool Use under Hidden Rules
+
+- [arXiv 2612.45800](https://arxiv.org/abs/2612.45800) · v1 · [最新归档](../daily/2026-12-30.zh-CN.md#arxiv-2612.45800)
+- 收录历史: [2026-12-30 (v1, new)](../daily/2026-12-30.zh-CN.md#arxiv-2612.45800)
+
+VERSA 建模潜在执行规则的后验，选择风险受限计划或额外信息收集。
+
+## JEPA's Last Exam: Benchmarking Decision-Relevant Distinctions in World Models
+
+- [arXiv 2612.45727](https://arxiv.org/abs/2612.45727) · v1 · [最新归档](../daily/2026-12-30.zh-CN.md#arxiv-2612.45727)
+- 收录历史: [2026-12-30 (v1, new)](../daily/2026-12-30.zh-CN.md#arxiv-2612.45727)
+
+JLE 以相反答案的成对问题检验预测是否保留决策相关差异。
+
+## From Goal Competence to Predictive World Models in POMDPs
+
+- [arXiv 2612.45693](https://arxiv.org/abs/2612.45693) · v1 · [最新归档](../daily/2026-12-30.zh-CN.md#arxiv-2612.45693)
+- 收录历史: [2026-12-30 (v1, new)](../daily/2026-12-30.zh-CN.md#arxiv-2612.45693)
+
+研究有限 POMDP 中确定性目标条件首动作与可观测预测规律的关系。
+
+## Towards Open-World Video World Models: A Benchmark for Scene and Object Consistency and Training-Free 3D Guidance
+
+- [arXiv 2612.45474](https://arxiv.org/abs/2612.45474) · v1 · [最新归档](../daily/2026-12-30.zh-CN.md#arxiv-2612.45474)
+- 收录历史: [2026-12-30 (v1, new)](../daily/2026-12-30.zh-CN.md#arxiv-2612.45474)
+
+评测 360 度视角变化的场景及物体一致性，增加免训练 3D 条件。
+
+## CoRe-WAM: Condition-Aligned Distillation and Recurrent Action Refinement for Efficient World-Action Models
+
+- [arXiv 2612.36925](https://arxiv.org/abs/2612.36925) · v2 · [最新归档](../daily/2026-12-30.zh-CN.md#arxiv-2612.36925)
+- 收录历史: [2026-12-30 (v2, revised)](../daily/2026-12-30.zh-CN.md#arxiv-2612.36925)
+
+v2 澄清教师学生条件对齐诊断及片段级 XYZ 误差。
+
+## Language-Reasoning JEPA: A Latent World Model for Planning over Language
+
+- [arXiv 2612.35332](https://arxiv.org/abs/2612.35332) · v2 · [最新归档](../daily/2026-12-30.zh-CN.md#arxiv-2612.35332)
+- 收录历史: [2026-12-30 (v2, revised)](../daily/2026-12-30.zh-CN.md#arxiv-2612.35332)
+
+v2 澄清目标条件及长度外推，并给出代码及检查点链接。
+
+## Bidirectional Latent World Models
+
+- [arXiv 2612.34388](https://arxiv.org/abs/2612.34388) · v2 · [最新归档](../daily/2026-12-30.zh-CN.md#arxiv-2612.34388)
+- 收录历史: [2026-12-30 (v2, revised)](../daily/2026-12-30.zh-CN.md#arxiv-2612.34388)
+
+v2 实质扩展反向子目标规划、冻结预测器及前向核验。
+
+## STANCE: Contact-Routed World Models for Differentiable Humanoid Control
+
+- [arXiv 2612.30257](https://arxiv.org/abs/2612.30257) · v2 · [最新归档](../daily/2026-12-30.zh-CN.md#arxiv-2612.30257)
+- 收录历史: [2026-12-21 (v1, new)](../daily/2026-12-21.zh-CN.md#arxiv-2612.30257) · [2026-12-30 (v2, revised)](../daily/2026-12-30.zh-CN.md#arxiv-2612.30257)
+
+v2 扩展物理约束及解析接触梯度失效讨论。
+
+## PhiJEPA: Robust Visual Representations for World Models via Denoising Latent Predictions
+
+- [arXiv 2611.27516](https://arxiv.org/abs/2611.27516) · v2 · [最新归档](../daily/2026-12-30.zh-CN.md#arxiv-2611.27516)
+- 收录历史: [2026-12-30 (v2, revised)](../daily/2026-12-30.zh-CN.md#arxiv-2611.27516)
+
+v2 大幅扩充去噪表征与冻结世界模型规划测试。
+
+## TacWAM: Anchor-Guided World Action Model with Mechanics-Aware Tactile Prediction
+
+- [arXiv 2607.28391](https://arxiv.org/abs/2607.28391) · v3 · [最新归档](../daily/2026-12-30.zh-CN.md#arxiv-2607.28391)
+- 收录历史: [2026-12-30 (v3, revised)](../daily/2026-12-30.zh-CN.md#arxiv-2607.28391)
+
+v3 重构并扩充力学触觉监督、历史及注意可见性评估。
 
 ## Learning Which Experiences to Reuse in World Action Models
 
@@ -794,13 +941,6 @@ NaviWAM 在导航轨迹与下一帧特征预测之间共享参数，部署只运
 - 收录历史: [2026-12-21 (v1, new)](../daily/2026-12-21.zh-CN.md#arxiv-2612.30334)
 
 ForceWorld 联合预测视频与外部关节力矩，用于虚拟闭环执行。
-
-## STANCE: Contact-Routed World Models for Differentiable Humanoid Control
-
-- [arXiv 2612.30257](https://arxiv.org/abs/2612.30257) · v1 · [最新归档](../daily/2026-12-21.zh-CN.md#arxiv-2612.30257)
-- 收录历史: [2026-12-21 (v1, new)](../daily/2026-12-21.zh-CN.md#arxiv-2612.30257)
-
-STANCE 通过结构化可微模型处理接触动力学，以改善人形控制与适应。
 
 ## Dexterous In-Hand Reorientation via Proprioceptive World Action Model
 

@@ -2,7 +2,91 @@
 
 [English](manipulation-transfer.md) | [简体中文](manipulation-transfer.zh-CN.md) | [All topics](README.md)
 
-904 unique papers. These are navigation summaries; consult the daily entries for full metrics, caveats, and code status.
+915 unique papers. These are navigation summaries; consult the daily entries for full metrics, caveats, and code status.
+
+## Reducing the expected cost of robot morphology-control co-design via progress-aware joint optimization
+
+- [arXiv 2612.46706](https://arxiv.org/abs/2612.46706) · v1 · [Latest entry](../daily/2026-12-30.md#arxiv-2612.46706)
+- Coverage history: [2026-12-30 (v1, new)](../daily/2026-12-30.md#arxiv-2612.46706)
+
+Progress-aware morphology-policy optimization addresses nonuniform surrogate gaps and normalizes morphology inputs.
+
+## RoSTA-0.1: Embodying an AI Agent in a Surgical Robot -- Needle Driving in Simulated Suturing Without Task Training
+
+- [arXiv 2612.46256](https://arxiv.org/abs/2612.46256) · v1 · [Latest entry](../daily/2026-12-30.md#arxiv-2612.46256)
+- Coverage history: [2026-12-30 (v1, new)](../daily/2026-12-30.md#arxiv-2612.46256)
+
+A frozen multimodal agent uses observations and executable programs to control a simulated surgical robot; development incorporates failure feedback.
+
+## On Relational Contact Grounding for Visual Robotic Manipulation from Play
+
+- [arXiv 2612.46151](https://arxiv.org/abs/2612.46151) · v1 · [Latest entry](../daily/2026-12-30.md#arxiv-2612.46151)
+- Coverage history: [2026-12-30 (v1, new)](../daily/2026-12-30.md#arxiv-2612.46151)
+
+Extracts relational 3D contact anchors from play and constrains trajectories to predicted contacts and order.
+
+## V2W: Vision-Guided Precision Dexterous Manipulation via Weight-Space Programming
+
+- [arXiv 2612.46069](https://arxiv.org/abs/2612.46069) · v1 · [Latest entry](../daily/2026-12-30.md#arxiv-2612.46069)
+- Coverage history: [2026-12-30 (v1, new)](../daily/2026-12-30.md#arxiv-2612.46069)
+
+V2W integrates frozen visual geometry with neural weight-space programming and offline rollout-based revisions.
+
+## TCR-ARM: Tactile Context Representation and Action Refinement for Contact-Rich Robotic Manipulation
+
+- [arXiv 2612.46047](https://arxiv.org/abs/2612.46047) · v1 · [Latest entry](../daily/2026-12-30.md#arxiv-2612.46047)
+- Coverage history: [2026-12-30 (v1, new)](../daily/2026-12-30.md#arxiv-2612.46047)
+
+TCR-ARM separates persistent compact tactile context from gated spatially dense local refinement, training three sensing routes.
+
+## Visually Similar, Materially Different: A Dataset for Robot Material Discrimination and Manipulation
+
+- [arXiv 2612.45925](https://arxiv.org/abs/2612.45925) · v1 · [Latest entry](../daily/2026-12-30.md#arxiv-2612.45925)
+- Coverage history: [2026-12-30 (v1, new)](../daily/2026-12-30.md#arxiv-2612.45925)
+
+Matched shape/color pairs independently vary material and position to isolate material discrimination.
+
+## Agentic Interactive Real-to-Sim for Robotic Manipulation
+
+- [arXiv 2612.45572](https://arxiv.org/abs/2612.45572) · v1 · [Latest entry](../daily/2026-12-30.md#arxiv-2612.45572)
+- Coverage history: [2026-12-30 (v1, new)](../daily/2026-12-30.md#arxiv-2612.45572)
+
+Frontier agents actively gather scene information with a manipulator to construct a simulator rather than relying on still images.
+
+## FlashMimic: Fast and Precise General Humanoid Motion Tracking with Model-Free RL
+
+- [arXiv 2612.45543](https://arxiv.org/abs/2612.45543) · v1 · [Latest entry](../daily/2026-12-30.md#arxiv-2612.45543)
+- Coverage history: [2026-12-30 (v1, new)](../daily/2026-12-30.md#arxiv-2612.45543)
+
+FlashMimic combines model-free off-policy RL with efficient physics execution for general humanoid tracking.
+
+## An Interactive Self-driving Laboratory for Robot Component Discovery: Fingertip Design as a Case Study
+
+- [arXiv 2612.45486](https://arxiv.org/abs/2612.45486) · v1 · [Latest entry](../daily/2026-12-30.md#arxiv-2612.45486)
+- Coverage history: [2026-12-30 (v1, new)](../daily/2026-12-30.md#arxiv-2612.45486)
+
+REACTOR iterates human-guided physical synthesis and tests for robotic fingertip design.
+
+## Data, Training Duration and Repeatability: Real-Trained SO-101 Policies Evaluated in a Digital Twin
+
+- [arXiv 2612.45470](https://arxiv.org/abs/2612.45470) · v1 · [Latest entry](../daily/2026-12-30.md#arxiv-2612.45470)
+- Coverage history: [2026-12-30 (v1, new)](../daily/2026-12-30.md#arxiv-2612.45470)
+
+Nested real demonstration counts and training lengths are evaluated in a calibrated digital twin.
+
+## CAAT: Contact-Aware Attention Scaling and Tactile Masking for Data-Efficient Contact-Rich Manipulation
+
+- [arXiv 2608.01102](https://arxiv.org/abs/2608.01102) · v2 · [Latest entry](../daily/2026-12-30.md#arxiv-2608.01102)
+- Coverage history: [2026-12-30 (v2, revised)](../daily/2026-12-30.md#arxiv-2608.01102)
+
+v2 revises contact-aware fusion explanation and condenses the ablation presentation.
+
+## GenPHRI: Agentic Generative Simulation for Physical Human-Robot Interaction
+
+- [arXiv 2604.08664](https://arxiv.org/abs/2604.08664) · v3 · [Latest entry](../daily/2026-12-30.md#arxiv-2604.08664)
+- Coverage history: [2026-12-30 (v3, revised)](../daily/2026-12-30.md#arxiv-2604.08664)
+
+v3 expands the generator/critic pHRI scenario synthesis description and evaluation metric appendix.
 
 ## Look Ahead Together, Act Locally: Learning a Shared Predictive Brain for Multi-Robot Manipulation
 
@@ -3678,13 +3762,6 @@ Combines IMU-based acceleration rewards, off-policy RL, high-gain control, and s
 - Coverage history: [2026-11-09 (v1, new)](../daily/2026-11-09.md#arxiv-2611.08814)
 
 Treats assembly pieces as agents and learns graph-based coordinated planar motions.
-
-## VICTR: Value-Informed In-Context Learning for Vision-Language-Action Models
-
-- [arXiv 2611.08698](https://arxiv.org/abs/2611.08698) · v1 · [Latest entry](../daily/2026-11-09.md#arxiv-2611.08698)
-- Coverage history: [2026-11-09 (v1, new)](../daily/2026-11-09.md#arxiv-2611.08698)
-
-Retrieves demonstration context by estimated task progress rather than visual similarity alone.
 
 ## ForPC: Force-Aware Whole-Body Control for Precise Humanoid Cart Pushing
 

@@ -2,7 +2,84 @@
 
 [English](evaluation.md) | [简体中文](evaluation.zh-CN.md) | [所有主题](README.zh-CN.md)
 
-916 篇独立论文。以下为导航摘要；完整数值、实验限制与代码状态见每日归档。
+924 篇独立论文。以下为导航摘要；完整数值、实验限制与代码状态见每日归档。
+
+## Selection Regret: Validating Automatic Evaluators for Robot Policies
+
+- [arXiv 2612.47170](https://arxiv.org/abs/2612.47170) · v1 · [最新归档](../daily/2026-12-30.zh-CN.md#arxiv-2612.47170)
+- 收录历史: [2026-12-30 (v1, new)](../daily/2026-12-30.zh-CN.md#arxiv-2612.47170)
+
+Selection Regret 对照有不确定性的人工参考审计策略首选损失，不仅看排序相关。
+
+## Aligned by Default, Divergent on Request:Human LLM Judgments of Social Touch for Embodied AI
+
+- [arXiv 2612.46877](https://arxiv.org/abs/2612.46877) · v1 · [最新归档](../daily/2026-12-30.zh-CN.md#arxiv-2612.46877)
+- 收录历史: [2026-12-30 (v1, new)](../daily/2026-12-30.zh-CN.md#arxiv-2612.46877)
+
+对比人类及 LLM 在有无显式接触请求时的社交接触判断。
+
+## BAAI REAL: A Unified Evaluation Framework for Physical AI in Real-World Applications
+
+- [arXiv 2612.46224](https://arxiv.org/abs/2612.46224) · v1 · [最新归档](../daily/2026-12-30.zh-CN.md#arxiv-2612.46224)
+- 收录历史: [2026-12-30 (v1, new)](../daily/2026-12-30.zh-CN.md#arxiv-2612.46224)
+
+REAL 将 14 维 55 项能力映射为任务及指标，覆盖推理、世界模型、仿真和真机操作。
+
+## Can Embodied Agents Proactively Take Socially Appropriate Actions?
+
+- [arXiv 2612.46056](https://arxiv.org/abs/2612.46056) · v1 · [最新归档](../daily/2026-12-30.zh-CN.md#arxiv-2612.46056)
+- 收录历史: [2026-12-30 (v1, new)](../daily/2026-12-30.zh-CN.md#arxiv-2612.46056)
+
+EMBSOCIALBENCH 测试家庭任务执行过程中主动符合人类情境的回应。
+
+## HomeHazard3D: Benchmarking Robot Safety and Reliabilityin Reconstructed 3D Household Scenes
+
+- [arXiv 2612.46049](https://arxiv.org/abs/2612.46049) · v1 · [最新归档](../daily/2026-12-30.zh-CN.md#arxiv-2612.46049)
+- 收录历史: [2026-12-30 (v1, new)](../daily/2026-12-30.zh-CN.md#arxiv-2612.46049)
+
+HomeHazard3D 用生成器与审计器在 OmniGibson 重建场景，评估家庭具身可靠性。
+
+## RobotEQ 4.0: Towards Counterfactual Social Proactive Intelligence in Embodied Agents
+
+- [arXiv 2612.45889](https://arxiv.org/abs/2612.45889) · v1 · [最新归档](../daily/2026-12-30.zh-CN.md#arxiv-2612.45889)
+- 收录历史: [2026-12-30 (v1, new)](../daily/2026-12-30.zh-CN.md#arxiv-2612.45889)
+
+RobotEQ 4.0 生成经验证的反事实图像和标签，评测社交主动具身推理。
+
+## When Must a Robot Plan Change? Safety Judgements and Action Changes in Language Models
+
+- [arXiv 2612.45801](https://arxiv.org/abs/2612.45801) · v1 · [最新归档](../daily/2026-12-30.zh-CN.md#arxiv-2612.45801)
+- 收录历史: [2026-12-30 (v1, new)](../daily/2026-12-30.zh-CN.md#arxiv-2612.45801)
+
+审计成对安全问题可行计划交集，分离可行性判定与动作选择。
+
+## Embodied-AD: Industrial Anomaly Detection through Robotic View Acquisition
+
+- [arXiv 2612.24290](https://arxiv.org/abs/2612.24290) · v3 · [最新归档](../daily/2026-12-30.zh-CN.md#arxiv-2612.24290)
+- 收录历史: [2026-12-16 (v1, new)](../daily/2026-12-16.zh-CN.md#arxiv-2612.24290) · [2026-12-30 (v3, revised)](../daily/2026-12-30.zh-CN.md#arxiv-2612.24290)
+
+v3 更新基准聚合数字并明确主动评测仅仿真。
+
+## Is the Source Code There, and Does It Run? Availability and Reproducibility in Robotics
+
+- [arXiv 2612.13548](https://arxiv.org/abs/2612.13548) · v4 · [最新归档](../daily/2026-12-30.zh-CN.md#arxiv-2612.13548)
+- 收录历史: [2026-12-09 (v1, new)](../daily/2026-12-09.zh-CN.md#arxiv-2612.13548) · [2026-12-30 (v4, revised)](../daily/2026-12-30.zh-CN.md#arxiv-2612.13548)
+
+v4 修订代码普查及仓库纳入流程。
+
+## HomeSafe-Bench: Evaluating Vision-Language Models on Unsafe Action Detection for Embodied Agents in Household Scenarios
+
+- [arXiv 2603.11975](https://arxiv.org/abs/2603.11975) · v3 · [最新归档](../daily/2026-12-30.zh-CN.md#arxiv-2603.11975)
+- 收录历史: [2026-12-30 (v3, revised)](../daily/2026-12-30.zh-CN.md#arxiv-2603.11975)
+
+v3 扩充快慢风险检测与时序输入说明。
+
+## CEE: An Inference-Time Jailbreak Defense for Embodied Intelligence via Subspace Concept Rotation
+
+- [arXiv 2504.13201](https://arxiv.org/abs/2504.13201) · v4 · [最新归档](../daily/2026-12-30.zh-CN.md#arxiv-2504.13201)
+- 收录历史: [2026-12-30 (v4, revised)](../daily/2026-12-30.zh-CN.md#arxiv-2504.13201)
+
+v4 增加家庭任务防御可用性评测及优化开销指标定义。
 
 ## Safety Doesn't Translate: Cross-Lingual Safety Degradation in VLM-Controlled Robots
 
@@ -606,13 +683,6 @@ Glancer 用单个流式视觉判别器同时检测子任务完成与失败。
 
 评测视觉触觉操作策略在触觉流缺失、饱和与过时等故障下的表现。
 
-## Embodied-AD: Industrial Anomaly Detection through Robotic View Acquisition
-
-- [arXiv 2612.24290](https://arxiv.org/abs/2612.24290) · v1 · [最新归档](../daily/2026-12-16.zh-CN.md#arxiv-2612.24290)
-- 收录历史: [2026-12-16 (v1, new)](../daily/2026-12-16.zh-CN.md#arxiv-2612.24290)
-
-用可达性、覆盖度和校准证据选择用于工业异常检测的主动视角。
-
 ## GazeSafe: A Multi-Arm Simulation Benchmark for Gaze-Guided Heavy-Load Assistance
 
 - [arXiv 2612.23479](https://arxiv.org/abs/2612.23479) · v1 · [最新归档](../daily/2026-12-16.zh-CN.md#arxiv-2612.23479)
@@ -836,13 +906,6 @@ SCAPE 新增真实标签预算匹配的比较，对照场景条件估计与总�
 - 收录历史: [2026-12-09 (v1, new)](../daily/2026-12-09.zh-CN.md#arxiv-2612.13613)
 
 VLA-HIL 同时评估嵌入式推理、系统配置和 VLA 闭环表现。
-
-## Is the Source Code There, and Does It Run? Availability and Reproducibility in Robotics
-
-- [arXiv 2612.13548](https://arxiv.org/abs/2612.13548) · v1 · [最新归档](../daily/2026-12-09.zh-CN.md#arxiv-2612.13548)
-- 收录历史: [2026-12-09 (v1, new)](../daily/2026-12-09.zh-CN.md#arxiv-2612.13548)
-
-该审计重建公开链接的机器人软件，区分源码可获取性和演示可运行性。
 
 ## PrototypeBench: Real-World Robot Evaluation with Reproducible Scenes, Automated Scene Switching, and Process Understanding
 
@@ -4875,13 +4938,6 @@ v2新增SEAL表征分离辅助损失的多种子验证，用于稳定智能体�
 - 收录历史: [2026-11-02 (v2, revised)](../daily/2026-11-02.zh-CN.md#arxiv-2605.21976)
 
 实质修订新增力分量消融和扩展传感器重复性测试，更明确区分任务相关触觉信息与传感器规格或材料优势。
-
-## EvoMemBench: Benchmarking Agent Memory from a Self-Evolving Perspective
-
-- [arXiv 2605.18421](https://arxiv.org/abs/2605.18421) · v3 · [最新归档](../daily/2026-11-02.zh-CN.md#arxiv-2605.18421)
-- 收录历史: [2026-11-02 (v3, revised)](../daily/2026-11-02.zh-CN.md#arxiv-2605.18421)
-
-沿回合内/跨回合、知识/执行两轴评测15种记忆方法，含ALFWorld。
 
 ## M*: Every Task Deserves Its Own Memory Harness
 

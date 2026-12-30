@@ -2,7 +2,175 @@
 
 [English](memory-skills.md) | [简体中文](memory-skills.zh-CN.md) | [All topics](README.md)
 
-858 unique papers. These are navigation summaries; consult the daily entries for full metrics, caveats, and code status.
+879 unique papers. These are navigation summaries; consult the daily entries for full metrics, caveats, and code status.
+
+## WoRV-0: Native Robot Control with Memory and Reasoning from Simulated Demonstrations
+
+- [arXiv 2612.47164](https://arxiv.org/abs/2612.47164) · v1 · [Latest entry](../daily/2026-12-30.md#arxiv-2612.47164)
+- Coverage history: [2026-12-30 (v1, new)](../daily/2026-12-30.md#arxiv-2612.47164)
+
+WoRV-0 trains a 9B native-text control VLM on demonstrations with memory, reasoning and adaptive keypose feedback.
+
+## Bounded Visual-Token Memory for Streaming VLMs: Structural Priors, Granularity, and Readout Dilution
+
+- [arXiv 2612.47016](https://arxiv.org/abs/2612.47016) · v1 · [Latest entry](../daily/2026-12-30.md#arxiv-2612.47016)
+- Coverage history: [2026-12-30 (v1, new)](../daily/2026-12-30.md#arxiv-2612.47016)
+
+SEU-Mem separates recent FIFO and discrete event memory under byte and active-token limits.
+
+## MemResidue: Measuring Risk Propagation in Evolving Agent Memory
+
+- [arXiv 2612.47006](https://arxiv.org/abs/2612.47006) · v1 · [Latest entry](../daily/2026-12-30.md#arxiv-2612.47006)
+- Coverage history: [2026-12-30 (v1, new)](../daily/2026-12-30.md#arxiv-2612.47006)
+
+MemResidue isolates source-related written memory from behavior using paired memory-carrier retention/removal.
+
+## MnemBound: Fragment-Faithful, Event-False Recall in Multi-Tenant Agent Memory
+
+- [arXiv 2612.46914](https://arxiv.org/abs/2612.46914) · v1 · [Latest entry](../daily/2026-12-30.md#arxiv-2612.46914)
+- Coverage history: [2026-12-30 (v1, new)](../daily/2026-12-30.md#arxiv-2612.46914)
+
+MnemBound measures whether retrieved individually valid fragments form a false event across boundaries.
+
+## RoboX: Scaffolding End-to-End Training for Robot Manipulation Agents
+
+- [arXiv 2612.46910](https://arxiv.org/abs/2612.46910) · v1 · [Latest entry](../daily/2026-12-30.md#arxiv-2612.46910)
+- Coverage history: [2026-12-30 (v1, new)](../daily/2026-12-30.md#arxiv-2612.46910)
+
+RoboX keeps grounding and action decisions in one VLM with geometric tools, closed-loop planning, procedural skills and handoff-aligned RL segments.
+
+## DuoRUA: Full-Duplex Human-Robot Interaction While Acting
+
+- [arXiv 2612.46803](https://arxiv.org/abs/2612.46803) · v1 · [Latest entry](../daily/2026-12-30.md#arxiv-2612.46803)
+- Coverage history: [2026-12-30 (v1, new)](../daily/2026-12-30.md#arxiv-2612.46803)
+
+DuoRUA versions agenda steps, announces intended actions and listens/responds while moving.
+
+## Tell Only What You Know: An Empirical Study of How Coding-Agent Harnesses Report Interrupted Tool Calls
+
+- [arXiv 2612.46686](https://arxiv.org/abs/2612.46686) · v1 · [Latest entry](../daily/2026-12-30.md#arxiv-2612.46686)
+- Coverage history: [2026-12-30 (v1, new)](../daily/2026-12-30.md#arxiv-2612.46686)
+
+HarnessCheck audits interrupted side-effect calls; preserving started calls and explicitly reporting unknown outcomes reduces repetitions.
+
+## RegICL: In-Context Robot Learning with Region-Level Retrieval
+
+- [arXiv 2612.46574](https://arxiv.org/abs/2612.46574) · v1 · [Latest entry](../daily/2026-12-30.md#arxiv-2612.46574)
+- Coverage history: [2026-12-30 (v1, new)](../daily/2026-12-30.md#arxiv-2612.46574)
+
+RegICL uses object boxes both for demonstration retrieval and explicit text conditioning.
+
+## Continual Self-Improvement for Personal Agents
+
+- [arXiv 2612.46397](https://arxiv.org/abs/2612.46397) · v1 · [Latest entry](../daily/2026-12-30.md#arxiv-2612.46397)
+- Coverage history: [2026-12-30 (v1, new)](../daily/2026-12-30.md#arxiv-2612.46397)
+
+Agent proposer and solver share a policy in isolated environments with coverage-oriented curriculum and optional parametric memory.
+
+## Robota-PD: Compressing Reasoning and Accelerating Training in Robot-Use Agents via Privileged Distillation
+
+- [arXiv 2612.46308](https://arxiv.org/abs/2612.46308) · v1 · [Latest entry](../daily/2026-12-30.md#arxiv-2612.46308)
+- Coverage history: [2026-12-30 (v1, new)](../daily/2026-12-30.md#arxiv-2612.46308)
+
+Robota-PD transfers privileged reasoning or simulator state through rewards/advantages in pure RL.
+
+## Instant-RUA: Less Reasoning through Skill and Program Reuse
+
+- [arXiv 2612.46283](https://arxiv.org/abs/2612.46283) · v1 · [Latest entry](../daily/2026-12-30.md#arxiv-2612.46283)
+- Coverage history: [2026-12-30 (v1, new)](../daily/2026-12-30.md#arxiv-2612.46283)
+
+Instant-RUA anchors saved programs at individual contacts, invokes geometric skills and falls back to model only when reuse/repair fails.
+
+## StreamEvolve: Harness Evolution for Memory-Augmented Streaming Video Agent
+
+- [arXiv 2612.46088](https://arxiv.org/abs/2612.46088) · v1 · [Latest entry](../daily/2026-12-30.md#arxiv-2612.46088)
+- Coverage history: [2026-12-30 (v1, new)](../daily/2026-12-30.md#arxiv-2612.46088)
+
+StreamEvolve uses failure probes to evolve memory-access tools and skills while freezing the model and memory writes.
+
+## Cadence: bounded two-tempo recursive self-improvement in language-model agents
+
+- [arXiv 2612.46053](https://arxiv.org/abs/2612.46053) · v1 · [Latest entry](../daily/2026-12-30.md#arxiv-2612.46053)
+- Coverage history: [2026-12-30 (v1, new)](../daily/2026-12-30.md#arxiv-2612.46053)
+
+Cadence separates within-episode skill admission, persistent versioned playbooks and immutable promotion rules.
+
+## One Action Protocol for All Robots
+
+- [arXiv 2612.45982](https://arxiv.org/abs/2612.45982) · v1 · [Latest entry](../daily/2026-12-30.md#arxiv-2612.45982)
+- Coverage history: [2026-12-30 (v1, new)](../daily/2026-12-30.md#arxiv-2612.45982)
+
+US0 unifies physical action intent through an extensible 111D interface and robot-specific optimization and feedback.
+
+## SchemaRUA: Bootstrapping and Re-Bootstrapping Motor Skills for Robot-Use Agents
+
+- [arXiv 2612.45878](https://arxiv.org/abs/2612.45878) · v1 · [Latest entry](../daily/2026-12-30.md#arxiv-2612.45878)
+- Coverage history: [2026-12-30 (v1, new)](../daily/2026-12-30.md#arxiv-2612.45878)
+
+SchemaRUA archives local motor programs, calibrates stored candidates and rewrites only when archive reuse fails.
+
+## Zero Wrong Actions Is Not Robustness: Multi-Objective Search for Stale-State Handoffs in LLM Agents
+
+- [arXiv 2612.45789](https://arxiv.org/abs/2612.45789) · v1 · [Latest entry](../daily/2026-12-30.md#arxiv-2612.45789)
+- Coverage history: [2026-12-30 (v1, new)](../daily/2026-12-30.md#arxiv-2612.45789)
+
+Scores stale handoffs jointly for incorrect commits and completion, then tests freshness cues.
+
+## Can Large Language Models Directly Construct Neural Robot Policies?
+
+- [arXiv 2612.45610](https://arxiv.org/abs/2612.45610) · v1 · [Latest entry](../daily/2026-12-30.md#arxiv-2612.45610)
+- Coverage history: [2026-12-30 (v1, new)](../daily/2026-12-30.md#arxiv-2612.45610)
+
+LAW prompts LLMs to directly design neural architecture and weights, iteratively refining them with rollouts.
+
+## LoopRUA: A Self-Improving Robot-Use Agent: the Winning Solution to PhyRC 2027 Phase 1
+
+- [arXiv 2612.40549](https://arxiv.org/abs/2612.40549) · v2 · [Latest entry](../daily/2026-12-30.md#arxiv-2612.40549)
+- Coverage history: [2026-12-25 (v1, new)](../daily/2026-12-25.md#arxiv-2612.40549) · [2026-12-30 (v2, revised)](../daily/2026-12-30.md#arxiv-2612.40549)
+
+v2 removes the unsupported explicit field size of 35 teams from leaderboard statements while keeping placement and scores.
+
+## One View Does Not Fit All: Adaptive Memory Transformation Routing for LLM Agents
+
+- [arXiv 2612.10320](https://arxiv.org/abs/2612.10320) · v2 · [Latest entry](../daily/2026-12-30.md#arxiv-2612.10320)
+- Coverage history: [2026-12-30 (v2, revised)](../daily/2026-12-30.md#arxiv-2612.10320)
+
+v2 adds updated MemRx routing experiments and judge/reference agreement and runtime analyses under new title.
+
+## VICTR: Value-Informed In-Context Learning for Vision-Language-Action Models
+
+- [arXiv 2611.08698](https://arxiv.org/abs/2611.08698) · v3 · [Latest entry](../daily/2026-12-30.md#arxiv-2611.08698)
+- Coverage history: [2026-11-09 (v1, new)](../daily/2026-11-09.md#arxiv-2611.08698) · [2026-12-30 (v3, revised)](../daily/2026-12-30.md#arxiv-2611.08698)
+
+v3 corrects real-world out-of-domain success figures for progress-informed retrieval and baseline.
+
+## Procedural Memory for Language Agents: A Neurosymbolic Perspective on Explicit Goal Structure
+
+- [arXiv 2610.25996](https://arxiv.org/abs/2610.25996) · v2 · [Latest entry](../daily/2026-12-30.md#arxiv-2610.25996)
+- Coverage history: [2026-12-30 (v2, revised)](../daily/2026-12-30.md#arxiv-2610.25996)
+
+v2 expands procedural goal graph validity controls and limitations.
+
+## In-Context Robot Learning with VLM Agents
+
+- [arXiv 2609.19138](https://arxiv.org/abs/2609.19138) · v2 · [Latest entry](../daily/2026-12-30.md#arxiv-2609.19138)
+- Coverage history: [2026-12-30 (v2, revised)](../daily/2026-12-30.md#arxiv-2609.19138)
+
+v2 substantially expands GPT-Policy system and evaluation, separating robotic ICL from task specification and adding five context-family analysis.
+
+## EvoMemBench: Benchmarking Agent Memory from a Self-Evolving Perspective
+
+- [arXiv 2605.18421](https://arxiv.org/abs/2605.18421) · v4 · [Latest entry](../daily/2026-12-30.md#arxiv-2605.18421)
+- Coverage history: [2026-11-02 (v3, revised)](../daily/2026-11-02.md#arxiv-2605.18421) · [2026-12-30 (v4, revised)](../daily/2026-12-30.md#arxiv-2605.18421)
+
+v4 rewrites EvoMemBench's task taxonomy, in-episode execution reconstruction and memory-method comparisons.
+
+## SkillFlow: Flow-Driven Recursive Skill Evolution for Agentic Orchestration
+
+- [arXiv 2605.14089](https://arxiv.org/abs/2605.14089) · v4 · [Latest entry](../daily/2026-12-30.md#arxiv-2605.14089)
+- Coverage history: [2026-12-30 (v4, revised)](../daily/2026-12-30.md#arxiv-2605.14089)
+
+v4 clarifies trajectory-balance training comparisons and adds reproducible question-level split details.
 
 ## PodeRUA: Pointing and Coding Turn Small VLMs into Robot-Use Agents
 
@@ -451,13 +619,6 @@ LMG organizes reusable executable skills by hierarchical scope, separately judgi
 - Coverage history: [2026-12-25 (v1, new)](../daily/2026-12-25.md#arxiv-2612.40629)
 
 ATLAS-Scope separates remembered information from authority and mediates tool arguments using authenticated provenance-bound authorization receipts.
-
-## LoopRUA: A Self-Improving Robot-Use Agent: the Winning Solution to PhyRC 2027 Phase 1
-
-- [arXiv 2612.40549](https://arxiv.org/abs/2612.40549) · v1 · [Latest entry](../daily/2026-12-25.md#arxiv-2612.40549)
-- Coverage history: [2026-12-25 (v1, new)](../daily/2026-12-25.md#arxiv-2612.40549)
-
-LoopRUA uses a fixed-weight coding agent under human supervision to iteratively verify and revise a cooperative dressing program, tools and memory.
 
 ## SkydivetoLab: From Screen Actions to Robot Motion and Scientific Measurements
 
@@ -3994,13 +4155,6 @@ Stores skills in frozen low-rank action adapters and composes them with chunk-le
 
 Benchmarks domestic robot-IoT decisions under ambiguous alerts, residents, and evolving hazards in Isaac Sim.
 
-## VICTR: Value-Informed In-Context Learning for Vision-Language-Action Models
-
-- [arXiv 2611.08698](https://arxiv.org/abs/2611.08698) · v1 · [Latest entry](../daily/2026-11-09.md#arxiv-2611.08698)
-- Coverage history: [2026-11-09 (v1, new)](../daily/2026-11-09.md#arxiv-2611.08698)
-
-Retrieves demonstration context by estimated task progress rather than visual similarity alone.
-
 ## MemWM: Associative Memory-Enhanced Latent World Models for Long-Horizon Planning
 
 - [arXiv 2610.19683](https://arxiv.org/abs/2610.19683) · v3 · [Latest entry](../daily/2026-11-09.md#arxiv-2610.19683)
@@ -4882,13 +5036,6 @@ Substantive revision adds harder quantitative unseen-object and unseen-target ev
 - Coverage history: [2026-11-02 (v2, revised)](../daily/2026-11-02.md#arxiv-2607.25397)
 
 v 2 extends DR-LfD evaluation with a fourth end-to-end real-world task, confidence intervals, data-scaling comparisons and more direct tests against generic TAMP grasp replacements.
-
-## EvoMemBench: Benchmarking Agent Memory from a Self-Evolving Perspective
-
-- [arXiv 2605.18421](https://arxiv.org/abs/2605.18421) · v3 · [Latest entry](../daily/2026-11-02.md#arxiv-2605.18421)
-- Coverage history: [2026-11-02 (v3, revised)](../daily/2026-11-02.md#arxiv-2605.18421)
-
-Evaluates 15 memory methods across within/cross-episode and knowledge/execution axes, including ALFWorld.
 
 ## M*: Every Task Deserves Its Own Memory Harness
 

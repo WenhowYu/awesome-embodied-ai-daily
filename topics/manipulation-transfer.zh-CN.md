@@ -2,7 +2,91 @@
 
 [English](manipulation-transfer.md) | [简体中文](manipulation-transfer.zh-CN.md) | [所有主题](README.zh-CN.md)
 
-904 篇独立论文。以下为导航摘要；完整数值、实验限制与代码状态见每日归档。
+915 篇独立论文。以下为导航摘要；完整数值、实验限制与代码状态见每日归档。
+
+## Reducing the expected cost of robot morphology-control co-design via progress-aware joint optimization
+
+- [arXiv 2612.46706](https://arxiv.org/abs/2612.46706) · v1 · [最新归档](../daily/2026-12-30.zh-CN.md#arxiv-2612.46706)
+- 收录历史: [2026-12-30 (v1, new)](../daily/2026-12-30.zh-CN.md#arxiv-2612.46706)
+
+进度感知形态与策略联优处理非均匀代理差距，并归一化形态输入。
+
+## RoSTA-0.1: Embodying an AI Agent in a Surgical Robot -- Needle Driving in Simulated Suturing Without Task Training
+
+- [arXiv 2612.46256](https://arxiv.org/abs/2612.46256) · v1 · [最新归档](../daily/2026-12-30.zh-CN.md#arxiv-2612.46256)
+- 收录历史: [2026-12-30 (v1, new)](../daily/2026-12-30.zh-CN.md#arxiv-2612.46256)
+
+冻结多模态智能体依据观测及可执行程序控制仿真手术机器人，开发中吸收失败反馈。
+
+## On Relational Contact Grounding for Visual Robotic Manipulation from Play
+
+- [arXiv 2612.46151](https://arxiv.org/abs/2612.46151) · v1 · [最新归档](../daily/2026-12-30.zh-CN.md#arxiv-2612.46151)
+- 收录历史: [2026-12-30 (v1, new)](../daily/2026-12-30.zh-CN.md#arxiv-2612.46151)
+
+从自由交互提取关系式三维接触锚点，用预测接触与顺序约束轨迹。
+
+## V2W: Vision-Guided Precision Dexterous Manipulation via Weight-Space Programming
+
+- [arXiv 2612.46069](https://arxiv.org/abs/2612.46069) · v1 · [最新归档](../daily/2026-12-30.zh-CN.md#arxiv-2612.46069)
+- 收录历史: [2026-12-30 (v1, new)](../daily/2026-12-30.zh-CN.md#arxiv-2612.46069)
+
+V2W 结合冻结视觉几何、神经权重编程及离线回合反馈修订。
+
+## TCR-ARM: Tactile Context Representation and Action Refinement for Contact-Rich Robotic Manipulation
+
+- [arXiv 2612.46047](https://arxiv.org/abs/2612.46047) · v1 · [最新归档](../daily/2026-12-30.zh-CN.md#arxiv-2612.46047)
+- 收录历史: [2026-12-30 (v1, new)](../daily/2026-12-30.zh-CN.md#arxiv-2612.46047)
+
+TCR-ARM 分离持续紧凑触觉上下文与门控空间密集局部修正，训练三条输入路径。
+
+## Visually Similar, Materially Different: A Dataset for Robot Material Discrimination and Manipulation
+
+- [arXiv 2612.45925](https://arxiv.org/abs/2612.45925) · v1 · [最新归档](../daily/2026-12-30.zh-CN.md#arxiv-2612.45925)
+- 收录历史: [2026-12-30 (v1, new)](../daily/2026-12-30.zh-CN.md#arxiv-2612.45925)
+
+匹配形色的成对场景独立变化材料及位置，隔离材料辨识。
+
+## Agentic Interactive Real-to-Sim for Robotic Manipulation
+
+- [arXiv 2612.45572](https://arxiv.org/abs/2612.45572) · v1 · [最新归档](../daily/2026-12-30.zh-CN.md#arxiv-2612.45572)
+- 收录历史: [2026-12-30 (v1, new)](../daily/2026-12-30.zh-CN.md#arxiv-2612.45572)
+
+前沿智能体用机械臂主动采集场景信息构建模拟器，而非依靠静态图像。
+
+## FlashMimic: Fast and Precise General Humanoid Motion Tracking with Model-Free RL
+
+- [arXiv 2612.45543](https://arxiv.org/abs/2612.45543) · v1 · [最新归档](../daily/2026-12-30.zh-CN.md#arxiv-2612.45543)
+- 收录历史: [2026-12-30 (v1, new)](../daily/2026-12-30.zh-CN.md#arxiv-2612.45543)
+
+FlashMimic 结合无模型离策略 RL 及高效物理执行，用于通用人形跟踪。
+
+## An Interactive Self-driving Laboratory for Robot Component Discovery: Fingertip Design as a Case Study
+
+- [arXiv 2612.45486](https://arxiv.org/abs/2612.45486) · v1 · [最新归档](../daily/2026-12-30.zh-CN.md#arxiv-2612.45486)
+- 收录历史: [2026-12-30 (v1, new)](../daily/2026-12-30.zh-CN.md#arxiv-2612.45486)
+
+REACTOR 迭代人类引导的物理合成及实验，设计机器人指尖。
+
+## Data, Training Duration and Repeatability: Real-Trained SO-101 Policies Evaluated in a Digital Twin
+
+- [arXiv 2612.45470](https://arxiv.org/abs/2612.45470) · v1 · [最新归档](../daily/2026-12-30.zh-CN.md#arxiv-2612.45470)
+- 收录历史: [2026-12-30 (v1, new)](../daily/2026-12-30.zh-CN.md#arxiv-2612.45470)
+
+用校准数字孪生评估嵌套真实示教数量与训练时长。
+
+## CAAT: Contact-Aware Attention Scaling and Tactile Masking for Data-Efficient Contact-Rich Manipulation
+
+- [arXiv 2608.01102](https://arxiv.org/abs/2608.01102) · v2 · [最新归档](../daily/2026-12-30.zh-CN.md#arxiv-2608.01102)
+- 收录历史: [2026-12-30 (v2, revised)](../daily/2026-12-30.zh-CN.md#arxiv-2608.01102)
+
+v2 修订接触感知融合解释并精简消融展示。
+
+## GenPHRI: Agentic Generative Simulation for Physical Human-Robot Interaction
+
+- [arXiv 2604.08664](https://arxiv.org/abs/2604.08664) · v3 · [最新归档](../daily/2026-12-30.zh-CN.md#arxiv-2604.08664)
+- 收录历史: [2026-12-30 (v3, revised)](../daily/2026-12-30.zh-CN.md#arxiv-2604.08664)
+
+v3 扩展生成器/审查器物理人机交互场景合成及评价指标附录。
 
 ## Look Ahead Together, Act Locally: Learning a Shared Predictive Brain for Multi-Robot Manipulation
 
@@ -3678,13 +3762,6 @@ A2-MEAS 结合纠错代码、执行历史、MetaBrain 引导，以及包含潜�
 - 收录历史: [2026-11-09 (v1, new)](../daily/2026-11-09.zh-CN.md#arxiv-2611.08814)
 
 将每个拼块视为协作智能体，用图网络策略协调平面装配。
-
-## VICTR: Value-Informed In-Context Learning for Vision-Language-Action Models
-
-- [arXiv 2611.08698](https://arxiv.org/abs/2611.08698) · v1 · [最新归档](../daily/2026-11-09.zh-CN.md#arxiv-2611.08698)
-- 收录历史: [2026-11-09 (v1, new)](../daily/2026-11-09.zh-CN.md#arxiv-2611.08698)
-
-按示范条件下估计的任务进度检索动作上下文，而非只依赖视觉相似性。
 
 ## ForPC: Force-Aware Whole-Body Control for Precise Humanoid Cart Pushing
 

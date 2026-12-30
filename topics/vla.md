@@ -2,7 +2,91 @@
 
 [English](vla.md) | [简体中文](vla.zh-CN.md) | [All topics](README.md)
 
-655 unique papers. These are navigation summaries; consult the daily entries for full metrics, caveats, and code status.
+666 unique papers. These are navigation summaries; consult the daily entries for full metrics, caveats, and code status.
+
+## When and How to Apply Visual Instructions for Vision-Language-Action Models
+
+- [arXiv 2612.46896](https://arxiv.org/abs/2612.46896) · v1 · [Latest entry](../daily/2026-12-30.md#arxiv-2612.46896)
+- Coverage history: [2026-12-30 (v1, new)](../daily/2026-12-30.md#arxiv-2612.46896)
+
+Systematic visual instruction ablations compare temporal updates, shape, overlay method and camera coverage.
+
+## Keep What You Know, Fix As You Go: Evolving Vision-Language-Action Models Beyond Demonstrations
+
+- [arXiv 2612.46774](https://arxiv.org/abs/2612.46774) · v1 · [Latest entry](../daily/2026-12-30.md#arxiv-2612.46774)
+- Coverage history: [2026-12-30 (v1, new)](../daily/2026-12-30.md#arxiv-2612.46774)
+
+SOLVER separates failed trajectory prefixes from divergent errors, anchors competent velocities and consolidates Action-Expert LoRA updates.
+
+## DuoFrame: Steering Vision-Language-Action Models Towards Robust Spatial Grounding
+
+- [arXiv 2612.46521](https://arxiv.org/abs/2612.46521) · v1 · [Latest entry](../daily/2026-12-30.md#arxiv-2612.46521)
+- Coverage history: [2026-12-30 (v1, new)](../daily/2026-12-30.md#arxiv-2612.46521)
+
+DuoFrame fuses robot-frame direction steering with frozen VLA fine pose adjustments.
+
+## When the Gate Does Not Gate: Bounded Memory Injection with Normalized Direction for Vision-Language-Action Models
+
+- [arXiv 2612.46477](https://arxiv.org/abs/2612.46477) · v1 · [Latest entry](../daily/2026-12-30.md#arxiv-2612.46477)
+- Coverage history: [2026-12-30 (v1, new)](../daily/2026-12-30.md#arxiv-2612.46477)
+
+BIND-VLA normalizes and orthogonalizes memory-update direction so a gate independently controls bounded magnitude.
+
+## Resume, Don't Restart: Replanning without Progress Regression in Action-Chunked Robot Policies
+
+- [arXiv 2612.46317](https://arxiv.org/abs/2612.46317) · v1 · [Latest entry](../daily/2026-12-30.md#arxiv-2612.46317)
+- Coverage history: [2026-12-30 (v1, new)](../daily/2026-12-30.md#arxiv-2612.46317)
+
+ChunkResume aligns the incoming chunk with the current command rather than replaying its obsolete prefix.
+
+## Deixis: Following Counterfactual Robot Instructions through Two Points
+
+- [arXiv 2612.46275](https://arxiv.org/abs/2612.46275) · v1 · [Latest entry](../daily/2026-12-30.md#arxiv-2612.46275)
+- Coverage history: [2026-12-30 (v1, new)](../daily/2026-12-30.md#arxiv-2612.46275)
+
+Deixis replaces the policy's natural-language input with visual pointing cues from a fine-tuned VLM.
+
+## Idle-Frame Removal Can Erase Gripper Events: A Data-Export Pitfall in Vision-Language-Action Fine-Tuning
+
+- [arXiv 2612.46019](https://arxiv.org/abs/2612.46019) · v1 · [Latest entry](../daily/2026-12-30.md#arxiv-2612.46019)
+- Coverage history: [2026-12-30 (v1, new)](../daily/2026-12-30.md#arxiv-2612.46019)
+
+Audits idle-frame trimming around gripper changes and proposes event-protected exports.
+
+## Where and When to Steer: Training-Free Dual-Space Guidance for Vision-Language-Action Policies
+
+- [arXiv 2612.45862](https://arxiv.org/abs/2612.45862) · v1 · [Latest entry](../daily/2026-12-30.md#arxiv-2612.45862)
+- Coverage history: [2026-12-30 (v1, new)](../daily/2026-12-30.md#arxiv-2612.45862)
+
+Routes brief intermediate-visual and velocity guidance using language sensitivity, reverting to native control after lift.
+
+## LongcheerVLA-1: Gaze-Regularized Cross-Tower Conditioning for Vision-Language-Action Pretraining
+
+- [arXiv 2612.45830](https://arxiv.org/abs/2612.45830) · v1 · [Latest entry](../daily/2026-12-30.md#arxiv-2612.45830)
+- Coverage history: [2026-12-30 (v1, new)](../daily/2026-12-30.md#arxiv-2612.45830)
+
+LongcheerVLA-1 uses layerwise visual-language keys/values and offline gaze supervision for task-conditioned attention.
+
+## JPT-Pruner: Joint Patch-Token Pruning for Vision-Language-Action Models
+
+- [arXiv 2612.05108](https://arxiv.org/abs/2612.05108) · v2 · [Latest entry](../daily/2026-12-30.md#arxiv-2612.05108)
+- Coverage history: [2026-12-30 (v2, revised)](../daily/2026-12-30.md#arxiv-2612.05108)
+
+v2 expands pruning comparisons, spatial-shift discussion and evaluation protocol details.
+
+## Breaking the Vision-Action Shortcut: Latent Interface Training for Generalizable Robotics Foundation Models
+
+- [arXiv 2609.12641](https://arxiv.org/abs/2609.12641) · v2 · [Latest entry](../daily/2026-12-30.md#arxiv-2609.12641)
+- Coverage history: [2026-12-30 (v2, revised)](../daily/2026-12-30.md#arxiv-2609.12641)
+
+v2 reruns recorded baselines and revises LIBERO-Plus table values.
+
+## Revisiting Embodied Chain-of-Thought for Generalizable Robot Manipulation
+
+- [arXiv 2606.03784](https://arxiv.org/abs/2606.03784) · v4 · [Latest entry](../daily/2026-12-30.md#arxiv-2606.03784)
+- Coverage history: [2026-12-30 (v4, revised)](../daily/2026-12-30.md#arxiv-2606.03784)
+
+v4 substantially expands embodied CoT experiments and protocol/checklist, especially label contamination analysis.
 
 ## S$^2$Ctrl: Speculative Steering for Non-Blocking VLA Control
 
@@ -3062,13 +3146,6 @@ Studies OpenVLA failures on negated instructions and localizes editable goal rep
 - Coverage history: [2026-11-09 (v1, new)](../daily/2026-11-09.md#arxiv-2611.08827)
 
 Uses previous-action geometry to prune fixed-view and wrist-view tokens before visual encoding.
-
-## VICTR: Value-Informed In-Context Learning for Vision-Language-Action Models
-
-- [arXiv 2611.08698](https://arxiv.org/abs/2611.08698) · v1 · [Latest entry](../daily/2026-11-09.md#arxiv-2611.08698)
-- Coverage history: [2026-11-09 (v1, new)](../daily/2026-11-09.md#arxiv-2611.08698)
-
-Retrieves demonstration context by estimated task progress rather than visual similarity alone.
 
 ## Q-OIL: Optimistic Exploration in Learning from Human Interventions
 

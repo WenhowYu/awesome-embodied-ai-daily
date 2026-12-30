@@ -2,7 +2,84 @@
 
 [English](rl-adaptation.md) | [简体中文](rl-adaptation.zh-CN.md) | [All topics](README.md)
 
-564 unique papers. These are navigation summaries; consult the daily entries for full metrics, caveats, and code status.
+575 unique papers. These are navigation summaries; consult the daily entries for full metrics, caveats, and code status.
+
+## Unlocking reliable dexterous manipulation from real-world online learning through a soft hand
+
+- [arXiv 2612.47051](https://arxiv.org/abs/2612.47051) · v1 · [Latest entry](../daily/2026-12-30.md#arxiv-2612.47051)
+- Coverage history: [2026-12-30 (v1, new)](../daily/2026-12-30.md#arxiv-2612.47051)
+
+SoftSkill combines compliant hand, primitive action space, demonstrations and stage-specific real RL.
+
+## Multi-step Critic Learning with Density Ratio Based Off-Policy Correction and OOD Action Handling for Offline RL
+
+- [arXiv 2612.46539](https://arxiv.org/abs/2612.46539) · v1 · [Latest entry](../daily/2026-12-30.md#arxiv-2612.46539)
+- Coverage history: [2026-12-30 (v1, new)](../daily/2026-12-30.md#arxiv-2612.46539)
+
+Q-trace uses conditional density ratios for offline multi-step critic correction and OOD action penalization/rejection.
+
+## Code-Guided Policy Learning
+
+- [arXiv 2612.46251](https://arxiv.org/abs/2612.46251) · v1 · [Latest entry](../daily/2026-12-30.md#arxiv-2612.46251)
+- Coverage history: [2026-12-30 (v1, new)](../daily/2026-12-30.md#arxiv-2612.46251)
+
+CGPL distills privileged closed-loop code teachers into RGB policies on-policy, with student-aware teacher refinement.
+
+## Recursive Sim-to-Real: Co-Evolving a Simulator and a Policy through Physical Self-Improvement
+
+- [arXiv 2612.46234](https://arxiv.org/abs/2612.46234) · v1 · [Latest entry](../daily/2026-12-30.md#arxiv-2612.46234)
+- Coverage history: [2026-12-30 (v1, new)](../daily/2026-12-30.md#arxiv-2612.46234)
+
+RS2R alternates residual RL in simulation and physical-parameter refitting from fixed real trajectories.
+
+## RoBOReL: Bayes Optimal Offline Meta Reinforcement Learning for Robotic Manipulation
+
+- [arXiv 2612.46184](https://arxiv.org/abs/2612.46184) · v1 · [Latest entry](../daily/2026-12-30.md#arxiv-2612.46184)
+- Coverage history: [2026-12-30 (v1, new)](../daily/2026-12-30.md#arxiv-2612.46184)
+
+Offline Bayes-optimal meta-RL jointly designs data collection and offline checkpoint selection for rapid adaptation.
+
+## Online Impedance Adaptation for Contact-Rich Manipulation via Diferentiable Reward Gradients
+
+- [arXiv 2612.46176](https://arxiv.org/abs/2612.46176) · v1 · [Latest entry](../daily/2026-12-30.md#arxiv-2612.46176)
+- Coverage history: [2026-12-30 (v1, new)](../daily/2026-12-30.md#arxiv-2612.46176)
+
+Frozen tactile reward surrogate supports trust-region gradient steps on impedance gains per stroke.
+
+## Failure-Driven Flywheel
+
+- [arXiv 2612.46009](https://arxiv.org/abs/2612.46009) · v1 · [Latest entry](../daily/2026-12-30.md#arxiv-2612.46009)
+- Coverage history: [2026-12-30 (v1, new)](../daily/2026-12-30.md#arxiv-2612.46009)
+
+Failure-driven flywheel diagnoses target failures across data, training and execution, revising the earliest effective layer.
+
+## Beyond Warm Starts: When Does Better Discovery Translate into Better Self-Improvement?
+
+- [arXiv 2612.45398](https://arxiv.org/abs/2612.45398) · v1 · [Latest entry](../daily/2026-12-30.md#arxiv-2612.45398)
+- Coverage history: [2026-12-30 (v1, new)](../daily/2026-12-30.md#arxiv-2612.45398)
+
+Tests whether self-improving agents discover, select and deploy improved candidates under matched expressivity.
+
+## How Much, Then Where: Credit-Conserving Action-to-Token Allocation for Multi-Turn Agent Reinforcement Learning
+
+- [arXiv 2608.07118](https://arxiv.org/abs/2608.07118) · v2 · [Latest entry](../daily/2026-12-30.md#arxiv-2608.07118)
+- Coverage history: [2026-12-30 (v2, revised)](../daily/2026-12-30.md#arxiv-2608.07118)
+
+v2 substantially revises FACTOR formulation, action-mean scaling and backbone/ablation reporting.
+
+## Why Does Action Chunking Improve Behavioral Cloning Performance in Robotic Control?
+
+- [arXiv 2608.02547](https://arxiv.org/abs/2608.02547) · v2 · [Latest entry](../daily/2026-12-30.md#arxiv-2608.02547)
+- Coverage history: [2026-12-30 (v2, revised)](../daily/2026-12-30.md#arxiv-2608.02547)
+
+v2 clarifies distinction from exponential-stability accounts and the randomized-delay/temporal-ensemble explanations.
+
+## REASAN: Learning Reactive Safe Navigation for Legged Robots
+
+- [arXiv 2512.09537](https://arxiv.org/abs/2512.09537) · v2 · [Latest entry](../daily/2026-12-30.md#arxiv-2512.09537)
+- Coverage history: [2026-12-30 (v2, revised)](../daily/2026-12-30.md#arxiv-2512.09537)
+
+v2 expands safe-reactive navigation analysis with obstacle-speed limits and reward sensitivity experiments.
 
 ## MimicDuo: Co-Designed Differentiable Physics and Policy Learning for General Humanoid Motion Tracking in Minutes
 

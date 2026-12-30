@@ -4,7 +4,7 @@
 
 A bilingual, public-facing reading list for robot learning and embodied AI: VLA, WAM/world models, reinforcement learning and test-time adaptation, memory, skill accumulation, and real-robot transfer. English is the default language.
 
-Latest covered announcement: **2026-12-29**. **3116 unique papers**, **3227 substantive dated entries**, and **48 archived editions**.
+Latest covered announcement: **2026-12-30**. **3201 unique papers**, **3318 substantive dated entries**, and **49 archived editions**.
 
 Inclusion is not an endorsement of a paper or its authors. Numerical results are author-reported, not independently reproduced. Read each archive entry for limitations, experimental conditions, version, and review depth.
 
@@ -17,17 +17,18 @@ Inclusion is not an endorsement of a paper or its authors. Numerical results are
 
 ## Topics
 
-- [Vision-language-action models](topics/vla.md) · 655
-- [World models and world-action models](topics/world-models.md) · 827
-- [Memory, skills, and continual learning](topics/memory-skills.md) · 858
-- [Reinforcement learning and adaptation](topics/rl-adaptation.md) · 564
-- [Manipulation and real-robot transfer](topics/manipulation-transfer.md) · 904
-- [Evaluation, robustness, and safety](topics/evaluation.md) · 916
+- [Vision-language-action models](topics/vla.md) · 666
+- [World models and world-action models](topics/world-models.md) · 847
+- [Memory, skills, and continual learning](topics/memory-skills.md) · 879
+- [Reinforcement learning and adaptation](topics/rl-adaptation.md) · 575
+- [Manipulation and real-robot transfer](topics/manipulation-transfer.md) · 915
+- [Evaluation, robustness, and safety](topics/evaluation.md) · 924
 
 Topics overlap. The catalog has one canonical record per versionless arXiv ID, with all covered versions and dates retained in its history.
 
 ## Daily archives
 
+- [2026-12-30](daily/2026-12-30.md) · 66 new papers, 25 revisions
 - [2026-12-29](daily/2026-12-29.md) · 136 new papers, 39 revisions
 - [2026-12-25](daily/2026-12-25.md) · 78 new papers, 19 revisions
 - [2026-12-24](daily/2026-12-24.md) · 55 new papers, 14 revisions
