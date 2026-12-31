@@ -2,7 +2,119 @@
 
 [English](world-models.md) | [简体中文](world-models.zh-CN.md) | [All topics](README.md)
 
-847 unique papers. These are navigation summaries; consult the daily entries for full metrics, caveats, and code status.
+862 unique papers. These are navigation summaries; consult the daily entries for full metrics, caveats, and code status.
+
+## Dual-Sim: Interlocked Physical-Generative World Simulator for Robotic Manipulation
+
+- [arXiv 2612.48815](https://arxiv.org/abs/2612.48815) · v1 · [Latest entry](../daily/2026-12-31.md#arxiv-2612.48815)
+- Coverage history: [2026-12-31 (v1, new)](../daily/2026-12-31.md#arxiv-2612.48815)
+
+Dual-Sim couples physics kinematics with video/state generative transport and kinematic seeding.
+
+## COMB:A Factorized Object-Centric World Model, and What Its Structure Buys a Policy
+
+- [arXiv 2612.48739](https://arxiv.org/abs/2612.48739) · v1 · [Latest entry](../daily/2026-12-31.md#arxiv-2612.48739)
+- Coverage history: [2026-12-31 (v1, new)](../daily/2026-12-31.md#arxiv-2612.48739)
+
+COMB explicitly factorizes per-object latent attributes and audits representation coordinates using invertible maps.
+
+## Prediction Error Is Not Change: What Teaches a World Model to Notice That the World Changed
+
+- [arXiv 2612.48619](https://arxiv.org/abs/2612.48619) · v1 · [Latest entry](../daily/2026-12-31.md#arxiv-2612.48619)
+- Coverage history: [2026-12-31 (v1, new)](../daily/2026-12-31.md#arxiv-2612.48619)
+
+Interaction contrast trains an action-conditioned patch JEPA to separate actual changed regions from appearance nuisance.
+
+## S$^2$-JEPA: Self-Indexed Slots for Reconstruction-Free Structured World Models
+
+- [arXiv 2612.48468](https://arxiv.org/abs/2612.48468) · v1 · [Latest entry](../daily/2026-12-31.md#arxiv-2612.48468)
+- Coverage history: [2026-12-31 (v1, new)](../daily/2026-12-31.md#arxiv-2612.48468)
+
+S2-JEPA learns indexed keypoint slots from predictive supervision without decoder or pretrained features.
+
+## Successor Targets for Representation Alignment in Decoder-Free World Models
+
+- [arXiv 2612.48464](https://arxiv.org/abs/2612.48464) · v1 · [Latest entry](../daily/2026-12-31.md#arxiv-2612.48464)
+- Coverage history: [2026-12-31 (v1, new)](../daily/2026-12-31.md#arxiv-2612.48464)
+
+STREAM replaces instantaneous latent alignment with discounted successor targets and separate fast/reactive and slow/context streams.
+
+## WeaveWAM: Weaving Public Human and Robotic Data into a Causal World Action Model
+
+- [arXiv 2612.48085](https://arxiv.org/abs/2612.48085) · v1 · [Latest entry](../daily/2026-12-31.md#arxiv-2612.48085)
+- Coverage history: [2026-12-31 (v1, new)](../daily/2026-12-31.md#arxiv-2612.48085)
+
+WeaveWAM uses public human/robot data, asymmetric block-causal attention and sparse visual goal reuse.
+
+## IRL4IDM: Inverse Reinforcement Learning for Inverse Dynamics Model in Video Generative Robot Planner
+
+- [arXiv 2612.47745](https://arxiv.org/abs/2612.47745) · v1 · [Latest entry](../daily/2026-12-31.md#arxiv-2612.47745)
+- Coverage history: [2026-12-31 (v1, new)](../daily/2026-12-31.md#arxiv-2612.47745)
+
+IRL4IDM learns dense rewards from unlabeled video and trains inverse dynamics via online RL on pseudo-subgoals and generated videos.
+
+## TideWAM: A Lightweight World-Action Model with Dynamic Memory Routing for Robotic Manipulation
+
+- [arXiv 2612.47704](https://arxiv.org/abs/2612.47704) · v1 · [Latest entry](../daily/2026-12-31.md#arxiv-2612.47704)
+- Coverage history: [2026-12-31 (v1, new)](../daily/2026-12-31.md#arxiv-2612.47704)
+
+TideWAM reuses compressed memory and routes spatial, interaction and anticipated-change features through independent experts.
+
+## SHSE: Short-Horizon Planning with Long-Horizon Guidance in Hierarchical World Models
+
+- [arXiv 2612.47561](https://arxiv.org/abs/2612.47561) · v1 · [Latest entry](../daily/2026-12-31.md#arxiv-2612.47561)
+- Coverage history: [2026-12-31 (v1, new)](../daily/2026-12-31.md#arxiv-2612.47561)
+
+SHSE optimizes one executable latent macro-action under upper-level guidance with separate target refresh choices.
+
+## Do Successful World Model Rollouts Survive Action Replay? A Paired Analysis of Vision-Language-Action Policies in LIBERO
+
+- [arXiv 2612.47436](https://arxiv.org/abs/2612.47436) · v1 · [Latest entry](../daily/2026-12-31.md#arxiv-2612.47436)
+- Coverage history: [2026-12-31 (v1, new)](../daily/2026-12-31.md#arxiv-2612.47436)
+
+Pairs visual world-model acceptance, fixed-action simulator replay and closed-loop policy execution from the same initial state.
+
+## Outcome Testing and Grounding for Action-Conditioned Video World Models
+
+- [arXiv 2612.47408](https://arxiv.org/abs/2612.47408) · v1 · [Latest entry](../daily/2026-12-31.md#arxiv-2612.47408)
+- Coverage history: [2026-12-31 (v1, new)](../daily/2026-12-31.md#arxiv-2612.47408)
+
+Hazard twins hold simulator state fixed and vary outcome-relevant action dimensions; predicted object paths condition video forecasts.
+
+## LoopSync: Kinematics-Aligned Retrieval and Zero-Leakage KV Attention for Persistent Video World Models
+
+- [arXiv 2612.35269](https://arxiv.org/abs/2612.35269) · v2 · [Latest entry](../daily/2026-12-31.md#arxiv-2612.35269)
+- Coverage history: [2026-12-31 (v2, revised)](../daily/2026-12-31.md#arxiv-2612.35269)
+
+v2 expands true-entry VAE seam audits and causal camera-recall latency/quality tradeoffs.
+
+## Entangle: Scaling Human-Video In-Context World-Action Models across Unseen Tasks and Contexts
+
+- [arXiv 2611.28732](https://arxiv.org/abs/2611.28732) · v3 · [Latest entry](../daily/2026-12-31.md#arxiv-2611.28732)
+- Coverage history: [2026-11-24 (v1, new)](../daily/2026-11-24.md#arxiv-2611.28732) · [2026-12-31 (v3, revised)](../daily/2026-12-31.md#arxiv-2611.28732)
+
+v3 clarifies training-stage checkpoints and scope of in-context transfer, with updated comparisons.
+
+## InternW0: A Foundational Physical World Model for Efficient Real-World Interactions
+
+- [arXiv 2609.27656](https://arxiv.org/abs/2609.27656) · v2 · [Latest entry](../daily/2026-12-31.md#arxiv-2609.27656)
+- Coverage history: [2026-12-31 (v2, revised)](../daily/2026-12-31.md#arxiv-2609.27656)
+
+v2 expands InternW0 data, transfer, downstream evaluation and limitations sections.
+
+## SurgHorizon: Long-Horizon Surgical World Modeling with Plausible Instrument-Tissue Dynamics
+
+- [arXiv 2606.19889](https://arxiv.org/abs/2606.19889) · v2 · [Latest entry](../daily/2026-12-31.md#arxiv-2606.19889)
+- Coverage history: [2026-12-31 (v2, revised)](../daily/2026-12-31.md#arxiv-2606.19889)
+
+v2 revises instrument/tissue correspondence regularization description and ablation analysis.
+
+## CKT-WAM: Parameter-Efficient Context Knowledge Transfer Between World Action Models
+
+- [arXiv 2605.06247](https://arxiv.org/abs/2605.06247) · v2 · [Latest entry](../daily/2026-12-31.md#arxiv-2605.06247)
+- Coverage history: [2026-12-31 (v2, revised)](../daily/2026-12-31.md#arxiv-2605.06247)
+
+v2 reorganizes compact teacher-context transfer and expands student interface/benchmark discussion.
 
 ## MixWorld: Sim-and-Real Co-Training for Robotic World Models
 
@@ -3055,13 +3167,6 @@ ViTrust uses tracked 3D evidence and contact history to learn time-varying confi
 - Coverage history: [2026-11-24 (v1, new)](../daily/2026-11-24.md#arxiv-2611.28756)
 
 PSC-Gen plans and verifies physical keyframes, then conditions video diffusion on low-frequency dynamics from an interpolated sequence.
-
-## Entangle: Scaling Human-Video In-Context World-Action Models across Unseen Tasks and Contexts
-
-- [arXiv 2611.28732](https://arxiv.org/abs/2611.28732) · v1 · [Latest entry](../daily/2026-11-24.md#arxiv-2611.28732)
-- Coverage history: [2026-11-24 (v1, new)](../daily/2026-11-24.md#arxiv-2611.28732)
-
-Trains video-conditioned manipulation using aligned human and robot data with within-task contrastive supervision. Without task-specific tuning, reports 83.5/100 on six unseen Astribot S1 tasks and 69.5% success on seven unseen RoboTwin tasks.
 
 ## IRIS: Inverse Dynamics from Random Exploration with Eye-in-hand Sensing
 

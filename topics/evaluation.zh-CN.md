@@ -2,7 +2,84 @@
 
 [English](evaluation.md) | [简体中文](evaluation.zh-CN.md) | [所有主题](README.zh-CN.md)
 
-924 篇独立论文。以下为导航摘要；完整数值、实验限制与代码状态见每日归档。
+931 篇独立论文。以下为导航摘要；完整数值、实验限制与代码状态见每日归档。
+
+## Do We Need Agents at Test Time? Rethinking Agentic Vision-and-Language Navigation
+
+- [arXiv 2612.49133](https://arxiv.org/abs/2612.49133) · v1 · [最新归档](../daily/2026-12-31.zh-CN.md#arxiv-2612.49133)
+- 收录历史: [2026-12-31 (v1, new)](../daily/2026-12-31.zh-CN.md#arxiv-2612.49133)
+
+A2G 以失败驱动离线修订将导航智能体行为编译为固定可执行策略图。
+
+## Guarantees for Receding-Horizon Logical Planning Integrated with Model Predictive Control
+
+- [arXiv 2612.48647](https://arxiv.org/abs/2612.48647) · v1 · [最新归档](../daily/2026-12-31.zh-CN.md#arxiv-2612.48647)
+- 收录历史: [2026-12-31 (v1, new)](../daily/2026-12-31.zh-CN.md#arxiv-2612.48647)
+
+分析有界尝试及核验后续可行性的逻辑滚动规划加 MPC。
+
+## TetrisDog XR: Evidence-Based Human Supervision for Physical AI and Embodied Robots
+
+- [arXiv 2612.48208](https://arxiv.org/abs/2612.48208) · v1 · [最新归档](../daily/2026-12-31.zh-CN.md#arxiv-2612.48208)
+- 收录历史: [2026-12-31 (v1, new)](../daily/2026-12-31.zh-CN.md#arxiv-2612.48208)
+
+TetrisDog XR 形式化空间证据来源及配准不确定下核验预算。
+
+## VisuoSelf: Embodied Self-Recognition via Visuomotor Contingencies
+
+- [arXiv 2612.48206](https://arxiv.org/abs/2612.48206) · v1 · [最新归档](../daily/2026-12-31.zh-CN.md#arxiv-2612.48206)
+- 收录历史: [2026-12-31 (v1, new)](../daily/2026-12-31.zh-CN.md#arxiv-2612.48206)
+
+VisuoSelf 用视觉运动关联及线索消融测试区分自己控制与其他机械臂。
+
+## RG-VLN: Benchmarking Underspecified Request Grounding in Vision-Language Navigation
+
+- [arXiv 2612.47997](https://arxiv.org/abs/2612.47997) · v1 · [最新归档](../daily/2026-12-31.zh-CN.md#arxiv-2612.47997)
+- 收录历史: [2026-12-31 (v1, new)](../daily/2026-12-31.zh-CN.md#arxiv-2612.47997)
+
+RG-VLN 分离详细路线、同路线改写和未充分指定请求，考察目标定位导航。
+
+## An Agentic Meta-Prompting Approach for Robots to Infer Human Perceptions of Their Behavior
+
+- [arXiv 2612.47575](https://arxiv.org/abs/2612.47575) · v1 · [最新归档](../daily/2026-12-31.zh-CN.md#arxiv-2612.47575)
+- 收录历史: [2026-12-31 (v1, new)](../daily/2026-12-31.zh-CN.md#arxiv-2612.47575)
+
+构建智能体迭代人类感知推断提示，预测器离线访问受保护 HRI 数据。
+
+## Aligned by Default, Divergent on Request:Human LLM Judgments of Social Touch for Embodied AI
+
+- [arXiv 2612.46877](https://arxiv.org/abs/2612.46877) · v2 · [最新归档](../daily/2026-12-31.zh-CN.md#arxiv-2612.46877)
+- 收录历史: [2026-12-30 (v1, new)](../daily/2026-12-30.zh-CN.md#arxiv-2612.46877) · [2026-12-31 (v2, revised)](../daily/2026-12-31.zh-CN.md#arxiv-2612.46877)
+
+v2 增补地板效应解释及情境文字与真实接触的限制。
+
+## Hidden Solver Dependencies in LLM-Generated Manipulation Controllers
+
+- [arXiv 2612.32182](https://arxiv.org/abs/2612.32182) · v2 · [最新归档](../daily/2026-12-31.zh-CN.md#arxiv-2612.32182)
+- 收录历史: [2026-12-22 (v1, new)](../daily/2026-12-22.zh-CN.md#arxiv-2612.32182) · [2026-12-31 (v2, revised)](../daily/2026-12-31.zh-CN.md#arxiv-2612.32182)
+
+v2 官方撤回通知；作者报告在评测中发现实验缺陷。
+
+## EgoOddball: Watching or Waiting? Auditing Early Warning in Robot Failure Detection
+
+- [arXiv 2611.38981](https://arxiv.org/abs/2611.38981) · v2 · [最新归档](../daily/2026-12-31.zh-CN.md#arxiv-2611.38981)
+- 收录历史: [2026-12-01 (v1, new)](../daily/2026-12-01.zh-CN.md#arxiv-2611.38981) · [2026-12-31 (v2, revised)](../daily/2026-12-31.zh-CN.md#arxiv-2611.38981)
+
+v2 增加18回合数据集匹配时钟排名描述比较，澄清审计清单。
+
+## Rethinking World Models for Safety-Critical Embodied Systems
+
+- [arXiv 2609.03774](https://arxiv.org/abs/2609.03774) · v3 · [最新归档](../daily/2026-12-31.zh-CN.md#arxiv-2609.03774)
+- 收录历史: [2026-12-31 (v3, revised)](../daily/2026-12-31.zh-CN.md#arxiv-2609.03774)
+
+v3 增加证据连续性及风险感知世界模型概念讨论，涵盖运行时保障局限。
+
+## ROVER: Recursive Reasoning Over Videos with Vision-Language Models for Embodied Tasks
+
+- [arXiv 2508.01943](https://arxiv.org/abs/2508.01943) · v3 · [最新归档](../daily/2026-12-31.zh-CN.md#arxiv-2508.01943)
+- 收录历史: [2026-12-31 (v3, revised)](../daily/2026-12-31.zh-CN.md#arxiv-2508.01943)
+
+v3 精简 ROVER 正文并重述进度估计及失败分解。
 
 ## Selection Regret: Validating Automatic Evaluators for Robot Policies
 
@@ -10,13 +87,6 @@
 - 收录历史: [2026-12-30 (v1, new)](../daily/2026-12-30.zh-CN.md#arxiv-2612.47170)
 
 Selection Regret 对照有不确定性的人工参考审计策略首选损失，不仅看排序相关。
-
-## Aligned by Default, Divergent on Request:Human LLM Judgments of Social Touch for Embodied AI
-
-- [arXiv 2612.46877](https://arxiv.org/abs/2612.46877) · v1 · [最新归档](../daily/2026-12-30.zh-CN.md#arxiv-2612.46877)
-- 收录历史: [2026-12-30 (v1, new)](../daily/2026-12-30.zh-CN.md#arxiv-2612.46877)
-
-对比人类及 LLM 在有无显式接触请求时的社交接触判断。
 
 ## BAAI REAL: A Unified Evaluation Framework for Physical AI in Real-World Applications
 
@@ -396,13 +466,6 @@ v2 扩展物理保持监督、风险控制停止与教师动作锚定终止内�
 
 利用参考视频、交互中心特征与阶段对齐跨本体评估执行质量。
 
-## Successful, but Lucky: Policy-Free Physical Health Checks and Repair for Robot Demonstrations
-
-- [arXiv 2612.36489](https://arxiv.org/abs/2612.36489) · v1 · [最新归档](../daily/2026-12-23.zh-CN.md#arxiv-2612.36489)
-- 收录历史: [2026-12-23 (v1, new)](../daily/2026-12-23.zh-CN.md#arxiv-2612.36489)
-
-在质量摩擦等物理扰动下压力测试示教，以数据来源谱系寻找稳健替代，再训练模仿策略。
-
 ## Separating Benign Micro-Slip from Grasp Failure: Cross-Gripper FiLM Tactile-Wrist Fusion and Cost-Aware Reflex Control under Stribeck Contact
 
 - [arXiv 2612.25707](https://arxiv.org/abs/2612.25707) · v2 · [最新归档](../daily/2026-12-23.zh-CN.md#arxiv-2612.25707)
@@ -458,13 +521,6 @@ EmbodiGrade 测试实验室技能与实体任务间的泛化维度。
 - 收录历史: [2026-12-22 (v1, new)](../daily/2026-12-22.zh-CN.md#arxiv-2612.33569)
 
 Embodied Studio 生成多样任务，使用可扩展基准评测机器人使用代理。
-
-## Hidden Solver Dependencies in LLM-Generated Manipulation Controllers
-
-- [arXiv 2612.32182](https://arxiv.org/abs/2612.32182) · v1 · [最新归档](../daily/2026-12-22.zh-CN.md#arxiv-2612.32182)
-- 收录历史: [2026-12-22 (v1, new)](../daily/2026-12-22.zh-CN.md#arxiv-2612.32182)
-
-研究通过替换单个 IK 回复追踪生成控制程序的隐性依赖。
 
 ## RUABench: A Real-Time Dynamic Manipulation Benchmark for Robot-Use Agents
 
@@ -1249,13 +1305,6 @@ v2 说明如何从微调影响中拆开归一化变化，并更明确适应对�
 - 收录历史: [2026-12-01 (v1, new)](../daily/2026-12-01.zh-CN.md#arxiv-2611.39445)
 
 审计具身安全榜不同版本的掉落判据。
-
-## EgoOddball: Watching or Waiting? Auditing Early Warning in Robot Failure Detection
-
-- [arXiv 2611.38981](https://arxiv.org/abs/2611.38981) · v1 · [最新归档](../daily/2026-12-01.zh-CN.md#arxiv-2611.38981)
-- 收录历史: [2026-12-01 (v1, new)](../daily/2026-12-01.zh-CN.md#arxiv-2611.38981)
-
-用纯时间对照和固定时刻风险集审计提前失败预警。
 
 ## SafeCasa: A Benchmark Dataset for Physical Safety in Household Robotic Manipulation
 

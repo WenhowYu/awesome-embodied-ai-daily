@@ -2,7 +2,224 @@
 
 [English](memory-skills.md) | [简体中文](memory-skills.zh-CN.md) | [所有主题](README.zh-CN.md)
 
-879 篇独立论文。以下为导航摘要；完整数值、实验限制与代码状态见每日归档。
+907 篇独立论文。以下为导航摘要；完整数值、实验限制与代码状态见每日归档。
+
+## When a Second Look Helps Tool-Using Agents: Timing and Information in Pre-Execution Checks
+
+- [arXiv 2612.48948](https://arxiv.org/abs/2612.48948) · v1 · [最新归档](../daily/2026-12-31.zh-CN.md#arxiv-2612.48948)
+- 收录历史: [2026-12-31 (v1, new)](../daily/2026-12-31.zh-CN.md#arxiv-2612.48948)
+
+随机化执行前复查时机与信息，分离检测及修复价值。
+
+## ProtoGuard: Safe and Token-Efficient LLM Agent Interaction Through Formal Protocols
+
+- [arXiv 2612.48936](https://arxiv.org/abs/2612.48936) · v1 · [最新归档](../daily/2026-12-31.zh-CN.md#arxiv-2612.48936)
+- 收录历史: [2026-12-31 (v1, new)](../daily/2026-12-31.zh-CN.md#arxiv-2612.48936)
+
+ProtoGuard 核验形式化多智能体通信协议，运行时执行角色契约。
+
+## EviMap: Measured Evidence as Memory for Self-Improving LLM Agent Harnesses
+
+- [arXiv 2612.48915](https://arxiv.org/abs/2612.48915) · v1 · [最新归档](../daily/2026-12-31.zh-CN.md#arxiv-2612.48915)
+- 收录历史: [2026-12-31 (v1, new)](../daily/2026-12-31.zh-CN.md#arxiv-2612.48915)
+
+EviMap 保存重复运行测量证据指导框架编辑，分离个别修复及总体增益。
+
+## Who Decides the Next Move? Phase-Aware Decision Allocation for Efficient Robot-Use Agents
+
+- [arXiv 2612.48877](https://arxiv.org/abs/2612.48877) · v1 · [最新归档](../daily/2026-12-31.zh-CN.md#arxiv-2612.48877)
+- 收录历史: [2026-12-31 (v1, new)](../daily/2026-12-31.zh-CN.md#arxiv-2612.48877)
+
+PhaseRUA 在线规划动作阶段，将常规几何修正委托学习局部技能，语义关键决策交还 VLM。
+
+## VisionCoder: Reinforcing Physical Understanding by Reconstructing the World as Executable Code
+
+- [arXiv 2612.48731](https://arxiv.org/abs/2612.48731) · v1 · [最新归档](../daily/2026-12-31.zh-CN.md#arxiv-2612.48731)
+- 收录历史: [2026-12-31 (v1, new)](../daily/2026-12-31.zh-CN.md#arxiv-2612.48731)
+
+VisionCoder 从视频重建可执行交互仿真物体程序，以执行验证反馈训练。
+
+## When Does Learning to Edit Agent Skills Pay Off? A Finite-Budget Theory of Recursive Self-Improvement
+
+- [arXiv 2612.48676](https://arxiv.org/abs/2612.48676) · v1 · [最新归档](../daily/2026-12-31.zh-CN.md#arxiv-2612.48676)
+- 收录历史: [2026-12-31 (v1, new)](../daily/2026-12-31.zh-CN.md#arxiv-2612.48676)
+
+有限预算理论在相同提案验证选择协议下比较学习上下文相关技能编辑器与冻结编辑器。
+
+## ICLDuo: Dual-System Robotic In-Context Learning via Human-to-Robot Video Translation
+
+- [arXiv 2612.48670](https://arxiv.org/abs/2612.48670) · v1 · [最新归档](../daily/2026-12-31.zh-CN.md#arxiv-2612.48670)
+- 收录历史: [2026-12-31 (v1, new)](../daily/2026-12-31.zh-CN.md#arxiv-2612.48670)
+
+ICLDuo 将人类视频译为场景对齐机器人参考视频，再单独预测联合未来帧及动作。
+
+## AdaWrite: Adaptive Write Depth Routing for Test-Time Training
+
+- [arXiv 2612.48634](https://arxiv.org/abs/2612.48634) · v1 · [最新归档](../daily/2026-12-31.zh-CN.md#arxiv-2612.48634)
+- 收录历史: [2026-12-31 (v1, new)](../daily/2026-12-31.zh-CN.md#arxiv-2612.48634)
+
+AdaWrite 在冻结测试时训练骨干上学习快权更新深度。
+
+## MEMI: Reverse-Engineering What Robots Should Remember
+
+- [arXiv 2612.48606](https://arxiv.org/abs/2612.48606) · v1 · [最新归档](../daily/2026-12-31.zh-CN.md#arxiv-2612.48606)
+- 收录历史: [2026-12-31 (v1, new)](../daily/2026-12-31.zh-CN.md#arxiv-2612.48606)
+
+MEMI 在充分性、可预测性、必要性约束下从示教动作反推记忆，再修订标注器及策略提示。
+
+## RoboDB: Retrieval-Augmented Robot In-Context Learning from Internet Demonstrations
+
+- [arXiv 2612.48582](https://arxiv.org/abs/2612.48582) · v1 · [最新归档](../daily/2026-12-31.zh-CN.md#arxiv-2612.48582)
+- 收录历史: [2026-12-31 (v1, new)](../daily/2026-12-31.zh-CN.md#arxiv-2612.48582)
+
+RoboDB 以任务及场景查询检索互联网机器人回合，由智能体推理跨机器人迁移。
+
+## Interject: Measuring the Value of Interrupting a Robot Policy
+
+- [arXiv 2612.48327](https://arxiv.org/abs/2612.48327) · v1 · [最新归档](../daily/2026-12-31.zh-CN.md#arxiv-2612.48327)
+- 收录历史: [2026-12-31 (v1, new)](../daily/2026-12-31.zh-CN.md#arxiv-2612.48327)
+
+Interject 从恢复状态用第二次独立继续执行作基线衡量纠正收益，再配对闭环回合加入仅任务对照。
+
+## Multi-Turn FlowBalance: Outcome-Grounded Self-Improvement for Interactive Agents
+
+- [arXiv 2612.48151](https://arxiv.org/abs/2612.48151) · v1 · [最新归档](../daily/2026-12-31.zh-CN.md#arxiv-2612.48151)
+- 收录历史: [2026-12-31 (v1, new)](../daily/2026-12-31.zh-CN.md#arxiv-2612.48151)
+
+多轮 FlowBalance/FlowRL 以动作 token 权重和固定参考在分段中保留回合目标。
+
+## ThinkTime-Bench: How Fast Must a Robot Think?
+
+- [arXiv 2612.48092](https://arxiv.org/abs/2612.48092) · v1 · [最新归档](../daily/2026-12-31.zh-CN.md#arxiv-2612.48092)
+- 收录历史: [2026-12-31 (v1, new)](../daily/2026-12-31.zh-CN.md#arxiv-2612.48092)
+
+ThinkTime-Bench 将模型调用延迟计入持续运行的仿真时钟，分离免费推理质量及效率。
+
+## S2LMem: Brain-Inspired Short- and Long-Term Memory for Continual Learning over Long Task Sequences
+
+- [arXiv 2612.48083](https://arxiv.org/abs/2612.48083) · v1 · [最新归档](../daily/2026-12-31.zh-CN.md#arxiv-2612.48083)
+- 收录历史: [2026-12-31 (v1, new)](../daily/2026-12-31.zh-CN.md#arxiv-2612.48083)
+
+S2LMem 分离短期可塑性与受保护长期内容寻址记忆及整合。
+
+## RoboMurphy: Benchmarking Closed-Loop Recovery of Robot-Use Agents under Chained Physical Traps
+
+- [arXiv 2612.47970](https://arxiv.org/abs/2612.47970) · v1 · [最新归档](../daily/2026-12-31.zh-CN.md#arxiv-2612.47970)
+- 收录历史: [2026-12-31 (v1, new)](../daily/2026-12-31.zh-CN.md#arxiv-2612.47970)
+
+RoboMurphy 将正常场景与一到四重物理陷阱配对，评估连续控制诊断及恢复。
+
+## Reflex-RUA: Fast and Cost-Effective Robot Use Agents via Co-Evolved Wrappers and Mixture-of-Policies
+
+- [arXiv 2612.47935](https://arxiv.org/abs/2612.47935) · v1 · [最新归档](../daily/2026-12-31.zh-CN.md#arxiv-2612.47935)
+- 收录历史: [2026-12-31 (v1, new)](../daily/2026-12-31.zh-CN.md#arxiv-2612.47935)
+
+Reflex-RUA 结合学习 WAM 常规执行、慢 VLM 恢复以及离线演化轻量建议/裁判包装器。
+
+## What Must an Agent Know Before Switching Tools? Certified Recovery after Partial Batch Execution
+
+- [arXiv 2612.47799](https://arxiv.org/abs/2612.47799) · v1 · [最新归档](../daily/2026-12-31.zh-CN.md#arxiv-2612.47799)
+- 收录历史: [2026-12-31 (v1, new)](../daily/2026-12-31.zh-CN.md#arxiv-2612.47799)
+
+形式化部分执行批调用后，在替代工具具有不同副作用及幂等契约时的恢复。
+
+## Predictive Energy-Based Attractors for Open-Ended Streaming Visual Memory
+
+- [arXiv 2612.47753](https://arxiv.org/abs/2612.47753) · v1 · [最新归档](../daily/2026-12-31.zh-CN.md#arxiv-2612.47753)
+- 收录历史: [2026-12-31 (v1, new)](../daily/2026-12-31.zh-CN.md#arxiv-2612.47753)
+
+PEBA 将冻结视觉 patch 组织为非互斥场景激活，未解释惊奇持续时增长寄存器。
+
+## CellRUA: A shared runtime for industrial robot-use agents
+
+- [arXiv 2612.47752](https://arxiv.org/abs/2612.47752) · v1 · [最新归档](../daily/2026-12-31.zh-CN.md#arxiv-2612.47752)
+- 收录历史: [2026-12-31 (v1, new)](../daily/2026-12-31.zh-CN.md#arxiv-2612.47752)
+
+CellRUA 协调共享工业机器人派发、可选校准及操作专用报告接受。
+
+## Second Nature: Consolidating Experience and Reasoning into the Habits of a Robot-Use Agent
+
+- [arXiv 2612.47702](https://arxiv.org/abs/2612.47702) · v1 · [最新归档](../daily/2026-12-31.zh-CN.md#arxiv-2612.47702)
+- 收录历史: [2026-12-31 (v1, new)](../daily/2026-12-31.zh-CN.md#arxiv-2612.47702)
+
+Second Nature 将成功审慎推理回合固化为无显式推理习惯，以行为监控触发升级。
+
+## Preserving Action Supervision in Long Agent Trajectories with Summary--Witness Compression
+
+- [arXiv 2612.47560](https://arxiv.org/abs/2612.47560) · v1 · [最新归档](../daily/2026-12-31.zh-CN.md#arxiv-2612.47560)
+- 收录历史: [2026-12-31 (v1, new)](../daily/2026-12-31.zh-CN.md#arxiv-2612.47560)
+
+Summary–Witness 将旧工具历史压缩为状态摘要和证据摘录，保留近期监督动作。
+
+## SAGA: Self-Improving Agents with Guarantees under Adversarial Validation
+
+- [arXiv 2612.47508](https://arxiv.org/abs/2612.47508) · v1 · [最新归档](../daily/2026-12-31.zh-CN.md#arxiv-2612.47508)
+- 收录历史: [2026-12-31 (v1, new)](../daily/2026-12-31.zh-CN.md#arxiv-2612.47508)
+
+SAGA 用累积反例及新审计核验自改进提案，发现失效则回滚。
+
+## Same Agent, Same Task, Different Outcome: What Can a Harness Recover from Coding-Agent Run-to-Run Variance?
+
+- [arXiv 2612.47484](https://arxiv.org/abs/2612.47484) · v1 · [最新归档](../daily/2026-12-31.zh-CN.md#arxiv-2612.47484)
+- 收录历史: [2026-12-31 (v1, new)](../daily/2026-12-31.zh-CN.md#arxiv-2612.47484)
+
+固定模型/预算审计代码智能体重复运行方差、重启及选择效果。
+
+## A Systematic Study of Long-Context Streaming Audiovisual Memory Representations for Embodied Agents
+
+- [arXiv 2612.47401](https://arxiv.org/abs/2612.47401) · v1 · [最新归档](../daily/2026-12-31.zh-CN.md#arxiv-2612.47401)
+- 收录历史: [2026-12-31 (v1, new)](../daily/2026-12-31.zh-CN.md#arxiv-2612.47401)
+
+用保留、保真及运行存储探针比较隐式、原始、结构化和混合流式视听记忆。
+
+## PrivRepair: Defending LLM Agents against Privacy Leakage in Multi-Skill Workflows via Task-Aware Bidirectional Tracing and Repair
+
+- [arXiv 2612.44616](https://arxiv.org/abs/2612.44616) · v2 · [最新归档](../daily/2026-12-31.zh-CN.md#arxiv-2612.44616)
+- 收录历史: [2026-12-31 (v2, revised)](../daily/2026-12-31.zh-CN.md#arxiv-2612.44616)
+
+v2 加入跨技能隐私修复的链保持及替代路径对照。
+
+## Do Embodied In-Context Learners Infer Physics from Demonstrations?
+
+- [arXiv 2612.42983](https://arxiv.org/abs/2612.42983) · v2 · [最新归档](../daily/2026-12-31.zh-CN.md#arxiv-2612.42983)
+- 收录历史: [2026-12-29 (v1, new)](../daily/2026-12-29.zh-CN.md#arxiv-2612.42983) · [2026-12-31 (v2, revised)](../daily/2026-12-31.zh-CN.md#arxiv-2612.42983)
+
+v2 大幅扩展物理有效反事实示教及目标与结果推断分析。
+
+## Selection, Not Compression: Adaptive Context Management for Embodied Agents in Long-Horizon Manipulation
+
+- [arXiv 2612.39037](https://arxiv.org/abs/2612.39037) · v2 · [最新归档](../daily/2026-12-31.zh-CN.md#arxiv-2612.39037)
+- 收录历史: [2026-12-24 (v1, new)](../daily/2026-12-24.zh-CN.md#arxiv-2612.39037) · [2026-12-31 (v2, revised)](../daily/2026-12-31.zh-CN.md#arxiv-2612.39037)
+
+v2 澄清模态专用覆盖选择、缓存感知上下文布局，明确固定目标范围。
+
+## Scaling Unattended Evolution of Robot-Use Agents in the Real World
+
+- [arXiv 2612.27471](https://arxiv.org/abs/2612.27471) · v3 · [最新归档](../daily/2026-12-31.zh-CN.md#arxiv-2612.27471)
+- 收录历史: [2026-12-18 (v1, new)](../daily/2026-12-18.zh-CN.md#arxiv-2612.27471) · [2026-12-31 (v3, revised)](../daily/2026-12-31.zh-CN.md#arxiv-2612.27471)
+
+v3 扩展 COHERE 车队演化、评测任务与提示。
+
+## MemCtrl: Do users have control over their agent's memory?
+
+- [arXiv 2612.16892](https://arxiv.org/abs/2612.16892) · v2 · [最新归档](../daily/2026-12-31.zh-CN.md#arxiv-2612.16892)
+- 收录历史: [2026-12-31 (v2, revised)](../daily/2026-12-31.zh-CN.md#arxiv-2612.16892)
+
+v2 澄清针对性指令下记忆控制行为及过度限制。
+
+## Recall or Recheck? Evaluating Memory-Augmented Agents in Evolving Mobile Environments
+
+- [arXiv 2611.37136](https://arxiv.org/abs/2611.37136) · v2 · [最新归档](../daily/2026-12-31.zh-CN.md#arxiv-2611.37136)
+- 收录历史: [2026-12-31 (v2, revised)](../daily/2026-12-31.zh-CN.md#arxiv-2611.37136)
+
+v2 修订 R2-MobileMemory 时间分割、基准及详细 GUI 轨迹。
+
+## SAGE: A Self-Evolving Agentic Graph-Memory Engine for Structure-Aware Associative Memory
+
+- [arXiv 2605.12061](https://arxiv.org/abs/2605.12061) · v3 · [最新归档](../daily/2026-12-31.zh-CN.md#arxiv-2605.12061)
+- 收录历史: [2026-12-31 (v3, revised)](../daily/2026-12-31.zh-CN.md#arxiv-2605.12061)
+
+v3 大幅重写查询无关图记忆写入读取及效率分析。
 
 ## WoRV-0: Native Robot Control with Memory and Reasoning from Simulated Demonstrations
 
@@ -704,13 +921,6 @@ v2 更新 CL-Bench 结果、知识准入／修订证据与实现链接。
 
 以全景观测和位姿历史、地图及像素目标导航，不预设任务类别。
 
-## Selection, Not Compression: Adaptive Context Management for Embodied Agents in Long-Horizon Manipulation
-
-- [arXiv 2612.39037](https://arxiv.org/abs/2612.39037) · v1 · [最新归档](../daily/2026-12-24.zh-CN.md#arxiv-2612.39037)
-- 收录历史: [2026-12-24 (v1, new)](../daily/2026-12-24.zh-CN.md#arxiv-2612.39037)
-
-不做全轨迹摘要，而选择关键视觉、计划、执行反馈和记忆记录，可用 RL 自适应覆盖阈值。
-
 ## RoboWeave: A Probabilistic Neural Skill Graph for Continual Decoupled Manipulation
 
 - [arXiv 2612.38929](https://arxiv.org/abs/2612.38929) · v1 · [最新归档](../daily/2026-12-24.zh-CN.md#arxiv-2612.38929)
@@ -1326,13 +1536,6 @@ v5 增加同骨干记忆对照、更长任务，以及将循环机制迁移到 V
 - 收录历史: [2026-12-18 (v1, new)](../daily/2026-12-18.zh-CN.md#arxiv-2612.27860)
 
 让代理从视频和交互中更新文字经验，不更新模型权重。
-
-## Scaling Unattended Evolution of Robot-Use Agents in the Real World
-
-- [arXiv 2612.27471](https://arxiv.org/abs/2612.27471) · v1 · [最新归档](../daily/2026-12-18.zh-CN.md#arxiv-2612.27471)
-- 收录历史: [2026-12-18 (v1, new)](../daily/2026-12-18.zh-CN.md#arxiv-2612.27471)
-
-让一组机器人代理在无人值守练习中沉淀可复用技能和工具。
 
 ## HexaShell: A Universal Harness for Robot Coding Agents in Simulation and the Real World
 
@@ -2964,13 +3167,6 @@ SANA-Robot 将混合记忆与异步执行结合；在 RTX 5090 上报告 FP8 和
 - 收录历史: [2026-11-24 (v1, new)](../daily/2026-11-24.zh-CN.md#arxiv-2611.28907)
 
 STRIDE 把全程可见的策略和按执行需要检索的战术拆开，每次检索单独分配信用并反馈到技能库。
-
-## Entangle: Scaling Human-Video In-Context World-Action Models across Unseen Tasks and Contexts
-
-- [arXiv 2611.28732](https://arxiv.org/abs/2611.28732) · v1 · [最新归档](../daily/2026-11-24.zh-CN.md#arxiv-2611.28732)
-- 收录历史: [2026-11-24 (v1, new)](../daily/2026-11-24.zh-CN.md#arxiv-2611.28732)
-
-用对齐的人类与机器人数据和任务内对比监督训练视频条件操控。无需任务专门微调，在 Astribot S1 六个未见任务上平均 83.5/100，RoboTwin 七个未见任务上平均成功率 69.5%。
 
 ## RecallWorld: Episodic Memory for Persistent Embodied Video World Models
 

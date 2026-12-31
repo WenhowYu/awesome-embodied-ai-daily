@@ -2,7 +2,98 @@
 
 [English](rl-adaptation.md) | [简体中文](rl-adaptation.zh-CN.md) | [所有主题](README.zh-CN.md)
 
-575 篇独立论文。以下为导航摘要；完整数值、实验限制与代码状态见每日归档。
+586 篇独立论文。以下为导航摘要；完整数值、实验限制与代码状态见每日归档。
+
+## QMimic: Simple and Fast Humanoid Motion Tracking with Model-Free Off-Policy Reinforcement Learning
+
+- [arXiv 2612.49114](https://arxiv.org/abs/2612.49114) · v1 · [最新归档](../daily/2026-12-31.zh-CN.md#arxiv-2612.49114)
+- 收录历史: [2026-12-31 (v1, new)](../daily/2026-12-31.zh-CN.md#arxiv-2612.49114)
+
+QMimic 扩展高效无模型离策略 RL 与简化运动采样用于跟踪。
+
+## HE-FastSAC: Heterogeneous Training Objectives for Massively Parallel Off-Policy Reinforcement Learning
+
+- [arXiv 2612.48879](https://arxiv.org/abs/2612.48879) · v1 · [最新归档](../daily/2026-12-31.zh-CN.md#arxiv-2612.48879)
+- 收录历史: [2026-12-31 (v1, new)](../daily/2026-12-31.zh-CN.md#arxiv-2612.48879)
+
+HE-FastSAC 在不同折扣及熵目标环境组间共享条件 actor/critic。
+
+## Applications and Extensions of Heuristic Learning: Joint Optimization and Incremental Module Replacement in Robotics and Computer Vision
+
+- [arXiv 2612.48653](https://arxiv.org/abs/2612.48653) · v1 · [最新归档](../daily/2026-12-31.zh-CN.md#arxiv-2612.48653)
+- 收录历史: [2026-12-31 (v1, new)](../daily/2026-12-31.zh-CN.md#arxiv-2612.48653)
+
+联合程序优化和逐模块替换使用执行轨迹改进启发式求解器。
+
+## Test-Time Morphology Adaptation for Shared Model-Based Control
+
+- [arXiv 2612.48252](https://arxiv.org/abs/2612.48252) · v1 · [最新归档](../daily/2026-12-31.zh-CN.md#arxiv-2612.48252)
+- 收录历史: [2026-12-31 (v1, new)](../daily/2026-12-31.zh-CN.md#arxiv-2612.48252)
+
+TTMA 冻结世界模型与规划器，用有限交互优化新本体嵌入。
+
+## RASP: Recovery-Aware Scheduling and Planning for Mobile Manipulation under Task Insertion
+
+- [arXiv 2612.47916](https://arxiv.org/abs/2612.47916) · v1 · [最新归档](../daily/2026-12-31.zh-CN.md#arxiv-2612.47916)
+- 收录历史: [2026-12-31 (v1, new)](../daily/2026-12-31.zh-CN.md#arxiv-2612.47916)
+
+RASP 以偏序计划调度插入请求，由空间及夹爪状态估计切换恢复代价。
+
+## Honeybee-Inspired Delayed-Credit Recruitment for High-DOF Robotic Manipulation in Confined Spaces
+
+- [arXiv 2612.47689](https://arxiv.org/abs/2612.47689) · v1 · [最新归档](../daily/2026-12-31.zh-CN.md#arxiv-2612.47689)
+- 收录历史: [2026-12-31 (v1, new)](../daily/2026-12-31.zh-CN.md#arxiv-2612.47689)
+
+HBT 按延迟信用向改善可达性及路径的区域分配采样规划搜索。
+
+## DeSimplex: Uncertainty-Aware Runtime Assurance Architecture for Learning-Enabled Autonomy
+
+- [arXiv 2612.47515](https://arxiv.org/abs/2612.47515) · v1 · [最新归档](../daily/2026-12-31.zh-CN.md#arxiv-2612.47515)
+- 收录历史: [2026-12-31 (v1, new)](../daily/2026-12-31.zh-CN.md#arxiv-2612.47515)
+
+DeSimplex 结合校准感知信念及有界扰动鲁棒控制，进行认证恢复与接管。
+
+## When the Ground Gives Way: Closed-Loop Foothold Planning with Predicted Foot Placement and Contact-Guided Recovery
+
+- [arXiv 2612.47421](https://arxiv.org/abs/2612.47421) · v1 · [最新归档](../daily/2026-12-31.zh-CN.md#arxiv-2612.47421)
+- 收录历史: [2026-12-31 (v1, new)](../daily/2026-12-31.zh-CN.md#arxiv-2612.47421)
+
+预测落足及支撑，打断失败步态并验证恢复支撑再继续。
+
+## Pain as a Common Interface Between Failure Models and Robot Policies
+
+- [arXiv 2612.47391](https://arxiv.org/abs/2612.47391) · v1 · [最新归档](../daily/2026-12-31.zh-CN.md#arxiv-2612.47391)
+- 收录历史: [2026-12-31 (v1, new)](../daily/2026-12-31.zh-CN.md#arxiv-2612.47391)
+
+将关节退化风险编码为通用弱化和有害运动信号，供学习/优化控制器利用。
+
+## Successful, but Lucky: Policy-Free Physical Health Checks and Repair for Robot Demonstrations
+
+- [arXiv 2612.36489](https://arxiv.org/abs/2612.36489) · v2 · [最新归档](../daily/2026-12-31.zh-CN.md#arxiv-2612.36489)
+- 收录历史: [2026-12-23 (v1, new)](../daily/2026-12-23.zh-CN.md#arxiv-2612.36489) · [2026-12-31 (v2, revised)](../daily/2026-12-31.zh-CN.md#arxiv-2612.36489)
+
+v2 新增十种子无复查修复消融并更新表3图6及分析。
+
+## When Do Pathwise Policy Gradients Beat REINFORCE? Smoothing and Support in World Models and Simulators
+
+- [arXiv 2612.28750](https://arxiv.org/abs/2612.28750) · v2 · [最新归档](../daily/2026-12-31.zh-CN.md#arxiv-2612.28750)
+- 收录历史: [2026-12-31 (v2, revised)](../daily/2026-12-31.zh-CN.md#arxiv-2612.28750)
+
+v2 扩展路径梯度与分数函数估计至仿真 G1 起身，分析平滑与优化器支持。
+
+## PACE: Phase-Progress-Aware Credit for Long-Horizon Embodied Manipulation
+
+- [arXiv 2608.15026](https://arxiv.org/abs/2608.15026) · v2 · [最新归档](../daily/2026-12-31.zh-CN.md#arxiv-2608.15026)
+- 收录历史: [2026-12-31 (v2, revised)](../daily/2026-12-31.zh-CN.md#arxiv-2608.15026)
+
+v2 从139段扩至354段，补充阶段感知剩余代价信用及实现评测。
+
+## Pretraining-Finetuning Framework for Efficient Codesign of Legged Robots
+
+- [arXiv 2407.06770](https://arxiv.org/abs/2407.06770) · v3 · [最新归档](../daily/2026-12-31.zh-CN.md#arxiv-2407.06770)
+- 收录历史: [2026-12-31 (v3, revised)](../daily/2026-12-31.zh-CN.md#arxiv-2407.06770)
+
+v3 大幅修订形态协同设计方法叙述及边界。
 
 ## Unlocking reliable dexterous manipulation from real-world online learning through a soft hand
 
@@ -116,13 +207,6 @@ v2 扩充反应式安全导航的障碍速度边界和奖励敏感性实验。
 
 不完备意图下以触觉反馈优化物体结果，而非完整手指轨迹。
 
-## HERON-E0: Scaling Unified Skill Learning for Humanoid Loco-Manipulation
-
-- [arXiv 2612.44790](https://arxiv.org/abs/2612.44790) · v1 · [最新归档](../daily/2026-12-29.zh-CN.md#arxiv-2612.44790)
-- 收录历史: [2026-12-29 (v1, new)](../daily/2026-12-29.zh-CN.md#arxiv-2612.44790)
-
-预训练统一多技能人形策略，将高层空间目标连接至低层跟踪。
-
 ## Trajectory-Consistent Diffusion Policies for Offline Reinforcement Learning
 
 - [arXiv 2612.44457](https://arxiv.org/abs/2612.44457) · v1 · [最新归档](../daily/2026-12-29.zh-CN.md#arxiv-2612.44457)
@@ -150,13 +234,6 @@ v2 扩充反应式安全导航的障碍速度边界和奖励敏感性实验。
 - 收录历史: [2026-12-29 (v1, new)](../daily/2026-12-29.zh-CN.md#arxiv-2612.43279)
 
 在仿真学习任务价值监督，作为真机RL稠密奖励。
-
-## Do Embodied In-Context Learners Infer Physics from Demonstrations?
-
-- [arXiv 2612.42983](https://arxiv.org/abs/2612.42983) · v1 · [最新归档](../daily/2026-12-29.zh-CN.md#arxiv-2612.42983)
-- 收录历史: [2026-12-29 (v1, new)](../daily/2026-12-29.zh-CN.md#arxiv-2612.42983)
-
-干预示教目标或结果，区分模仿与物理推断。
 
 ## Coordinated Multi-Arm Action Chunks with Factorized Actors and Joint Critics
 

@@ -2,7 +2,70 @@
 
 [English](vla.md) | [简体中文](vla.zh-CN.md) | [所有主题](README.zh-CN.md)
 
-666 篇独立论文。以下为导航摘要；完整数值、实验限制与代码状态见每日归档。
+675 篇独立论文。以下为导航摘要；完整数值、实验限制与代码状态见每日归档。
+
+## AnthroVLA: Towards Human-Like Whole-Body Intelligence
+
+- [arXiv 2612.49157](https://arxiv.org/abs/2612.49157) · v1 · [最新归档](../daily/2026-12-31.zh-CN.md#arxiv-2612.49157)
+- 收录历史: [2026-12-31 (v1, new)](../daily/2026-12-31.zh-CN.md#arxiv-2612.49157)
+
+AnthroVLA 分离腕踝目标生成与全身跟踪，在预测坐标系锚定异步动作块。
+
+## When the Robot's Eye is Captured: Diagnosing and Suppressing Object-Anchored Visual Shortcuts in Deployed Robot Foundation Models
+
+- [arXiv 2612.48454](https://arxiv.org/abs/2612.48454) · v1 · [最新归档](../daily/2026-12-31.zh-CN.md#arxiv-2612.48454)
+- 收录历史: [2026-12-31 (v1, new)](../daily/2026-12-31.zh-CN.md#arxiv-2612.48454)
+
+COPC 探查提示不变干扰显著性，并以指令定位证据重定向注意，无需重训。
+
+## CR-VLA: Compression-Robust Vision-Language-Action Models for Remote Deployment
+
+- [arXiv 2612.48262](https://arxiv.org/abs/2612.48262) · v1 · [最新归档](../daily/2026-12-31.zh-CN.md#arxiv-2612.48262)
+- 收录历史: [2026-12-31 (v1, new)](../daily/2026-12-31.zh-CN.md#arxiv-2612.48262)
+
+CR-VLA 提取压缩先验并条件化视觉及动作特征以适应带宽变化。
+
+## PreMo: Decoding Motion Trajectory from Frozen Vision Language Models for Robot Manipulation
+
+- [arXiv 2612.47921](https://arxiv.org/abs/2612.47921) · v1 · [最新归档](../daily/2026-12-31.zh-CN.md#arxiv-2612.47921)
+- 收录历史: [2026-12-31 (v1, new)](../daily/2026-12-31.zh-CN.md#arxiv-2612.47921)
+
+PreMo 从冻结 VLM 隐状态读取粗机械臂轨迹，以轻量几何策略细化 B 样条前缀。
+
+## BasisMerge: Continual Merging of Vision-Language-Action Policies with Protected Singular Subspaces
+
+- [arXiv 2612.47872](https://arxiv.org/abs/2612.47872) · v1 · [最新归档](../daily/2026-12-31.zh-CN.md#arxiv-2612.47872)
+- 收录历史: [2026-12-31 (v1, new)](../daily/2026-12-31.zh-CN.md#arxiv-2612.47872)
+
+BasisMerge 保护主导奇异子空间并构造兼容执行分支，实现 VLA 持续合并。
+
+## AirDive: Selective Corrections for Frozen Robot Policies
+
+- [arXiv 2612.47757](https://arxiv.org/abs/2612.47757) · v1 · [最新归档](../daily/2026-12-31.zh-CN.md#arxiv-2612.47757)
+- 收录历史: [2026-12-31 (v1, new)](../daily/2026-12-31.zh-CN.md#arxiv-2612.47757)
+
+AirDive 用配对挽救减破坏拟合策略专用修正表，对比自身/借用/共享表。
+
+## Dobot Robotics: Lean Vision-Language Flow Matching for Whole-Body Humanoid Loco-Manipulation
+
+- [arXiv 2612.47654](https://arxiv.org/abs/2612.47654) · v1 · [最新归档](../daily/2026-12-31.zh-CN.md#arxiv-2612.47654)
+- 收录历史: [2026-12-31 (v1, new)](../daily/2026-12-31.zh-CN.md#arxiv-2612.47654)
+
+仅 Qwen3.5-4B 和动作块 DiT 用官方人形示教训练，辅以预测和进度损失。
+
+## Robustness Margins for Local Visual Perturbations in Vision-Language-Action Policies with Flow Matching
+
+- [arXiv 2612.47505](https://arxiv.org/abs/2612.47505) · v1 · [最新归档](../daily/2026-12-31.zh-CN.md#arxiv-2612.47505)
+- 收录历史: [2026-12-31 (v1, new)](../daily/2026-12-31.zh-CN.md#arxiv-2612.47505)
+
+推导小视觉条件扰动下流匹配动作块的局部分布敏感度界。
+
+## HERON-E0: Scaling Unified Skill Learning for Humanoid Loco-Manipulation
+
+- [arXiv 2612.44790](https://arxiv.org/abs/2612.44790) · v2 · [最新归档](../daily/2026-12-31.zh-CN.md#arxiv-2612.44790)
+- 收录历史: [2026-12-29 (v1, new)](../daily/2026-12-29.zh-CN.md#arxiv-2612.44790) · [2026-12-31 (v2, revised)](../daily/2026-12-31.zh-CN.md#arxiv-2612.44790)
+
+v2 扩充 HERON-E0 预训练消融及真机评测协议。
 
 ## When and How to Apply Visual Instructions for Vision-Language-Action Models
 

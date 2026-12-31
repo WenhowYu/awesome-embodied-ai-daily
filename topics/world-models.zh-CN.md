@@ -2,7 +2,119 @@
 
 [English](world-models.md) | [简体中文](world-models.zh-CN.md) | [所有主题](README.zh-CN.md)
 
-847 篇独立论文。以下为导航摘要；完整数值、实验限制与代码状态见每日归档。
+862 篇独立论文。以下为导航摘要；完整数值、实验限制与代码状态见每日归档。
+
+## Dual-Sim: Interlocked Physical-Generative World Simulator for Robotic Manipulation
+
+- [arXiv 2612.48815](https://arxiv.org/abs/2612.48815) · v1 · [最新归档](../daily/2026-12-31.zh-CN.md#arxiv-2612.48815)
+- 收录历史: [2026-12-31 (v1, new)](../daily/2026-12-31.zh-CN.md#arxiv-2612.48815)
+
+Dual-Sim 将物理运动学与视频状态生成输运及运动学初始化耦合。
+
+## COMB:A Factorized Object-Centric World Model, and What Its Structure Buys a Policy
+
+- [arXiv 2612.48739](https://arxiv.org/abs/2612.48739) · v1 · [最新归档](../daily/2026-12-31.zh-CN.md#arxiv-2612.48739)
+- 收录历史: [2026-12-31 (v1, new)](../daily/2026-12-31.zh-CN.md#arxiv-2612.48739)
+
+COMB 显式分解每物体潜在属性并以可逆映射审计表征坐标。
+
+## Prediction Error Is Not Change: What Teaches a World Model to Notice That the World Changed
+
+- [arXiv 2612.48619](https://arxiv.org/abs/2612.48619) · v1 · [最新归档](../daily/2026-12-31.zh-CN.md#arxiv-2612.48619)
+- 收录历史: [2026-12-31 (v1, new)](../daily/2026-12-31.zh-CN.md#arxiv-2612.48619)
+
+交互对比训练动作条件 patch JEPA，区分实际改变区域及外观干扰。
+
+## S$^2$-JEPA: Self-Indexed Slots for Reconstruction-Free Structured World Models
+
+- [arXiv 2612.48468](https://arxiv.org/abs/2612.48468) · v1 · [最新归档](../daily/2026-12-31.zh-CN.md#arxiv-2612.48468)
+- 收录历史: [2026-12-31 (v1, new)](../daily/2026-12-31.zh-CN.md#arxiv-2612.48468)
+
+S2-JEPA 无解码器或预训练特征，从预测监督学习索引关键点槽。
+
+## Successor Targets for Representation Alignment in Decoder-Free World Models
+
+- [arXiv 2612.48464](https://arxiv.org/abs/2612.48464) · v1 · [最新归档](../daily/2026-12-31.zh-CN.md#arxiv-2612.48464)
+- 收录历史: [2026-12-31 (v1, new)](../daily/2026-12-31.zh-CN.md#arxiv-2612.48464)
+
+STREAM 用折扣后继目标替代瞬时潜在对齐，分离快速反应及慢速上下文流。
+
+## WeaveWAM: Weaving Public Human and Robotic Data into a Causal World Action Model
+
+- [arXiv 2612.48085](https://arxiv.org/abs/2612.48085) · v1 · [最新归档](../daily/2026-12-31.zh-CN.md#arxiv-2612.48085)
+- 收录历史: [2026-12-31 (v1, new)](../daily/2026-12-31.zh-CN.md#arxiv-2612.48085)
+
+WeaveWAM 用公开人类及机器人数据、不对称块因果注意和稀疏视觉目标复用。
+
+## IRL4IDM: Inverse Reinforcement Learning for Inverse Dynamics Model in Video Generative Robot Planner
+
+- [arXiv 2612.47745](https://arxiv.org/abs/2612.47745) · v1 · [最新归档](../daily/2026-12-31.zh-CN.md#arxiv-2612.47745)
+- 收录历史: [2026-12-31 (v1, new)](../daily/2026-12-31.zh-CN.md#arxiv-2612.47745)
+
+IRL4IDM 从无动作标签视频学习密集奖励，以伪子目标和生成视频在线强化学习逆动力学。
+
+## TideWAM: A Lightweight World-Action Model with Dynamic Memory Routing for Robotic Manipulation
+
+- [arXiv 2612.47704](https://arxiv.org/abs/2612.47704) · v1 · [最新归档](../daily/2026-12-31.zh-CN.md#arxiv-2612.47704)
+- 收录历史: [2026-12-31 (v1, new)](../daily/2026-12-31.zh-CN.md#arxiv-2612.47704)
+
+TideWAM 复用压缩记忆，以独立专家路由空间、交互及预测变化特征。
+
+## SHSE: Short-Horizon Planning with Long-Horizon Guidance in Hierarchical World Models
+
+- [arXiv 2612.47561](https://arxiv.org/abs/2612.47561) · v1 · [最新归档](../daily/2026-12-31.zh-CN.md#arxiv-2612.47561)
+- 收录历史: [2026-12-31 (v1, new)](../daily/2026-12-31.zh-CN.md#arxiv-2612.47561)
+
+SHSE 在上层引导下优化单个可执行潜在宏动作，目标刷新独立设置。
+
+## Do Successful World Model Rollouts Survive Action Replay? A Paired Analysis of Vision-Language-Action Policies in LIBERO
+
+- [arXiv 2612.47436](https://arxiv.org/abs/2612.47436) · v1 · [最新归档](../daily/2026-12-31.zh-CN.md#arxiv-2612.47436)
+- 收录历史: [2026-12-31 (v1, new)](../daily/2026-12-31.zh-CN.md#arxiv-2612.47436)
+
+从同一初始状态配对视频世界模型视觉接受、固定动作仿真回放及闭环策略执行。
+
+## Outcome Testing and Grounding for Action-Conditioned Video World Models
+
+- [arXiv 2612.47408](https://arxiv.org/abs/2612.47408) · v1 · [最新归档](../daily/2026-12-31.zh-CN.md#arxiv-2612.47408)
+- 收录历史: [2026-12-31 (v1, new)](../daily/2026-12-31.zh-CN.md#arxiv-2612.47408)
+
+风险孪生固定仿真状态、改变结果相关动作维度；预测物体路径条件化视频预测。
+
+## LoopSync: Kinematics-Aligned Retrieval and Zero-Leakage KV Attention for Persistent Video World Models
+
+- [arXiv 2612.35269](https://arxiv.org/abs/2612.35269) · v2 · [最新归档](../daily/2026-12-31.zh-CN.md#arxiv-2612.35269)
+- 收录历史: [2026-12-31 (v2, revised)](../daily/2026-12-31.zh-CN.md#arxiv-2612.35269)
+
+v2 扩展实际 VAE 入口接缝审计及因果相机回忆延迟质量权衡。
+
+## Entangle: Scaling Human-Video In-Context World-Action Models across Unseen Tasks and Contexts
+
+- [arXiv 2611.28732](https://arxiv.org/abs/2611.28732) · v3 · [最新归档](../daily/2026-12-31.zh-CN.md#arxiv-2611.28732)
+- 收录历史: [2026-11-24 (v1, new)](../daily/2026-11-24.zh-CN.md#arxiv-2611.28732) · [2026-12-31 (v3, revised)](../daily/2026-12-31.zh-CN.md#arxiv-2611.28732)
+
+v3 澄清训练阶段检查点与上下文迁移范围，更新比较。
+
+## InternW0: A Foundational Physical World Model for Efficient Real-World Interactions
+
+- [arXiv 2609.27656](https://arxiv.org/abs/2609.27656) · v2 · [最新归档](../daily/2026-12-31.zh-CN.md#arxiv-2609.27656)
+- 收录历史: [2026-12-31 (v2, revised)](../daily/2026-12-31.zh-CN.md#arxiv-2609.27656)
+
+v2 补充 InternW0 数据、迁移、下游评价及局限。
+
+## SurgHorizon: Long-Horizon Surgical World Modeling with Plausible Instrument-Tissue Dynamics
+
+- [arXiv 2606.19889](https://arxiv.org/abs/2606.19889) · v2 · [最新归档](../daily/2026-12-31.zh-CN.md#arxiv-2606.19889)
+- 收录历史: [2026-12-31 (v2, revised)](../daily/2026-12-31.zh-CN.md#arxiv-2606.19889)
+
+v2 修订器械/组织对应正则描述及消融分析。
+
+## CKT-WAM: Parameter-Efficient Context Knowledge Transfer Between World Action Models
+
+- [arXiv 2605.06247](https://arxiv.org/abs/2605.06247) · v2 · [最新归档](../daily/2026-12-31.zh-CN.md#arxiv-2605.06247)
+- 收录历史: [2026-12-31 (v2, revised)](../daily/2026-12-31.zh-CN.md#arxiv-2605.06247)
+
+v2 重构紧凑教师上下文迁移并补充学生接口与基准讨论。
 
 ## MixWorld: Sim-and-Real Co-Training for Robotic World Models
 
@@ -3055,13 +3167,6 @@ ViTrust 利用跟踪的三维证据与接触历史，从观测前缀学习随时
 - 收录历史: [2026-11-24 (v1, new)](../daily/2026-11-24.zh-CN.md#arxiv-2611.28756)
 
 PSC-Gen 规划并核验物理关键帧，在插值序列中提取低频动态用于条件视频扩散。
-
-## Entangle: Scaling Human-Video In-Context World-Action Models across Unseen Tasks and Contexts
-
-- [arXiv 2611.28732](https://arxiv.org/abs/2611.28732) · v1 · [最新归档](../daily/2026-11-24.zh-CN.md#arxiv-2611.28732)
-- 收录历史: [2026-11-24 (v1, new)](../daily/2026-11-24.zh-CN.md#arxiv-2611.28732)
-
-用对齐的人类与机器人数据和任务内对比监督训练视频条件操控。无需任务专门微调，在 Astribot S1 六个未见任务上平均 83.5/100，RoboTwin 七个未见任务上平均成功率 69.5%。
 
 ## IRIS: Inverse Dynamics from Random Exploration with Eye-in-hand Sensing
 

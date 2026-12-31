@@ -2,7 +2,91 @@
 
 [English](manipulation-transfer.md) | [简体中文](manipulation-transfer.zh-CN.md) | [所有主题](README.zh-CN.md)
 
-915 篇独立论文。以下为导航摘要；完整数值、实验限制与代码状态见每日归档。
+926 篇独立论文。以下为导航摘要；完整数值、实验限制与代码状态见每日归档。
+
+## Beyond Raw Simulation FPS: Durable Multi-Solver Physics-State Production on Multi-GPU Nodes
+
+- [arXiv 2612.48625](https://arxiv.org/abs/2612.48625) · v1 · [最新归档](../daily/2026-12-31.zh-CN.md#arxiv-2612.48625)
+- 收录历史: [2026-12-31 (v1, new)](../daily/2026-12-31.zh-CN.md#arxiv-2612.48625)
+
+HetOpt 衡量落盘验证物理轨迹吞吐而非原始 FPS，使用求解器专用调度及异步存储。
+
+## AVeG: Agentic Generation of Verifiable and Task-Aware Simulation Environments for Embodied AI
+
+- [arXiv 2612.48312](https://arxiv.org/abs/2612.48312) · v1 · [最新归档](../daily/2026-12-31.zh-CN.md#arxiv-2612.48312)
+- 收录历史: [2026-12-31 (v1, new)](../daily/2026-12-31.zh-CN.md#arxiv-2612.48312)
+
+AVeG 生成可追溯功能场景程序，重绑定变化并独立几何视觉核验。
+
+## ActMirror: Agentic Real2Sim Reconstruction from Monocular Manipulation Videos
+
+- [arXiv 2612.48047](https://arxiv.org/abs/2612.48047) · v1 · [最新归档](../daily/2026-12-31.zh-CN.md#arxiv-2612.48047)
+- 收录历史: [2026-12-31 (v1, new)](../daily/2026-12-31.zh-CN.md#arxiv-2612.48047)
+
+ActMirror 依据几何反馈智能体式重建单目示教可编辑场景及手物运动。
+
+## RoGeTA: A Hierarchical Real-to-Sim-to-Real Agentic AI Framework for General-Purpose Robotic Tasks
+
+- [arXiv 2612.47917](https://arxiv.org/abs/2612.47917) · v1 · [最新归档](../daily/2026-12-31.zh-CN.md#arxiv-2612.47917)
+- 收录历史: [2026-12-31 (v1, new)](../daily/2026-12-31.zh-CN.md#arxiv-2612.47917)
+
+RoGeTA 连接 Living Lab 任务提取、数字孪生虚拟化，以及物理框架下混合学习传统执行。
+
+## TOWER: A Physically Grounded Benchmark for Contact-Rich, Long-Horizon Bimanual Manipulation
+
+- [arXiv 2612.47800](https://arxiv.org/abs/2612.47800) · v1 · [最新归档](../daily/2026-12-31.zh-CN.md#arxiv-2612.47800)
+- 收录历史: [2026-12-31 (v1, new)](../daily/2026-12-31.zh-CN.md#arxiv-2612.47800)
+
+TOWER 配对物理校准积木结构接触丰富长程任务及真仿示教。
+
+## A Modular and Auditable Policy-to-Controller Contract for Learned Residual Motion on Industry Robot
+
+- [arXiv 2612.47760](https://arxiv.org/abs/2612.47760) · v1 · [最新归档](../daily/2026-12-31.zh-CN.md#arxiv-2612.47760)
+- 收录历史: [2026-12-31 (v1, new)](../daily/2026-12-31.zh-CN.md#arxiv-2612.47760)
+
+ABBpy 规定有界残差、观测坐标系时序、确认及控制器所有权。
+
+## Arm2Body: Cross-Morphology Whole-Body Motion Retargeting from Robot Arm Demonstrations
+
+- [arXiv 2612.47680](https://arxiv.org/abs/2612.47680) · v1 · [最新归档](../daily/2026-12-31.zh-CN.md#arxiv-2612.47680)
+- 收录历史: [2026-12-31 (v1, new)](../daily/2026-12-31.zh-CN.md#arxiv-2612.47680)
+
+Arm2Body 预测工具相对肩/躯干轨迹，以时序 IK 拟合全身参考。
+
+## Metric6D: Zero-Shot 3D Object Perception via Hierarchical Hypothesis Reasoning
+
+- [arXiv 2612.47547](https://arxiv.org/abs/2612.47547) · v1 · [最新归档](../daily/2026-12-31.zh-CN.md#arxiv-2612.47547)
+- 收录历史: [2026-12-31 (v1, new)](../daily/2026-12-31.zh-CN.md#arxiv-2612.47547)
+
+Metric6D 保留身份位姿假设，在抑制重复前重评几何一致性。
+
+## One Trajectory, Whole-Body Control
+
+- [arXiv 2612.47406](https://arxiv.org/abs/2612.47406) · v1 · [最新归档](../daily/2026-12-31.zh-CN.md#arxiv-2612.47406)
+- 收录历史: [2026-12-31 (v1, new)](../daily/2026-12-31.zh-CN.md#arxiv-2612.47406)
+
+单腕/踝定时XYZ轨迹配姿态提示控制全身并估计基座位移。
+
+## What Clean Demonstrations Cannot Teach: Identifiability, Variance, and Contact Stability in Source-Only Bimanual Manipulation
+
+- [arXiv 2612.47340](https://arxiv.org/abs/2612.47340) · v1 · [最新归档](../daily/2026-12-31.zh-CN.md#arxiv-2612.47340)
+- 收录历史: [2026-12-31 (v1, new)](../daily/2026-12-31.zh-CN.md#arxiv-2612.47340)
+
+HY-VLA-Geo 结合仅源域度量几何损失、目标一致增强、共享噪声分块对齐及接触感知视界。
+
+## DiNBV-Grasp: Real-Time, Distance-Aware Two-Stage Next-Best-View Planning for Robotic Grasping
+
+- [arXiv 2611.36201](https://arxiv.org/abs/2611.36201) · v2 · [最新归档](../daily/2026-12-31.zh-CN.md#arxiv-2611.36201)
+- 收录历史: [2026-11-30 (v1, new)](../daily/2026-11-30.zh-CN.md#arxiv-2611.36201) · [2026-12-31 (v2, revised)](../daily/2026-12-31.zh-CN.md#arxiv-2611.36201)
+
+v2 官方撤回通知；作者说明重大方法及实验问题需进一步调查。
+
+## Physics Models for Sim-to-Real Transfer in Professional-Level Robot Table Tennis
+
+- [arXiv 2606.28805](https://arxiv.org/abs/2606.28805) · v3 · [最新归档](../daily/2026-12-31.zh-CN.md#arxiv-2606.28805)
+- 收录历史: [2026-12-31 (v3, revised)](../daily/2026-12-31.zh-CN.md#arxiv-2606.28805)
+
+v3 大幅精简 RA-L 物理建模论文并明确受控策略比较局限。
 
 ## Reducing the expected cost of robot morphology-control co-design via progress-aware joint optimization
 
@@ -1424,13 +1508,6 @@ v2 增加人类视频触觉预测器向机器人迁移的实验。
 - 收录历史: [2026-11-30 (v1, new)](../daily/2026-11-30.zh-CN.md#arxiv-2611.36260)
 
 使用 KeypointVLA 和增强生成全任务人形操作训练数据。
-
-## DiNBV-Grasp: Real-Time, Distance-Aware Two-Stage Next-Best-View Planning for Robotic Grasping
-
-- [arXiv 2611.36201](https://arxiv.org/abs/2611.36201) · v1 · [最新归档](../daily/2026-11-30.zh-CN.md#arxiv-2611.36201)
-- 收录历史: [2026-11-30 (v1, new)](../daily/2026-11-30.zh-CN.md#arxiv-2611.36201)
-
-以距离感知和两阶段规划选择下一抓取视角。
 
 ## RoboField: Unstructured Scene Generation and Task-Adaptive Simulation
 

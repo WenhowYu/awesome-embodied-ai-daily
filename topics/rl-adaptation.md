@@ -2,7 +2,98 @@
 
 [English](rl-adaptation.md) | [简体中文](rl-adaptation.zh-CN.md) | [All topics](README.md)
 
-575 unique papers. These are navigation summaries; consult the daily entries for full metrics, caveats, and code status.
+586 unique papers. These are navigation summaries; consult the daily entries for full metrics, caveats, and code status.
+
+## QMimic: Simple and Fast Humanoid Motion Tracking with Model-Free Off-Policy Reinforcement Learning
+
+- [arXiv 2612.49114](https://arxiv.org/abs/2612.49114) · v1 · [Latest entry](../daily/2026-12-31.md#arxiv-2612.49114)
+- Coverage history: [2026-12-31 (v1, new)](../daily/2026-12-31.md#arxiv-2612.49114)
+
+QMimic scales efficient model-free off-policy RL and simplified motion sampling for tracking.
+
+## HE-FastSAC: Heterogeneous Training Objectives for Massively Parallel Off-Policy Reinforcement Learning
+
+- [arXiv 2612.48879](https://arxiv.org/abs/2612.48879) · v1 · [Latest entry](../daily/2026-12-31.md#arxiv-2612.48879)
+- Coverage history: [2026-12-31 (v1, new)](../daily/2026-12-31.md#arxiv-2612.48879)
+
+HE-FastSAC shares conditioned actor/critic across environment groups with heterogeneous discount and entropy targets.
+
+## Applications and Extensions of Heuristic Learning: Joint Optimization and Incremental Module Replacement in Robotics and Computer Vision
+
+- [arXiv 2612.48653](https://arxiv.org/abs/2612.48653) · v1 · [Latest entry](../daily/2026-12-31.md#arxiv-2612.48653)
+- Coverage history: [2026-12-31 (v1, new)](../daily/2026-12-31.md#arxiv-2612.48653)
+
+Joint program optimization and incremental module replacement use execution traces to refine heuristic solvers.
+
+## Test-Time Morphology Adaptation for Shared Model-Based Control
+
+- [arXiv 2612.48252](https://arxiv.org/abs/2612.48252) · v1 · [Latest entry](../daily/2026-12-31.md#arxiv-2612.48252)
+- Coverage history: [2026-12-31 (v1, new)](../daily/2026-12-31.md#arxiv-2612.48252)
+
+TTMA freezes world model and planner while refining new morphology embeddings from limited interaction.
+
+## RASP: Recovery-Aware Scheduling and Planning for Mobile Manipulation under Task Insertion
+
+- [arXiv 2612.47916](https://arxiv.org/abs/2612.47916) · v1 · [Latest entry](../daily/2026-12-31.md#arxiv-2612.47916)
+- Coverage history: [2026-12-31 (v1, new)](../daily/2026-12-31.md#arxiv-2612.47916)
+
+RASP schedules inserted requests with partial-order plans and estimates switching/recovery cost from spatial and gripper state.
+
+## Honeybee-Inspired Delayed-Credit Recruitment for High-DOF Robotic Manipulation in Confined Spaces
+
+- [arXiv 2612.47689](https://arxiv.org/abs/2612.47689) · v1 · [Latest entry](../daily/2026-12-31.md#arxiv-2612.47689)
+- Coverage history: [2026-12-31 (v1, new)](../daily/2026-12-31.md#arxiv-2612.47689)
+
+HBT allocates sampling-planner search based on delayed credit to regions that improve reachability and paths.
+
+## DeSimplex: Uncertainty-Aware Runtime Assurance Architecture for Learning-Enabled Autonomy
+
+- [arXiv 2612.47515](https://arxiv.org/abs/2612.47515) · v1 · [Latest entry](../daily/2026-12-31.md#arxiv-2612.47515)
+- Coverage history: [2026-12-31 (v1, new)](../daily/2026-12-31.md#arxiv-2612.47515)
+
+DeSimplex combines calibrated perception belief and robust bounded-disturbance control with certified recovery and takeover.
+
+## When the Ground Gives Way: Closed-Loop Foothold Planning with Predicted Foot Placement and Contact-Guided Recovery
+
+- [arXiv 2612.47421](https://arxiv.org/abs/2612.47421) · v1 · [Latest entry](../daily/2026-12-31.md#arxiv-2612.47421)
+- Coverage history: [2026-12-31 (v1, new)](../daily/2026-12-31.md#arxiv-2612.47421)
+
+Predicts foot placement and support, interrupts failing steps and verifies recovered support before continuing.
+
+## Pain as a Common Interface Between Failure Models and Robot Policies
+
+- [arXiv 2612.47391](https://arxiv.org/abs/2612.47391) · v1 · [Latest entry](../daily/2026-12-31.md#arxiv-2612.47391)
+- Coverage history: [2026-12-31 (v1, new)](../daily/2026-12-31.md#arxiv-2612.47391)
+
+Encodes joint deterioration risks as common weakness and harmful-motion signals usable by learned or optimized controllers.
+
+## Successful, but Lucky: Policy-Free Physical Health Checks and Repair for Robot Demonstrations
+
+- [arXiv 2612.36489](https://arxiv.org/abs/2612.36489) · v2 · [Latest entry](../daily/2026-12-31.md#arxiv-2612.36489)
+- Coverage history: [2026-12-23 (v1, new)](../daily/2026-12-23.md#arxiv-2612.36489) · [2026-12-31 (v2, revised)](../daily/2026-12-31.md#arxiv-2612.36489)
+
+v2 adds ten-seed no-recheck repair ablation, updates Table 3/Figure 6 and related analysis.
+
+## When Do Pathwise Policy Gradients Beat REINFORCE? Smoothing and Support in World Models and Simulators
+
+- [arXiv 2612.28750](https://arxiv.org/abs/2612.28750) · v2 · [Latest entry](../daily/2026-12-31.md#arxiv-2612.28750)
+- Coverage history: [2026-12-31 (v2, revised)](../daily/2026-12-31.md#arxiv-2612.28750)
+
+v2 expands pathwise versus score-function gradients to simulated G1 get-up and analyzes smoothing and optimizer support.
+
+## PACE: Phase-Progress-Aware Credit for Long-Horizon Embodied Manipulation
+
+- [arXiv 2608.15026](https://arxiv.org/abs/2608.15026) · v2 · [Latest entry](../daily/2026-12-31.md#arxiv-2608.15026)
+- Coverage history: [2026-12-31 (v2, revised)](../daily/2026-12-31.md#arxiv-2608.15026)
+
+v2 expands PACE from 139 to 354 parsed blocks with phase-aware remaining-cost credit and implementation/evaluation details.
+
+## Pretraining-Finetuning Framework for Efficient Codesign of Legged Robots
+
+- [arXiv 2407.06770](https://arxiv.org/abs/2407.06770) · v3 · [Latest entry](../daily/2026-12-31.md#arxiv-2407.06770)
+- Coverage history: [2026-12-31 (v3, revised)](../daily/2026-12-31.md#arxiv-2407.06770)
+
+v3 substantially rewrites morphology codesign method presentation and scope/limitations.
 
 ## Unlocking reliable dexterous manipulation from real-world online learning through a soft hand
 
@@ -116,13 +207,6 @@ Learns structured sparse parameter-group support for online test-time adaptation
 
 Optimizes object outcomes rather than full finger trajectories using tactile feedback under incomplete intents.
 
-## HERON-E0: Scaling Unified Skill Learning for Humanoid Loco-Manipulation
-
-- [arXiv 2612.44790](https://arxiv.org/abs/2612.44790) · v1 · [Latest entry](../daily/2026-12-29.md#arxiv-2612.44790)
-- Coverage history: [2026-12-29 (v1, new)](../daily/2026-12-29.md#arxiv-2612.44790)
-
-Pretrains unified multi-skill humanoid policy linking high-level spatial targets to low-level tracking.
-
 ## Trajectory-Consistent Diffusion Policies for Offline Reinforcement Learning
 
 - [arXiv 2612.44457](https://arxiv.org/abs/2612.44457) · v1 · [Latest entry](../daily/2026-12-29.md#arxiv-2612.44457)
@@ -150,13 +234,6 @@ Stops environment identification once a controller is acceptable in all plausibl
 - Coverage history: [2026-12-29 (v1, new)](../daily/2026-12-29.md#arxiv-2612.43279)
 
 Learns task-value supervision in simulation as dense rewards for real-world RL.
-
-## Do Embodied In-Context Learners Infer Physics from Demonstrations?
-
-- [arXiv 2612.42983](https://arxiv.org/abs/2612.42983) · v1 · [Latest entry](../daily/2026-12-29.md#arxiv-2612.42983)
-- Coverage history: [2026-12-29 (v1, new)](../daily/2026-12-29.md#arxiv-2612.42983)
-
-Intervenes on demonstration goals or outcomes to distinguish copying from physical inference.
 
 ## Coordinated Multi-Arm Action Chunks with Factorized Actors and Joint Critics
 

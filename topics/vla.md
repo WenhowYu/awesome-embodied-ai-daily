@@ -2,7 +2,70 @@
 
 [English](vla.md) | [简体中文](vla.zh-CN.md) | [All topics](README.md)
 
-666 unique papers. These are navigation summaries; consult the daily entries for full metrics, caveats, and code status.
+675 unique papers. These are navigation summaries; consult the daily entries for full metrics, caveats, and code status.
+
+## AnthroVLA: Towards Human-Like Whole-Body Intelligence
+
+- [arXiv 2612.49157](https://arxiv.org/abs/2612.49157) · v1 · [Latest entry](../daily/2026-12-31.md#arxiv-2612.49157)
+- Coverage history: [2026-12-31 (v1, new)](../daily/2026-12-31.md#arxiv-2612.49157)
+
+AnthroVLA separates wrist/ankle target generation from whole-body tracking and anchors asynchronous chunks in their prediction frame.
+
+## When the Robot's Eye is Captured: Diagnosing and Suppressing Object-Anchored Visual Shortcuts in Deployed Robot Foundation Models
+
+- [arXiv 2612.48454](https://arxiv.org/abs/2612.48454) · v1 · [Latest entry](../daily/2026-12-31.md#arxiv-2612.48454)
+- Coverage history: [2026-12-31 (v1, new)](../daily/2026-12-31.md#arxiv-2612.48454)
+
+COPC probes prompt-invariant distractor saliency and redirects attention using instruction-grounded evidence without retraining.
+
+## CR-VLA: Compression-Robust Vision-Language-Action Models for Remote Deployment
+
+- [arXiv 2612.48262](https://arxiv.org/abs/2612.48262) · v1 · [Latest entry](../daily/2026-12-31.md#arxiv-2612.48262)
+- Coverage history: [2026-12-31 (v1, new)](../daily/2026-12-31.md#arxiv-2612.48262)
+
+CR-VLA extracts compression priors and conditions visual/action features for varying bandwidth.
+
+## PreMo: Decoding Motion Trajectory from Frozen Vision Language Models for Robot Manipulation
+
+- [arXiv 2612.47921](https://arxiv.org/abs/2612.47921) · v1 · [Latest entry](../daily/2026-12-31.md#arxiv-2612.47921)
+- Coverage history: [2026-12-31 (v1, new)](../daily/2026-12-31.md#arxiv-2612.47921)
+
+PreMo reads coarse arm trajectories from frozen VLM hidden states and refines B-spline prefixes with a lightweight geometric policy.
+
+## BasisMerge: Continual Merging of Vision-Language-Action Policies with Protected Singular Subspaces
+
+- [arXiv 2612.47872](https://arxiv.org/abs/2612.47872) · v1 · [Latest entry](../daily/2026-12-31.md#arxiv-2612.47872)
+- Coverage history: [2026-12-31 (v1, new)](../daily/2026-12-31.md#arxiv-2612.47872)
+
+BasisMerge preserves dominant singular subspaces and constructs compatible execution branches for continual VLA merging.
+
+## AirDive: Selective Corrections for Frozen Robot Policies
+
+- [arXiv 2612.47757](https://arxiv.org/abs/2612.47757) · v1 · [Latest entry](../daily/2026-12-31.md#arxiv-2612.47757)
+- Coverage history: [2026-12-31 (v1, new)](../daily/2026-12-31.md#arxiv-2612.47757)
+
+AirDive fits policy-specific correction schedules by paired rescues minus disruptions, comparing own/borrowed/shared lists.
+
+## Dobot Robotics: Lean Vision-Language Flow Matching for Whole-Body Humanoid Loco-Manipulation
+
+- [arXiv 2612.47654](https://arxiv.org/abs/2612.47654) · v1 · [Latest entry](../daily/2026-12-31.md#arxiv-2612.47654)
+- Coverage history: [2026-12-31 (v1, new)](../daily/2026-12-31.md#arxiv-2612.47654)
+
+Standalone Qwen3.5-4B and action-chunk DiT trained on official humanoid demos with auxiliary prediction/progress losses.
+
+## Robustness Margins for Local Visual Perturbations in Vision-Language-Action Policies with Flow Matching
+
+- [arXiv 2612.47505](https://arxiv.org/abs/2612.47505) · v1 · [Latest entry](../daily/2026-12-31.md#arxiv-2612.47505)
+- Coverage history: [2026-12-31 (v1, new)](../daily/2026-12-31.md#arxiv-2612.47505)
+
+Derives local distributional sensitivity bounds for flow-matching action chunks under small visual-condition perturbations.
+
+## HERON-E0: Scaling Unified Skill Learning for Humanoid Loco-Manipulation
+
+- [arXiv 2612.44790](https://arxiv.org/abs/2612.44790) · v2 · [Latest entry](../daily/2026-12-31.md#arxiv-2612.44790)
+- Coverage history: [2026-12-29 (v1, new)](../daily/2026-12-29.md#arxiv-2612.44790) · [2026-12-31 (v2, revised)](../daily/2026-12-31.md#arxiv-2612.44790)
+
+v2 expands HERON-E0 pretraining ablations and physical evaluation protocol.
 
 ## When and How to Apply Visual Instructions for Vision-Language-Action Models
 

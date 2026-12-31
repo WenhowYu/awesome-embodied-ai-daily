@@ -2,7 +2,91 @@
 
 [English](manipulation-transfer.md) | [简体中文](manipulation-transfer.zh-CN.md) | [All topics](README.md)
 
-915 unique papers. These are navigation summaries; consult the daily entries for full metrics, caveats, and code status.
+926 unique papers. These are navigation summaries; consult the daily entries for full metrics, caveats, and code status.
+
+## Beyond Raw Simulation FPS: Durable Multi-Solver Physics-State Production on Multi-GPU Nodes
+
+- [arXiv 2612.48625](https://arxiv.org/abs/2612.48625) · v1 · [Latest entry](../daily/2026-12-31.md#arxiv-2612.48625)
+- Coverage history: [2026-12-31 (v1, new)](../daily/2026-12-31.md#arxiv-2612.48625)
+
+HetOpt measures committed, validated physics trajectory throughput rather than raw simulation FPS, with solver-specific scheduling and async storage.
+
+## AVeG: Agentic Generation of Verifiable and Task-Aware Simulation Environments for Embodied AI
+
+- [arXiv 2612.48312](https://arxiv.org/abs/2612.48312) · v1 · [Latest entry](../daily/2026-12-31.md#arxiv-2612.48312)
+- Coverage history: [2026-12-31 (v1, new)](../daily/2026-12-31.md#arxiv-2612.48312)
+
+AVeG generates traceable functional scene programs, rebinds variants and validates with independent geometric and visual criteria.
+
+## ActMirror: Agentic Real2Sim Reconstruction from Monocular Manipulation Videos
+
+- [arXiv 2612.48047](https://arxiv.org/abs/2612.48047) · v1 · [Latest entry](../daily/2026-12-31.md#arxiv-2612.48047)
+- Coverage history: [2026-12-31 (v1, new)](../daily/2026-12-31.md#arxiv-2612.48047)
+
+ActMirror agentically reconstructs editable scenes and hand-object motion from monocular demonstrations with geometric feedback.
+
+## RoGeTA: A Hierarchical Real-to-Sim-to-Real Agentic AI Framework for General-Purpose Robotic Tasks
+
+- [arXiv 2612.47917](https://arxiv.org/abs/2612.47917) · v1 · [Latest entry](../daily/2026-12-31.md#arxiv-2612.47917)
+- Coverage history: [2026-12-31 (v1, new)](../daily/2026-12-31.md#arxiv-2612.47917)
+
+RoGeTA links Living Lab task extraction, digital-twin virtualization and hybrid learned/conventional execution under a physical harness.
+
+## TOWER: A Physically Grounded Benchmark for Contact-Rich, Long-Horizon Bimanual Manipulation
+
+- [arXiv 2612.47800](https://arxiv.org/abs/2612.47800) · v1 · [Latest entry](../daily/2026-12-31.md#arxiv-2612.47800)
+- Coverage history: [2026-12-31 (v1, new)](../daily/2026-12-31.md#arxiv-2612.47800)
+
+TOWER pairs physically calibrated Jenga-like contact-rich long-horizon tasks and real/sim demonstrations.
+
+## A Modular and Auditable Policy-to-Controller Contract for Learned Residual Motion on Industry Robot
+
+- [arXiv 2612.47760](https://arxiv.org/abs/2612.47760) · v1 · [Latest entry](../daily/2026-12-31.md#arxiv-2612.47760)
+- Coverage history: [2026-12-31 (v1, new)](../daily/2026-12-31.md#arxiv-2612.47760)
+
+ABBpy specifies bounded residuals, observation frames/timing, acknowledgments and controller ownership.
+
+## Arm2Body: Cross-Morphology Whole-Body Motion Retargeting from Robot Arm Demonstrations
+
+- [arXiv 2612.47680](https://arxiv.org/abs/2612.47680) · v1 · [Latest entry](../daily/2026-12-31.md#arxiv-2612.47680)
+- Coverage history: [2026-12-31 (v1, new)](../daily/2026-12-31.md#arxiv-2612.47680)
+
+Arm2Body predicts shoulder/trunk paths relative to tool and fits whole-body references via temporal IK.
+
+## Metric6D: Zero-Shot 3D Object Perception via Hierarchical Hypothesis Reasoning
+
+- [arXiv 2612.47547](https://arxiv.org/abs/2612.47547) · v1 · [Latest entry](../daily/2026-12-31.md#arxiv-2612.47547)
+- Coverage history: [2026-12-31 (v1, new)](../daily/2026-12-31.md#arxiv-2612.47547)
+
+Metric6D retains identity/pose hypotheses and re-evaluates geometric agreement before suppressing duplicates.
+
+## One Trajectory, Whole-Body Control
+
+- [arXiv 2612.47406](https://arxiv.org/abs/2612.47406) · v1 · [Latest entry](../daily/2026-12-31.md#arxiv-2612.47406)
+- Coverage history: [2026-12-31 (v1, new)](../daily/2026-12-31.md#arxiv-2612.47406)
+
+Controls whole-body pose with one timed XYZ wrist/ankle path and posture cues while estimating base displacement.
+
+## What Clean Demonstrations Cannot Teach: Identifiability, Variance, and Contact Stability in Source-Only Bimanual Manipulation
+
+- [arXiv 2612.47340](https://arxiv.org/abs/2612.47340) · v1 · [Latest entry](../daily/2026-12-31.md#arxiv-2612.47340)
+- Coverage history: [2026-12-31 (v1, new)](../daily/2026-12-31.md#arxiv-2612.47340)
+
+HY-VLA-Geo couples source-only metric geometry losses, target-consistent augmentation, shared-noise chunk alignment and contact-aware horizon.
+
+## DiNBV-Grasp: Real-Time, Distance-Aware Two-Stage Next-Best-View Planning for Robotic Grasping
+
+- [arXiv 2611.36201](https://arxiv.org/abs/2611.36201) · v2 · [Latest entry](../daily/2026-12-31.md#arxiv-2611.36201)
+- Coverage history: [2026-11-30 (v1, new)](../daily/2026-11-30.md#arxiv-2611.36201) · [2026-12-31 (v2, revised)](../daily/2026-12-31.md#arxiv-2611.36201)
+
+Official withdrawal notification in v2; authors state substantial methodological and experimental issues require further investigation.
+
+## Physics Models for Sim-to-Real Transfer in Professional-Level Robot Table Tennis
+
+- [arXiv 2606.28805](https://arxiv.org/abs/2606.28805) · v3 · [Latest entry](../daily/2026-12-31.md#arxiv-2606.28805)
+- Coverage history: [2026-12-31 (v3, revised)](../daily/2026-12-31.md#arxiv-2606.28805)
+
+v3 substantially condenses approved RA-L physics modeling paper and adds a controlled-policy-comparison limitation.
 
 ## Reducing the expected cost of robot morphology-control co-design via progress-aware joint optimization
 
@@ -1424,13 +1508,6 @@ Combines real-scene reconstruction and multi-view generation to produce robot-po
 - Coverage history: [2026-11-30 (v1, new)](../daily/2026-11-30.md#arxiv-2611.36260)
 
 Generates humanoid whole-task training data using KeypointVLA and augmentation.
-
-## DiNBV-Grasp: Real-Time, Distance-Aware Two-Stage Next-Best-View Planning for Robotic Grasping
-
-- [arXiv 2611.36201](https://arxiv.org/abs/2611.36201) · v1 · [Latest entry](../daily/2026-11-30.md#arxiv-2611.36201)
-- Coverage history: [2026-11-30 (v1, new)](../daily/2026-11-30.md#arxiv-2611.36201)
-
-Selects next grasping views with distance-aware perception and a two-stage planner.
 
 ## RoboField: Unstructured Scene Generation and Task-Adaptive Simulation
 

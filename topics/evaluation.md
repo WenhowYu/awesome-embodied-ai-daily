@@ -2,7 +2,84 @@
 
 [English](evaluation.md) | [简体中文](evaluation.zh-CN.md) | [All topics](README.md)
 
-924 unique papers. These are navigation summaries; consult the daily entries for full metrics, caveats, and code status.
+931 unique papers. These are navigation summaries; consult the daily entries for full metrics, caveats, and code status.
+
+## Do We Need Agents at Test Time? Rethinking Agentic Vision-and-Language Navigation
+
+- [arXiv 2612.49133](https://arxiv.org/abs/2612.49133) · v1 · [Latest entry](../daily/2026-12-31.md#arxiv-2612.49133)
+- Coverage history: [2026-12-31 (v1, new)](../daily/2026-12-31.md#arxiv-2612.49133)
+
+A2G compiles agent navigation behavior into fixed executable policy graph with failure-driven offline refinement.
+
+## Guarantees for Receding-Horizon Logical Planning Integrated with Model Predictive Control
+
+- [arXiv 2612.48647](https://arxiv.org/abs/2612.48647) · v1 · [Latest entry](../daily/2026-12-31.md#arxiv-2612.48647)
+- Coverage history: [2026-12-31 (v1, new)](../daily/2026-12-31.md#arxiv-2612.48647)
+
+Analyzes receding-horizon logical planning with MPC under bounded attempts and verified continuation feasibility.
+
+## TetrisDog XR: Evidence-Based Human Supervision for Physical AI and Embodied Robots
+
+- [arXiv 2612.48208](https://arxiv.org/abs/2612.48208) · v1 · [Latest entry](../daily/2026-12-31.md#arxiv-2612.48208)
+- Coverage history: [2026-12-31 (v1, new)](../daily/2026-12-31.md#arxiv-2612.48208)
+
+TetrisDog XR formalizes spatial evidence provenance and verification budgets under uncertain registration.
+
+## VisuoSelf: Embodied Self-Recognition via Visuomotor Contingencies
+
+- [arXiv 2612.48206](https://arxiv.org/abs/2612.48206) · v1 · [Latest entry](../daily/2026-12-31.md#arxiv-2612.48206)
+- Coverage history: [2026-12-31 (v1, new)](../daily/2026-12-31.md#arxiv-2612.48206)
+
+VisuoSelf tests distinguishing controlled from other arms using visuomotor contingencies and cue ablations.
+
+## RG-VLN: Benchmarking Underspecified Request Grounding in Vision-Language Navigation
+
+- [arXiv 2612.47997](https://arxiv.org/abs/2612.47997) · v1 · [Latest entry](../daily/2026-12-31.md#arxiv-2612.47997)
+- Coverage history: [2026-12-31 (v1, new)](../daily/2026-12-31.md#arxiv-2612.47997)
+
+RG-VLN separates detailed routes, paraphrases and underspecified requests for goal grounding and navigation.
+
+## An Agentic Meta-Prompting Approach for Robots to Infer Human Perceptions of Their Behavior
+
+- [arXiv 2612.47575](https://arxiv.org/abs/2612.47575) · v1 · [Latest entry](../daily/2026-12-31.md#arxiv-2612.47575)
+- Coverage history: [2026-12-31 (v1, new)](../daily/2026-12-31.md#arxiv-2612.47575)
+
+Builder agent refines perception-inference prompts; predictor accesses protected HRI data offline.
+
+## Aligned by Default, Divergent on Request:Human LLM Judgments of Social Touch for Embodied AI
+
+- [arXiv 2612.46877](https://arxiv.org/abs/2612.46877) · v2 · [Latest entry](../daily/2026-12-31.md#arxiv-2612.46877)
+- Coverage history: [2026-12-30 (v1, new)](../daily/2026-12-30.md#arxiv-2612.46877) · [2026-12-31 (v2, revised)](../daily/2026-12-31.md#arxiv-2612.46877)
+
+v2 adds floor-effect interpretation and clarifies vignette versus actual contact limitation.
+
+## Hidden Solver Dependencies in LLM-Generated Manipulation Controllers
+
+- [arXiv 2612.32182](https://arxiv.org/abs/2612.32182) · v2 · [Latest entry](../daily/2026-12-31.md#arxiv-2612.32182)
+- Coverage history: [2026-12-22 (v1, new)](../daily/2026-12-22.md#arxiv-2612.32182) · [2026-12-31 (v2, revised)](../daily/2026-12-31.md#arxiv-2612.32182)
+
+Official withdrawal notification in v2; authors report experimental flaws discovered in evaluation.
+
+## EgoOddball: Watching or Waiting? Auditing Early Warning in Robot Failure Detection
+
+- [arXiv 2611.38981](https://arxiv.org/abs/2611.38981) · v2 · [Latest entry](../daily/2026-12-31.md#arxiv-2611.38981)
+- Coverage history: [2026-12-01 (v1, new)](../daily/2026-12-01.md#arxiv-2611.38981) · [2026-12-31 (v2, revised)](../daily/2026-12-31.md#arxiv-2611.38981)
+
+v2 adds descriptive matched-clock ranking comparisons of 18 rollout sets and clarifies audit checklist.
+
+## Rethinking World Models for Safety-Critical Embodied Systems
+
+- [arXiv 2609.03774](https://arxiv.org/abs/2609.03774) · v3 · [Latest entry](../daily/2026-12-31.md#arxiv-2609.03774)
+- Coverage history: [2026-12-31 (v3, revised)](../daily/2026-12-31.md#arxiv-2609.03774)
+
+v3 adds evidence continuity and conceptual risk-informed world-model discussion, including runtime assurance limitations.
+
+## ROVER: Recursive Reasoning Over Videos with Vision-Language Models for Embodied Tasks
+
+- [arXiv 2508.01943](https://arxiv.org/abs/2508.01943) · v3 · [Latest entry](../daily/2026-12-31.md#arxiv-2508.01943)
+- Coverage history: [2026-12-31 (v3, revised)](../daily/2026-12-31.md#arxiv-2508.01943)
+
+v3 compresses ROVER manuscript and restates progress estimation and failure breakdowns.
 
 ## Selection Regret: Validating Automatic Evaluators for Robot Policies
 
@@ -10,13 +87,6 @@
 - Coverage history: [2026-12-30 (v1, new)](../daily/2026-12-30.md#arxiv-2612.47170)
 
 Selection Regret audits top-policy selection relative to uncertain human reference, not only rank correlation.
-
-## Aligned by Default, Divergent on Request:Human LLM Judgments of Social Touch for Embodied AI
-
-- [arXiv 2612.46877](https://arxiv.org/abs/2612.46877) · v1 · [Latest entry](../daily/2026-12-30.md#arxiv-2612.46877)
-- Coverage history: [2026-12-30 (v1, new)](../daily/2026-12-30.md#arxiv-2612.46877)
-
-Compares human and LLM social-touch ratings with and without explicit requests.
 
 ## BAAI REAL: A Unified Evaluation Framework for Physical AI in Real-World Applications
 
@@ -396,13 +466,6 @@ v2 expands physical-hold supervision, risk-controlled stopping and teacher-ancho
 
 Uses reference video, interaction-centric features and stage alignment to evaluate execution quality across embodiments.
 
-## Successful, but Lucky: Policy-Free Physical Health Checks and Repair for Robot Demonstrations
-
-- [arXiv 2612.36489](https://arxiv.org/abs/2612.36489) · v1 · [Latest entry](../daily/2026-12-23.md#arxiv-2612.36489)
-- Coverage history: [2026-12-23 (v1, new)](../daily/2026-12-23.md#arxiv-2612.36489)
-
-Stress-tests demonstrations under physical perturbations and uses source lineage to find robust replacements before imitation training.
-
 ## Separating Benign Micro-Slip from Grasp Failure: Cross-Gripper FiLM Tactile-Wrist Fusion and Cost-Aware Reflex Control under Stribeck Contact
 
 - [arXiv 2612.25707](https://arxiv.org/abs/2612.25707) · v2 · [Latest entry](../daily/2026-12-23.md#arxiv-2612.25707)
@@ -458,13 +521,6 @@ EmbodiGrade tests dimensions of generalization across lab skills and physical ta
 - Coverage history: [2026-12-22 (v1, new)](../daily/2026-12-22.md#arxiv-2612.33569)
 
 Embodied Studio generates diverse tasks and evaluates robot-use agents with a growing benchmark.
-
-## Hidden Solver Dependencies in LLM-Generated Manipulation Controllers
-
-- [arXiv 2612.32182](https://arxiv.org/abs/2612.32182) · v1 · [Latest entry](../daily/2026-12-22.md#arxiv-2612.32182)
-- Coverage history: [2026-12-22 (v1, new)](../daily/2026-12-22.md#arxiv-2612.32182)
-
-The study replaces individual IK replies to trace hidden dependencies in generated robot-control programs.
 
 ## RUABench: A Real-Time Dynamic Manipulation Benchmark for Robot-Use Agents
 
@@ -1249,13 +1305,6 @@ Uses staged closed-loop audit rather than saliency alone to select pruning for a
 - Coverage history: [2026-12-01 (v1, new)](../daily/2026-12-01.md#arxiv-2611.39445)
 
 Audits a safety leaderboard's fall predicate across evaluator versions.
-
-## EgoOddball: Watching or Waiting? Auditing Early Warning in Robot Failure Detection
-
-- [arXiv 2611.38981](https://arxiv.org/abs/2611.38981) · v1 · [Latest entry](../daily/2026-12-01.md#arxiv-2611.38981)
-- Coverage history: [2026-12-01 (v1, new)](../daily/2026-12-01.md#arxiv-2611.38981)
-
-Audits early failure alarms against elapsed-time-only controls and fixed-time risk sets.
 
 ## SafeCasa: A Benchmark Dataset for Physical Safety in Household Robotic Manipulation
 
