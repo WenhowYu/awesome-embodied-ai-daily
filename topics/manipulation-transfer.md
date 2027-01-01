@@ -2,7 +2,119 @@
 
 [English](manipulation-transfer.md) | [简体中文](manipulation-transfer.zh-CN.md) | [All topics](README.md)
 
-926 unique papers. These are navigation summaries; consult the daily entries for full metrics, caveats, and code status.
+941 unique papers. These are navigation summaries; consult the daily entries for full metrics, caveats, and code status.
+
+## TANDEM: An MLLM-Guided Policy for Tactile-Informed Manipulation Beyond Demonstrations
+
+- [arXiv 2612.51071](https://arxiv.org/abs/2612.51071) · v1 · [Latest entry](../daily/2027-01-01.md#arxiv-2612.51071)
+- Coverage history: [2027-01-01 (v1, new)](../daily/2027-01-01.md#arxiv-2612.51071)
+
+Coordinates MLLM-generated EE goals with learned skills and jointly predicts motion and changing contact from tactile feedback.
+
+## CarryMPC: CBF-Based Nonlinear MPC for Cooperative Humanoid Loco-Manipulation
+
+- [arXiv 2612.51062](https://arxiv.org/abs/2612.51062) · v1 · [Latest entry](../daily/2027-01-01.md#arxiv-2612.51062)
+- Coverage history: [2027-01-01 (v1, new)](../daily/2027-01-01.md#arxiv-2612.51062)
+
+Centralized NMPC with rigid-grasp kinematics and CBF constraints coordinates humanoids carrying common payload; local RL trackers execute.
+
+## AutoStriking: Agile and Autonomous Robot Tennis with Onboard Perception
+
+- [arXiv 2612.50881](https://arxiv.org/abs/2612.50881) · v1 · [Latest entry](../daily/2027-01-01.md#arxiv-2612.50881)
+- Coverage history: [2027-01-01 (v1, new)](../daily/2027-01-01.md#arxiv-2612.50881)
+
+Joint trajectory-prediction supervision and whole-body RL learns continuous tennis returns from onboard detection history.
+
+## Where to Touch to Grasp a Partially Occluded Part: Touching Where the Grasp Success Probability Rises Most
+
+- [arXiv 2612.50477](https://arxiv.org/abs/2612.50477) · v1 · [Latest entry](../daily/2027-01-01.md#arxiv-2612.50477)
+- Coverage history: [2027-01-01 (v1, new)](../daily/2027-01-01.md#arxiv-2612.50477)
+
+Selects tactile probes by expected downstream grasp success over shapes compatible with the initial camera observation rather than generic uncertainty.
+
+## DUO: Doubling Dexterity with Double the DoFs
+
+- [arXiv 2612.50302](https://arxiv.org/abs/2612.50302) · v1 · [Latest entry](../daily/2027-01-01.md#arxiv-2612.50302)
+- Coverage history: [2027-01-01 (v1, new)](../daily/2027-01-01.md#arxiv-2612.50302)
+
+Adds shear to UMI grip width to enable in-hand reorientation with two actuators; collects synchronized force, angles and video.
+
+## EchoLoco: Adapting Kinematic Motion Planners to Pre-Trained Humanoid Whole-Body Controllers
+
+- [arXiv 2612.50194](https://arxiv.org/abs/2612.50194) · v1 · [Latest entry](../daily/2027-01-01.md#arxiv-2612.50194)
+- Coverage history: [2027-01-01 (v1, new)](../daily/2027-01-01.md#arxiv-2612.50194)
+
+Keeps kinematic planner and whole-body tracker fixed; learned execution model estimates realized planar motion and trains command correction.
+
+## OccluAfford: Structure-Aware Affordance Learning for Deformable Object Manipulation under Self-Occlusion
+
+- [arXiv 2612.50029](https://arxiv.org/abs/2612.50029) · v1 · [Latest entry](../daily/2027-01-01.md#arxiv-2612.50029)
+- Coverage history: [2027-01-01 (v1, new)](../daily/2027-01-01.md#arxiv-2612.50029)
+
+Distills multi-view structural affordances into single-view features and refines candidate grasps with action-conditioned outcomes.
+
+## DOTS: Demonstration-Guided Humanoid Obstacle Course Traversal from Single-Obstacle Motions
+
+- [arXiv 2612.49972](https://arxiv.org/abs/2612.49972) · v1 · [Latest entry](../daily/2027-01-01.md#arxiv-2612.49972)
+- Coverage history: [2027-01-01 (v1, new)](../daily/2027-01-01.md#arxiv-2612.49972)
+
+Uses five isolated human maneuver clips for exploration and style while off-policy RL learns transitions and adaptation without tracking fixed reference trajectories.
+
+## InsertHarness: Active Contact Sensing and Seating Verification for Peg-in-Hole Assembly with a Frozen Robot-Use Agent
+
+- [arXiv 2612.49932](https://arxiv.org/abs/2612.49932) · v1 · [Latest entry](../daily/2027-01-01.md#arxiv-2612.49932)
+- Coverage history: [2027-01-01 (v1, new)](../daily/2027-01-01.md#arxiv-2612.49932)
+
+A frozen VLM uses phase-preserving force probing and independent seat verification to distinguish insertion blockage from completion.
+
+## DexGenTransfer: Cross-Embodiment Dexterous Grasp Generation with Training-Free Interaction Adaptation
+
+- [arXiv 2612.49752](https://arxiv.org/abs/2612.49752) · v1 · [Latest entry](../daily/2027-01-01.md#arxiv-2612.49752)
+- Coverage history: [2027-01-01 (v1, new)](../daily/2027-01-01.md#arxiv-2612.49752)
+
+Canonical MANO grasp generation with diffusion CVAE and training-free landmark/contact adaptation to target hands.
+
+## DexFacet: Capability-Factored Learning for Long-Horizon Bimanual Dexterous Manipulation
+
+- [arXiv 2612.49599](https://arxiv.org/abs/2612.49599) · v1 · [Latest entry](../daily/2027-01-01.md#arxiv-2612.49599)
+- Coverage history: [2027-01-01 (v1, new)](../daily/2027-01-01.md#arxiv-2612.49599)
+
+Factors bimanual manipulation into task-stage goals from an agent, demonstrated inter-arm coordination from imitation, and local in-hand RL.
+
+## tenkai: Throughput-Oriented Batched Sampling-Based Motion Planning on GPUs
+
+- [arXiv 2612.49310](https://arxiv.org/abs/2612.49310) · v1 · [Latest entry](../daily/2027-01-01.md#arxiv-2612.49310)
+- Coverage history: [2027-01-01 (v1, new)](../daily/2027-01-01.md#arxiv-2612.49310)
+
+Batched GPU RRT-Connect compiles robot-specific kernels and schedules motion queries onto warps for large-scale planning workload generation.
+
+## Self-Stiffening Continuum Robots through Environmental Contact using Contact-Implicit Trajectory Optimization with Elastostatic Models
+
+- [arXiv 2612.49235](https://arxiv.org/abs/2612.49235) · v1 · [Latest entry](../daily/2027-01-01.md#arxiv-2612.49235)
+- Coverage history: [2027-01-01 (v1, new)](../daily/2027-01-01.md#arxiv-2612.49235)
+
+Contact-implicit trajectory optimization deliberately uses the environment as support to stiffen a compliant continuum manipulator without extra hardware.
+
+## Scaling Dexterous Manipulation via Action Representation Pretraining
+
+- [arXiv 2610.34453](https://arxiv.org/abs/2610.34453) · v2 · [Latest entry](../daily/2027-01-01.md#arxiv-2610.34453)
+- Coverage history: [2026-10-27 (v1, new)](../daily/2026-10-27.md#arxiv-2610.34453) · [2027-01-01 (v2, revised)](../daily/2027-01-01.md#arxiv-2610.34453)
+
+v2 expands action-representation scaling analysis, matched generative-space tests and deployment efficiency report.
+
+## Ruka-v2: Tendon Driven Open-Source Dexterous Hand with Wrist and Abduction for Robot Learning
+
+- [arXiv 2603.26660](https://arxiv.org/abs/2603.26660) · v3 · [Latest entry](../daily/2027-01-01.md#arxiv-2603.26660)
+- Coverage history: [2027-01-01 (v3, revised)](../daily/2027-01-01.md#arxiv-2603.26660)
+
+v3 corrects Ruka-v2 teleoperation comparisons and clarifies aggregation across tasks.
+
+## A3D: Adaptive Affordance Assembly with Dual-Arm Manipulation
+
+- [arXiv 2601.11076](https://arxiv.org/abs/2601.11076) · v2 · [Latest entry](../daily/2027-01-01.md#arxiv-2601.11076)
+- Coverage history: [2027-01-01 (v2, revised)](../daily/2027-01-01.md#arxiv-2601.11076)
+
+v2 corrects how task-level furniture assembly success rates are aggregated.
 
 ## Beyond Raw Simulation FPS: Durable Multi-Solver Physics-State Production on Multi-GPU Nodes
 
@@ -5771,13 +5883,6 @@ Uses smartphone scene reconstruction, agentic simulation construction and motion
 - Coverage history: [2026-10-27 (v1, new)](../daily/2026-10-27.md#arxiv-2610.34527)
 
 PhysLadder defines 16 matched sim/real contact-rich tasks at three cumulative levels: contact geometry, sustained force regulation, and force regulation coordinated with contact reconfiguration. One model and very small per-task samples; agreement does not establish universal sim-to-real ranking validity. Simulation contact/material parameters are not measured physical properties; real and simulated model-call counts use different action interfaces.
-
-## Scaling Dexterous Manipulation via Action Representation Pretraining
-
-- [arXiv 2610.34453](https://arxiv.org/abs/2610.34453) · v1 · [Latest entry](../daily/2026-10-27.md#arxiv-2610.34453)
-- Coverage history: [2026-10-27 (v1, new)](../daily/2026-10-27.md#arxiv-2610.34453)
-
-ARPG pretrains action representations against visual features on human manipulation data, freezes the encoder, and trains a 130M generative backbone plus decoder in that representation space. DexJoCo baselines are taken from its original paper; real evaluation has three tasks and 30 trials each. Same robot demos do not imply matched optimization: π0.5 uses 25k-step mixed LoRA, while ARPG has separate encoder/decoder training and up to 120k downstream steps. Hours sum clip durations, potentially counting overlaps; open-world semantics and gripper transfer remain untested.
 
 ## ThinkLocoManip: A Whole-Body Control Agentic Harness for Legged Loco-Manipulation
 

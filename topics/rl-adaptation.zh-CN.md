@@ -2,7 +2,49 @@
 
 [English](rl-adaptation.md) | [简体中文](rl-adaptation.zh-CN.md) | [所有主题](README.zh-CN.md)
 
-586 篇独立论文。以下为导航摘要；完整数值、实验限制与代码状态见每日归档。
+591 篇独立论文。以下为导航摘要；完整数值、实验限制与代码状态见每日归档。
+
+## CFG-DAgger: Learning from Corrections, Steering Away from Mistakes
+
+- [arXiv 2612.51021](https://arxiv.org/abs/2612.51021) · v1 · [最新归档](../daily/2027-01-01.zh-CN.md#arxiv-2612.51021)
+- 收录历史: [2027-01-01 (v1, new)](../daily/2027-01-01.zh-CN.md#arxiv-2612.51021)
+
+将失败前局部偏离标记为负例训练 flow 策略，推理用无分类器引导避开失败。
+
+## PoseAdapt: Pose-Conditioned Action Policy Learning with Test-Time Adaptation for Robotic Manipulation
+
+- [arXiv 2612.50682](https://arxiv.org/abs/2612.50682) · v1 · [最新归档](../daily/2027-01-01.zh-CN.md#arxiv-2612.50682)
+- 收录历史: [2027-01-01 (v1, new)](../daily/2027-01-01.zh-CN.md#arxiv-2612.50682)
+
+将对象中心 6DoF 位姿作为点云动作策略条件，部署时在线优化适配。
+
+## What Can a Robot Teach Itself in Simulation Between Real-World Trials?
+
+- [arXiv 2612.49850](https://arxiv.org/abs/2612.49850) · v1 · [最新归档](../daily/2027-01-01.zh-CN.md#arxiv-2612.49850)
+- 收录历史: [2027-01-01 (v1, new)](../daily/2027-01-01.zh-CN.md#arxiv-2612.49850)
+
+代理在真机试验之间设计新结构、检查物理仿真失败并修改装配程序。
+
+## RoGE: Benchmarking Robot Adaptation in a Changing World
+
+- [arXiv 2612.49708](https://arxiv.org/abs/2612.49708) · v1 · [最新归档](../daily/2027-01-01.zh-CN.md#arxiv-2612.49708)
+- 收录历史: [2027-01-01 (v1, new)](../daily/2027-01-01.zh-CN.md#arxiv-2612.49708)
+
+从共享执行前缀交叉原始/修订目标与环境变化，评估机器人保留、调整或放弃已有动作的能力。
+
+## Sharing Corrections across Tasks: A Study of Generalizable Action Editing for Pretrained Robot Policies
+
+- [arXiv 2611.38517](https://arxiv.org/abs/2611.38517) · v2 · [最新归档](../daily/2027-01-01.zh-CN.md#arxiv-2611.38517)
+- 收录历史: [2026-12-01 (v1, new)](../daily/2026-12-01.zh-CN.md#arxiv-2611.38517) · [2027-01-01 (v2, revised)](../daily/2027-01-01.zh-CN.md#arxiv-2611.38517)
+
+v2 改题并大幅扩展编辑器预训练，加入少样本适配及源技能保留。
+
+## RoboDreamer: Anticipatory Humanoid Locomotion with Predictive State-Space Models
+
+- [arXiv 2609.07096](https://arxiv.org/abs/2609.07096) · v4 · [最新归档](../daily/2027-01-01.zh-CN.md#arxiv-2609.07096)
+- 收录历史: [2027-01-01 (v4, revised)](../daily/2027-01-01.zh-CN.md#arxiv-2609.07096)
+
+v4 澄清观测掩码并在相同训练协议比较参数量相近的骨干。
 
 ## QMimic: Simple and Fast Humanoid Motion Tracking with Model-Free Off-Policy Reinforcement Learning
 
@@ -1074,13 +1116,6 @@ CADRE 通过可验证的物理里程碑与独立可修改的奖励势函数诊�
 - 收录历史: [2026-12-01 (v1, new)](../daily/2026-12-01.zh-CN.md#arxiv-2611.38804)
 
 利用人为介入的带符号进展偏移，为混合质量回合中的行为克隆赋权。
-
-## Sharing Corrections across Tasks: A Study of Generalizable Action Editing for Pretrained Robot Policies
-
-- [arXiv 2611.38517](https://arxiv.org/abs/2611.38517) · v1 · [最新归档](../daily/2026-12-01.zh-CN.md#arxiv-2611.38517)
-- 收录历史: [2026-12-01 (v1, new)](../daily/2026-12-01.zh-CN.md#arxiv-2611.38517)
-
-为冻结机器人策略训练跨任务共享动作编辑器。
 
 ## Many Ways to Succeed: Diversity-Driven RL Fine-Tuning for VLA Generalization
 

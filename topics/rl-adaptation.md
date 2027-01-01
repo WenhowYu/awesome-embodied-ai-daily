@@ -2,7 +2,49 @@
 
 [English](rl-adaptation.md) | [简体中文](rl-adaptation.zh-CN.md) | [All topics](README.md)
 
-586 unique papers. These are navigation summaries; consult the daily entries for full metrics, caveats, and code status.
+591 unique papers. These are navigation summaries; consult the daily entries for full metrics, caveats, and code status.
+
+## CFG-DAgger: Learning from Corrections, Steering Away from Mistakes
+
+- [arXiv 2612.51021](https://arxiv.org/abs/2612.51021) · v1 · [Latest entry](../daily/2027-01-01.md#arxiv-2612.51021)
+- Coverage history: [2027-01-01 (v1, new)](../daily/2027-01-01.md#arxiv-2612.51021)
+
+Labels pre-failure local deviations as negative flow-policy examples and uses classifier-free guidance to steer away from failures at inference.
+
+## PoseAdapt: Pose-Conditioned Action Policy Learning with Test-Time Adaptation for Robotic Manipulation
+
+- [arXiv 2612.50682](https://arxiv.org/abs/2612.50682) · v1 · [Latest entry](../daily/2027-01-01.md#arxiv-2612.50682)
+- Coverage history: [2027-01-01 (v1, new)](../daily/2027-01-01.md#arxiv-2612.50682)
+
+Conditions point-cloud action policy on object-centric 6DoF pose and optimizes adaptation at deployment.
+
+## What Can a Robot Teach Itself in Simulation Between Real-World Trials?
+
+- [arXiv 2612.49850](https://arxiv.org/abs/2612.49850) · v1 · [Latest entry](../daily/2027-01-01.md#arxiv-2612.49850)
+- Coverage history: [2027-01-01 (v1, new)](../daily/2027-01-01.md#arxiv-2612.49850)
+
+Agents design new structures, inspect physics-simulation failures and change assembly programs between physical trials.
+
+## RoGE: Benchmarking Robot Adaptation in a Changing World
+
+- [arXiv 2612.49708](https://arxiv.org/abs/2612.49708) · v1 · [Latest entry](../daily/2027-01-01.md#arxiv-2612.49708)
+- Coverage history: [2027-01-01 (v1, new)](../daily/2027-01-01.md#arxiv-2612.49708)
+
+Crosses revised/original goals with changed/unchanged environments from shared execution prefixes to assess preserving, revising or abandoning work.
+
+## Sharing Corrections across Tasks: A Study of Generalizable Action Editing for Pretrained Robot Policies
+
+- [arXiv 2611.38517](https://arxiv.org/abs/2611.38517) · v2 · [Latest entry](../daily/2027-01-01.md#arxiv-2611.38517)
+- Coverage history: [2026-12-01 (v1, new)](../daily/2026-12-01.md#arxiv-2611.38517) · [2027-01-01 (v2, revised)](../daily/2027-01-01.md#arxiv-2611.38517)
+
+v2 renames and substantially extends editor pretraining with few-shot adaptation and source-skill retention.
+
+## RoboDreamer: Anticipatory Humanoid Locomotion with Predictive State-Space Models
+
+- [arXiv 2609.07096](https://arxiv.org/abs/2609.07096) · v4 · [Latest entry](../daily/2027-01-01.md#arxiv-2609.07096)
+- Coverage history: [2027-01-01 (v4, revised)](../daily/2027-01-01.md#arxiv-2609.07096)
+
+v4 clarifies observation masking and compares comparable-sized backbone models under the same training protocol.
 
 ## QMimic: Simple and Fast Humanoid Motion Tracking with Model-Free Off-Policy Reinforcement Learning
 
@@ -1074,13 +1116,6 @@ Learns a chunk critic through a macro-action Bellman program to select frozen VL
 - Coverage history: [2026-12-01 (v1, new)](../daily/2026-12-01.md#arxiv-2611.38804)
 
 Uses signed progress offsets from interventions to weight learning on mixed-quality episodes.
-
-## Sharing Corrections across Tasks: A Study of Generalizable Action Editing for Pretrained Robot Policies
-
-- [arXiv 2611.38517](https://arxiv.org/abs/2611.38517) · v1 · [Latest entry](../daily/2026-12-01.md#arxiv-2611.38517)
-- Coverage history: [2026-12-01 (v1, new)](../daily/2026-12-01.md#arxiv-2611.38517)
-
-Trains shared residual editors for frozen robot policies across tasks.
 
 ## Many Ways to Succeed: Diversity-Driven RL Fine-Tuning for VLA Generalization
 

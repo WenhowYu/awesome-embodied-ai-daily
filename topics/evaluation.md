@@ -2,7 +2,84 @@
 
 [English](evaluation.md) | [简体中文](evaluation.zh-CN.md) | [All topics](README.md)
 
-931 unique papers. These are navigation summaries; consult the daily entries for full metrics, caveats, and code status.
+940 unique papers. These are navigation summaries; consult the daily entries for full metrics, caveats, and code status.
+
+## Splice: Vision-Language Models Share Perception, Not Reasoning
+
+- [arXiv 2612.50862](https://arxiv.org/abs/2612.50862) · v1 · [Latest entry](../daily/2027-01-01.md#arxiv-2612.50862)
+- Coverage history: [2027-01-01 (v1, new)](../daily/2027-01-01.md#arxiv-2612.50862)
+
+Linearly maps early cross-family VLM video representations into a frozen target that performs later temporal reasoning itself.
+
+## NYU-FrodoBots-27K: A Large-Scale Dataset and Benchmark for Critical Events in Sidewalk Navigation
+
+- [arXiv 2612.50803](https://arxiv.org/abs/2612.50803) · v1 · [Latest entry](../daily/2027-01-01.md#arxiv-2612.50803)
+- Coverage history: [2027-01-01 (v1, new)](../daily/2027-01-01.md#arxiv-2612.50803)
+
+Real navigation corpus links rare-event labels, robot state and revisit correspondence to evaluate early warnings.
+
+## SafeRuna: A Benchmark for Safe Robot Motion Execution under Dynamic Human Intrusions
+
+- [arXiv 2612.50642](https://arxiv.org/abs/2612.50642) · v1 · [Latest entry](../daily/2027-01-01.md#arxiv-2612.50642)
+- Coverage history: [2027-01-01 (v1, new)](../daily/2027-01-01.md#arxiv-2612.50642)
+
+MuJoCo safety benchmark scores collision-free prescribed whole-body motion and reference preservation under dynamic intrusions.
+
+## Robometrics: Benchmarking Human Capabilities for Generalist Humanoid Robots
+
+- [arXiv 2612.50307](https://arxiv.org/abs/2612.50307) · v1 · [Latest entry](../daily/2027-01-01.md#arxiv-2612.50307)
+- Coverage history: [2027-01-01 (v1, new)](../daily/2027-01-01.md#arxiv-2612.50307)
+
+150 simulated humanoid tasks and partial-credit rubrics measure 50 capabilities across cognition, communication and motor skills.
+
+## Reasoning in Motion: A Hypothesis-Evidence-Decision Harness for LLM-Guided Recovery from Driving Disruptions
+
+- [arXiv 2612.49521](https://arxiv.org/abs/2612.49521) · v1 · [Latest entry](../daily/2027-01-01.md#arxiv-2612.49521)
+- Coverage history: [2027-01-01 (v1, new)](../daily/2027-01-01.md#arxiv-2612.49521)
+
+Separates LLM hypotheses from continuous evidence checks and switches recovery decisions when the assumptions supporting them are invalidated.
+
+## RoboNCAP: Would Your Robot Brake for a Hand? Contact, Recovery and Indirect Risk in Robot Manipulation
+
+- [arXiv 2612.44596](https://arxiv.org/abs/2612.44596) · v2 · [Latest entry](../daily/2027-01-01.md#arxiv-2612.44596)
+- Coverage history: [2026-12-29 (v1, new)](../daily/2026-12-29.md#arxiv-2612.44596) · [2027-01-01 (v2, revised)](../daily/2027-01-01.md#arxiv-2612.44596)
+
+v2 extends paired safety evaluation with Core 350 and follow-up contact/replanning studies, explicitly disclosing run drift.
+
+## Masonry Dojo: Evaluating General-Purpose Large Language Models as Robot Policies for Precision Tasks in Construction
+
+- [arXiv 2612.42551](https://arxiv.org/abs/2612.42551) · v2 · [Latest entry](../daily/2027-01-01.md#arxiv-2612.42551)
+- Coverage history: [2026-12-29 (v1, new)](../daily/2026-12-29.md#arxiv-2612.42551) · [2027-01-01 (v2, revised)](../daily/2027-01-01.md#arxiv-2612.42551)
+
+v2 expands precision masonry benchmark and seven-system evaluation, including prompt sensitivity and execution analysis.
+
+## Piccolo-1.5: Multimodal Decision Models through Data-Driven Recursive Self-Improvement
+
+- [arXiv 2611.24651](https://arxiv.org/abs/2611.24651) · v2 · [Latest entry](../daily/2027-01-01.md#arxiv-2611.24651)
+- Coverage history: [2027-01-01 (v2, revised)](../daily/2027-01-01.md#arxiv-2611.24651)
+
+v2 introduces Piccolo-1.5 decision models and new localization, multiple-choice and rationale interfaces, expanding candidate supervision.
+
+## Learning-Based Measurement-Robust Control Barrier Functions for Obstacle Avoidance under State Estimation Error
+
+- [arXiv 2608.20467](https://arxiv.org/abs/2608.20467) · v2 · [Latest entry](../daily/2027-01-01.md#arxiv-2608.20467)
+- Coverage history: [2027-01-01 (v2, revised)](../daily/2027-01-01.md#arxiv-2608.20467)
+
+v2 elaborates safety certificate derivation, learned approximation limits and higher-dimensional and quadruped evaluations.
+
+## A Progressive Training Strategy for Embodied Vision-Language Models to Mitigate Spatio-Temporal Hallucinations
+
+- [arXiv 2604.10506](https://arxiv.org/abs/2604.10506) · v3 · [Latest entry](../daily/2027-01-01.md#arxiv-2604.10506)
+- Coverage history: [2027-01-01 (v3, revised)](../daily/2027-01-01.md#arxiv-2604.10506)
+
+v3 expands order-counterbalanced training corpus and two-stage spatiotemporal VLM reasoning protocol.
+
+## Bench2Drive-VL: Benchmarks for Closed-Loop Autonomous Driving with Vision-Language Models
+
+- [arXiv 2604.01259](https://arxiv.org/abs/2604.01259) · v2 · [Latest entry](../daily/2027-01-01.md#arxiv-2604.01259)
+- Coverage history: [2027-01-01 (v2, revised)](../daily/2027-01-01.md#arxiv-2604.01259)
+
+v2 greatly expands VLM driving benchmark documentation, annotation pipeline, reasoning configurations and baseline evaluation.
 
 ## Do We Need Agents at Test Time? Rethinking Agentic Vision-and-Language Navigation
 
@@ -158,13 +235,6 @@ v4 adds household-task defense usability evaluation and clarifies optimization e
 
 Evaluates cross-lingual discrepancies between verbal refusal and action plans in VLM robot agents.
 
-## RoboNCAP: Would Your Robot Brake for a Hand? Contact, Recovery and Indirect Risk in Robot Manipulation
-
-- [arXiv 2612.44596](https://arxiv.org/abs/2612.44596) · v1 · [Latest entry](../daily/2026-12-29.md#arxiv-2612.44596)
-- Coverage history: [2026-12-29 (v1, new)](../daily/2026-12-29.md#arxiv-2612.44596)
-
-Separates contact, recovery and indirect physical risk in standardized simulation encounters.
-
 ## Do We Still Need Grasp Detectors? Investigating the Capabilities and Expert Overreliance of Multimodal Foundation Models
 
 - [arXiv 2612.44553](https://arxiv.org/abs/2612.44553) · v1 · [Latest entry](../daily/2026-12-29.md#arxiv-2612.44553)
@@ -234,13 +304,6 @@ Separates parsing temporal object order from visual grounding in manipulation in
 - Coverage history: [2026-12-29 (v1, new)](../daily/2026-12-29.md#arxiv-2612.42731)
 
 Calibrates a source-trained multimodal failure monitor with offline demonstrations and runs pose-adaptive RGB-D recovery.
-
-## Masonry Dojo: Evaluating General-Purpose Large Language Models as Robot Policies for Precision Tasks in Construction
-
-- [arXiv 2612.42551](https://arxiv.org/abs/2612.42551) · v1 · [Latest entry](../daily/2026-12-29.md#arxiv-2612.42551)
-- Coverage history: [2026-12-29 (v1, new)](../daily/2026-12-29.md#arxiv-2612.42551)
-
-Compares general LLM direct policies with demonstration-trained policies in millimeter-scale brick placement.
 
 ## Evaluating LoRA on Visual Spatial Reasoning with Matched, Shuffled, Blank, and Text-Only Inputs
 

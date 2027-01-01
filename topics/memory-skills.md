@@ -2,7 +2,224 @@
 
 [English](memory-skills.md) | [简体中文](memory-skills.zh-CN.md) | [All topics](README.md)
 
-907 unique papers. These are navigation summaries; consult the daily entries for full metrics, caveats, and code status.
+936 unique papers. These are navigation summaries; consult the daily entries for full metrics, caveats, and code status.
+
+## It Takes Two: Learning from Replayed Robot Failures via Proactive and Reactive Takeovers
+
+- [arXiv 2612.51119](https://arxiv.org/abs/2612.51119) · v1 · [Latest entry](../daily/2027-01-01.md#arxiv-2612.51119)
+- Coverage history: [2027-01-01 (v1, new)](../daily/2027-01-01.md#arxiv-2612.51119)
+
+Replays failed rollouts at pre-error and error-onset states to generate proactive prevention and reactive recovery targets, masks replay and defects.
+
+## Generalization Under Imperfect Geometry: An Empirical Study of LLM-Based Robot Coding Agents
+
+- [arXiv 2612.51095](https://arxiv.org/abs/2612.51095) · v1 · [Latest entry](../daily/2027-01-01.md#arxiv-2612.51095)
+- Coverage history: [2027-01-01 (v1, new)](../daily/2027-01-01.md#arxiv-2612.51095)
+
+Tests code-writing agents under missing/bias target coordinates and degraded images, examining incremental visual corrections.
+
+## SuperMem: Omni-Native Super-Hypergraph Memory for LLM Agents
+
+- [arXiv 2612.51000](https://arxiv.org/abs/2612.51000) · v1 · [Latest entry](../daily/2027-01-01.md#arxiv-2612.51000)
+- Coverage history: [2027-01-01 (v1, new)](../daily/2027-01-01.md#arxiv-2612.51000)
+
+Native-media and text units form nested episode hyperedges, with cross-modal recall and non-deleting consolidation.
+
+## Physical RSI Gym: An Evaluation Framework for Physical Recursive-Self-Improvement
+
+- [arXiv 2612.50975](https://arxiv.org/abs/2612.50975) · v1 · [Latest entry](../daily/2027-01-01.md#arxiv-2612.50975)
+- Coverage history: [2027-01-01 (v1, new)](../daily/2027-01-01.md#arxiv-2612.50975)
+
+Unified physical RSI framework integrates native mechanisms into common task evaluation and measures retention, transfer and repeated update instability.
+
+## Old Ideas, New Authors: Agent-Tuned Grasp Programs Rival Learned Models
+
+- [arXiv 2612.50692](https://arxiv.org/abs/2612.50692) · v1 · [Latest entry](../daily/2027-01-01.md#arxiv-2612.50692)
+- Coverage history: [2027-01-01 (v1, new)](../daily/2027-01-01.md#arxiv-2612.50692)
+
+Coding-agent optimization tunes interpretable superquadric geometry-based grasp candidates and ranking without a neural network.
+
+## RoboMME-Tempo: Benchmarking and Mitigating Temporal Shortcuts in Robotic Memory
+
+- [arXiv 2612.50651](https://arxiv.org/abs/2612.50651) · v1 · [Latest entry](../daily/2027-01-01.md#arxiv-2612.50651)
+- Coverage history: [2027-01-01 (v1, new)](../daily/2027-01-01.md#arxiv-2612.50651)
+
+RoboMME-Tempo varies cadence without changing event order; state-graph memory advances from a timestamp-free two-frame visual judge.
+
+## TaskJev: Streaming Execution Monitoring for Hierarchical Robotic Agents
+
+- [arXiv 2612.50648](https://arxiv.org/abs/2612.50648) · v1 · [Latest entry](../daily/2027-01-01.md#arxiv-2612.50648)
+- Coverage history: [2027-01-01 (v1, new)](../daily/2027-01-01.md#arxiv-2612.50648)
+
+Streaming verifier classifies Wait/Success/Failure from visual history using bounded recent attention and recurrent compression of older states.
+
+## What Aggregate Accuracy Hides in Multimodal Agent Memory
+
+- [arXiv 2612.50504](https://arxiv.org/abs/2612.50504) · v1 · [Latest entry](../daily/2027-01-01.md#arxiv-2612.50504)
+- Coverage history: [2027-01-01 (v1, new)](../daily/2027-01-01.md#arxiv-2612.50504)
+
+Matched memory cutoffs, image loads and oracle history interventions separate storage, retrieval and reasoning failures.
+
+## KalmanAgent: Prediction and Update for Autonomous Dynamic Robotic Manipulation
+
+- [arXiv 2612.50234](https://arxiv.org/abs/2612.50234) · v1 · [Latest entry](../daily/2027-01-01.md#arxiv-2612.50234)
+- Coverage history: [2027-01-01 (v1, new)](../daily/2027-01-01.md#arxiv-2612.50234)
+
+Prediction-check-update loop validates forecasts against fresh observation and adapts sampling density to uncertainty in dynamic interception.
+
+## EvoCost: Cost-Effective Agents via Harness Self-Evolution
+
+- [arXiv 2612.50163](https://arxiv.org/abs/2612.50163) · v1 · [Latest entry](../daily/2027-01-01.md#arxiv-2612.50163)
+- Coverage history: [2027-01-01 (v1, new)](../daily/2027-01-01.md#arxiv-2612.50163)
+
+Reconstructs dependency/outcome traces to discover interactions safely skipped or batched, retaining harness edits validated for performance and cost.
+
+## DexTactile-Harness: Visuotactile In-Context Learning for Dexterous Manipulation
+
+- [arXiv 2612.50100](https://arxiv.org/abs/2612.50100) · v1 · [Latest entry](../daily/2027-01-01.md#arxiv-2612.50100)
+- Coverage history: [2027-01-01 (v1, new)](../daily/2027-01-01.md#arxiv-2612.50100)
+
+Extracts stage-specific visuotactile patterns from synchronized demonstrations into a task package used by a frozen multimodal agent.
+
+## Act Fast, Stop Right: Benchmarking Adaptive Action Batching in GUI Agents
+
+- [arXiv 2612.50070](https://arxiv.org/abs/2612.50070) · v1 · [Latest entry](../daily/2027-01-01.md#arxiv-2612.50070)
+- Coverage history: [2027-01-01 (v1, new)](../daily/2027-01-01.md#arxiv-2612.50070)
+
+Paired GUI tasks test when to batch known actions and when to pause for hidden information.
+
+## RoboLesson: Closing the Learning Loop for Robot-Use Agents via Adaptive Curricula
+
+- [arXiv 2612.50057](https://arxiv.org/abs/2612.50057) · v1 · [Latest entry](../daily/2027-01-01.md#arxiv-2612.50057)
+- Coverage history: [2027-01-01 (v1, new)](../daily/2027-01-01.md#arxiv-2612.50057)
+
+Automated loop diagnoses agent weaknesses, creates practice scenes and corrective supervision on demand, then independently re-evaluates updated models.
+
+## ConCap: Constraint- and Capability-Aware Brain-Cerebellum Collaboration for Robotic Manipulation
+
+- [arXiv 2612.50045](https://arxiv.org/abs/2612.50045) · v1 · [Latest entry](../daily/2027-01-01.md#arxiv-2612.50045)
+- Coverage history: [2027-01-01 (v1, new)](../daily/2027-01-01.md#arxiv-2612.50045)
+
+The planner specifies spatial/motion requirements and successor constraints; a learned skill capability model selects compatible skills and updates from exploration while policy weights stay frozen.
+
+## MemoWrist: Spatial Memory for Real-Time Robot Manipulation with a Single Wrist Camera
+
+- [arXiv 2612.49995](https://arxiv.org/abs/2612.49995) · v1 · [Latest entry](../daily/2027-01-01.md#arxiv-2612.49995)
+- Coverage history: [2027-01-01 (v1, new)](../daily/2027-01-01.md#arxiv-2612.49995)
+
+Builds a persistent 3D scene memory from a short wrist scan to complement narrow live wrist views during VLA training and deployment.
+
+## Remember What Matters: On-Demand Memory for Long-Horizon Robotic Manipulation
+
+- [arXiv 2612.49986](https://arxiv.org/abs/2612.49986) · v1 · [Latest entry](../daily/2027-01-01.md#arxiv-2612.49986)
+- Coverage history: [2027-01-01 (v1, new)](../daily/2027-01-01.md#arxiv-2612.49986)
+
+Subtask-indexed memory records progress in language, retrieves historical scene/object observations on demand, and stores planner-selected crops.
+
+## Auto-Adapter: Physics-in-the-Loop Robot Driver Synthesis for Embodied LLM Agents
+
+- [arXiv 2612.49914](https://arxiv.org/abs/2612.49914) · v1 · [Latest entry](../daily/2027-01-01.md#arxiv-2612.49914)
+- Coverage history: [2027-01-01 (v1, new)](../daily/2027-01-01.md#arxiv-2612.49914)
+
+Synthesizes robot APIs from URDF/MJCF, iteratively checking driver code against simulator state and a fixed harness.
+
+## Who Gets to Interrupt? A Measured-Latency Diagnostic Study of Simulated Audio-Visual Manipulation
+
+- [arXiv 2612.49881](https://arxiv.org/abs/2612.49881) · v1 · [Latest entry](../daily/2027-01-01.md#arxiv-2612.49881)
+- Coverage history: [2027-01-01 (v1, new)](../daily/2027-01-01.md#arxiv-2612.49881)
+
+Simulated audio-visual manipulation charges measured synchronous model latency to the old command, comparing native and modular interruption interfaces.
+
+## SingGuard-RSI: A Unified Policy-Adaptive Decision Guardrail with Co-Evolving Harness
+
+- [arXiv 2612.49854](https://arxiv.org/abs/2612.49854) · v1 · [Latest entry](../daily/2027-01-01.md#arxiv-2612.49854)
+- Coverage history: [2027-01-01 (v1, new)](../daily/2027-01-01.md#arxiv-2612.49854)
+
+4B guardrail checks selected policies in parallel; fast harness policy search and slower model fine-tuning co-evolve.
+
+## Read, Act, Check: A Code-Writing Robot Agent with Task Knowledge from Human Demonstrations
+
+- [arXiv 2612.49828](https://arxiv.org/abs/2612.49828) · v1 · [Latest entry](../daily/2027-01-01.md#arxiv-2612.49828)
+- Coverage history: [2027-01-01 (v1, new)](../daily/2027-01-01.md#arxiv-2612.49828)
+
+Read distills human teleoperation into searchable text; Act supplies embodiment knowledge and Check interrupts code based on proprioception.
+
+## Decision instability beyond retrieval metrics in consolidated agent memory
+
+- [arXiv 2612.49782](https://arxiv.org/abs/2612.49782) · v1 · [Latest entry](../daily/2027-01-01.md#arxiv-2612.49782)
+- Coverage history: [2027-01-01 (v1, new)](../daily/2027-01-01.md#arxiv-2612.49782)
+
+Controlled experience consolidation preserves retrieval averages but changes individual decisions through retrieved evidence identity.
+
+## Information-Constrained Memory Evolution for Self-Improving Language Agents
+
+- [arXiv 2612.49604](https://arxiv.org/abs/2612.49604) · v1 · [Latest entry](../daily/2027-01-01.md#arxiv-2612.49604)
+- Coverage history: [2027-01-01 (v1, new)](../daily/2027-01-01.md#arxiv-2612.49604)
+
+Trains a memory editor using bounded-bit feedback on paired before/after bank performance, with frozen actor and retriever.
+
+## RecoverScope: Physical-State Scoped Skill Recovery for Robot-Use Agents
+
+- [arXiv 2612.49571](https://arxiv.org/abs/2612.49571) · v1 · [Latest entry](../daily/2027-01-01.md#arxiv-2612.49571)
+- Coverage history: [2027-01-01 (v1, new)](../daily/2027-01-01.md#arxiv-2612.49571)
+
+Offline paired failure replay selects effective local repair skills and their observable physical-state scopes; frozen online routing invokes a matching repair or default retry without VLM edits.
+
+## Can an Embodied Agent Act Now? AuthActBench: A Diagnostic Benchmark for Authorization-Aware Action under Visual Uncertainty
+
+- [arXiv 2612.49213](https://arxiv.org/abs/2612.49213) · v1 · [Latest entry](../daily/2027-01-01.md#arxiv-2612.49213)
+- Coverage history: [2027-01-01 (v1, new)](../daily/2027-01-01.md#arxiv-2612.49213)
+
+Pairs visually ambiguous object swaps with delegation conditions in a 2×2 diagnostic; first action must be authorized under every plausible identity.
+
+## Neso-Flash: Decoupling Thinking and Acting for Fast Robot-Use Agent
+
+- [arXiv 2612.49170](https://arxiv.org/abs/2612.49170) · v1 · [Latest entry](../daily/2027-01-01.md#arxiv-2612.49170)
+- Coverage history: [2027-01-01 (v1, new)](../daily/2027-01-01.md#arxiv-2612.49170)
+
+One multimodal policy alternates a deliberative Thinker and non-thinking closed-loop Actor; shared-prefix hierarchical RL assigns credit to nested subgoals.
+
+## DuoRUA: Full-Duplex Human-Robot Interaction While Acting
+
+- [arXiv 2612.46803](https://arxiv.org/abs/2612.46803) · v2 · [Latest entry](../daily/2027-01-01.md#arxiv-2612.46803)
+- Coverage history: [2026-12-30 (v1, new)](../daily/2026-12-30.md#arxiv-2612.46803) · [2027-01-01 (v2, revised)](../daily/2027-01-01.md#arxiv-2612.46803)
+
+v2 replaces all results with camera-only runs, correcting four setup errors and adding real examples.
+
+## Emerge-ICL: A Unified Interaction Context for Robot Use Agent System
+
+- [arXiv 2612.22199](https://arxiv.org/abs/2612.22199) · v2 · [Latest entry](../daily/2027-01-01.md#arxiv-2612.22199)
+- Coverage history: [2026-12-15 (v1, new)](../daily/2026-12-15.md#arxiv-2612.22199) · [2027-01-01 (v2, revised)](../daily/2027-01-01.md#arxiv-2612.22199)
+
+v2 corrects reported physical tube-transfer result.
+
+## Compiling Agent Traces into Typed Workflows for Cheaper and Faster Execution of Recurring Tasks
+
+- [arXiv 2611.36322](https://arxiv.org/abs/2611.36322) · v2 · [Latest entry](../daily/2027-01-01.md#arxiv-2611.36322)
+- Coverage history: [2027-01-01 (v2, revised)](../daily/2027-01-01.md#arxiv-2611.36322)
+
+v2 substantially expands typed workflow compilation evaluation with compiled-once alternatives, paraphrases and failure analysis.
+
+## Reflection with Action-Induced Visual Differences for Desktop GUI Agents
+
+- [arXiv 2608.24015](https://arxiv.org/abs/2608.24015) · v2 · [Latest entry](../daily/2027-01-01.md#arxiv-2608.24015)
+- Coverage history: [2027-01-01 (v2, revised)](../daily/2027-01-01.md#arxiv-2608.24015)
+
+v2 expands visual evidence-first reflection with action-region grounding and separated verification, including latency caveats.
+
+## Toward Long-Horizon Embodied Decision-Making with Multimodal Memory Management
+
+- [arXiv 2608.01456](https://arxiv.org/abs/2608.01456) · v2 · [Latest entry](../daily/2027-01-01.md#arxiv-2608.01456)
+- Coverage history: [2027-01-01 (v2, revised)](../daily/2027-01-01.md#arxiv-2608.01456)
+
+v2 substantially enlarges DunphyBench and MeMento, with preference-specific evidence-state memory and controlled repeat training.
+
+## ProReFF: Relative Feature Fields as Probabilistic Guidance for Robotic Search
+
+- [arXiv 2603.08544](https://arxiv.org/abs/2603.08544) · v2 · [Latest entry](../daily/2027-01-01.md#arxiv-2603.08544)
+- Coverage history: [2027-01-01 (v2, revised)](../daily/2027-01-01.md#arxiv-2603.08544)
+
+v2 alters feature-neighborhood formulation and expands object search experiments including Habitat datasets and external success criteria.
 
 ## When a Second Look Helps Tool-Using Agents: Timing and Information in Pre-Execution Checks
 
@@ -255,13 +472,6 @@ MnemBound measures whether retrieved individually valid fragments form a false e
 - Coverage history: [2026-12-30 (v1, new)](../daily/2026-12-30.md#arxiv-2612.46910)
 
 RoboX keeps grounding and action decisions in one VLM with geometric tools, closed-loop planning, procedural skills and handoff-aligned RL segments.
-
-## DuoRUA: Full-Duplex Human-Robot Interaction While Acting
-
-- [arXiv 2612.46803](https://arxiv.org/abs/2612.46803) · v1 · [Latest entry](../daily/2026-12-30.md#arxiv-2612.46803)
-- Coverage history: [2026-12-30 (v1, new)](../daily/2026-12-30.md#arxiv-2612.46803)
-
-DuoRUA versions agenda steps, announces intended actions and listens/responds while moving.
 
 ## Tell Only What You Know: An Empirical Study of How Coding-Agent Harnesses Report Interrupted Tool Calls
 
@@ -1690,13 +1900,6 @@ Decomposes plans into atomic actions, uses analytic primitives or a frozen VLA, 
 - Coverage history: [2026-12-15 (v1, new)](../daily/2026-12-15.md#arxiv-2612.22791)
 
 Tracks posterior uncertainty over robot-use observations and chooses corrective sensing or execution responses.
-
-## Emerge-ICL: A Unified Interaction Context for Robot Use Agent System
-
-- [arXiv 2612.22199](https://arxiv.org/abs/2612.22199) · v1 · [Latest entry](../daily/2026-12-15.md#arxiv-2612.22199)
-- Coverage history: [2026-12-15 (v1, new)](../daily/2026-12-15.md#arxiv-2612.22199)
-
-Retains shared interaction context over VLA proposals, vision and receipts to decide how much to execute or whether to correct.
 
 ## AGenCode: Agents Synthesize Generalizable Low-Level Code Policies for Dexterous Manipulation and Humanoid Control
 

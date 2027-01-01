@@ -2,7 +2,133 @@
 
 [English](world-models.md) | [简体中文](world-models.zh-CN.md) | [所有主题](README.zh-CN.md)
 
-862 篇独立论文。以下为导航摘要；完整数值、实验限制与代码状态见每日归档。
+878 篇独立论文。以下为导航摘要；完整数值、实验限制与代码状态见每日归档。
+
+## DreamOne: Video-Only Dreaming Enables Self-Improving Unified World-Action Models
+
+- [arXiv 2612.51192](https://arxiv.org/abs/2612.51192) · v1 · [最新归档](../daily/2027-01-01.zh-CN.md#arxiv-2612.51192)
+- 收录历史: [2027-01-01 (v1, new)](../daily/2027-01-01.zh-CN.md#arxiv-2612.51192)
+
+用视频理解筛选想象成功的未来视频，对 WAM 做纯视频测试时训练。
+
+## LaFree World Model: Label-Free Pretraining for Action-Conditioned JEPA World Models
+
+- [arXiv 2612.51122](https://arxiv.org/abs/2612.51122) · v1 · [最新归档](../daily/2027-01-01.zh-CN.md#arxiv-2612.51122)
+- 收录历史: [2027-01-01 (v1, new)](../daily/2027-01-01.zh-CN.md#arxiv-2612.51122)
+
+以无标签视频离散逆动力学编码训练 JEPA 动力学，再用少量真实动作标注映射。
+
+## Where Do World Action Models Read Language? Instructions Reach the Action Through Video Tokens
+
+- [arXiv 2612.51037](https://arxiv.org/abs/2612.51037) · v1 · [最新归档](../daily/2027-01-01.zh-CN.md#arxiv-2612.51037)
+- 收录历史: [2027-01-01 (v1, new)](../daily/2027-01-01.zh-CN.md#arxiv-2612.51037)
+
+以因果注意力屏蔽及状态置换定位语言经视频表征影响 WAM 动作生成的路径。
+
+## Reversed Action Effects in Driving World Models
+
+- [arXiv 2612.50937](https://arxiv.org/abs/2612.50937) · v1 · [最新归档](../daily/2027-01-01.zh-CN.md#arxiv-2612.50937)
+- 收录历史: [2027-01-01 (v1, new)](../daily/2027-01-01.zh-CN.md#arxiv-2612.50937)
+
+证明驾驶观测日志可混淆动作效应，联合可见运动与随机动作有助于识别因果符号。
+
+## L$^2$WAM: Looped Latent World Action Models with Warm-Start Replanning for Manipulation
+
+- [arXiv 2612.50474](https://arxiv.org/abs/2612.50474) · v1 · [最新归档](../daily/2027-01-01.zh-CN.md#arxiv-2612.50474)
+- 收录历史: [2027-01-01 (v1, new)](../daily/2027-01-01.zh-CN.md#arxiv-2612.50474)
+
+紧凑循环潜空间 WAM 将未执行 chunk 进行状态对齐后热启动 flow 积分，并重新预测视觉。
+
+## KineBridge-WAM: Bridging 3D Scene Geometry with Robot Actions via Kinematic 3D Velocity for Occlusion-Robust World Action Models
+
+- [arXiv 2612.49933](https://arxiv.org/abs/2612.49933) · v1 · [最新归档](../daily/2027-01-01.zh-CN.md#arxiv-2612.49933)
+- 收录历史: [2027-01-01 (v1, new)](../daily/2027-01-01.zh-CN.md#arxiv-2612.49933)
+
+运动学速度监督通过可学习查询和块稀疏注意力连接深度/视频与动作分支。
+
+## From Actions to Consequences: Consequence-Grounded Action Latents with Test-Time Alignment for Robot Policies
+
+- [arXiv 2612.49918](https://arxiv.org/abs/2612.49918) · v1 · [最新归档](../daily/2027-01-01.zh-CN.md#arxiv-2612.49918)
+- 收录历史: [2027-01-01 (v1, new)](../daily/2027-01-01.zh-CN.md#arxiv-2612.49918)
+
+用实际末端运动和夹爪状态约束动作潜空间；小型反馈适配器在线对齐后果，不修改原策略。
+
+## One Objective Is Not Enough: Benchmarking Complementary Learning Objectives for Robust World Models
+
+- [arXiv 2612.49893](https://arxiv.org/abs/2612.49893) · v1 · [最新归档](../daily/2027-01-01.zh-CN.md#arxiv-2612.49893)
+- 收录历史: [2027-01-01 (v1, new)](../daily/2027-01-01.zh-CN.md#arxiv-2612.49893)
+
+通过诊断配对与交互对比，将世界模型特征中的干扰变化与有意义状态变化区分。
+
+## FR-Score: The Context-Dependent Decision Value of Prediction-Error Interactions in Visual World-Model Planning
+
+- [arXiv 2612.49636](https://arxiv.org/abs/2612.49636) · v1 · [最新归档](../daily/2027-01-01.zh-CN.md#arxiv-2612.49636)
+- 收录历史: [2027-01-01 (v1, new)](../daily/2027-01-01.zh-CN.md#arxiv-2612.49636)
+
+固定接收者的评分干预隔离视觉世界模型规划中菜单共享与候选相对预测误差的交互。
+
+## ASTER: Interaction Pretraining for Video World Simulator
+
+- [arXiv 2612.49319](https://arxiv.org/abs/2612.49319) · v1 · [最新归档](../daily/2027-01-01.zh-CN.md#arxiv-2612.49319)
+- 收录历史: [2027-01-01 (v1, new)](../daily/2027-01-01.zh-CN.md#arxiv-2612.49319)
+
+以驱动物体点级三维运动与相机几何作为机器人、人类、仿真交互视频统一条件。
+
+## OpenLAM: A Latent Action Foundation Model for World Modeling and Robot Control
+
+- [arXiv 2612.49308](https://arxiv.org/abs/2612.49308) · v1 · [最新归档](../daily/2027-01-01.zh-CN.md#arxiv-2612.49308)
+- 收录历史: [2027-01-01 (v1, new)](../daily/2027-01-01.zh-CN.md#arxiv-2612.49308)
+
+从跨本体无标签图像对预训练连续潜动作编解码器，再以冻结潜动作监督世界模型和策略。
+
+## Frozen Reflexes and Episodic Subgoals: Zero-Shot Hierarchical Control with a Compact JEPA
+
+- [arXiv 2612.49238](https://arxiv.org/abs/2612.49238) · v1 · [最新归档](../daily/2027-01-01.zh-CN.md#arxiv-2612.49238)
+- 收录历史: [2027-01-01 (v1, new)](../daily/2027-01-01.zh-CN.md#arxiv-2612.49238)
+
+将冻结学习的自我中心反射规则与回合子目标图、紧凑 JEPA 编码器分离。
+
+## Intuit-WAM: A World Action Model with Intuition as the First Step of Imagination
+
+- [arXiv 2612.39582](https://arxiv.org/abs/2612.39582) · v2 · [最新归档](../daily/2027-01-01.zh-CN.md#arxiv-2612.39582)
+- 收录历史: [2027-01-01 (v2, revised)](../daily/2027-01-01.zh-CN.md#arxiv-2612.39582)
+
+v2 扩展全文、扰动评测、超参敏感性及实现；直觉为接触相对记忆生成的首去噪步。
+
+## MV-JEPA: A World Model for Planning across Observation Conditions
+
+- [arXiv 2612.39254](https://arxiv.org/abs/2612.39254) · v2 · [最新归档](../daily/2027-01-01.zh-CN.md#arxiv-2612.39254)
+- 收录历史: [2026-12-24 (v1, new)](../daily/2026-12-24.zh-CN.md#arxiv-2612.39254) · [2027-01-01 (v2, revised)](../daily/2027-01-01.zh-CN.md#arxiv-2612.39254)
+
+v2 明确匹配跨视角控制及仿真限制，扩充训练规划协议。
+
+## PianoDream: Sample-Efficient Dexterous Piano Playing through Differentiable World Models
+
+- [arXiv 2612.28310](https://arxiv.org/abs/2612.28310) · v3 · [最新归档](../daily/2027-01-01.zh-CN.md#arxiv-2612.28310)
+- 收录历史: [2026-12-18 (v1, new)](../daily/2026-12-18.zh-CN.md#arxiv-2612.28310) · [2026-12-23 (v2, revised)](../daily/2026-12-23.zh-CN.md#arxiv-2612.28310) · [2027-01-01 (v3, revised)](../daily/2027-01-01.zh-CN.md#arxiv-2612.28310)
+
+v3 为仿真灵巧手演奏增加自动指法及纯音符条件分析。
+
+## DLAM: Distributional Latent Actions with Temporal Constraints
+
+- [arXiv 2607.27138](https://arxiv.org/abs/2607.27138) · v2 · [最新归档](../daily/2027-01-01.zh-CN.md#arxiv-2607.27138)
+- 收录历史: [2027-01-01 (v2, revised)](../daily/2027-01-01.zh-CN.md#arxiv-2607.27138)
+
+v2 强调潜动作组合中学习方差与相关性，加入匹配 tokenizer 组件测试。
+
+## RepWAM: World Action Modeling with Representation Visual-Action Tokenizers
+
+- [arXiv 2606.13674](https://arxiv.org/abs/2606.13674) · v3 · [最新归档](../daily/2027-01-01.zh-CN.md#arxiv-2606.13674)
+- 收录历史: [2027-01-01 (v3, revised)](../daily/2027-01-01.zh-CN.md#arxiv-2606.13674)
+
+v3 增加匹配 tokenizer 与语义对齐对照，明确机器人动作适配预算。
+
+## WorldModelLens: From Attention to Rollouts, a Framework for World Model Interpretability
+
+- [arXiv 2606.09936](https://arxiv.org/abs/2606.09936) · v2 · [最新归档](../daily/2027-01-01.zh-CN.md#arxiv-2606.09936)
+- 收录历史: [2027-01-01 (v2, revised)](../daily/2027-01-01.zh-CN.md#arxiv-2606.09936)
+
+v2 将时间索引的干预重放以及 DreamerV3、I-JEPA 研究加入统一可解释工具。
 
 ## Dual-Sim: Interlocked Physical-Generative World Simulator for Robotic Manipulation
 
@@ -634,13 +760,6 @@ v4 增加分离可供性流消融、数据规模控制及预测世界后训练�
 
 研究 JEPA 防坍塌正则化，以紧凑动作监督、历史与夹爪读出适配编码器。
 
-## MV-JEPA: A World Model for Planning across Observation Conditions
-
-- [arXiv 2612.39254](https://arxiv.org/abs/2612.39254) · v1 · [最新归档](../daily/2026-12-24.zh-CN.md#arxiv-2612.39254)
-- 收录历史: [2026-12-24 (v1, new)](../daily/2026-12-24.zh-CN.md#arxiv-2612.39254)
-
-动作条件潜空间预测匹配所有同步视角，以跨观测条件对齐动态。
-
 ## DreamTamer: From Lucky Samples to Reliable Futures in Action Conditioned World Models
 
 - [arXiv 2612.39173](https://arxiv.org/abs/2612.39173) · v1 · [最新归档](../daily/2026-12-24.zh-CN.md#arxiv-2612.39173)
@@ -808,13 +927,6 @@ v2 区分搜索预算缩减与静态上下文复用，扩展规划效率分析�
 - 收录历史: [2026-12-23 (v1, new)](../daily/2026-12-23.zh-CN.md#arxiv-2612.35592)
 
 微调 Omni 进行多视角动作条件预测，利用真实视频与场景编辑构建任务池，并以 VLM 奖励和 PPO 优化 VLA。
-
-## PianoDream: Sample-Efficient Dexterous Piano Playing through Differentiable World Models
-
-- [arXiv 2612.28310](https://arxiv.org/abs/2612.28310) · v2 · [最新归档](../daily/2026-12-23.zh-CN.md#arxiv-2612.28310)
-- 收录历史: [2026-12-18 (v1, new)](../daily/2026-12-18.zh-CN.md#arxiv-2612.28310) · [2026-12-23 (v2, revised)](../daily/2026-12-23.zh-CN.md#arxiv-2612.28310)
-
-v2 扩充有限视野策略梯度误差分析与单曲、多曲钢琴任务比较。
 
 ## UniWorld: Stateful Depth-Conditioned Rendering and Synchronized Continuation for Visual World Models
 

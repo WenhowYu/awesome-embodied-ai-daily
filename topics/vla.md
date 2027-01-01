@@ -2,7 +2,84 @@
 
 [English](vla.md) | [简体中文](vla.zh-CN.md) | [All topics](README.md)
 
-675 unique papers. These are navigation summaries; consult the daily entries for full metrics, caveats, and code status.
+685 unique papers. These are navigation summaries; consult the daily entries for full metrics, caveats, and code status.
+
+## The Weight of Intelligence: How Many Experts Does a Robot Need?
+
+- [arXiv 2612.51082](https://arxiv.org/abs/2612.51082) · v1 · [Latest entry](../daily/2027-01-01.md#arxiv-2612.51082)
+- Coverage history: [2027-01-01 (v1, new)](../daily/2027-01-01.md#arxiv-2612.51082)
+
+Prunes rare MoE experts using robot execution activation traces without additional training.
+
+## LFO-BTG: A Symbolic Connection Approach for Decoupling Probabilistic VLM Planning and Execution via First-Principles Skills and Typed Behavior Trees
+
+- [arXiv 2612.50728](https://arxiv.org/abs/2612.50728) · v1 · [Latest entry](../daily/2027-01-01.md#arxiv-2612.50728)
+- Coverage history: [2027-01-01 (v1, new)](../daily/2027-01-01.md#arxiv-2612.50728)
+
+Single VLM generates typed behavior graphs executed deterministically with principled grasp/contact skills; visual debugging updates operands.
+
+## StateKV: Visibility-Aware KV Cache Management for Vision-Language-Action Policies
+
+- [arXiv 2612.50662](https://arxiv.org/abs/2612.50662) · v1 · [Latest entry](../daily/2027-01-01.md#arxiv-2612.50662)
+- Coverage history: [2027-01-01 (v1, new)](../daily/2027-01-01.md#arxiv-2612.50662)
+
+Visibility-aware KV manager stores pre-occlusion patches spatially and arm events separately, using action loss to train lightweight read adapters.
+
+## Serving π0.5 on One Intel Arc Pro B70: Accuracy, Latency and Moving Scenes
+
+- [arXiv 2612.50598](https://arxiv.org/abs/2612.50598) · v1 · [Latest entry](../daily/2027-01-01.md#arxiv-2612.50598)
+- Coverage history: [2027-01-01 (v1, new)](../daily/2027-01-01.md#arxiv-2612.50598)
+
+SYCL inference engine combines graph replay, fusion and mixed quantization for π0.5 on Intel Arc Pro B70; checks moving-scene effects.
+
+## SnakeVLA: A Vision-Language-Action Model for Snake Robots
+
+- [arXiv 2612.50583](https://arxiv.org/abs/2612.50583) · v1 · [Latest entry](../daily/2027-01-01.md#arxiv-2612.50583)
+- Coverage history: [2027-01-01 (v1, new)](../daily/2027-01-01.md#arxiv-2612.50583)
+
+Snake-head VLM estimates target in whole-body coordinates; single learned whole-body controller compensates camera swing.
+
+## FlowTether: Online Policy Distillation for Flow-Matching Vision-Language-Action Models under Nested Drift
+
+- [arXiv 2612.50536](https://arxiv.org/abs/2612.50536) · v1 · [Latest entry](../daily/2027-01-01.md#arxiv-2612.50536)
+- Coverage history: [2027-01-01 (v1, new)](../daily/2027-01-01.md#arxiv-2612.50536)
+
+Distills flow velocities within Euler steps and shared-noise full trajectories, with decayed teacher intervention and causal timeout-tail removal.
+
+## ARMS: Alarm-triggered Routing with Matched Supervision for Frozen Vision-Language-Action Policies
+
+- [arXiv 2612.50263](https://arxiv.org/abs/2612.50263) · v1 · [Latest entry](../daily/2027-01-01.md#arxiv-2612.50263)
+- Coverage history: [2027-01-01 (v1, new)](../daily/2027-01-01.md#arxiv-2612.50263)
+
+Triggers bounded VLM recovery, then learns retain/switch routing from repeated continuations forked at the identical post-recovery state.
+
+## StickRUA: From Mind to Humanoid Motion with Stick Figures
+
+- [arXiv 2612.50021](https://arxiv.org/abs/2612.50021) · v1 · [Latest entry](../daily/2027-01-01.md#arxiv-2612.50021)
+- Coverage history: [2027-01-01 (v1, new)](../daily/2027-01-01.md#arxiv-2612.50021)
+
+System 2 writes six synchronized stick-figure trajectories, while System 0 tracks them in whole-body control with adaptive feedback.
+
+## A Budget-Adaptive Deployment Framework for On-Device Vision-Language-Action Models with Mixed Precision
+
+- [arXiv 2612.49644](https://arxiv.org/abs/2612.49644) · v1 · [Latest entry](../daily/2027-01-01.md#arxiv-2612.49644)
+- Coverage history: [2027-01-01 (v1, new)](../daily/2027-01-01.md#arxiv-2612.49644)
+
+Allocates mixed precision by the contribution of layers to actual action error, paired with budget-consistent on-device runtime.
+
+## Ora: Real-Time, Long-Context Robot Intelligence
+
+- [arXiv 2612.49210](https://arxiv.org/abs/2612.49210) · v1 · [Latest entry](../daily/2027-01-01.md#arxiv-2612.49210)
+- Coverage history: [2027-01-01 (v1, new)](../daily/2027-01-01.md#arxiv-2612.49210)
+
+The 9B ROMA interleaves text reasoning with discrete FSQ robot-action tokens in one autoregressive vocabulary, deciding whether to act or reason at 6 Hz.
+
+## PiVLA: Physical-Interaction-aware Vision-Language-Action Policy for Force-Sensitive Manipulation
+
+- [arXiv 2612.49205](https://arxiv.org/abs/2612.49205) · v1 · [Latest entry](../daily/2027-01-01.md#arxiv-2612.49205)
+- Coverage history: [2027-01-01 (v1, new)](../daily/2027-01-01.md#arxiv-2612.49205)
+
+Physical-interaction tokens fuse vision, language and contact; safe demonstration distributions and recurrent prototypes supervise a flow-matching action expert.
 
 ## AnthroVLA: Towards Human-Like Whole-Body Intelligence
 
@@ -4203,13 +4280,6 @@ RobotAgentBench evaluates task discovery, context reasoning, manipulation, recov
 - Coverage history: [2026-10-27 (v1, new)](../daily/2026-10-27.md#arxiv-2610.34519)
 
 A training-free token allocator recomputes a fixed budget, reuses low-drift young KV caches and prunes invalid leftovers; drift thresholds are calibrated per backbone. Two OpenVLA-family backbones, simulation success tests and replay-stream hardware timings; no real-robot closed-loop test. Thresholds are empirically tuned; selected SimplerEnv tasks exclude floor-level full-recompute performance. The 48% headline reduction is prefill, not total control latency.
-
-## Scaling Dexterous Manipulation via Action Representation Pretraining
-
-- [arXiv 2610.34453](https://arxiv.org/abs/2610.34453) · v1 · [Latest entry](../daily/2026-10-27.md#arxiv-2610.34453)
-- Coverage history: [2026-10-27 (v1, new)](../daily/2026-10-27.md#arxiv-2610.34453)
-
-ARPG pretrains action representations against visual features on human manipulation data, freezes the encoder, and trains a 130M generative backbone plus decoder in that representation space. DexJoCo baselines are taken from its original paper; real evaluation has three tasks and 30 trials each. Same robot demos do not imply matched optimization: π0.5 uses 25k-step mixed LoRA, while ARPG has separate encoder/decoder training and up to 120k downstream steps. Hours sum clip durations, potentially counting overlaps; open-world semantics and gripper transfer remain untested.
 
 ## RynnVLA-Latent: Scaling Robotic Manipulation Foundation Models with 3D-Grounded Latent Actions
 

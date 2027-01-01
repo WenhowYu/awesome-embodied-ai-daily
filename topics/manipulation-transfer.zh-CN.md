@@ -2,7 +2,119 @@
 
 [English](manipulation-transfer.md) | [简体中文](manipulation-transfer.zh-CN.md) | [所有主题](README.zh-CN.md)
 
-926 篇独立论文。以下为导航摘要；完整数值、实验限制与代码状态见每日归档。
+941 篇独立论文。以下为导航摘要；完整数值、实验限制与代码状态见每日归档。
+
+## TANDEM: An MLLM-Guided Policy for Tactile-Informed Manipulation Beyond Demonstrations
+
+- [arXiv 2612.51071](https://arxiv.org/abs/2612.51071) · v1 · [最新归档](../daily/2027-01-01.zh-CN.md#arxiv-2612.51071)
+- 收录历史: [2027-01-01 (v1, new)](../daily/2027-01-01.zh-CN.md#arxiv-2612.51071)
+
+融合 MLLM 末端目标与学习技能，根据触觉反馈联合预测动作及接触变化。
+
+## CarryMPC: CBF-Based Nonlinear MPC for Cooperative Humanoid Loco-Manipulation
+
+- [arXiv 2612.51062](https://arxiv.org/abs/2612.51062) · v1 · [最新归档](../daily/2027-01-01.zh-CN.md#arxiv-2612.51062)
+- 收录历史: [2027-01-01 (v1, new)](../daily/2027-01-01.zh-CN.md#arxiv-2612.51062)
+
+集中式 NMPC 用刚性抓取运动学及 CBF 约束协调人形搬运共享负载，由局部 RL 跟踪器执行。
+
+## AutoStriking: Agile and Autonomous Robot Tennis with Onboard Perception
+
+- [arXiv 2612.50881](https://arxiv.org/abs/2612.50881) · v1 · [最新归档](../daily/2027-01-01.zh-CN.md#arxiv-2612.50881)
+- 收录历史: [2027-01-01 (v1, new)](../daily/2027-01-01.zh-CN.md#arxiv-2612.50881)
+
+轨迹预测监督与全身 RL 联合训练，从机载检测历史学习连续网球回球。
+
+## Where to Touch to Grasp a Partially Occluded Part: Touching Where the Grasp Success Probability Rises Most
+
+- [arXiv 2612.50477](https://arxiv.org/abs/2612.50477) · v1 · [最新归档](../daily/2027-01-01.zh-CN.md#arxiv-2612.50477)
+- 收录历史: [2027-01-01 (v1, new)](../daily/2027-01-01.zh-CN.md#arxiv-2612.50477)
+
+对符合初始图像的候选形状按预期抓取成功选择触探位置，而非通用不确定性。
+
+## DUO: Doubling Dexterity with Double the DoFs
+
+- [arXiv 2612.50302](https://arxiv.org/abs/2612.50302) · v1 · [最新归档](../daily/2027-01-01.zh-CN.md#arxiv-2612.50302)
+- 收录历史: [2027-01-01 (v1, new)](../daily/2027-01-01.zh-CN.md#arxiv-2612.50302)
+
+在 UMI 夹宽上增加剪切自由度，用两执行器实现手内重新定向，采集同步力、角度、视频。
+
+## EchoLoco: Adapting Kinematic Motion Planners to Pre-Trained Humanoid Whole-Body Controllers
+
+- [arXiv 2612.50194](https://arxiv.org/abs/2612.50194) · v1 · [最新归档](../daily/2027-01-01.zh-CN.md#arxiv-2612.50194)
+- 收录历史: [2027-01-01 (v1, new)](../daily/2027-01-01.zh-CN.md#arxiv-2612.50194)
+
+冻结运动学规划器和全身跟踪器；学习执行模型估计实际平面运动并训练命令修正。
+
+## OccluAfford: Structure-Aware Affordance Learning for Deformable Object Manipulation under Self-Occlusion
+
+- [arXiv 2612.50029](https://arxiv.org/abs/2612.50029) · v1 · [最新归档](../daily/2027-01-01.zh-CN.md#arxiv-2612.50029)
+- 收录历史: [2027-01-01 (v1, new)](../daily/2027-01-01.zh-CN.md#arxiv-2612.50029)
+
+将多视角结构可供性蒸馏进单视角特征，并以动作条件结果优化候选抓点。
+
+## DOTS: Demonstration-Guided Humanoid Obstacle Course Traversal from Single-Obstacle Motions
+
+- [arXiv 2612.49972](https://arxiv.org/abs/2612.49972) · v1 · [最新归档](../daily/2027-01-01.zh-CN.md#arxiv-2612.49972)
+- 收录历史: [2027-01-01 (v1, new)](../daily/2027-01-01.zh-CN.md#arxiv-2612.49972)
+
+以五段单独人体动作指导探索和风格，通过 off-policy RL 学习过渡及适应而非固定轨迹跟踪。
+
+## InsertHarness: Active Contact Sensing and Seating Verification for Peg-in-Hole Assembly with a Frozen Robot-Use Agent
+
+- [arXiv 2612.49932](https://arxiv.org/abs/2612.49932) · v1 · [最新归档](../daily/2027-01-01.zh-CN.md#arxiv-2612.49932)
+- 收录历史: [2027-01-01 (v1, new)](../daily/2027-01-01.zh-CN.md#arxiv-2612.49932)
+
+冻结 VLM 通过保留阶段信息的力探测及独立到位验证区分插入卡住与完成。
+
+## DexGenTransfer: Cross-Embodiment Dexterous Grasp Generation with Training-Free Interaction Adaptation
+
+- [arXiv 2612.49752](https://arxiv.org/abs/2612.49752) · v1 · [最新归档](../daily/2027-01-01.zh-CN.md#arxiv-2612.49752)
+- 收录历史: [2027-01-01 (v1, new)](../daily/2027-01-01.zh-CN.md#arxiv-2612.49752)
+
+扩散 CVAE 生成标准 MANO 抓取，再通过无训练地标与接触适配迁移至目标手。
+
+## DexFacet: Capability-Factored Learning for Long-Horizon Bimanual Dexterous Manipulation
+
+- [arXiv 2612.49599](https://arxiv.org/abs/2612.49599) · v1 · [最新归档](../daily/2027-01-01.zh-CN.md#arxiv-2612.49599)
+- 收录历史: [2027-01-01 (v1, new)](../daily/2027-01-01.zh-CN.md#arxiv-2612.49599)
+
+将双臂操作分解为代理阶段目标、模仿学习的双臂协调与局部手内 RL。
+
+## tenkai: Throughput-Oriented Batched Sampling-Based Motion Planning on GPUs
+
+- [arXiv 2612.49310](https://arxiv.org/abs/2612.49310) · v1 · [最新归档](../daily/2027-01-01.zh-CN.md#arxiv-2612.49310)
+- 收录历史: [2027-01-01 (v1, new)](../daily/2027-01-01.zh-CN.md#arxiv-2612.49310)
+
+批量 GPU RRT-Connect 编译机器人专用内核，将规划查询分配给 warp，服务大规模数据与评测。
+
+## Self-Stiffening Continuum Robots through Environmental Contact using Contact-Implicit Trajectory Optimization with Elastostatic Models
+
+- [arXiv 2612.49235](https://arxiv.org/abs/2612.49235) · v1 · [最新归档](../daily/2027-01-01.zh-CN.md#arxiv-2612.49235)
+- 收录历史: [2027-01-01 (v1, new)](../daily/2027-01-01.zh-CN.md#arxiv-2612.49235)
+
+接触隐式轨迹优化利用环境支撑提高柔顺连续体机械臂刚度，无需额外硬件。
+
+## Scaling Dexterous Manipulation via Action Representation Pretraining
+
+- [arXiv 2610.34453](https://arxiv.org/abs/2610.34453) · v2 · [最新归档](../daily/2027-01-01.zh-CN.md#arxiv-2610.34453)
+- 收录历史: [2026-10-27 (v1, new)](../daily/2026-10-27.zh-CN.md#arxiv-2610.34453) · [2027-01-01 (v2, revised)](../daily/2027-01-01.zh-CN.md#arxiv-2610.34453)
+
+v2 扩充动作表征扩展性分析、匹配生成空间测试及部署效率。
+
+## Ruka-v2: Tendon Driven Open-Source Dexterous Hand with Wrist and Abduction for Robot Learning
+
+- [arXiv 2603.26660](https://arxiv.org/abs/2603.26660) · v3 · [最新归档](../daily/2027-01-01.zh-CN.md#arxiv-2603.26660)
+- 收录历史: [2027-01-01 (v3, revised)](../daily/2027-01-01.zh-CN.md#arxiv-2603.26660)
+
+v3 更正 Ruka-v2 遥操作对比并说明跨任务聚合。
+
+## A3D: Adaptive Affordance Assembly with Dual-Arm Manipulation
+
+- [arXiv 2601.11076](https://arxiv.org/abs/2601.11076) · v2 · [最新归档](../daily/2027-01-01.zh-CN.md#arxiv-2601.11076)
+- 收录历史: [2027-01-01 (v2, revised)](../daily/2027-01-01.zh-CN.md#arxiv-2601.11076)
+
+v2 更正家具装配任务成功率的聚合方法。
 
 ## Beyond Raw Simulation FPS: Durable Multi-Solver Physics-State Production on Multi-GPU Nodes
 
@@ -5771,13 +5883,6 @@ ZAP以成功轨迹SFT和仿真GRPO训练27B VLM使用统一感知/位姿控制�
 - 收录历史: [2026-10-27 (v1, new)](../daily/2026-10-27.zh-CN.md#arxiv-2610.34527)
 
 PhysLadder定义16项仿真/真机匹配接触任务，递进考察接触几何、持续力调节、以及接触重配置与力调节协同。 单模型、每任务极少样本；一致性不等于普适仿真到真机排序有效。仿真接触/材料参数并非实测物理值，模型调用数受不同动作接口影响，不可直接比较。
-
-## Scaling Dexterous Manipulation via Action Representation Pretraining
-
-- [arXiv 2610.34453](https://arxiv.org/abs/2610.34453) · v1 · [最新归档](../daily/2026-10-27.zh-CN.md#arxiv-2610.34453)
-- 收录历史: [2026-10-27 (v1, new)](../daily/2026-10-27.zh-CN.md#arxiv-2610.34453)
-
-ARPG以人类操作数据让动作表示对齐视觉特征，冻结编码器，再在该空间训练130M生成骨干与解码器。 DexJoCo基线沿用原论文；真机仅3项任务、每项30次。同机器人示范不等于等优化预算：π0.5为25k步混合LoRA，ARPG另训编码器/解码器且下游最多120k步。小时数累计片段长度，可能计入重叠；开放语义与夹爪迁移未验证。
 
 ## ThinkLocoManip: A Whole-Body Control Agentic Harness for Legged Loco-Manipulation
 

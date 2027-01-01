@@ -2,7 +2,133 @@
 
 [English](world-models.md) | [简体中文](world-models.zh-CN.md) | [All topics](README.md)
 
-862 unique papers. These are navigation summaries; consult the daily entries for full metrics, caveats, and code status.
+878 unique papers. These are navigation summaries; consult the daily entries for full metrics, caveats, and code status.
+
+## DreamOne: Video-Only Dreaming Enables Self-Improving Unified World-Action Models
+
+- [arXiv 2612.51192](https://arxiv.org/abs/2612.51192) · v1 · [Latest entry](../daily/2027-01-01.md#arxiv-2612.51192)
+- Coverage history: [2027-01-01 (v1, new)](../daily/2027-01-01.md#arxiv-2612.51192)
+
+Selects successful imagined video futures with video understanding and adapts WAM at test time using video-only training.
+
+## LaFree World Model: Label-Free Pretraining for Action-Conditioned JEPA World Models
+
+- [arXiv 2612.51122](https://arxiv.org/abs/2612.51122) · v1 · [Latest entry](../daily/2027-01-01.md#arxiv-2612.51122)
+- Coverage history: [2027-01-01 (v1, new)](../daily/2027-01-01.md#arxiv-2612.51122)
+
+Learns JEPA dynamics via discrete inverse-dynamics labels from unlabeled video, then maps real action annotations from a small subset.
+
+## Where Do World Action Models Read Language? Instructions Reach the Action Through Video Tokens
+
+- [arXiv 2612.51037](https://arxiv.org/abs/2612.51037) · v1 · [Latest entry](../daily/2027-01-01.md#arxiv-2612.51037)
+- Coverage history: [2027-01-01 (v1, new)](../daily/2027-01-01.md#arxiv-2612.51037)
+
+Causal attention masking and state interchange localize language influence through video representations into WAM action generation.
+
+## Reversed Action Effects in Driving World Models
+
+- [arXiv 2612.50937](https://arxiv.org/abs/2612.50937) · v1 · [Latest entry](../daily/2027-01-01.md#arxiv-2612.50937)
+- Coverage history: [2027-01-01 (v1, new)](../daily/2027-01-01.md#arxiv-2612.50937)
+
+Shows observational driving logs can confound action effects; joint visible motion and randomized actions help identify causal sign.
+
+## L$^2$WAM: Looped Latent World Action Models with Warm-Start Replanning for Manipulation
+
+- [arXiv 2612.50474](https://arxiv.org/abs/2612.50474) · v1 · [Latest entry](../daily/2027-01-01.md#arxiv-2612.50474)
+- Coverage history: [2027-01-01 (v1, new)](../daily/2027-01-01.md#arxiv-2612.50474)
+
+Compact looped latent WAM carries unexecuted chunk into state-aligned warm-start flow integration with fresh visual prediction.
+
+## KineBridge-WAM: Bridging 3D Scene Geometry with Robot Actions via Kinematic 3D Velocity for Occlusion-Robust World Action Models
+
+- [arXiv 2612.49933](https://arxiv.org/abs/2612.49933) · v1 · [Latest entry](../daily/2027-01-01.md#arxiv-2612.49933)
+- Coverage history: [2027-01-01 (v1, new)](../daily/2027-01-01.md#arxiv-2612.49933)
+
+Kinematic velocity supervision bridges depth/video and action streams through learned queries and block-sparse attention.
+
+## From Actions to Consequences: Consequence-Grounded Action Latents with Test-Time Alignment for Robot Policies
+
+- [arXiv 2612.49918](https://arxiv.org/abs/2612.49918) · v1 · [Latest entry](../daily/2027-01-01.md#arxiv-2612.49918)
+- Coverage history: [2027-01-01 (v1, new)](../daily/2027-01-01.md#arxiv-2612.49918)
+
+Grounds policy action latents in realized EE motion and gripper state; a small feedback adapter aligns consequences online without changing the policy.
+
+## One Objective Is Not Enough: Benchmarking Complementary Learning Objectives for Robust World Models
+
+- [arXiv 2612.49893](https://arxiv.org/abs/2612.49893) · v1 · [Latest entry](../daily/2027-01-01.md#arxiv-2612.49893)
+- Coverage history: [2027-01-01 (v1, new)](../daily/2027-01-01.md#arxiv-2612.49893)
+
+Diagnostic pairing and interaction contrast separate nuisance changes from meaningful scene state changes in learned world-model features.
+
+## FR-Score: The Context-Dependent Decision Value of Prediction-Error Interactions in Visual World-Model Planning
+
+- [arXiv 2612.49636](https://arxiv.org/abs/2612.49636) · v1 · [Latest entry](../daily/2027-01-01.md#arxiv-2612.49636)
+- Coverage history: [2027-01-01 (v1, new)](../daily/2027-01-01.md#arxiv-2612.49636)
+
+Fixed-recipient score interventions isolate interaction of shared versus candidate-relative prediction errors in visual WM planning.
+
+## ASTER: Interaction Pretraining for Video World Simulator
+
+- [arXiv 2612.49319](https://arxiv.org/abs/2612.49319) · v1 · [Latest entry](../daily/2027-01-01.md#arxiv-2612.49319)
+- Coverage history: [2027-01-01 (v1, new)](../daily/2027-01-01.md#arxiv-2612.49319)
+
+Uses point-level 3D mover motion plus camera geometry as common conditioning across robot, human and simulation interaction videos.
+
+## OpenLAM: A Latent Action Foundation Model for World Modeling and Robot Control
+
+- [arXiv 2612.49308](https://arxiv.org/abs/2612.49308) · v1 · [Latest entry](../daily/2027-01-01.md#arxiv-2612.49308)
+- Coverage history: [2027-01-01 (v1, new)](../daily/2027-01-01.md#arxiv-2612.49308)
+
+Pretrains a continuous latent action encoder/decoder across embodiments from unlabeled image pairs, then uses frozen latent motion supervision for WMs and policies.
+
+## Frozen Reflexes and Episodic Subgoals: Zero-Shot Hierarchical Control with a Compact JEPA
+
+- [arXiv 2612.49238](https://arxiv.org/abs/2612.49238) · v1 · [Latest entry](../daily/2027-01-01.md#arxiv-2612.49238)
+- Coverage history: [2027-01-01 (v1, new)](../daily/2027-01-01.md#arxiv-2612.49238)
+
+Separates frozen learned egocentric reflex rules from episodic subgoal graph and compact JEPA encoder.
+
+## Intuit-WAM: A World Action Model with Intuition as the First Step of Imagination
+
+- [arXiv 2612.39582](https://arxiv.org/abs/2612.39582) · v2 · [Latest entry](../daily/2027-01-01.md#arxiv-2612.39582)
+- Coverage history: [2027-01-01 (v2, revised)](../daily/2027-01-01.md#arxiv-2612.39582)
+
+v2 expands full paper, perturbation evaluation, hyperparameter sensitivity and implementation; intuition is the first denoising step with contact-relative memory.
+
+## MV-JEPA: A World Model for Planning across Observation Conditions
+
+- [arXiv 2612.39254](https://arxiv.org/abs/2612.39254) · v2 · [Latest entry](../daily/2027-01-01.md#arxiv-2612.39254)
+- Coverage history: [2026-12-24 (v1, new)](../daily/2026-12-24.md#arxiv-2612.39254) · [2027-01-01 (v2, revised)](../daily/2027-01-01.md#arxiv-2612.39254)
+
+v2 makes matched cross-view controls and simulation limitation explicit, expanding training and planning protocol.
+
+## PianoDream: Sample-Efficient Dexterous Piano Playing through Differentiable World Models
+
+- [arXiv 2612.28310](https://arxiv.org/abs/2612.28310) · v3 · [Latest entry](../daily/2027-01-01.md#arxiv-2612.28310)
+- Coverage history: [2026-12-18 (v1, new)](../daily/2026-12-18.md#arxiv-2612.28310) · [2026-12-23 (v2, revised)](../daily/2026-12-23.md#arxiv-2612.28310) · [2027-01-01 (v3, revised)](../daily/2027-01-01.md#arxiv-2612.28310)
+
+v3 adds automatic fingering and pitch-only conditioning analysis to the simulated dexterous piano setup.
+
+## DLAM: Distributional Latent Actions with Temporal Constraints
+
+- [arXiv 2607.27138](https://arxiv.org/abs/2607.27138) · v2 · [Latest entry](../daily/2027-01-01.md#arxiv-2607.27138)
+- Coverage history: [2027-01-01 (v2, revised)](../daily/2027-01-01.md#arxiv-2607.27138)
+
+v2 emphasizes learned variance and correlation in latent action composition, with matched tokenizer component tests.
+
+## RepWAM: World Action Modeling with Representation Visual-Action Tokenizers
+
+- [arXiv 2606.13674](https://arxiv.org/abs/2606.13674) · v3 · [Latest entry](../daily/2027-01-01.md#arxiv-2606.13674)
+- Coverage history: [2027-01-01 (v3, revised)](../daily/2027-01-01.md#arxiv-2606.13674)
+
+v3 adds matched tokenizer and semantic-alignment controls plus explicit robot-action adaptation budgets.
+
+## WorldModelLens: From Attention to Rollouts, a Framework for World Model Interpretability
+
+- [arXiv 2606.09936](https://arxiv.org/abs/2606.09936) · v2 · [Latest entry](../daily/2027-01-01.md#arxiv-2606.09936)
+- Coverage history: [2027-01-01 (v2, revised)](../daily/2027-01-01.md#arxiv-2606.09936)
+
+v2 adds time-indexed intervention replay and studies on DreamerV3 and I-JEPA to a unified interpretability toolkit.
 
 ## Dual-Sim: Interlocked Physical-Generative World Simulator for Robotic Manipulation
 
@@ -634,13 +760,6 @@ Preserves full latent state but predicts low-rank, history-conditioned action-in
 
 Studies JEPA anti-collapse regularization and adapts encoder with compact action supervision, history and gripper readers.
 
-## MV-JEPA: A World Model for Planning across Observation Conditions
-
-- [arXiv 2612.39254](https://arxiv.org/abs/2612.39254) · v1 · [Latest entry](../daily/2026-12-24.md#arxiv-2612.39254)
-- Coverage history: [2026-12-24 (v1, new)](../daily/2026-12-24.md#arxiv-2612.39254)
-
-Trains action-conditioned latent prediction against all synchronized views, aligning latent dynamics across observation conditions.
-
 ## DreamTamer: From Lucky Samples to Reliable Futures in Action Conditioned World Models
 
 - [arXiv 2612.39173](https://arxiv.org/abs/2612.39173) · v1 · [Latest entry](../daily/2026-12-24.md#arxiv-2612.39173)
@@ -808,13 +927,6 @@ Couples a sampled visual KV memory with an instruction-grounded recurrent task-s
 - Coverage history: [2026-12-23 (v1, new)](../daily/2026-12-23.md#arxiv-2612.35592)
 
 Fine-tunes Omni for multiview action-conditioned rollouts, constructs task pools through grounded scene editing and optimizes a VLA with VLM-reward PPO.
-
-## PianoDream: Sample-Efficient Dexterous Piano Playing through Differentiable World Models
-
-- [arXiv 2612.28310](https://arxiv.org/abs/2612.28310) · v2 · [Latest entry](../daily/2026-12-23.md#arxiv-2612.28310)
-- Coverage history: [2026-12-18 (v1, new)](../daily/2026-12-18.md#arxiv-2612.28310) · [2026-12-23 (v2, revised)](../daily/2026-12-23.md#arxiv-2612.28310)
-
-v2 expands finite-horizon policy-gradient error analysis and comparative evaluation on single-piece and multi-piece piano tasks.
 
 ## UniWorld: Stateful Depth-Conditioned Rendering and Synchronized Continuation for Visual World Models
 

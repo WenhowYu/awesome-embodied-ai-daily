@@ -2,7 +2,84 @@
 
 [English](vla.md) | [简体中文](vla.zh-CN.md) | [所有主题](README.zh-CN.md)
 
-675 篇独立论文。以下为导航摘要；完整数值、实验限制与代码状态见每日归档。
+685 篇独立论文。以下为导航摘要；完整数值、实验限制与代码状态见每日归档。
+
+## The Weight of Intelligence: How Many Experts Does a Robot Need?
+
+- [arXiv 2612.51082](https://arxiv.org/abs/2612.51082) · v1 · [最新归档](../daily/2027-01-01.zh-CN.md#arxiv-2612.51082)
+- 收录历史: [2027-01-01 (v1, new)](../daily/2027-01-01.zh-CN.md#arxiv-2612.51082)
+
+基于机器人执行激活轨迹剪除低频 MoE 专家，无需额外训练。
+
+## LFO-BTG: A Symbolic Connection Approach for Decoupling Probabilistic VLM Planning and Execution via First-Principles Skills and Typed Behavior Trees
+
+- [arXiv 2612.50728](https://arxiv.org/abs/2612.50728) · v1 · [最新归档](../daily/2027-01-01.zh-CN.md#arxiv-2612.50728)
+- 收录历史: [2027-01-01 (v1, new)](../daily/2027-01-01.zh-CN.md#arxiv-2612.50728)
+
+单 VLM 生成类型化行为图，以基于原理的抓取/接触技能确定性执行，视觉调试更新参数。
+
+## StateKV: Visibility-Aware KV Cache Management for Vision-Language-Action Policies
+
+- [arXiv 2612.50662](https://arxiv.org/abs/2612.50662) · v1 · [最新归档](../daily/2027-01-01.zh-CN.md#arxiv-2612.50662)
+- 收录历史: [2027-01-01 (v1, new)](../daily/2027-01-01.zh-CN.md#arxiv-2612.50662)
+
+可见性感知 KV 管理器按空间存储遮挡前 patch，分离手臂事件记忆，以动作损失训练轻量读取适配器。
+
+## Serving π0.5 on One Intel Arc Pro B70: Accuracy, Latency and Moving Scenes
+
+- [arXiv 2612.50598](https://arxiv.org/abs/2612.50598) · v1 · [最新归档](../daily/2027-01-01.zh-CN.md#arxiv-2612.50598)
+- 收录历史: [2027-01-01 (v1, new)](../daily/2027-01-01.zh-CN.md#arxiv-2612.50598)
+
+SYCL 推理引擎结合图重放、融合及混合量化，在 Intel Arc Pro B70 部署 π0.5 并检查动态场景。
+
+## SnakeVLA: A Vision-Language-Action Model for Snake Robots
+
+- [arXiv 2612.50583](https://arxiv.org/abs/2612.50583) · v1 · [最新归档](../daily/2027-01-01.zh-CN.md#arxiv-2612.50583)
+- 收录历史: [2027-01-01 (v1, new)](../daily/2027-01-01.zh-CN.md#arxiv-2612.50583)
+
+蛇形机器人头部 VLM 在全身轴坐标表达目标，由单个全身策略补偿相机摆动并前进。
+
+## FlowTether: Online Policy Distillation for Flow-Matching Vision-Language-Action Models under Nested Drift
+
+- [arXiv 2612.50536](https://arxiv.org/abs/2612.50536) · v1 · [最新归档](../daily/2027-01-01.zh-CN.md#arxiv-2612.50536)
+- 收录历史: [2027-01-01 (v1, new)](../daily/2027-01-01.zh-CN.md#arxiv-2612.50536)
+
+蒸馏 Euler 步内连续速度及共享噪声完整轨迹，配合衰减教师干预和因果超时尾段截断。
+
+## ARMS: Alarm-triggered Routing with Matched Supervision for Frozen Vision-Language-Action Policies
+
+- [arXiv 2612.50263](https://arxiv.org/abs/2612.50263) · v1 · [最新归档](../daily/2027-01-01.zh-CN.md#arxiv-2612.50263)
+- 收录历史: [2027-01-01 (v1, new)](../daily/2027-01-01.zh-CN.md#arxiv-2612.50263)
+
+触发有界 VLM 修复，从完全相同修复后状态的重复保留/切换分支学习路由。
+
+## StickRUA: From Mind to Humanoid Motion with Stick Figures
+
+- [arXiv 2612.50021](https://arxiv.org/abs/2612.50021) · v1 · [最新归档](../daily/2027-01-01.zh-CN.md#arxiv-2612.50021)
+- 收录历史: [2027-01-01 (v1, new)](../daily/2027-01-01.zh-CN.md#arxiv-2612.50021)
+
+System 2 编写六条同步棍图轨迹，System 0 以自适应反馈执行全身跟踪。
+
+## A Budget-Adaptive Deployment Framework for On-Device Vision-Language-Action Models with Mixed Precision
+
+- [arXiv 2612.49644](https://arxiv.org/abs/2612.49644) · v1 · [最新归档](../daily/2027-01-01.zh-CN.md#arxiv-2612.49644)
+- 收录历史: [2027-01-01 (v1, new)](../daily/2027-01-01.zh-CN.md#arxiv-2612.49644)
+
+按各层对实际动作误差的贡献分配混合精度，同时设计预算一致的端侧运行时。
+
+## Ora: Real-Time, Long-Context Robot Intelligence
+
+- [arXiv 2612.49210](https://arxiv.org/abs/2612.49210) · v1 · [最新归档](../daily/2027-01-01.zh-CN.md#arxiv-2612.49210)
+- 收录历史: [2027-01-01 (v1, new)](../daily/2027-01-01.zh-CN.md#arxiv-2612.49210)
+
+9B ROMA 将文字推理与离散 FSQ 动作 token 置于同一自回归词表，每 6 Hz 周期决定思考或行动。
+
+## PiVLA: Physical-Interaction-aware Vision-Language-Action Policy for Force-Sensitive Manipulation
+
+- [arXiv 2612.49205](https://arxiv.org/abs/2612.49205) · v1 · [最新归档](../daily/2027-01-01.zh-CN.md#arxiv-2612.49205)
+- 收录历史: [2027-01-01 (v1, new)](../daily/2027-01-01.zh-CN.md#arxiv-2612.49205)
+
+物理交互 token 融合视觉、语言和接触，以安全演示分布及重复交互原型监督 flow-matching 动作专家。
 
 ## AnthroVLA: Towards Human-Like Whole-Body Intelligence
 
@@ -4203,13 +4280,6 @@ RobotAgentBench在家庭场景评估任务发现、情境推理、操作、恢�
 - 收录历史: [2026-10-27 (v1, new)](../daily/2026-10-27.zh-CN.md#arxiv-2610.34519)
 
 免训练token分配器固定重算预算、复用低漂移且较新的KV缓存，并剪除其余无效token；漂移阈值按骨干校准。 仅两个OpenVLA系列骨干、仿真成功率及回放流硬件计时，无真机闭环评估。阈值经验调参，SimplerEnv只保留完整重算明显高于地板的任务。48%降幅指预填充，不是整体控制延迟。
-
-## Scaling Dexterous Manipulation via Action Representation Pretraining
-
-- [arXiv 2610.34453](https://arxiv.org/abs/2610.34453) · v1 · [最新归档](../daily/2026-10-27.zh-CN.md#arxiv-2610.34453)
-- 收录历史: [2026-10-27 (v1, new)](../daily/2026-10-27.zh-CN.md#arxiv-2610.34453)
-
-ARPG以人类操作数据让动作表示对齐视觉特征，冻结编码器，再在该空间训练130M生成骨干与解码器。 DexJoCo基线沿用原论文；真机仅3项任务、每项30次。同机器人示范不等于等优化预算：π0.5为25k步混合LoRA，ARPG另训编码器/解码器且下游最多120k步。小时数累计片段长度，可能计入重叠；开放语义与夹爪迁移未验证。
 
 ## RynnVLA-Latent: Scaling Robotic Manipulation Foundation Models with 3D-Grounded Latent Actions
 

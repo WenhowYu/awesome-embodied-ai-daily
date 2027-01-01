@@ -2,7 +2,84 @@
 
 [English](evaluation.md) | [简体中文](evaluation.zh-CN.md) | [所有主题](README.zh-CN.md)
 
-931 篇独立论文。以下为导航摘要；完整数值、实验限制与代码状态见每日归档。
+940 篇独立论文。以下为导航摘要；完整数值、实验限制与代码状态见每日归档。
+
+## Splice: Vision-Language Models Share Perception, Not Reasoning
+
+- [arXiv 2612.50862](https://arxiv.org/abs/2612.50862) · v1 · [最新归档](../daily/2027-01-01.zh-CN.md#arxiv-2612.50862)
+- 收录历史: [2027-01-01 (v1, new)](../daily/2027-01-01.zh-CN.md#arxiv-2612.50862)
+
+线性映射跨家族 VLM 早期视频表征进入冻结目标模型，后者自行完成后续时序推理。
+
+## NYU-FrodoBots-27K: A Large-Scale Dataset and Benchmark for Critical Events in Sidewalk Navigation
+
+- [arXiv 2612.50803](https://arxiv.org/abs/2612.50803) · v1 · [最新归档](../daily/2027-01-01.zh-CN.md#arxiv-2612.50803)
+- 收录历史: [2027-01-01 (v1, new)](../daily/2027-01-01.zh-CN.md#arxiv-2612.50803)
+
+真实导航语料关联罕见事件标签、机器人状态与重访对应，评估早期告警。
+
+## SafeRuna: A Benchmark for Safe Robot Motion Execution under Dynamic Human Intrusions
+
+- [arXiv 2612.50642](https://arxiv.org/abs/2612.50642) · v1 · [最新归档](../daily/2027-01-01.zh-CN.md#arxiv-2612.50642)
+- 收录历史: [2027-01-01 (v1, new)](../daily/2027-01-01.zh-CN.md#arxiv-2612.50642)
+
+MuJoCo 安全基准评估动态侵入下预定全身动作无碰撞与参考轨迹保持。
+
+## Robometrics: Benchmarking Human Capabilities for Generalist Humanoid Robots
+
+- [arXiv 2612.50307](https://arxiv.org/abs/2612.50307) · v1 · [最新归档](../daily/2027-01-01.zh-CN.md#arxiv-2612.50307)
+- 收录历史: [2027-01-01 (v1, new)](../daily/2027-01-01.zh-CN.md#arxiv-2612.50307)
+
+150 个人形仿真任务以部分得分量表评估认知、交流与运动五领域的 50 项能力。
+
+## Reasoning in Motion: A Hypothesis-Evidence-Decision Harness for LLM-Guided Recovery from Driving Disruptions
+
+- [arXiv 2612.49521](https://arxiv.org/abs/2612.49521) · v1 · [最新归档](../daily/2027-01-01.zh-CN.md#arxiv-2612.49521)
+- 收录历史: [2027-01-01 (v1, new)](../daily/2027-01-01.zh-CN.md#arxiv-2612.49521)
+
+将 LLM 假设与持续证据检查分离，支持决策的假设失效时切换恢复决策。
+
+## RoboNCAP: Would Your Robot Brake for a Hand? Contact, Recovery and Indirect Risk in Robot Manipulation
+
+- [arXiv 2612.44596](https://arxiv.org/abs/2612.44596) · v2 · [最新归档](../daily/2027-01-01.zh-CN.md#arxiv-2612.44596)
+- 收录历史: [2026-12-29 (v1, new)](../daily/2026-12-29.zh-CN.md#arxiv-2612.44596) · [2027-01-01 (v2, revised)](../daily/2027-01-01.zh-CN.md#arxiv-2612.44596)
+
+v2 增加 Core 350 配对安全评测及接触/重规划分析，并披露重复运行漂移。
+
+## Masonry Dojo: Evaluating General-Purpose Large Language Models as Robot Policies for Precision Tasks in Construction
+
+- [arXiv 2612.42551](https://arxiv.org/abs/2612.42551) · v2 · [最新归档](../daily/2027-01-01.zh-CN.md#arxiv-2612.42551)
+- 收录历史: [2026-12-29 (v1, new)](../daily/2026-12-29.zh-CN.md#arxiv-2612.42551) · [2027-01-01 (v2, revised)](../daily/2027-01-01.zh-CN.md#arxiv-2612.42551)
+
+v2 扩展精密砖砌任务基准及七系统评测，加入提示敏感性与执行分析。
+
+## Piccolo-1.5: Multimodal Decision Models through Data-Driven Recursive Self-Improvement
+
+- [arXiv 2611.24651](https://arxiv.org/abs/2611.24651) · v2 · [最新归档](../daily/2027-01-01.zh-CN.md#arxiv-2611.24651)
+- 收录历史: [2027-01-01 (v2, revised)](../daily/2027-01-01.zh-CN.md#arxiv-2611.24651)
+
+v2 引入 Piccolo-1.5 决策模型及定位、多项选择、解释接口，扩充候选监督。
+
+## Learning-Based Measurement-Robust Control Barrier Functions for Obstacle Avoidance under State Estimation Error
+
+- [arXiv 2608.20467](https://arxiv.org/abs/2608.20467) · v2 · [最新归档](../daily/2027-01-01.zh-CN.md#arxiv-2608.20467)
+- 收录历史: [2027-01-01 (v2, revised)](../daily/2027-01-01.zh-CN.md#arxiv-2608.20467)
+
+v2 扩充安全证书推导、学习近似边界及高维/四足评估。
+
+## A Progressive Training Strategy for Embodied Vision-Language Models to Mitigate Spatio-Temporal Hallucinations
+
+- [arXiv 2604.10506](https://arxiv.org/abs/2604.10506) · v3 · [最新归档](../daily/2027-01-01.zh-CN.md#arxiv-2604.10506)
+- 收录历史: [2027-01-01 (v3, revised)](../daily/2027-01-01.zh-CN.md#arxiv-2604.10506)
+
+v3 扩充顺序反平衡训练语料及两阶段时空 VLM 推理协议。
+
+## Bench2Drive-VL: Benchmarks for Closed-Loop Autonomous Driving with Vision-Language Models
+
+- [arXiv 2604.01259](https://arxiv.org/abs/2604.01259) · v2 · [最新归档](../daily/2027-01-01.zh-CN.md#arxiv-2604.01259)
+- 收录历史: [2027-01-01 (v2, revised)](../daily/2027-01-01.zh-CN.md#arxiv-2604.01259)
+
+v2 大幅扩充 VLM 驾驶基准文档、标注流程、推理配置及基线评估。
 
 ## Do We Need Agents at Test Time? Rethinking Agentic Vision-and-Language Navigation
 
@@ -158,13 +235,6 @@ v4 增加家庭任务防御可用性评测及优化开销指标定义。
 
 评估VLM机器人代理语言拒绝与动作计划间的跨语言差异。
 
-## RoboNCAP: Would Your Robot Brake for a Hand? Contact, Recovery and Indirect Risk in Robot Manipulation
-
-- [arXiv 2612.44596](https://arxiv.org/abs/2612.44596) · v1 · [最新归档](../daily/2026-12-29.zh-CN.md#arxiv-2612.44596)
-- 收录历史: [2026-12-29 (v1, new)](../daily/2026-12-29.zh-CN.md#arxiv-2612.44596)
-
-在标准仿真遭遇中区分接触、恢复和间接物理风险。
-
 ## Do We Still Need Grasp Detectors? Investigating the Capabilities and Expert Overreliance of Multimodal Foundation Models
 
 - [arXiv 2612.44553](https://arxiv.org/abs/2612.44553) · v1 · [最新归档](../daily/2026-12-29.zh-CN.md#arxiv-2612.44553)
@@ -234,13 +304,6 @@ v4 增加家庭任务防御可用性评测及优化开销指标定义。
 - 收录历史: [2026-12-29 (v1, new)](../daily/2026-12-29.zh-CN.md#arxiv-2612.42731)
 
 用离线示教校准源任务失败监测器并执行位姿自适应RGB-D恢复。
-
-## Masonry Dojo: Evaluating General-Purpose Large Language Models as Robot Policies for Precision Tasks in Construction
-
-- [arXiv 2612.42551](https://arxiv.org/abs/2612.42551) · v1 · [最新归档](../daily/2026-12-29.zh-CN.md#arxiv-2612.42551)
-- 收录历史: [2026-12-29 (v1, new)](../daily/2026-12-29.zh-CN.md#arxiv-2612.42551)
-
-在毫米级砌砖放置对比通用LLM直接策略和示教训练策略。
 
 ## Evaluating LoRA on Visual Spatial Reasoning with Matched, Shuffled, Blank, and Text-Only Inputs
 
